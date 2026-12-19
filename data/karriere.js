@@ -60,6 +60,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2026-09-20',erschienen:'Montag, 21. September 2026',blatt:'Lohner Sportbote',
+      titel:'Völkerding trifft und trifft',
+      unterzeile:'Lohne gewinnt auch gegen Spelle-Venhaus, 4:1 nach frühem Rückstand',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne bleibt dem Spitzenreiter Rehden auf den Fersen. Bei Sonnenschein im Heinz-Dettmer-Stadion schlug die Mannschaft von Elias van der Meer am Sonntag den SC Spelle-Venhaus mit 4:1. Es war der dritte Ligasieg in Folge.',
+        'Die Gäste erwischten den besseren Start, Tom Winnemöller traf schon in der 6. Minute. Vier Minuten später legte Kai Westerhoff für Jakob Völkerding auf, und es stand 1:1. Dabei blieb es bis zur Pause.',
+        'Danach spielte fast nur noch Lohne. Völkerding erzielte nach Zuspiel von Thorsten Tönnies das 2:1 (52.). Der eingewechselte Julian Klich erhöhte auf Vorlage von Nico Thoben (68.), wenig später machte Leonard Bredol den vierten Treffer. Die Vorarbeit kam von Jakub Westendorf, der diesmal von der Bank gekommen war.',
+        'Spelle-Venhaus schlug 44 Flanken, nur drei fanden einen Mitspieler. Völkerding steht nach neun Pflichtspielen der Saison bei elf Toren. Schon am Mittwochabend geht es für die Blau-Weißen weiter, dann im Niedersachsenpokal in Verden.'
+      ],
+      daten:'Tore: 0:1 Winnemöller (6.), 1:1 Völkerding (10.), 2:1 Völkerding (52.), 3:1 Klich (68.), 4:1 Bredol.'
+    },
+    {
       datum:'2026-09-13',erschienen:'Montag, 14. September 2026',blatt:'Lohner Sportbote',
       titel:'Aus 1:2 mach 5:2',
       unterzeile:'Blau-Weiß dreht nach der Pause auf und fügt Hildesheim die erste Liganiederlage zu',
@@ -99,6 +111,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2026-09-20',datumText:'20. September 2026',kategorie:'Spiel',
+      titel:'4:1 gegen Spelle-Venhaus: der dritte Ligasieg in Folge',
+      text:'Lohne liegt nach sechs Minuten zurück. Jakob Völkerding gleicht aus und trifft nach der Pause zum 2:1, Julian Klich und Leonard Bredol legen nach. Mit 19 Punkten aus acht Spielen ist Lohne Zweiter, drei Punkte hinter Rehden. Am 23. September folgt der Pokal in Verden.',
+      link:'karriere.html#presse-2026-09-20'
+    },
     {
       datum:'2026-09-13',datumText:'13. September 2026',kategorie:'Spiel',
       titel:'5:2 in Hildesheim: vier Tore nach der Pause',
