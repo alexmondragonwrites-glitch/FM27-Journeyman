@@ -44,6 +44,12 @@ window.FM_KARRIERE={
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
     {
+      datum:'2026-08-15',datumText:'15. August 2026',kategorie:'Spiel',
+      titel:'3:0 in Lehndorf: Elias gewinnt sein erstes Spiel',
+      text:'Kai Westerhoff trifft in der 30. und 43. Minute, Jakob Völkerding legt in der 67. nach. Lohne steht in der nächsten Runde des Niedersachsenpokals. Am 23. August geht es in der Liga nach Bersenbrück.',
+      link:'karriere.html#saison'
+    },
+    {
       datum:'2026-08-15',datumText:'15. August 2026',kategorie:'Verein',
       titel:'Elias unterschreibt bei TuS Blau-Weiß Lohne',
       text:'Sein erster Vertrag als Cheftrainer läuft bis zum 30. Juni 2027 und bringt ihm 650 € pro Woche. Lohne steht nach vier Spielen auf Platz 4 der Niedersachsenliga. Das erste Spiel mit Elias ist die Pokalpartie beim Lehndorfer TSV.',
