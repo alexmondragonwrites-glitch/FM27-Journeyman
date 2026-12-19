@@ -1,0 +1,130 @@
+/* Farben und eigene Bausteine der Journeyman-Seite.
+   styles.css, layout-consistency.css, news.css und player-deep.css stammen unverändert aus dem FM-Wiki (Finn Harps).
+   Ohne Verein gelten die Farben des Dossiers. Mit einer laufenden Station setzt app.js --blue, --blue2, --hero-a, --hero-c, --lachs und --green neu. */
+:root{
+  --blue:#a53132;--blue2:#8a2427;--hero-a:#561619;--hero-c:#c4564b;
+  --navy:#14263b;--navy2:#24405d;--ink:#14263b;--paper:#f3eee4;--line:#e0d8c9;--muted:#586674;
+  --green:#d88b74;--gold:#e3b04b;--red:#b5483f;--sand:#faf7ef;--lachs:#edb6a6;
+  --shadow:0 18px 48px rgba(20,38,59,.13);--surface-shadow:0 14px 38px rgba(20,38,59,.11);
+}
+#saison,#chronik-titel{scroll-margin-top:72px}
+@media(max-width:700px){#saison,#chronik-titel{scroll-margin-top:136px}}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.utility-bar{color:#d5cfc2;text-transform:uppercase}
+.site-header{background:var(--blue);box-shadow:0 4px 18px rgba(20,38,59,.22)}
+.club-crest{font-size:.74rem;letter-spacing:-.02em}
+.kicker{color:color-mix(in srgb,var(--lachs) 55%,#fff)}
+.club-hero,.page-hero,.profile-hero{background:linear-gradient(120deg,var(--hero-a),var(--blue) 58%,var(--hero-c))}
+.club-hero:after{content:"EvdM";font-size:13rem;top:-40px;right:30%}
+.dark-section .kicker,.archive-band .kicker,.dossier-banner .kicker,.focus-card span{color:var(--lachs)}
+.muted-light,.dossier-banner p{color:#cfd6dd}
+.story-cards span{color:var(--blue2)}
+.dossier-banner{background:linear-gradient(120deg,#0e1c2c,#24405d)}
+.metric-grid div,.identity-grid div,.career-story p,.deep-analysis-card{background:var(--sand)}
+.analysis-callout{background:#fbefe9}
+.feature-list li{background:var(--sand)}
+.feature-list.risk li{background:#fbefe9}
+.profile-title p{color:color-mix(in srgb,var(--lachs) 20%,#fff)}
+.news-card p{color:var(--muted)}
+.news-card.featured{background:linear-gradient(135deg,#14263b,#2c4a69)}
+.news-card.featured p,.news-card.featured time{color:#d3dae1}
+.news-card.featured .news-category{color:var(--lachs)}
+footer a{text-decoration:underline;text-underline-offset:3px}
+
+/* Porträt */
+.portrait{position:relative;z-index:2;margin:0;width:min(290px,100%);flex:none;background:#fff;padding:8px 8px 0;border-top:6px solid var(--lachs);box-shadow:var(--shadow)}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.portrait figcaption{padding:11px 6px 13px;color:var(--ink);display:flex;flex-direction:column;line-height:1.3}
+.portrait figcaption span{font-size:.64rem;font-weight:1000;letter-spacing:.13em;color:var(--blue2);text-transform:uppercase}
+.portrait figcaption strong{font-size:1.05rem}
+.profile-title{align-items:center;margin-top:22px}
+.profile-facts{grid-template-columns:repeat(6,1fr)}
+.profile-facts strong{display:block;line-height:1.3;margin-top:3px}
+.profile-facts small{display:block;color:var(--muted);line-height:1.35;margin-top:3px}
+.player-page .profile-shell{margin-bottom:60px}
+
+/* Dossier */
+.dossier-quote{margin:0;font-size:clamp(1.3rem,2.2vw,1.75rem);line-height:1.35;font-weight:800;letter-spacing:-.015em;text-wrap:pretty}
+.content-card p{max-width:68ch}
+.content-card p:last-child{margin-bottom:0}
+.dossier-banner .dossier-quote{max-width:38ch}
+.lebensweg{display:grid;gap:12px}
+.lebensweg article{display:grid;grid-template-columns:96px 1fr;gap:18px;padding:18px;background:var(--sand);border-left:5px solid var(--blue)}
+.lebensweg b{font-size:1.15rem;color:var(--blue2);line-height:1.3}
+.lebensweg h3{margin:0 0 6px;font-size:1.08rem;line-height:1.3}
+.lebensweg p{margin:0}
+.fact-list{margin:0}
+.fact-list div{padding:11px 0;border-bottom:1px solid var(--line)}
+.fact-list div:last-child{border-bottom:0;padding-bottom:0}
+.fact-list dt{color:var(--muted);font-size:.65rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
+.fact-list dd{margin:3px 0 0;font-weight:800;line-height:1.4}
+
+/* Trainerprofil aus dem Spiel */
+#profilAttribute{grid-template-columns:1fr 1fr;margin:14px 0 20px}
+#profilAngaben div:last-child{grid-column:1/-1}
+.attribute-group{background:var(--sand)}
+.attribute-value{background:#dfe6ee}
+.attribute-value.weak{background:#fbe9cf;color:#7a4f00}
+.source-chip{margin-top:18px;background:var(--sand)}
+.spielfigur{margin:0 0 20px;background:#47484b;box-shadow:var(--surface-shadow);border-top:6px solid var(--blue)}
+.spielfigur img{display:block;width:100%;height:auto}
+.spielfigur figcaption{padding:11px 16px;background:#fff;font-size:.8rem;font-weight:800}
+
+/* Spielszene */
+.szene{min-width:0}
+.szene svg{display:block;width:100%;height:auto;border:3px solid rgba(255,255,255,.65);background:repeating-linear-gradient(0deg,#2f6d4a 0 12.5%,#2a6343 12.5% 25%)}
+.szene-wahl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.szene-wahl button{font:inherit;cursor:pointer;min-height:44px;padding:9px 15px;border:2px solid rgba(255,255,255,.65);background:transparent;color:#fff;font-size:.74rem;font-weight:950;letter-spacing:.06em;text-transform:uppercase}
+.szene-wahl button[aria-pressed="true"]{background:#fff;color:var(--navy);border-color:#fff}
+.szene-text{margin:12px 0 0;min-height:3.2em;color:#e6ebf0}
+.szene .linien{fill:none;stroke:rgba(255,255,255,.45);stroke-width:2}
+.szene .figur{transition:transform 1s cubic-bezier(.45,.05,.3,1)}
+.szene.start .figur{transition:none}
+.szene .figur circle{stroke:#fff;stroke-width:3}
+.szene .eigen circle{fill:var(--blue)}
+.szene .gegner circle{fill:#f5efe2;stroke:#14263b}
+.szene .figur text{font-weight:900;font-size:15px;fill:#fff;text-anchor:middle}
+.szene .gegner text{fill:#14263b}
+.szene .figur .schild{font-size:13px;font-weight:800;paint-order:stroke;stroke:#1d4a32;stroke-width:4px;fill:#fff}
+.szene .lauf{fill:none;stroke:rgba(255,255,255,.75);stroke-width:2.5;stroke-dasharray:3 7;stroke-linecap:round}
+.szene .ball{fill:none;stroke:#ffd98a;stroke-width:4;opacity:1;transition:opacity .35s ease .85s}
+.szene.start .ball{opacity:0;transition:none}
+@media(prefers-reduced-motion:reduce){.szene .figur,.szene .ball,.button,.news-card{transition:none!important}}
+
+/* Karriere */
+.leer{background:#fff;box-shadow:var(--surface-shadow);border-left:7px solid var(--blue);padding:24px 26px}
+.leer b{display:block;font-size:1.15rem;margin-bottom:4px}
+.leer p{margin:0;color:var(--muted);max-width:70ch}
+.section-wrap.dicht{padding-top:0}
+.traum-status{display:inline-flex;margin-top:12px}
+.kasse{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.kasse .content-card,.kasse .focus-card{margin:0}
+.focus-card p{max-width:60ch;color:#cfd6dd}
+.focus-number{white-space:nowrap}
+.news-card{cursor:default}
+a.news-card{cursor:pointer}
+.news-card.featured:only-child{grid-column:1/-1;min-height:0}
+
+#saison h3{margin:0 0 12px;font-size:1.15rem}
+#saison .career-table tr.eigen td{background:var(--lachs)}
+#saison .career-table td{font-variant-numeric:tabular-nums}
+.saison-raster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-bottom:28px}
+.saison-spalte{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-content:start}
+@media(max-width:1100px){.saison-raster{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1000px){.profile-facts{grid-template-columns:repeat(3,1fr)}.profile-facts div{border-bottom:1px solid var(--line)}}
+@media(max-width:900px){.kasse{grid-template-columns:1fr}.club-hero:after{display:none}}
+@media(max-width:750px){
+  .portrait{width:min(250px,78%)}
+  .profile-title{grid-template-columns:1fr}
+  .lebensweg article{grid-template-columns:1fr;gap:4px}
+}
+@media(max-width:650px){
+  .section-head{flex-direction:column;align-items:flex-start;gap:10px}
+  .identity-grid{grid-template-columns:1fr 1fr}
+  #profilAttribute{grid-template-columns:1fr}
+  .spielfigur img{max-width:260px;margin:auto}
+  .site-header{align-items:flex-start}
+  .profile-facts{grid-template-columns:1fr 1fr}
+  .focus-number{font-size:3.4rem}
+  .szene .figur text{font-size:18px}.szene .figur .schild{font-size:17px}
+}

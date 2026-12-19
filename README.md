@@ -1,0 +1,44 @@
+# Elias van der Meer · Trainerkarriere (FM27)
+
+Statische Seite zur Journeyman-Karriere im Football Manager 27, Aufbau nach dem Finn Harps FM Wiki. `index.html` lässt sich per Doppelklick öffnen.
+
+Online: https://alexmondragonwrites-glitch.github.io/FM27-Journeyman/ (GitHub Pages, Zweig `main`). Hochgeladen wird nur die Seite. `lore/`, `taktik/`, `monitor/` und `BRIEFING.md` bleiben lokal.
+
+| Datei | Inhalt |
+|---|---|
+| `index.html` | Start |
+| `trainer.html` | Trainerdossier im Wortlaut |
+| `karriere.html` | Stationen, Bewerbungen, Lizenzen, Titel, Chronik |
+| `data/karriere.js` | **hier wird gepflegt**, was sich im Lauf der Karriere ändert |
+| `lore/elias-van-der-meer.md` | Dossier des Spielers im Wortlaut, verbindlich |
+| `data/spielstand.js` | schreibt der Monitor aus dem Spielstand, nicht von Hand ändern |
+| `monitor/` | liest neben dem Spiel jeden neuen Spielstand, Start mit `monitor/START.bat` (Anleitung: `monitor/README.md`) |
+| `taktik/` | Taktikblätter je Verein, aus den Attributen des Kaders abgeleitet |
+| `BRIEFING.md` | Briefing des Monitors, freigegeben am 19.12.2026 |
+| `assets/journeyman.css` | eigene Farben und Bausteine; die übrigen CSS-Dateien sind unverändert aus dem FM-Wiki |
+
+## Einträge in `data/karriere.js`
+
+```js
+stationen:   {verein, land, liga, gehalt, von, bis, spiele, siege, remis, niederlagen, abschied,
+              farben: {haupt, dunkel, tief, hell, licht}}   // ohne "bis" = laufende Station
+bewerbungen: {datum, verein, land, liga, ergebnis}
+titel:       {saison, name, verein}
+lizenzen:    {name, erworben, hinweis}
+traeume:     {text, status}                          // status "offen" oder "erreicht"
+chronik:     {datum: '2026-07-14', datumText, kategorie, titel, text, link}
+```
+
+Die Farben der laufenden Station färben Kopfzeile, Titelbereich und Akzente der ganzen Seite. Auf `haupt`, `dunkel` und `tief` steht weiße Schrift, helle Vereinsfarben also abdunkeln. `licht` ist der helle Ton für kleine Überschriften und die eigene Tabellenzeile.
+
+## Zwei Quellen
+
+Der Monitor liefert Stand, bestätigte Stationen mit Bilanz, Titel und die laufende Saison. Was in `karriere.js` steht, hat Vorrang. Für einen Verein, den der Monitor schon führt, reicht dort eine Zeile mit demselben Vereinsnamen und den eigenen Angaben, etwa den Farben:
+
+```js
+stationen: [{verein: 'TuS Blau-Weiß Lohne', farben: {haupt: '…', dunkel: '…', tief: '…', hell: '…', licht: '…'}}]
+```
+
+Die Einleitungen auf `index.html` und `trainer.html` nennen den Verein im Text und ändern sich nicht von selbst, ebenso die Chronik. Bei einem Wechsel von Hand anpassen.
+
+Auf die Seite kommen nur Dossier, Angaben des Spielers und belegte Daten aus dem Spiel.

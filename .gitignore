@@ -1,0 +1,10 @@
+# Nur die Seite geht online. Alles andere bleibt auf dem Rechner.
+/*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/index.html
+!/trainer.html
+!/karriere.html
+!/assets/
+!/data/
