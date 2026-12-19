@@ -51,6 +51,12 @@ window.FM_KARRIERE={
       link:'karriere.html#saison'
     },
     {
+      datum:'2026-08-23',datumText:'23. August 2026',kategorie:'Spiel',
+      titel:'0:0 in Bersenbrück: ein Punkt beim Tabellennachbarn',
+      text:'Im ersten Ligaspiel mit Elias hat Bersenbrück mehr vom Ball und trifft viermal Pfosten oder Latte. Zur Pause kommen Kai Westerhoff und Jonas Eilers, danach hat Lohne die besseren Chancen. Beide Mannschaften haben nun zehn Punkte aus fünf Spielen, Lohne steht auf Platz 4.',
+      link:'karriere.html#saison'
+    },
+    {
       datum:'2026-08-15',datumText:'15. August 2026',kategorie:'Spiel',
       titel:'3:0 in Lehndorf: Elias gewinnt sein erstes Spiel',
       text:'Kai Westerhoff trifft in der 30. und 43. Minute, Jakob Völkerding legt in der 67. nach. Lohne steht in der nächsten Runde des Niedersachsenpokals. Am 23. August geht es in der Liga nach Bersenbrück.',
