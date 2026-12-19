@@ -42,19 +42,47 @@ window.FM_KARRIERE={
     {text:'In mehreren europäischen Ländern Meister werden.',status:'offen'}
   ],
 
+  /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
+  presse:[
+    {
+      datum:'2026-08-30',erschienen:'Montag, 31. August 2026',blatt:'Lohner Sportbote',
+      titel:'Fünf Tore zum Heimdebüt',
+      unterzeile:'Blau-Weiß schlägt Meppen II mit 5:2 und klettert auf Rang zwei',
+      text:[
+        'LOHNE. Der neue Trainer Elias van der Meer hat sein erstes Heimspiel mit TuS Blau-Weiß Lohne gewonnen. Im windigen Heinz-Dettmer-Stadion besiegte seine Mannschaft die Reserve des SV Meppen am Sonntag mit 5:2.',
+        'Jakob Völkerding brachte Lohne nach zehn Minuten in Führung, Leonard Bredol hatte aufgelegt. In der 28. Minute traf der 18-Jährige erneut, diesmal nach Vorarbeit von Thorsten Tönnies. Meppen kam durch Klaß heran (41.), doch noch vor der Pause stellte Bredol auf 3:1.',
+        'Bodnar, Westendorf und Westerhoff sahen schon in den ersten 22 Minuten Gelb. Van der Meer nahm alle drei im Lauf der Partie vom Feld. Seine Wechsel zahlten sich aus: Julian Klich und Nico Thoben kamen von der Bank und trafen beide. Für die Gäste war Goldenstein zum 4:2 erfolgreich. Auch der 16-jährige Ajlen Kameric bekam Einsatzzeit.',
+        'Mit 23:13 Schüssen war der Sieg verdient. In der Tabelle liegt nur noch Rehden vor den Blau-Weißen, der Abstand beträgt drei Punkte. Am 13. September tritt Lohne beim ungeschlagenen VfV 06 Hildesheim an.'
+      ],
+      daten:'Tore: 1:0 Völkerding (10.), 2:0 Völkerding (28.), 2:1 Klaß (41.), 3:1 Bredol. Nach der Pause: Klich und Thoben für Lohne, Goldenstein für Meppen II.'
+    },
+    {
+      datum:'2026-08-23',erschienen:'Montag, 24. August 2026',blatt:'Lohner Sportbote',
+      titel:'Das Aluminium hilft mit',
+      unterzeile:'Lohne holt beim 0:0 in Bersenbrück einen Punkt',
+      text:[
+        'BERSENBRÜCK. TuS Blau-Weiß Lohne hat im ersten Ligaspiel unter Elias van der Meer einen Punkt mitgenommen. Beim Tabellennachbarn Bersenbrück trennten sich beide Mannschaften am Sonntag torlos.',
+        'Vor der Pause gehörte der Ball meist den Gastgebern. Viermal trafen sie im Lauf der Partie Pfosten oder Latte. Lohne kam im ersten Durchgang auf vier Schüsse.',
+        'Zur zweiten Halbzeit brachte van der Meer Kai Westerhoff und Jonas Eilers, später auch den 18-jährigen Julian Klich. Die Blau-Weißen kamen nun öfter zum Abschluss. Am Ende standen für beide Seiten 13 Schüsse zu Buche, eine Großchance hatte keine.',
+        'Torwart Marko Dedović blieb damit auch im zweiten Pflichtspiel unter dem neuen Trainer ohne Gegentor. Lohne ist mit zehn Punkten aus fünf Spielen Vierter. Am kommenden Sonntag ist der SV Meppen II zu Gast.'
+      ],
+      daten:'Tore: keine. Schüsse: 13:13. Ballbesitz: Bersenbrück 57 Prozent, Lohne 43 Prozent.'
+    }
+  ],
+
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
     {
       datum:'2026-08-30',datumText:'30. August 2026',kategorie:'Spiel',
       titel:'5:2 gegen Meppen II: erster Ligasieg im ersten Heimspiel',
       text:'Jakob Völkerding trifft in der 10. und 28. Minute und wird Spieler des Spiels. Auch Leonard Bredol und die eingewechselten Julian Klich und Nico Thoben treffen. Drei der fünf Tore schießen mit Völkerding und Klich zwei 18-Jährige. Lohne ist nach sechs Spielen Zweiter, drei Punkte hinter Rehden. Am 13. September geht es nach Hildesheim.',
-      link:'karriere.html#saison'
+      link:'karriere.html#presse-2026-08-30'
     },
     {
       datum:'2026-08-23',datumText:'23. August 2026',kategorie:'Spiel',
       titel:'0:0 in Bersenbrück: ein Punkt beim Tabellennachbarn',
       text:'Im ersten Ligaspiel mit Elias hat Bersenbrück mehr vom Ball und trifft viermal Pfosten oder Latte. Zur Pause kommen Kai Westerhoff und Jonas Eilers, danach hat Lohne die besseren Chancen. Beide Mannschaften haben nun zehn Punkte aus fünf Spielen, Lohne steht auf Platz 4.',
-      link:'karriere.html#saison'
+      link:'karriere.html#presse-2026-08-23'
     },
     {
       datum:'2026-08-15',datumText:'15. August 2026',kategorie:'Spiel',

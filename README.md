@@ -26,10 +26,13 @@ bewerbungen: {datum, verein, land, liga, ergebnis}
 titel:       {saison, name, verein}
 lizenzen:    {name, erworben, hinweis}
 traeume:     {text, status}                          // status "offen" oder "erreicht"
+presse:      {datum: '2026-07-14', erschienen, blatt, titel, unterzeile, text: [Absätze], daten}
 chronik:     {datum: '2026-07-14', datumText, kategorie, titel, text, link}
 ```
 
 Die Farben der laufenden Station färben Kopfzeile, Titelbereich und Akzente der ganzen Seite. Auf `haupt`, `dunkel` und `tief` steht weiße Schrift, helle Vereinsfarben also abdunkeln. `licht` ist der helle Ton für kleine Überschriften und die eigene Tabellenzeile.
+
+Zu jedem Pflichtspiel ab dem 23. August 2026 gehört ein kurzer Bericht unter `presse`. Das Blatt ist erfunden und heißt in Lohne „Lohner Sportbote“, bei einem neuen Verein bekommt es einen neuen Namen. Im Text stehen nur belegte Spieldaten, keine erfundenen Zitate oder Szenen. Der Chronikeintrag des Spiels verlinkt mit `karriere.html#presse-<Datum>` darauf.
 
 ## Zwei Quellen
 
