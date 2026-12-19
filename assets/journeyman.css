@@ -8,6 +8,7 @@
   --shadow:0 18px 48px rgba(20,38,59,.13);--surface-shadow:0 14px 38px rgba(20,38,59,.11);
 }
 #saison,#chronik-titel{scroll-margin-top:72px}
+#lizenzen{scroll-margin-top:170px}
 @media(max-width:700px){#saison,#chronik-titel{scroll-margin-top:136px}}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .utility-bar{color:#d5cfc2;text-transform:uppercase}

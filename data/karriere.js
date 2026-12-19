@@ -33,7 +33,7 @@ window.FM_KARRIERE={
   titel:[],
 
   lizenzen:[
-    {name:'Nationale C-Lizenz',erworben:'vor dem Spielstart'}
+    {name:'Nationale C-Lizenz',erworben:'vor dem Spielstart',hinweis:'Den Lehrgang zur nationalen B-Lizenz hat Lohnes Vorstand am 1. September 2026 genehmigt.'}
   ],
 
   traeume:[
@@ -72,6 +72,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2026-09-01',datumText:'1. September 2026',kategorie:'Trainer',
+      titel:'Elias darf die B-Lizenz machen',
+      text:'Der Vorstand von TuS Blau-Weiß Lohne genehmigt seinem Trainer den Lehrgang für die nationale B-Lizenz. Elias ist mit der nationalen C-Lizenz nach Lohne gekommen.',
+      link:'karriere.html#lizenzen'
+    },
     {
       datum:'2026-08-30',datumText:'30. August 2026',kategorie:'Spiel',
       titel:'5:2 gegen Meppen II: erster Ligasieg im ersten Heimspiel',
