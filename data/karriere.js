@@ -60,6 +60,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2026-09-13',erschienen:'Montag, 14. September 2026',blatt:'Lohner Sportbote',
+      titel:'Aus 1:2 mach 5:2',
+      unterzeile:'Blau-Weiß dreht nach der Pause auf und fügt Hildesheim die erste Liganiederlage zu',
+      text:[
+        'HILDESHEIM. TuS Blau-Weiß Lohne hat am Sonntag beim VfV 06 Hildesheim einen Rückstand in einen klaren Sieg verwandelt. Vor 489 Zuschauern im Friedrich-Ebert-Stadion gewann die Elf von Elias van der Meer bei Wind und Nieselregen mit 5:2.',
+        'Das erste Tor leitete der Torwart ein. Marko Dedović gab die Vorlage, VfV-Schlussmann Michael Ehresmann patzte, und Jakob Völkerding traf per Volley (9.). Die Antwort kam schnell. Fred MC Mensah Quarshie köpfte zum Ausgleich ein (11.), Mick Gudra schoss die Gastgeber flach in Führung (20.).',
+        'Zur Pause nahm van der Meer die verwarnten Luke Bodnar und Jakub Westendorf vom Feld und brachte Louis Thöle und Nico Thoben. Kai Westerhoff glich nach Vorarbeit von Thorsten Tönnies aus, der Ball sprang vom Innenpfosten ins Netz (56.). Leonard Bredol verwandelte einen Strafstoß (73.) und legte aus dem Fünfmeterraum nach (83.). Den Schlusspunkt setzte Völkerding mit seinem zweiten Treffer (88.). Der eingewechselte Thoben steuerte eine Vorlage bei.',
+        'Hildesheim hatte mehr Ballbesitz, blieb aber ohne Großchance. Lohne kam auf vier. Die Blau-Weißen bleiben Zweiter hinter Rehden und stellen mit 18 Toren den besten Angriff der Liga. Am kommenden Sonntag empfangen sie Spelle-Venhaus, den Tabellenvierten.'
+      ],
+      daten:'Tore: 0:1 Völkerding (9.), 1:1 Mensah Quarshie (11.), 2:1 Gudra (20.), 2:2 Westerhoff (56.), 2:3 Bredol (73., Strafstoß), 2:4 Bredol (83.), 2:5 Völkerding (88.). Zuschauer: 489.'
+    },
+    {
       datum:'2026-08-30',erschienen:'Montag, 31. August 2026',blatt:'Lohner Sportbote',
       titel:'Fünf Tore zum Heimdebüt',
       unterzeile:'Blau-Weiß schlägt Meppen II mit 5:2 und klettert auf Rang zwei',
@@ -87,6 +99,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2026-09-13',datumText:'13. September 2026',kategorie:'Spiel',
+      titel:'5:2 in Hildesheim: vier Tore nach der Pause',
+      text:'Zur Halbzeit liegt Lohne 1:2 zurück. Dann treffen Kai Westerhoff, zweimal Leonard Bredol und zum zweiten Mal an diesem Tag Jakob Völkerding. Für Hildesheim ist es die erste Niederlage der Ligasaison. Lohne bleibt Zweiter, am 20. September kommt Spelle-Venhaus.',
+      link:'karriere.html#presse-2026-09-13'
+    },
     {
       datum:'2026-09-01',datumText:'1. September 2026',kategorie:'Trainer',
       titel:'Elias darf die B-Lizenz machen',
