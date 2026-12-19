@@ -106,6 +106,15 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 a.news-card{cursor:pointer}
 .news-card.featured:only-child{grid-column:1/-1;min-height:0}
 
+/* Notizen von Elias */
+.notizen{display:grid;gap:24px}
+.notiz{max-width:800px;background:#fff;box-shadow:var(--surface-shadow);border-left:7px solid var(--blue);padding:26px 34px 24px;scroll-margin-top:84px}
+.notiz p{max-width:68ch;margin:0 0 1em;font-size:1.04rem;line-height:1.65}
+.notiz h3{margin:4px 0 14px;font-size:1.55rem;line-height:1.2}
+.notiz .notiz-kopf{margin:0;color:var(--muted);font-size:.9rem}
+.notiz .notiz-name{margin:0;font-weight:800;color:var(--blue2)}
+@media(max-width:700px){.notiz{padding:20px 20px 18px;scroll-margin-top:148px}}
+
 /* Lokalpresse */
 .presse{display:grid;gap:28px}
 .zeitung{background:#fbf8f0;color:#22201c;border:1px solid var(--line);box-shadow:var(--surface-shadow);padding:22px 30px 24px;font-family:Georgia,"Times New Roman",serif;font-variant-numeric:lining-nums;scroll-margin-top:84px}

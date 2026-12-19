@@ -42,6 +42,21 @@ window.FM_KARRIERE={
     {text:'In mehreren europäischen Ländern Meister werden.',status:'offen'}
   ],
 
+  /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
+  notizen:[
+    {
+      datum:'2026-09',datumText:'Anfang September 2026',ort:'Lohne',titel:'Gut zwei Wochen',
+      text:[
+        'Ich bin jetzt gut zwei Wochen hier und kenne die Wege ungefähr, auf dem Platz wie in der Stadt. Drei Spiele, zwei Siege, ein Unentschieden. Das hätte ich am 15. August sofort genommen.',
+        'Die ersten vier Ligaspiele gehören mir nicht. Neun Punkte hatte die Mannschaft schon, als ich unterschrieben habe. Jürgen ist 63 und hat mehr Fußball gesehen als ich. Ich frage ihn oft und merke mir, was er antwortet.',
+        'Über das 5:2 reden alle wegen Jakob. Zu Recht, er trifft und trainiert auch so. Ich habe mir am nächsten Tag trotzdem zuerst angesehen, wie Leo Bredol sich bewegt hat. Ein Tor vorbereitet, eins selbst gemacht, und dazwischen viele Wege, die in keinem Bericht stehen.',
+        'Unser Fußball ist noch ein anderer als der in meinem Kopf. Wir verteidigen im Block und kontern, weil das zu den Jungs passt. Kurz und geduldig hinten heraus, das kommt später. Im Training sehe ich, dass sie die Laufwege der anderen langsam erkennen. Beim Aufbau zögern sie noch, da mache ich die Übungen wieder einfacher.',
+        'Ajlen ist 16 und war diese Woche einer der Besten im Training. Auf ihn freue ich mich.',
+        'Nächste Woche bereiten wir Hildesheim vor. Und den Lehrgang für die B-Lizenz habe ich auch bekommen. Meine Mutter wird fragen, ob ich genug schlafe.'
+      ]
+    }
+  ],
+
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {

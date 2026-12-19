@@ -101,6 +101,7 @@
     };
     setze('neuestes',eintraege.slice(0,3).map((e,i)=>karte(e,i===0)).join(''));
     setze('chronik',eintraege.map((e,i)=>karte(e,i===0)).join(''));
+    setze('notizen',[...(k.notizen||[])].sort((a,b)=>b.datum.localeCompare(a.datum)).map(n=>`<article class="notiz" id="notiz-${esc(n.datum)}"><p class="notiz-kopf">${esc(n.ort)}, <time>${esc(n.datumText)}</time></p><h3>${esc(n.titel)}</h3>${n.text.map(t=>`<p>${esc(t)}</p>`).join('')}<p class="notiz-name">Elias</p></article>`).join(''));
     setze('presse',[...(k.presse||[])].sort((a,b)=>b.datum.localeCompare(a.datum)).map(p=>`<article class="zeitung" id="presse-${esc(p.datum)}"><header><strong>${esc(p.blatt)}</strong><time>${esc(p.erschienen)}</time></header><h3>${esc(p.titel)}</h3><p class="unterzeile">${esc(p.unterzeile)}</p><div class="spalten">${p.text.map(t=>`<p>${esc(t)}</p>`).join('')}</div><p class="spieldaten">${esc(p.daten)}</p></article>`).join(''));
     saison(k.aktuell);
     window.FM_PRIVAT_RENDER?.(k, {esc, tabelle});
@@ -151,6 +152,6 @@
   if(window.FM_KARRIERE)zeichnen(window.FM_KARRIERE,window.FM_SPIELSTAND);
   document.querySelectorAll('[data-szene]').forEach(szene);
   window.FM_ZEICHNEN=zeichnen;
-  /* Die Berichte entstehen erst hier, der Browser kennt ihr Sprungziel beim Laden noch nicht. */
-  if(location.hash.startsWith('#presse-'))document.getElementById(location.hash.slice(1))?.scrollIntoView({behavior:'instant'});
+  /* Berichte und Notizen entstehen erst hier, der Browser kennt ihr Sprungziel beim Laden noch nicht. */
+  if(/^#(presse|notiz)-/.test(location.hash))document.getElementById(location.hash.slice(1))?.scrollIntoView({behavior:'instant'});
 })();
