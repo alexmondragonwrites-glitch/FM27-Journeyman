@@ -9,7 +9,7 @@
     const nav=$('.main-nav');
     if(!nav)return;
     nav.setAttribute('aria-label','Hauptnavigation');
-    nav.innerHTML=[['index.html','Start'],['trainer.html','Trainer'],['karriere.html','Karriere']]
+    nav.innerHTML=[['index.html','Start'],['trainer.html','Trainer'],['karriere.html','Karriere'],['privatleben.html','Privatleben']]
       .map(([href,name])=>`<a href="${href}"${href===seite?' class="active" aria-current="page"':''}>${name}</a>`).join('');
   }
 
@@ -40,7 +40,11 @@
 
   function zeichnen(karriere,spielstand){
     const k=verbinde(karriere,spielstand);
-    const stationen=k.stationen||[];
+    const stationen=(k.stationen||[]).map(s=>{
+      if(!s.vertrag)return s;
+      const {woche,waehrung}=s.vertrag;
+      return {...s,gehalt:woche.toLocaleString("de-DE",{style:"currency",currency:waehrung,minimumFractionDigits:0})+" pro Woche"};
+    });
     const aktuell=stationen.filter(s=>!s.bis).at(-1);
     const summe=feld=>stationen.reduce((n,s)=>n+(Number(s[feld])||0),0);
 
@@ -98,6 +102,7 @@
     setze('neuestes',eintraege.slice(0,3).map((e,i)=>karte(e,i===0)).join(''));
     setze('chronik',eintraege.map((e,i)=>karte(e,i===0)).join(''));
     saison(k.aktuell);
+    window.FM_PRIVAT_RENDER?.(k, {esc, tabelle});
   }
 
   /* Die Szene aus dem Dossier: ein Laufweg, zwei richtige Lösungen. */

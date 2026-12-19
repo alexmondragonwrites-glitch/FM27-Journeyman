@@ -42,3 +42,14 @@ stationen: [{verein: 'TuS Blau-Weiß Lohne', farben: {haupt: '…', dunkel: '…
 Die Einleitungen auf `index.html` und `trainer.html` nennen den Verein im Text und ändern sich nicht von selbst, ebenso die Chronik. Bei einem Wechsel von Hand anpassen.
 
 Auf die Seite kommen nur Dossier, Angaben des Spielers und belegte Daten aus dem Spiel.
+
+## Privatleben pflegen
+
+Die vierte Seite heißt `privatleben.html`. Das Spieldatum und der Beginn jeder Station stammen aus dem Monitor. In `data/karriere.js` ergänzt `vertrag` die Station um Wochenbrutto, ISO-Währung und geplantes Vertragsende. Ein bestätigter Abschied beendet die Station. Das Gehalt erscheint dadurch auch auf der Karriereseite.
+
+In `data/privatleben.js` neue Einträge anhängen und frühere Stände stehen lassen. Die Datumsfelder verwenden Jahr, Jahr-Monat oder Jahr-Monat-Tag mit führenden Nullen. Bei bekanntem Stichtag den Tag mit angeben. Monatsangaben gelten ab Monatsbeginn.
+
+- Unter `wohnorte` beim Umzug einen Wohnort mit eindeutigem `ab` anlegen. Ein neuer Eintrag unter `budgets` verweist mit `wohnung` auf dieses Datum. Warmmiete kommt aus dem Wohnort. Beide verwenden dieselbe ISO-Währung. Netto und Kosten sind ein Plan für einen vollen Monat. Bei Gehaltswechsel oder Arbeitslosigkeit ein neues Budget eintragen.
+- `start` beschreibt die einmaligen Umzugsbuchungen. Die Kaution bleibt gebunden. Unter `staende` für jeden belegten Monats- oder Jahresabschluss ein Objekt mit `ab`, `waehrung`, `bank`, `kaution`, `wertpapiere`, `immobilien`, `schulden` und `hinweis` eintragen. Alle Beträge als positive Bestände oder null Euro (Zahl 0) erfassen. Schulden werden abgezogen. Optional nennt `betrag` die vorzeichenbehaftete Kontobewegung. Bei Währungswechsel beginnt eine eigene Kurve ohne automatische Umrechnung.
+- `beziehungen` enthält je Beziehung Beginn, optionales Ende, Texte und optional einen eigenen Status. Ohne laufende Beziehung erscheint Single. Die private Chronik steht unabhängig davon unter `ereignisse` als Liste aus Datum, Ereignis und optionalem Datumstext.
+- Das letzte belegte Vermögen gilt bis zum nächsten Eintrag. Weder Rechnerzeit noch Monatsüberschuss erzeugen Buchungen. Alle Angaben sind öffentlich sichtbare Rollenspieldaten der fiktiven Figur.

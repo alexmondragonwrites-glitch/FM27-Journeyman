@@ -17,7 +17,8 @@ window.FM_KARRIERE={
   /* Eine Zeile je Verein. Ohne "bis" läuft die Station, dann gelten ihre Farben auf der ganzen Seite. */
   stationen:[
     /* Land, Liga, Zeitraum und Bilanz liefert der Monitor. Blau und Weiß nach dem Vereinsnamen, die Töne sind für diese Seite gewählt. */
-    {verein:'TuS Blau-Weiß Lohne',gehalt:'650 € pro Woche',farben:{haupt:'#1f55a5',dunkel:'#174485',tief:'#0c2650',hell:'#4a86d0',licht:'#b5d0f0'}}
+    {verein:'TuS Blau-Weiß Lohne',vertrag:{ende:'2027-06-30',woche:650,waehrung:'EUR'},
+     farben:{haupt:'#1f55a5',dunkel:'#174485',tief:'#0c2650',hell:'#4a86d0',licht:'#b5d0f0'}}
   ],
 
   /* Die fünf Vertragsangebote aus dem Spielstand vom 11. August 2026, in der Reihenfolge ihres Vertragsbeginns. */

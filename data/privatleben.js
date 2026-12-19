@@ -1,0 +1,50 @@
+/* Nur dokumentierte Ereignisse und Bestände eintragen. Das Budget ist ein Plan. */
+window.FM_PRIVAT = {
+  wohnorte: [{
+    ab:'2026-08', ort:'Lohne (Oldenburg)', land:'Deutschland', waehrung:'EUR',
+    kalt:500, warm:680, kaution:1500, flaeche:52, zimmer:2,
+    art:'Mietwohnung in Zentrumsnähe', mobil:'Kein eigenes Auto',
+    text:[
+      'Zum ersten Mal richtet Elias in Deutschland einen eigenen Haushalt ein. Im hellen Wohnzimmer fällt das Licht vom Balkon auf den Holzboden. Am Schreibtisch hält er Spielszenen an, spult zurück und zeichnet Laufwege nach. Die akustische Gitarre lehnt am Bücherregal. Für die Kunstdrucke sucht er noch den richtigen Platz.',
+      'Geboren ist er in Rotterdam. Die humanitäre Arbeit seiner Eltern führte ihn schon als Kind von Land zu Land. In Europas alten Städten kann er Stunden damit verbringen, Fassaden zu studieren und sich auf dem Weg zu einem Konzert in den Gassen zu verlieren.',
+      'Für den ersten Cheftrainerposten ist er nun in eine niedersächsische Kleinstadt gezogen. Wie kurz hier die Wege sind, muss er erst lernen. Vom Zentrum geht es zu Fuß zurück in die Wohnung, wo er in der Einbauküche Kaffee kocht. Bis zum Training bleibt noch Zeit für ein paar Akkorde auf dem Balkon.'
+    ]
+  }],
+  budgets:[{
+    ab:'2026-08', wohnung:'2026-08', waehrung:'EUR', netto:1950,
+    annahmen:'Steuerklasse 1, kinderlos, gesetzlich krankenversichert. Keine Kirchensteuer angenommen.',
+    kosten:[
+      ['Strom',45],['Internet und Mobilfunk',45],['Lebensmittel',300],
+      ['Versicherungen und Rundfunk',35],['Mobilität',100],['Kleidung',60],
+      ['Restaurants und Cafés',120],['Kultur und Freizeit',80],
+      ['Reisen und Heimatbesuche',100],['Sonstiges',65]
+    ]
+  }],
+  // Die erste Bilanz entsteht aus den Umzugsbuchungen. Weitere Stände sind vollständige Momentaufnahmen.
+  start:{
+    wohnung:'2026-08', erspart:8000, jobsuche:1250, moebel:1500, umzug:350,
+    wertpapiere:0, immobilien:0, schulden:0,
+    hinweis:'Nach dem Umzug, vor dem ersten Gehalt'
+  },
+  staende:[],
+  orientierung:'heterosexuell',
+  beziehungen:[{
+    name:'Julia de Jong', von:'2019', bis:'2024', titel:'Die erste große Liebe',
+    bio:'Geboren 2002 in Rotterdam · Medizinstudentin',
+    text:'Julia war da, als Elias sich das Knie verletzte. Sie erlebte die langen Monate der Reha mit und den Tag, an dem er seine Spielerkarriere aufgab. Erst im Studium merkten die beiden, wie unterschiedlich sie sich die Zeit danach vorstellten. Julia sah ihre Zukunft in Rotterdam. Elias wollte wissen, wie weit ihn der Trainerberuf in andere Länder führen würde.',
+    zitat:'„Ich glaube, du würdest es mir irgendwann übel nehmen, wenn du meinetwegen hierbleibst. Und ich würde es dir irgendwann übel nehmen, wenn ich deinetwegen alles zurücklasse.“',
+    danach:'Sie trennten sich im Guten. Gelegentlich schreiben sie einander noch.'
+  }],
+  portraet:[
+    ['Ein stiller Ehrgeiz','Elias hört lange zu. Oft merkt er schon am ersten Satz, wenn sein Gegenüber etwas bedrückt. Dann stellt er eine vorsichtige Frage, manchmal nimmt ein trockener Witz dem Gespräch die Schwere. Sein Charme liegt in dieser Aufmerksamkeit. Nur wenn jemand seine Ideen lobt, verrät ihn ein kleines Lächeln. Er möchte schon, dass man sich an ihn erinnert.'],
+    ['Mit offenen Augen','Auf Reisen nimmt er gern den Umweg durch eine historische Altstadt. Er liest über die Architektur, besucht eine Ausstellung und fragt im Café, wo man abends gut regional essen kann. Für einen richtig guten Kaffee läuft er weit. Für einen Wanderweg mit Aussicht steht er sogar früh auf.'],
+    ['Was er mitnehmen würde','Auf seiner akustischen Gitarre versucht er, den Rhythmus einer Bossa Nova zu treffen. Beim Lesen hört er Klassik, und in einer fremden Stadt sucht er als Erstes nach einem kleinen Jazzclub.'],
+    ['Ein Traum zu zweit','In Liebesdingen ist Elias ein hoffnungsloser Romantiker. Er träumt von einer Partnerin, die eigene Pläne für ihr Leben und ihren Beruf hat und mit der er die Welt entdecken kann. Besonders schön fände er es, wenn die nächste Reise einmal zu einem Ort führt, an dem sie etwas vorhat.']
+  ],
+  ereignisse:[
+    ['2002','Geburt in Rotterdam'],['2017','Rückkehr nach Rotterdam und Eintritt bei Sparta'],
+    ['2019','Beginn der Beziehung mit Julia de Jong'],['2020','Schwere Knieverletzung'],
+    ['2022','Ende der Spielerkarriere und Studienbeginn'],['2024','Trennung von Julia'],
+    ['2026-06','Studienabschluss','Sommer 2026'],['2026-08','Umzug nach Lohne']
+  ]
+};

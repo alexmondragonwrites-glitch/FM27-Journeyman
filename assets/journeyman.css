@@ -128,3 +128,8 @@ a.news-card{cursor:pointer}
   .focus-number{font-size:3.4rem}
   .szene .figur text{font-size:18px}.szene .figur .schild{font-size:17px}
 }
+@media(max-width:380px){
+  .profile-facts{grid-template-columns:1fr}
+  .player-page .attribute-row{grid-template-columns:1fr;flex-wrap:wrap}
+  .player-page .attribute-value{overflow-wrap:anywhere;white-space:normal}
+}
