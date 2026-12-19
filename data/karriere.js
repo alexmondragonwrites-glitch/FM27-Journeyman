@@ -45,6 +45,12 @@ window.FM_KARRIERE={
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
     {
+      datum:'2026-08-30',datumText:'30. August 2026',kategorie:'Spiel',
+      titel:'5:2 gegen Meppen II: erster Ligasieg im ersten Heimspiel',
+      text:'Jakob Völkerding trifft in der 10. und 28. Minute und wird Spieler des Spiels. Auch Leonard Bredol und die eingewechselten Julian Klich und Nico Thoben treffen. Drei der fünf Tore schießen mit Völkerding und Klich zwei 18-Jährige. Lohne ist nach sechs Spielen Zweiter, drei Punkte hinter Rehden. Am 13. September geht es nach Hildesheim.',
+      link:'karriere.html#saison'
+    },
+    {
       datum:'2026-08-15',datumText:'15. August 2026',kategorie:'Spiel',
       titel:'3:0 in Lehndorf: Elias gewinnt sein erstes Spiel',
       text:'Kai Westerhoff trifft in der 30. und 43. Minute, Jakob Völkerding legt in der 67. nach. Lohne steht in der nächsten Runde des Niedersachsenpokals. Am 23. August geht es in der Liga nach Bersenbrück.',
