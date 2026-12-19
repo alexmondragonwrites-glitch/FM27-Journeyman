@@ -8,11 +8,11 @@ window.FM_SPIELSTAND={
    "liga": "Niedersachsenliga",
    "von": "15. August 2026",
    "bis": null,
-   "spiele": 0,
-   "siege": 0,
+   "spiele": 1,
+   "siege": 1,
    "remis": 0,
    "niederlagen": 0,
-   "tore": 0,
+   "tore": 3,
    "gegentore": 0,
    "abschied": null
   }
@@ -22,16 +22,17 @@ window.FM_SPIELSTAND={
   "verein": "TuS Blau-Weiß Lohne",
   "liga": "Niedersachsenliga",
   "saison": "2026/27",
-  "ergebnisse": [],
-  "naechste": [
+  "ergebnisse": [
    {
     "datum": "15.08.2026",
     "wettbewerb": "Verbandspokal Niedersachsen (Amateure)",
     "heim": false,
     "gegner": "Lehndorfer TSV",
-    "ergebnis": null,
-    "ausgang": null
-   },
+    "ergebnis": "3:0",
+    "ausgang": "S"
+   }
+  ],
+  "naechste": [
    {
     "datum": "23.08.2026",
     "wettbewerb": "Niedersachsenliga",
@@ -61,6 +62,14 @@ window.FM_SPIELSTAND={
     "wettbewerb": "Niedersachsenliga",
     "heim": true,
     "gegner": "Spelle-Venhaus",
+    "ergebnis": null,
+    "ausgang": null
+   },
+   {
+    "datum": "27.09.2026",
+    "wettbewerb": "Niedersachsenliga",
+    "heim": false,
+    "gegner": "Wilhelmshaven",
     "ergebnis": null,
     "ausgang": null
    }
@@ -256,7 +265,7 @@ window.FM_SPIELSTAND={
     "Marko Dedović",
     "TW",
     28,
-    4,
+    5,
     0,
     0
    ],
@@ -264,7 +273,7 @@ window.FM_SPIELSTAND={
     "Louis Thöle",
     "LV",
     19,
-    2,
+    3,
     0,
     0
    ],
@@ -272,7 +281,7 @@ window.FM_SPIELSTAND={
     "Christian Düker",
     "IV, RV",
     31,
-    4,
+    5,
     0,
     0
    ],
@@ -280,7 +289,7 @@ window.FM_SPIELSTAND={
     "Jonas Eilers",
     "IV",
     20,
-    4,
+    5,
     0,
     0
    ],
@@ -288,7 +297,7 @@ window.FM_SPIELSTAND={
     "Nicolas Fenski",
     "IV",
     23,
-    2,
+    3,
     0,
     0
    ],
@@ -296,7 +305,7 @@ window.FM_SPIELSTAND={
     "Malte Wengerowski",
     "RV",
     25,
-    4,
+    5,
     1,
     1
    ],
@@ -304,7 +313,7 @@ window.FM_SPIELSTAND={
     "Jakub Westendorf",
     "DM",
     33,
-    4,
+    5,
     0,
     2
    ],
@@ -312,7 +321,7 @@ window.FM_SPIELSTAND={
     "Nico Thoben",
     "DM",
     27,
-    3,
+    4,
     0,
     0
    ],
@@ -320,23 +329,23 @@ window.FM_SPIELSTAND={
     "Rilind Neziri",
     "DM",
     31,
-    4,
+    5,
     1,
-    1
+    2
    ],
    [
     "Kai Westerhoff",
     "LM",
     32,
-    4,
-    1,
-    1
+    5,
+    3,
+    2
    ],
    [
     "Leonard Bredol",
     "LM",
     26,
-    4,
+    5,
     0,
     1
    ],
@@ -344,7 +353,7 @@ window.FM_SPIELSTAND={
     "Thorsten Tönnies",
     "LM",
     35,
-    4,
+    5,
     0,
     0
    ],
@@ -352,8 +361,8 @@ window.FM_SPIELSTAND={
     "Jakob Völkerding",
     "ST",
     18,
-    4,
-    4,
+    5,
+    5,
     1
    ]
   ]
