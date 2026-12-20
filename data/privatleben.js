@@ -45,6 +45,7 @@ window.FM_PRIVAT = {
     ['2002','Geburt in Rotterdam'],['2017','Rückkehr nach Rotterdam und Eintritt bei Sparta'],
     ['2019','Beginn der Beziehung mit Julia de Jong'],['2020','Schwere Knieverletzung'],
     ['2022','Ende der Spielerkarriere und Studienbeginn'],['2024','Trennung von Julia'],
-    ['2026-06','Studienabschluss','Sommer 2026'],['2026-08','Umzug nach Lohne']
+    ['2026-06','Studienabschluss','Sommer 2026'],['2026-08','Umzug nach Lohne'],
+    ['2026-09-20','Beim Bäcker lernt Elias seine Nachbarin Nele kennen. Sie verabreden sich zum Deutsch- und Niederländischüben.']
   ]
 };

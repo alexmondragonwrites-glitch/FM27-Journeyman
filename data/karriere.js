@@ -45,6 +45,19 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      datum:'2026-09-20',datumText:'20. September 2026',ort:'Lohne',titel:'Die gehen auf mich',
+      text:[
+        'Heute Morgen hat mich beim Bäcker zum ersten Mal jemand als Trainer erkannt. Ein älterer Herr, der hinter mir in der Schlange stand. Er fragte, ob Jakob heute wieder zwei macht. Das habe ich verstanden. Ich habe gesagt, ich frage ihn gleich.',
+        'Dann zeigte er auf meine Brötchen und sagte: „Die gehen auf mich.“',
+        'Ich habe ihm die Tüte gegeben.',
+        'Die Frau hinter der Theke musste sich kurz umdrehen. Der Mann hat mir die Tüte wieder in die Hand gedrückt und bezahlt. Da habe ich es dann auch verstanden.',
+        'Draußen vor der Tür wartete eine Frau mit zwei Kaffeebechern. „Du wohnst doch über mir.“ Das war mir ein bisschen peinlich. Wir haben uns schon dreimal im Treppenhaus gegrüßt. Sie heißt Nele. Sie hat mir erklärt, was der Mann gesagt hat, und mich den Satz gleich noch mal sagen lassen. Dann hielt sie mir einen der beiden Becher hin. „Vorsicht“, habe ich gesagt. „Jetzt weiß ich, was das kostet.“',
+        'Wir sind zusammen nach Hause gelaufen. Nele fährt im November zu ihrer Schwester nach Utrecht. Sie möchte einmal dort in einem Café etwas bestellen, ohne dass ihr sofort jemand auf Englisch antwortet. Ich weiß ziemlich genau, wie sie sich fühlt.',
+        'Donnerstag trinken wir bei mir Kaffee. Die erste halbe Stunde reden wir Deutsch, die zweite Niederländisch. Wer ins Englische wechselt, spült ab.',
+        'Jakob hat übrigens wirklich zwei gemacht. Ich hoffe, der Mann ist nächsten Sonntag wieder da.'
+      ]
+    },
+    {
       datum:'2026-09',datumText:'Anfang September 2026',ort:'Lohne',titel:'Gut zwei Wochen',
       text:[
         'Ich bin jetzt gut zwei Wochen hier und kenne die Wege ungefähr, auf dem Platz wie in der Stadt. Drei Spiele, zwei Siege, ein Unentschieden. Das hätte ich am 15. August sofort genommen.',
