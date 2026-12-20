@@ -45,6 +45,23 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      datum:'2026-10-04',datumText:'4. Oktober 2026',ort:'Lohne',titel:'Die blaue Tasse',
+      text:[
+        'Ich habe zweimal abgespült.',
+        'Beim ersten Mal bin ich nach zwölf Minuten ins Englische gerutscht. Diesen Donnerstag habe ich fast vierzig geschafft. Nele behauptet, ich hätte einfach weniger geredet.',
+        'Vor unserem ersten Treffen habe ich mir zwei Tassen aus einer kleinen Töpferei gegönnt. Eine sandfarbene und eine dunkelblaue, bei der die Glasur am Henkel ein bisschen verlaufen ist. Eigentlich brauchte ich nur eine zweite Tasse. Dann habe ich noch eine Handmühle gekauft. Die hat ungefähr so viel gekostet wie vier Wochen Kaffee beim Bäcker. Das habe ich mir im Laden jedenfalls ausgerechnet. Die Bohnen habe ich dabei vergessen.',
+        'Nele hat sich für die blaue entschieden. Diese Woche hatte ich sie ihr schon hingestellt.',
+        'Wir wollten für Utrecht üben, wie sie im Café bestellt. Irgendwann fragte sie, was „gezellig“ genau heißt. Ich habe es auf Deutsch versucht, bis sie auf den Apfelkuchen gezeigt hat, auf die beiden Tassen und dann einmal mit dem Finger einen Kreis um uns beide gemacht hat. „So hier?“',
+        'Ja. So hier.',
+        'Für die nationale B-Lizenz sitze ich im Moment abends am selben Tisch. Auf die Vorderseite einer Karteikarte zeichne ich eine Übung. Auf die Rückseite kommt die Frage, die ich den Jungs auf dem Platz stellen will. Auf Deutsch. Das dauert meistens länger als die Zeichnung.',
+        'Donnerstag habe ich Nele eine Karte vorgelesen. „Wie kannst du dich aus dem Deckungsschatten deines Gegenspielers lösen?“ Sie hat mich angesehen und gefragt, ob der Junge, dem ich das sagen will, auch gerade Deutsch lernt.',
+        'Dann hat sie die Kaffeemühle zwischen uns gestellt und den Zucker dahintergeschoben. Ich musste mich zur Seite lehnen, um ihn zu sehen. Jetzt steht auf der Karte nur noch „Wo kann ich dich anspielen?“ Die Mühle hat sich also schon gelohnt.',
+        'Heute haben wir Verden 2:1 geschlagen. Wir sind Tabellenführer. Ich wollte mir vor dem Schlafengehen noch einmal ansehen, warum wir nach dem Anschlusstreffer so viel Mühe hatten. Stattdessen habe ich die Zugverbindungen nach Bremen rausgesucht. Nächstes Wochenende haben wir spielfrei.',
+        'Ich würde Nele gern fragen, ob sie mitkommt. Ich habe mir schon überlegt, wie ich ihr auf Deutsch erklären kann, was mich an der Bremer Altstadt interessiert.',
+        'Den Satz kriege ich hin. Bei „Hast du Samstag schon was vor?“ hänge ich noch.'
+      ]
+    },
+    {
       datum:'2026-09-20',datumText:'20. September 2026',ort:'Lohne',titel:'Die gehen auf mich',
       text:[
         'Heute Morgen hat mich beim Bäcker zum ersten Mal jemand als Trainer erkannt. Ein älterer Herr, der hinter mir in der Schlange stand. Er fragte, ob Jakob heute wieder zwei macht. Das habe ich verstanden. Ich habe gesagt, ich frage ihn gleich.',
@@ -183,6 +200,12 @@ window.FM_KARRIERE={
       titel:'2:1 gegen Verden: Lohne ist Tabellenführer',
       text:'Leonard Bredol trifft in der 9. Minute per Kopf, Jakob Völkerding legt kurz vor der Pause nach. Verden verkürzt in der 81. Minute. Es ist der fünfte Ligasieg in Folge, mit 25 Punkten aus zehn Spielen steht Lohne auf Platz eins. Am 18. Oktober geht es zum LSK Hansa.',
       link:'karriere.html#presse-2026-10-04'
+    },
+    {
+      datum:'2026-10-04',datumText:'4. Oktober 2026',kategorie:'Elias’ Notizen',
+      titel:'Die blaue Tasse',
+      text:'Zweimal Deutsch mit Nele, zweimal abspülen. Und wie mir eine neue Kaffeemühle beim Lernen für die B-Lizenz geholfen hat.',
+      link:'karriere.html#notiz-2026-10-04'
     },
     {
       datum:'2026-09-27',datumText:'27. September 2026',kategorie:'Spiel',
