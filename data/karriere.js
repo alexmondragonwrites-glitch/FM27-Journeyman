@@ -90,6 +90,19 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2026-11-08',erschienen:'Montag, 9. November 2026',blatt:'Lohner Sportbote',
+      titel:'Völkerding trifft früh und spät',
+      unterzeile:'Blau-Weiß schlägt die Reserve von Drochtersen/Assel 2:0 und bleibt vorn',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne bleibt Tabellenführer der Oberliga. Gegen die Reserve des SV Drochtersen/Assel gewann die Mannschaft von Elias van der Meer am Sonntag im Heinz-Dettmer-Stadion mit 2:0.',
+        'Nach zehn Minuten stand es 1:0. Kai Westerhoff legte auf, Jakob Völkerding traf. Danach blieb Lohne das bessere Team, mit 58 Prozent Ballbesitz, 18 Schüssen und sieben Ecken. Drochtersen kam auf acht Schüsse und eine Ecke. In der Nachspielzeit machte Völkerding mit seinem zweiten Treffer alles klar. Er wurde mit der Note 8,1 zum Spieler des Spiels gewählt.',
+        'Der 19-Jährige hat nun 18 Tore in 14 Ligaspielen erzielt und 21 in allen Pflichtspielen. Drochtersen bleibt bei zehn Saisontoren und hat in den letzten sechs Ligaspielen nur einmal getroffen.',
+        'Im Tor stand Jakob Sieve für den angeschlagenen Marko Dedović, er bestritt sein erstes Ligaspiel der Saison und blieb ohne Gegentor. Luke Bodnar kam zur Pause für Louis Thöle und sah kurz vor Schluss seine fünfte Gelbe Karte. Er ist für das nächste Spiel gesperrt.',
+        'Auch Rehden und Hildesheim gewannen. Lohne hat 35 Punkte, Rehden 33, Hildesheim 30. Am 15. November kommt der Heeslinger SC nach Lohne.'
+      ],
+      daten:'Tore: 1:0 Völkerding (10., Vorlage Westerhoff), 2:0 Völkerding (90.+4). Schüsse: Lohne 18 (7 aufs Tor), Drochtersen 8 (3). xG: 1,98 zu 0,81. Ballbesitz: Lohne 58 Prozent, Drochtersen 42 Prozent. Gelb: Thöle (2.), Bodnar (88.) für Lohne, Nieber (45.) für Drochtersen.'
+    },
+    {
       datum:'2026-11-01',erschienen:'Montag, 2. November 2026',blatt:'Lohner Sportbote',
       titel:'Ein Elfmeter bringt Platz eins',
       unterzeile:'Blau-Weiß gewinnt 1:0 in Hemmingen, Rehden verliert zum ersten Mal',
@@ -225,6 +238,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2026-11-08',datumText:'8. November 2026',kategorie:'Spiel',
+      titel:'2:0 gegen Drochtersen II: Völkerding doppelt',
+      text:'Jakob Völkerding trifft in der 10. Minute nach Vorlage von Kai Westerhoff und in der Nachspielzeit, er hat jetzt 18 Ligatore. Lohne bleibt mit 35 Punkten Erster vor Rehden (33). Am 15. November kommt Heeslingen.',
+      link:'karriere.html#presse-2026-11-08'
+    },
     {
       datum:'2026-11-01',datumText:'1. November 2026',kategorie:'Spiel',
       titel:'1:0 in Hemmingen: wieder Tabellenführer',
