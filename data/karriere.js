@@ -73,6 +73,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2026-09-23',erschienen:'Donnerstag, 24. September 2026',blatt:'Lohner Sportbote',
+      titel:'Lohne behält die Nerven',
+      unterzeile:'0:0 nach 90 Minuten, dann gewinnt Blau-Weiß in Verden das Elfmeterschießen',
+      text:[
+        'VERDEN. TuS Blau-Weiß Lohne steht in der nächsten Runde des Niedersachsenpokals. Beim Ligakonkurrenten FC Verden 04 fiel am Mittwochabend in 90 Minuten kein Tor. Im anschließenden Elfmeterschießen setzte sich die Mannschaft von Elias van der Meer durch.',
+        'Der Trainer hatte drei Tage nach dem Sieg gegen Spelle-Venhaus umgestellt. Im Tor stand Jakob Sieve, der sein erstes Pflichtspiel der Saison bestritt. Der 17-jährige Ajlen Kameric und der 18-jährige Julian Klich durften zum ersten Mal in dieser Saison von Beginn an ran.',
+        'Vor der Pause war Verden näher am Tor. Zweimal rettete Pfosten oder Latte die Lohner. Zur zweiten Halbzeit kamen Leonard Bredol und Jonas Eilers, und nun spielte vor allem Blau-Weiß nach vorn. Gute Chancen blieben aber auf beiden Seiten selten.',
+        'So mussten die Elfmeter entscheiden. Jakub Westendorf trat als erster Lohner an und verwandelte. Sieve wurde zum Spieler des Spiels gewählt. Am Sonntag tritt Lohne in der Liga beim Tabellendritten Wilhelmshaven an, eine Woche später kommt Verden ins Heinz-Dettmer-Stadion.'
+      ],
+      daten:'Tore: keine. Lohne gewinnt im Elfmeterschießen. Schüsse: Verden 9, Lohne 8. Gelb: Bremer (31.), Bischoff (81.) für Verden, Völkerding (1.), Thoben (85.) für Lohne.'
+    },
+    {
       datum:'2026-09-20',erschienen:'Montag, 21. September 2026',blatt:'Lohner Sportbote',
       titel:'Völkerding trifft und trifft',
       unterzeile:'Lohne gewinnt auch gegen Spelle-Venhaus, 4:1 nach frühem Rückstand',
@@ -124,6 +136,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2026-09-23',datumText:'23. September 2026',kategorie:'Pokal',
+      titel:'Elfmeterkrimi in Verden: Lohne ist eine Runde weiter',
+      text:'Nach 90 Minuten steht es 0:0, das Elfmeterschießen gewinnt Lohne. Jakob Sieve steht zum ersten Mal in dieser Saison in einem Pflichtspiel im Tor und wird Spieler des Spiels. Am 27. September geht es in der Liga nach Wilhelmshaven.',
+      link:'karriere.html#presse-2026-09-23'
+    },
     {
       datum:'2026-09-20',datumText:'20. September 2026',kategorie:'Spiel',
       titel:'4:1 gegen Spelle-Venhaus: der dritte Ligasieg in Folge',
