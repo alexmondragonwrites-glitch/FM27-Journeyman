@@ -28,6 +28,15 @@ window.FM_PRIVAT = {
   },
   staende:[],
   orientierung:'heterosexuell',
+  begegnungen:[{
+    ab:'2026-11-01', id:'nele-winter', name:'Nele Winter', titel:'Nachbarin und Sprachpartnerin',
+    bio:'Jahrgang 2002 · Lohne · Selbstständige Fotografin',
+    text:[
+      'Auf Hochzeiten mag Nele am liebsten die paar Sekunden nach dem Gruppenfoto. Alle schauen wieder zu den Menschen neben sich, jemand lockert die Krawatte, die erste Reihe bricht in Gelächter aus. Dann drückt sie noch einmal ab.',
+      'Mit 24 baut sie sich in Lohne ein eigenes Geschäft auf. Sie fotografiert Hochzeiten, Familien und kleinere Veranstaltungen. Irgendwann möchte sie mit Dokumentar- und Reisefotografie ihren Lebensunterhalt verdienen und eine eigene Serie ausstellen. Ihr ist wichtig, selbst entscheiden zu können, welche Aufträge sie annimmt und wohin sie dafür reist.',
+      'Nele wohnt eine Etage unter Elias. Für den Besuch bei ihrer Schwester in Utrecht übt sie mit ihm Niederländisch, er mit ihr Deutsch. Dass er ihr beim zweiten Treffen schon die blaue Tasse hingestellt hat, ist ihr aufgefallen. Sie findet ihn attraktiv. Besonders gern mag sie den Moment, in dem er mitten in einer Erklärung den Faden verliert, weil sie ihn zum Lachen gebracht hat. Sie möchte ihn auch außerhalb ihrer Donnerstage kennenlernen.'
+    ]
+  }],
   beziehungen:[{
     name:'Julia de Jong', von:'2019', bis:'2024', titel:'Die erste große Liebe',
     bio:'Geboren 2002 in Rotterdam · Medizinstudentin',
@@ -46,6 +55,7 @@ window.FM_PRIVAT = {
     ['2019','Beginn der Beziehung mit Julia de Jong'],['2020','Schwere Knieverletzung'],
     ['2022','Ende der Spielerkarriere und Studienbeginn'],['2024','Trennung von Julia'],
     ['2026-06','Studienabschluss','Sommer 2026'],['2026-08','Umzug nach Lohne'],
-    ['2026-09-20','Beim Bäcker lernt Elias seine Nachbarin Nele kennen. Sie verabreden sich zum Deutsch- und Niederländischüben.']
+    ['2026-09-20','Beim Bäcker lernt Elias seine Nachbarin Nele kennen. Sie verabreden sich zum Deutsch- und Niederländischüben.'],
+    ['2026-10-04','Nach zwei Sprachabenden mit Nele schreibt Elias über die blaue Tasse und über eine Einladung nach Bremen, die er sich noch nicht auszusprechen traut.']
   ]
 };
