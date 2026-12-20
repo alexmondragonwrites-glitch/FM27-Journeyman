@@ -73,6 +73,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2026-09-27',erschienen:'Montag, 28. September 2026',blatt:'Lohner Sportbote',
+      titel:'Völkerding entscheidet das Spitzenspiel',
+      unterzeile:'Blau-Weiß gewinnt 2:0 beim Dritten Wilhelmshaven, Westerhoff ist Spieler des Spiels',
+      text:[
+        'WILHELMSHAVEN. TuS Blau-Weiß Lohne hat am Sonntag mit 2:0 beim Tabellendritten Wilhelmshaven gewonnen. Beide Tore im Jadestadion schoss Jakob Völkerding. Der 18-Jährige steht damit bei 13 Pflichtspieltoren in dieser Saison.',
+        'Die Gäste lagen früh vorn. Kai Westerhoff legte auf, Völkerding traf in der 8. Minute. Lohne blieb danach lange am Drücker, kurz vor und kurz nach der Pause hatte Wilhelmshaven seine beste Phase.',
+        'In der 70. Minute bereitete der eingewechselte Julian Klich das zweite Tor vor, wieder war Völkerding zur Stelle. Am Ende standen 28 Lohner Schüsse und 15 Ecken auf dem Zettel, Torwart Bohe bekam die beste Note der Gastgeber.',
+        'Marko Dedović blieb im Lohner Tor ohne Gegentreffer. Westerhoff wurde zum Spieler des Spiels gewählt. Mit 22 Punkten aus neun Spielen ist Blau-Weiß weiter Zweiter. Am 4. Oktober kommt der FC Verden 04 nach Lohne, den die Mannschaft am Mittwoch aus dem Pokal geworfen hat.'
+      ],
+      daten:'Tore: 0:1 Völkerding (8.), 0:2 Völkerding (70.). Schüsse: Wilhelmshaven 8, Lohne 28. Gelb: Brehmer (14.) für Wilhelmshaven, Bodnar (49.) für Lohne.'
+    },
+    {
       datum:'2026-09-23',erschienen:'Donnerstag, 24. September 2026',blatt:'Lohner Sportbote',
       titel:'Lohne behält die Nerven',
       unterzeile:'0:0 nach 90 Minuten, dann gewinnt Blau-Weiß in Verden das Elfmeterschießen',
@@ -136,6 +148,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2026-09-27',datumText:'27. September 2026',kategorie:'Spiel',
+      titel:'2:0 in Wilhelmshaven: Völkerding trifft doppelt',
+      text:'Lohne gewinnt beim Tabellendritten. Jakob Völkerding trifft in der 8. und 70. Minute, Kai Westerhoff und Julian Klich legen auf. Mit 22 Punkten aus neun Spielen bleibt Lohne Zweiter. Am 4. Oktober kommt Verden.',
+      link:'karriere.html#presse-2026-09-27'
+    },
     {
       datum:'2026-09-23',datumText:'23. September 2026',kategorie:'Pokal',
       titel:'Elfmeterkrimi in Verden: Lohne ist eine Runde weiter',
