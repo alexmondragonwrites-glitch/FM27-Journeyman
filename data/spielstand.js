@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "28. Oktober 2026",
+ "stand": "1. November 2026",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
@@ -8,11 +8,11 @@ window.FM_SPIELSTAND={
    "liga": "Niedersachsenliga",
    "von": "15. August 2026",
    "bis": null,
-   "spiele": 11,
-   "siege": 7,
+   "spiele": 12,
+   "siege": 8,
    "remis": 3,
    "niederlagen": 1,
-   "tore": 27,
+   "tore": 28,
    "gegentore": 11,
    "abschied": null
   }
@@ -23,6 +23,14 @@ window.FM_SPIELSTAND={
   "liga": "Niedersachsenliga",
   "saison": "2026/27",
   "ergebnisse": [
+   {
+    "datum": "01.11.2026",
+    "wettbewerb": "Niedersachsenliga",
+    "heim": false,
+    "gegner": "Hemmingen",
+    "ergebnis": "1:0",
+    "ausgang": "S"
+   },
    {
     "datum": "28.10.2026",
     "wettbewerb": "Verbandspokal Niedersachsen (Amateure)",
@@ -94,25 +102,9 @@ window.FM_SPIELSTAND={
     "gegner": "SV Meppen II",
     "ergebnis": "5:2",
     "ausgang": "S"
-   },
-   {
-    "datum": "23.08.2026",
-    "wettbewerb": "Niedersachsenliga",
-    "heim": false,
-    "gegner": "Bersenbrück",
-    "ergebnis": "0:0",
-    "ausgang": "U"
    }
   ],
   "naechste": [
-   {
-    "datum": "01.11.2026",
-    "wettbewerb": "Niedersachsenliga",
-    "heim": false,
-    "gegner": "Hemmingen",
-    "ergebnis": null,
-    "ausgang": null
-   },
    {
     "datum": "08.11.2026",
     "wettbewerb": "Niedersachsenliga",
@@ -144,183 +136,191 @@ window.FM_SPIELSTAND={
     "gegner": "Vorwärts Nordhorn",
     "ergebnis": null,
     "ausgang": null
+   },
+   {
+    "datum": "06.12.2026",
+    "wettbewerb": "Niedersachsenliga",
+    "heim": true,
+    "gegner": "Rehden",
+    "ergebnis": null,
+    "ausgang": null
    }
   ],
   "tabelle": [
    [
     1,
+    "Lohne",
+    13,
+    10,
+    2,
+    1,
+    "30:11",
+    32,
+    true
+   ],
+   [
+    2,
     "Rehden",
-    12,
+    13,
     9,
     3,
-    0,
-    "19:2",
+    1,
+    "20:6",
     30,
     false
    ],
    [
-    2,
-    "Lohne",
-    12,
-    9,
-    2,
-    1,
-    "29:11",
-    29,
-    true
-   ],
-   [
     3,
     "VfV 06 Hildesheim",
-    12,
-    7,
+    13,
+    8,
     3,
     2,
-    "23:14",
-    24,
+    "27:15",
+    27,
     false
    ],
    [
     4,
     "Wilhelmshaven",
-    12,
-    6,
+    13,
+    7,
     3,
     3,
-    "16:9",
-    21,
+    "22:9",
+    24,
     false
    ],
    [
     5,
     "Spelle-Venhaus",
-    12,
+    13,
     6,
+    4,
     3,
-    3,
-    "19:16",
-    21,
+    "20:17",
+    22,
     false
    ],
    [
     6,
     "Bersenbrück",
-    12,
+    13,
     5,
-    4,
+    5,
     3,
-    "18:11",
-    19,
+    "19:12",
+    20,
     false
    ],
    [
     7,
-    "Verden",
-    12,
-    4,
-    4,
-    4,
-    "20:14",
-    16,
+    "Braunschweig II",
+    13,
+    5,
+    2,
+    6,
+    "19:15",
+    17,
     false
    ],
    [
     8,
-    "Drochtersen II",
-    12,
+    "Verden",
+    13,
     4,
-    3,
+    4,
     5,
-    "10:10",
-    15,
+    "21:17",
+    16,
     false
    ],
    [
     9,
-    "Braunschweig II",
-    12,
+    "Drochtersen II",
+    13,
     4,
-    2,
+    3,
     6,
-    "17:15",
-    14,
+    "10:12",
+    15,
     false
    ],
    [
     10,
     "Hemmingen",
-    12,
+    13,
     4,
     2,
-    6,
-    "12:16",
+    7,
+    "12:17",
     14,
     false
    ],
    [
     11,
-    "Germania Egestorf",
-    12,
+    "Heeslingen",
+    13,
     3,
     4,
-    5,
-    "13:18",
+    6,
+    "13:19",
     13,
     false
    ],
    [
     12,
-    "LSK Hansa",
-    12,
+    "Germania Egestorf",
+    13,
     3,
-    3,
+    4,
     6,
-    "10:17",
-    12,
+    "13:20",
+    13,
     false
    ],
    [
     13,
     "SV Meppen II",
-    12,
+    13,
     2,
+    6,
     5,
-    5,
-    "13:16",
-    11,
+    "14:17",
+    12,
     false
    ],
    [
     14,
-    "Heeslingen",
+    "LSK Hansa",
+    13,
+    3,
+    3,
+    7,
+    "10:23",
     12,
-    2,
-    4,
-    6,
-    "10:18",
-    10,
     false
    ],
    [
     15,
     "Vorwärts Nordhorn",
-    12,
-    2,
+    13,
+    3,
     3,
     7,
-    "9:28",
-    9,
+    "11:28",
+    12,
     false
    ],
    [
     16,
     "Vorsfelde",
-    12,
+    13,
     0,
-    4,
+    5,
     8,
-    "7:30",
-    4,
+    "8:31",
+    5,
     false
    ]
   ],
@@ -337,7 +337,7 @@ window.FM_SPIELSTAND={
     "Marko Dedović",
     "TW",
     29,
-    13,
+    14,
     0,
     1
    ],
@@ -345,7 +345,7 @@ window.FM_SPIELSTAND={
     "Louis Thöle",
     "LV",
     19,
-    11,
+    12,
     0,
     1
    ],
@@ -353,7 +353,7 @@ window.FM_SPIELSTAND={
     "Luke Bodnar",
     "LV",
     26,
-    10,
+    11,
     0,
     0
    ],
@@ -361,7 +361,7 @@ window.FM_SPIELSTAND={
     "Christian Düker",
     "IV, RV",
     31,
-    15,
+    16,
     0,
     0
    ],
@@ -369,7 +369,7 @@ window.FM_SPIELSTAND={
     "Jonas Eilers",
     "IV",
     20,
-    14,
+    15,
     0,
     0
    ],
@@ -377,7 +377,7 @@ window.FM_SPIELSTAND={
     "Nicolas Fenski",
     "IV",
     23,
-    13,
+    14,
     0,
     0
    ],
@@ -385,7 +385,7 @@ window.FM_SPIELSTAND={
     "Malte Wengerowski",
     "RV",
     25,
-    15,
+    16,
     1,
     2
    ],
@@ -393,7 +393,7 @@ window.FM_SPIELSTAND={
     "Jakub Westendorf",
     "DM",
     33,
-    15,
+    16,
     0,
     4
    ],
@@ -401,7 +401,7 @@ window.FM_SPIELSTAND={
     "Nico Thoben",
     "DM",
     27,
-    14,
+    15,
     1,
     2
    ],
@@ -409,7 +409,7 @@ window.FM_SPIELSTAND={
     "Rilind Neziri",
     "DM",
     31,
-    15,
+    16,
     1,
     2
    ],
@@ -425,7 +425,7 @@ window.FM_SPIELSTAND={
     "Leonard Bredol",
     "LM",
     26,
-    15,
+    16,
     5,
     2
    ],
@@ -433,7 +433,7 @@ window.FM_SPIELSTAND={
     "Thorsten Tönnies",
     "LM",
     35,
-    15,
+    16,
     0,
     6
    ],
@@ -441,7 +441,7 @@ window.FM_SPIELSTAND={
     "Ajlen Kameric",
     "ZM",
     17,
-    9,
+    10,
     0,
     1
    ],
@@ -449,16 +449,16 @@ window.FM_SPIELSTAND={
     "Julian Klich",
     "LA",
     18,
-    13,
+    14,
     2,
     2
    ],
    [
     "Jakob Völkerding",
     "ST",
-    18,
-    15,
-    18,
+    19,
+    16,
+    19,
     1
    ],
    [

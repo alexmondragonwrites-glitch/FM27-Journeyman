@@ -90,6 +90,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2026-11-01',erschienen:'Montag, 2. November 2026',blatt:'Lohner Sportbote',
+      titel:'Ein Elfmeter bringt Platz eins',
+      unterzeile:'Blau-Weiß gewinnt 1:0 in Hemmingen, Rehden verliert zum ersten Mal',
+      text:[
+        'HEMMINGEN. TuS Blau-Weiß Lohne ist wieder Tabellenführer. Vier Tage nach dem Pokal-Aus in Oldenburg gewann die Mannschaft von Elias van der Meer am Sonntag beim SC Hemmingen-Westerfeld mit 1:0.',
+        'Lange stand es 0:0. Lohne hatte etwas mehr vom Spiel und acht Ecken, ein Treffer nach einer Flanke von Julian Klich zählte wegen Abseits nicht. In der 71. Minute bekam Blau-Weiß dann einen Elfmeter. Jakob Völkerding verwandelte ihn, es war sein 19. Pflichtspieltor.',
+        'Hemmingen brachte drei Schüsse aufs Tor. Marko Dedović hielt den Sieg fest und wurde zum Spieler des Spiels gewählt. Für Malte Wengerowski war nach einer Stunde Schluss, der Rechtsverteidiger hat sich in der Partie verletzt. Christian Düker übernahm seinen Platz.',
+        'Zur gleichen Zeit verlor Rehden 1:4 in Hildesheim, die erste Niederlage des bisherigen Spitzenreiters. Lohne hat nach 13 Spielen 32 Punkte, Rehden 30 und Hildesheim 27. Am 8. November kommt die Reserve von Drochtersen/Assel ins Heinz-Dettmer-Stadion.'
+      ],
+      daten:'Tor: 0:1 Völkerding (71., Elfmeter). Schüsse: Hemmingen 9, Lohne 12. Ballbesitz: Hemmingen 49 Prozent, Lohne 51 Prozent. Gelb: Meier (16.), Kiy (25.), Merk (64.) für Hemmingen.'
+    },
+    {
       datum:'2026-10-28',erschienen:'Donnerstag, 29. Oktober 2026',blatt:'Lohner Sportbote',
       titel:'Sieben Tore und das Pokal-Aus',
       unterzeile:'Blau-Weiß verliert 3:4 beim VfL Oldenburg, die erste Niederlage unter van der Meer',
@@ -213,6 +225,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2026-11-01',datumText:'1. November 2026',kategorie:'Spiel',
+      titel:'1:0 in Hemmingen: wieder Tabellenführer',
+      text:'Jakob Völkerding verwandelt in der 71. Minute einen Elfmeter. Weil Rehden 1:4 in Hildesheim verliert, steht Lohne mit 32 Punkten aus 13 Spielen auf Platz eins. Malte Wengerowski verletzt sich. Am 8. November kommt Drochtersen/Assel II.',
+      link:'karriere.html#presse-2026-11-01'
+    },
     {
       datum:'2026-10-28',datumText:'28. Oktober 2026',kategorie:'Pokal',
       titel:'3:4 in Oldenburg: Lohne ist raus',
