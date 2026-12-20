@@ -73,6 +73,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2026-10-18',erschienen:'Montag, 19. Oktober 2026',blatt:'Lohner Sportbote',
+      titel:'Ein Punkt auf den Sülzwiesen',
+      unterzeile:'Blau-Weiß spielt 1:1 beim LSK Hansa und rutscht auf Platz zwei',
+      text:[
+        'LÜNEBURG. Nach fünf Ligasiegen in Folge hat TuS Blau-Weiß Lohne wieder einmal unentschieden gespielt. Beim LSK Hansa kam die Mannschaft von Elias van der Meer am Sonntag bei böigem Wind zu einem 1:1.',
+        'Die Partie begann nach Maß. Schon in der 3. Minute traf Jakob Völkerding zur Führung, sein 15. Pflichtspieltor in dieser Saison. Lohne hatte bis zur Pause mehr vom Ball und ließ nur vier Schüsse zu.',
+        'Nach dem Wechsel kam Hansa besser ins Spiel. Jonas-Finn Hartig legte in der 52. Minute für Malte Meyer auf, und der Mittelstürmer glich aus. Für ihn war es das sechste Ligator. In der Schlussphase beruhigte sich das Spiel, ein Siegtreffer gelang keiner Mannschaft.',
+        'Zum Spieler des Spiels wurde der Lüneburger Ole Brammer gewählt, bei Lohne bekam Malte Wengerowski die beste Note. Blau-Weiß steht nach elf Spielen bei 26 Punkten, Rehden ist vorbeigezogen. Am 25. Oktober kommt Germania Egestorf ins Heinz-Dettmer-Stadion.'
+      ],
+      daten:'Tore: 0:1 Völkerding (3.), 1:1 Meyer (52.). Schüsse: LSK Hansa 13, Lohne 14. Ballbesitz: LSK Hansa 45 Prozent, Lohne 55 Prozent. Gelb: Westerhoff (15.) für Lohne.'
+    },
+    {
       datum:'2026-10-04',erschienen:'Montag, 5. Oktober 2026',blatt:'Lohner Sportbote',
       titel:'Lohne ist Tabellenführer',
       unterzeile:'Blau-Weiß schlägt Verden 2:1 und feiert den fünften Ligasieg in Folge',
@@ -160,6 +172,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2026-10-18',datumText:'18. Oktober 2026',kategorie:'Spiel',
+      titel:'1:1 beim LSK Hansa',
+      text:'Jakob Völkerding bringt Lohne in der 3. Minute in Führung, Malte Meyer gleicht in der 52. Minute aus. Mit 26 Punkten aus elf Spielen ist Lohne Zweiter hinter Rehden. Am 25. Oktober kommt Germania Egestorf.',
+      link:'karriere.html#presse-2026-10-18'
+    },
     {
       datum:'2026-10-04',datumText:'4. Oktober 2026',kategorie:'Spiel',
       titel:'2:1 gegen Verden: Lohne ist Tabellenführer',
