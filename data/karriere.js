@@ -73,6 +73,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2026-10-25',erschienen:'Montag, 26. Oktober 2026',blatt:'Lohner Sportbote',
+      titel:'Sechstes Heimspiel, sechster Sieg',
+      unterzeile:'Blau-Weiß schlägt Germania Egestorf 2:0 und bleibt an Rehden dran',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne hat auch das sechste Heimspiel dieser Ligasaison gewonnen. Gegen Germania Egestorf setzte sich die Mannschaft von Elias van der Meer am Sonntag im Heinz-Dettmer-Stadion mit 2:0 durch.',
+        'Lohne war von Beginn an überlegen und kam schon vor der Pause auf 16 Schüsse. Das Tor fiel kurz vor dem Halbzeitpfiff. In der 44. Minute legte Jakub Westendorf auf, und Kai Westerhoff traf zum 1:0. Es war sein drittes Ligator.',
+        'In der 58. Minute bekam Blau-Weiß einen Elfmeter. Jakob Völkerding verwandelte zum 2:0 und steht nun bei 16 Pflichtspieltoren. Egestorf brachte im ganzen Spiel zwei Schüsse aufs Tor, Marko Dedović blieb ohne Gegentreffer.',
+        'Zum Spieler des Spiels wurde Westerhoff gewählt, der nach 57 Minuten Platz für einen frischen Mann gemacht hatte. Lohne hat nach zwölf Spielen 29 Punkte und bleibt Zweiter, Rehden führt mit 30. Am Mittwoch geht es im Niedersachsenpokal zum VfL Oldenburg.'
+      ],
+      daten:'Tore: 1:0 Westerhoff (44.), 2:0 Völkerding (58., Elfmeter). Schüsse: Lohne 26, Egestorf 6. Ballbesitz: Lohne 55 Prozent, Egestorf 45 Prozent. Gelb: Neziri (17.), Wengerowski (20.), Tönnies (30.), Bodnar (90.) für Lohne, Ampaw (71.) für Egestorf.'
+    },
+    {
       datum:'2026-10-18',erschienen:'Montag, 19. Oktober 2026',blatt:'Lohner Sportbote',
       titel:'Ein Punkt auf den Sülzwiesen',
       unterzeile:'Blau-Weiß spielt 1:1 beim LSK Hansa und rutscht auf Platz zwei',
@@ -172,6 +184,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2026-10-25',datumText:'25. Oktober 2026',kategorie:'Spiel',
+      titel:'2:0 gegen Germania Egestorf',
+      text:'Kai Westerhoff trifft in der 44. Minute, Jakob Völkerding verwandelt in der 58. Minute einen Elfmeter. Lohne gewinnt auch das sechste Heimspiel der Ligasaison und ist mit 29 Punkten Zweiter, einen Punkt hinter Rehden. Am 28. Oktober folgt der Pokal beim VfL Oldenburg.',
+      link:'karriere.html#presse-2026-10-25'
+    },
     {
       datum:'2026-10-18',datumText:'18. Oktober 2026',kategorie:'Spiel',
       titel:'1:1 beim LSK Hansa',
