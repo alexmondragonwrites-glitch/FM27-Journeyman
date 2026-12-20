@@ -73,6 +73,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2026-10-04',erschienen:'Montag, 5. Oktober 2026',blatt:'Lohner Sportbote',
+      titel:'Lohne ist Tabellenführer',
+      unterzeile:'Blau-Weiß schlägt Verden 2:1 und feiert den fünften Ligasieg in Folge',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne steht an der Spitze der Niedersachsenliga. Vor 902 Zuschauern im Heinz-Dettmer-Stadion gewann die Mannschaft von Elias van der Meer am Sonntag bei Nieselregen mit 2:1 gegen den FC Verden 04.',
+        'Elf Tage nach dem torlosen Pokalabend in Verden fiel der erste Treffer diesmal früh. Leonard Bredol köpfte den Ball in der 9. Minute aus kurzer Distanz ins Netz. In der Nachspielzeit der ersten Hälfte nutzte Jakob Völkerding einen Fehler von Nils Bremer und traf per Volley zum 2:0. Die Vorlage kam vom früh eingewechselten Julian Klich.',
+        'Zur Pause hatte Lohne drei Großchancen gezählt, Verden keine. Spannend wurde es erst spät, als Phil Sarrasch in der 81. Minute auf 2:1 verkürzte. Dabei blieb es.',
+        'Für Völkerding war es das 14. Pflichtspieltor der Saison. Zum Spieler des Spiels wurde der Verdener Vincent Bischoff gewählt. Sorgen macht Thorsten Tönnies, der nach der Partie als verletzt gemeldet wurde. Mit 25 Punkten aus zehn Spielen fährt Blau-Weiß am 18. Oktober zum LSK Hansa.'
+      ],
+      daten:'Tore: 1:0 Bredol (9.), 2:0 Völkerding (45.+1), 2:1 Sarrasch (81.). Schüsse: Lohne 13, Verden 9. Ballbesitz: Lohne 58 Prozent, Verden 42 Prozent. Zuschauer: 902.'
+    },
+    {
       datum:'2026-09-27',erschienen:'Montag, 28. September 2026',blatt:'Lohner Sportbote',
       titel:'Völkerding entscheidet das Spitzenspiel',
       unterzeile:'Blau-Weiß gewinnt 2:0 beim Dritten Wilhelmshaven, Westerhoff ist Spieler des Spiels',
@@ -148,6 +160,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2026-10-04',datumText:'4. Oktober 2026',kategorie:'Spiel',
+      titel:'2:1 gegen Verden: Lohne ist Tabellenführer',
+      text:'Leonard Bredol trifft in der 9. Minute per Kopf, Jakob Völkerding legt kurz vor der Pause nach. Verden verkürzt in der 81. Minute. Es ist der fünfte Ligasieg in Folge, mit 25 Punkten aus zehn Spielen steht Lohne auf Platz eins. Am 18. Oktober geht es zum LSK Hansa.',
+      link:'karriere.html#presse-2026-10-04'
+    },
     {
       datum:'2026-09-27',datumText:'27. September 2026',kategorie:'Spiel',
       titel:'2:0 in Wilhelmshaven: Völkerding trifft doppelt',
