@@ -117,7 +117,11 @@ window.FM_PRIVAT_RENDER = (k,{esc:e,tabelle}) => {
   }
   set('mensch',kopf('Persönlich','Der Mensch hinter dem Trainer')+
     `<div class="pv-stories">${p.portraet.map(([titel,text])=>`<article><h3>${e(titel)}</h3><p>${e(text)}</p></article>`).join('')}</div>`);
-  set('liebe',kopf('Beziehungen',status+' · '+p.orientierung)+beziehungen.map(r=>`
+  const begegnungen=bisHeute(p.begegnungen||[]).reverse().map(b=>`
+    <article id="${e(b.id)}"><p class="kicker dark">${e(b.titel)}</p>
+    <h3>${e(b.name)}</h3><small>${e(b.bio)}</small>
+    ${b.text.map(absatz=>`<p>${e(absatz)}</p>`).join('')}</article>`).join('');
+  set('liebe',kopf('Beziehungen',status+' · '+p.orientierung)+begegnungen+beziehungen.map(r=>`
     <article><p class="kicker dark">${e(r.titel)} · ${datum(r.von)} – ${r.bis&&r.bis<=heute?datum(r.bis):'heute'}</p>
     <h3>${e(r.name)}</h3><small>${e(r.bio)}</small><p>${e(r.text)}</p>
     ${r.zitat&&r.bis<=heute?`<div class="dossier-banner"><div><blockquote class="dossier-quote">${e(r.zitat)}</blockquote></div></div>`:''}
