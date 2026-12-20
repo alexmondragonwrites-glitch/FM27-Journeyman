@@ -90,6 +90,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2026-10-28',erschienen:'Donnerstag, 29. Oktober 2026',blatt:'Lohner Sportbote',
+      titel:'Sieben Tore und das Pokal-Aus',
+      unterzeile:'Blau-Weiß verliert 3:4 beim VfL Oldenburg, die erste Niederlage unter van der Meer',
+      text:[
+        'OLDENBURG. TuS Blau-Weiß Lohne ist aus dem Niedersachsenpokal ausgeschieden. Beim VfL Oldenburg verlor die Mannschaft von Elias van der Meer am Mittwochabend bei starkem Wind mit 3:4. Es ist die erste Niederlage unter dem neuen Trainer, nach zehn Pflichtspielen ohne.',
+        'Schon in der 9. Minute lag Lohne zurück, T. Awuah traf nach Vorlage von Ephrem Giesenberg. Jakob Völkerding glich in der 18. Minute aus, Ajlen Kameric hatte aufgelegt. Kurz vor der Pause brachte Kai Westerhoff die Gäste in Führung. Sie hielt bis in die Nachspielzeit, dann stellte Pascal Richter auf 2:2.',
+        'Völkerding schoss Lohne in der 55. Minute ein zweites Mal nach vorn, wie beim Treffer von Westerhoff kam die Vorlage von Thorsten Tönnies. Kalle Bensch glich in der 64. Minute aus. Das 4:3 für den VfL erzielte Hanke in der Schlussphase.',
+        'Zum Spieler des Spiels wurde Giesenberg gewählt. Völkerding hat nun 18 Pflichtspieltore auf dem Konto, die besten Noten der Lohner bekamen Tönnies und der 17-jährige Kameric. Westerhoff hat sich in der Partie verletzt. In der Liga geht es am Sonntag beim SC Hemmingen-Westerfeld weiter.'
+      ],
+      daten:'Tore: 1:0 Awuah (9.), 1:1 Völkerding (18.), 1:2 Westerhoff (43.), 2:2 Richter (45.+1), 2:3 Völkerding (55.), 3:3 Bensch (64.), 4:3 Hanke. Schüsse: VfL Oldenburg 16, Lohne 14. Ballbesitz: VfL Oldenburg 51 Prozent, Lohne 49 Prozent. Gelb: Bodnar (10.) für Lohne.'
+    },
+    {
       datum:'2026-10-25',erschienen:'Montag, 26. Oktober 2026',blatt:'Lohner Sportbote',
       titel:'Sechstes Heimspiel, sechster Sieg',
       unterzeile:'Blau-Weiß schlägt Germania Egestorf 2:0 und bleibt an Rehden dran',
@@ -201,6 +213,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2026-10-28',datumText:'28. Oktober 2026',kategorie:'Pokal',
+      titel:'3:4 in Oldenburg: Lohne ist raus',
+      text:'Zweimal geht Lohne beim VfL Oldenburg in Führung, am Ende gewinnt der Gastgeber. Jakob Völkerding trifft doppelt, Kai Westerhoff einmal. Für Elias ist es die erste Niederlage als Trainer, nach zehn Pflichtspielen ohne. Am 1. November geht es in der Liga nach Hemmingen.',
+      link:'karriere.html#presse-2026-10-28'
+    },
     {
       datum:'2026-10-25',datumText:'25. Oktober 2026',kategorie:'Spiel',
       titel:'2:0 gegen Germania Egestorf',

@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "25. Oktober 2026",
+ "stand": "28. Oktober 2026",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
@@ -8,12 +8,12 @@ window.FM_SPIELSTAND={
    "liga": "Niedersachsenliga",
    "von": "15. August 2026",
    "bis": null,
-   "spiele": 10,
+   "spiele": 11,
    "siege": 7,
    "remis": 3,
-   "niederlagen": 0,
-   "tore": 24,
-   "gegentore": 7,
+   "niederlagen": 1,
+   "tore": 27,
+   "gegentore": 11,
    "abschied": null
   }
  ],
@@ -23,6 +23,14 @@ window.FM_SPIELSTAND={
   "liga": "Niedersachsenliga",
   "saison": "2026/27",
   "ergebnisse": [
+   {
+    "datum": "28.10.2026",
+    "wettbewerb": "Verbandspokal Niedersachsen (Amateure)",
+    "heim": false,
+    "gegner": "VfL Oldenburg",
+    "ergebnis": "3:4",
+    "ausgang": "N"
+   },
    {
     "datum": "25.10.2026",
     "wettbewerb": "Niedersachsenliga",
@@ -94,25 +102,9 @@ window.FM_SPIELSTAND={
     "gegner": "Bersenbrück",
     "ergebnis": "0:0",
     "ausgang": "U"
-   },
-   {
-    "datum": "15.08.2026",
-    "wettbewerb": "Verbandspokal Niedersachsen (Amateure)",
-    "heim": false,
-    "gegner": "Lehndorfer TSV",
-    "ergebnis": "3:0",
-    "ausgang": "S"
    }
   ],
   "naechste": [
-   {
-    "datum": "28.10.2026",
-    "wettbewerb": "Verbandspokal Niedersachsen (Amateure)",
-    "heim": false,
-    "gegner": "VfL Oldenburg",
-    "ergebnis": null,
-    "ausgang": null
-   },
    {
     "datum": "01.11.2026",
     "wettbewerb": "Niedersachsenliga",
@@ -142,6 +134,14 @@ window.FM_SPIELSTAND={
     "wettbewerb": "Niedersachsenliga",
     "heim": false,
     "gegner": "Braunschweig II",
+    "ergebnis": null,
+    "ausgang": null
+   },
+   {
+    "datum": "29.11.2026",
+    "wettbewerb": "Niedersachsenliga",
+    "heim": true,
+    "gegner": "Vorwärts Nordhorn",
     "ergebnis": null,
     "ausgang": null
    }
@@ -329,7 +329,7 @@ window.FM_SPIELSTAND={
     "Jakob Sieve",
     "TW",
     24,
-    1,
+    2,
     0,
     0
    ],
@@ -345,7 +345,7 @@ window.FM_SPIELSTAND={
     "Louis Thöle",
     "LV",
     19,
-    10,
+    11,
     0,
     1
    ],
@@ -353,7 +353,7 @@ window.FM_SPIELSTAND={
     "Luke Bodnar",
     "LV",
     26,
-    9,
+    10,
     0,
     0
    ],
@@ -361,7 +361,7 @@ window.FM_SPIELSTAND={
     "Christian Düker",
     "IV, RV",
     31,
-    14,
+    15,
     0,
     0
    ],
@@ -369,7 +369,7 @@ window.FM_SPIELSTAND={
     "Jonas Eilers",
     "IV",
     20,
-    13,
+    14,
     0,
     0
    ],
@@ -377,7 +377,7 @@ window.FM_SPIELSTAND={
     "Nicolas Fenski",
     "IV",
     23,
-    12,
+    13,
     0,
     0
    ],
@@ -385,7 +385,7 @@ window.FM_SPIELSTAND={
     "Malte Wengerowski",
     "RV",
     25,
-    14,
+    15,
     1,
     2
    ],
@@ -393,7 +393,7 @@ window.FM_SPIELSTAND={
     "Jakub Westendorf",
     "DM",
     33,
-    14,
+    15,
     0,
     4
    ],
@@ -401,7 +401,7 @@ window.FM_SPIELSTAND={
     "Nico Thoben",
     "DM",
     27,
-    13,
+    14,
     1,
     2
    ],
@@ -409,7 +409,7 @@ window.FM_SPIELSTAND={
     "Rilind Neziri",
     "DM",
     31,
-    14,
+    15,
     1,
     2
    ],
@@ -417,15 +417,15 @@ window.FM_SPIELSTAND={
     "Kai Westerhoff",
     "LM",
     32,
-    14,
-    5,
+    15,
+    6,
     5
    ],
    [
     "Leonard Bredol",
     "LM",
     26,
-    14,
+    15,
     5,
     2
    ],
@@ -433,23 +433,23 @@ window.FM_SPIELSTAND={
     "Thorsten Tönnies",
     "LM",
     35,
-    14,
+    15,
     0,
-    4
+    6
    ],
    [
     "Ajlen Kameric",
     "ZM",
     17,
-    8,
+    9,
     0,
-    0
+    1
    ],
    [
     "Julian Klich",
     "LA",
     18,
-    12,
+    13,
     2,
     2
    ],
@@ -457,8 +457,8 @@ window.FM_SPIELSTAND={
     "Jakob Völkerding",
     "ST",
     18,
-    14,
-    16,
+    15,
+    18,
     1
    ],
    [
