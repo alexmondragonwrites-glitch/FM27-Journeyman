@@ -277,6 +277,12 @@ window.FM_KARRIERE={
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
     {
+      datum:'2026-11-21',datumText:'21. November 2026',kategorie:'Verein',
+      titel:'Lohne hat einen neuen Präsidenten',
+      text:'Michael Lehmann gewinnt die Wahl bei TuS Blau-Weiß Lohne und löst Leon Anspach ab. Er setzt sich gegen Kristian Henke, Anna Bier, Yurij Freund und Ledion Friede durch. In einer persönlichen Nachricht dankt er Elias für seine Geduld. Investitionen in den Verein sind derzeit nicht geplant.',
+      link:'karriere.html#chronik'
+    },
+    {
       datum:'2026-11-15',datumText:'15. November 2026',kategorie:'Spiel',
       titel:'2:0 gegen Heeslingen: vier Punkte Vorsprung',
       text:'Leonard Bredol trifft in der 35. Minute nach Vorlage von Jakob Völkerding, Völkerding selbst in der 65. nach Vorlage von Kai Westerhoff. Rehden spielt 0:0 in Bersenbrück. Lohne führt mit 38 Punkten vor Rehden (34) und Hildesheim (33). Am 22. November geht es nach Braunschweig zur Eintracht II.',
