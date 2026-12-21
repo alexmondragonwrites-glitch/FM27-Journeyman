@@ -90,6 +90,19 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2026-11-15',erschienen:'Montag, 16. November 2026',blatt:'Lohner Sportbote',
+      titel:'Vier Punkte Vorsprung',
+      unterzeile:'Blau-Weiß schlägt Heeslingen 2:0, Rehden spielt nur unentschieden',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne hat die Tabellenführung in der Oberliga ausgebaut. Gegen den Heeslinger SC gewann die Mannschaft von Elias van der Meer am Sonntag im Heinz-Dettmer-Stadion mit 2:0.',
+        'Lohne begann druckvoll, das erste Tor fiel in der 35. Minute. Da legte Jakob Völkerding für Leonard Bredol auf, der sein sechstes Ligator erzielte. Nach der Pause hatten die Gäste zunächst mehr vom Spiel. In der 65. Minute traf dann Völkerding selbst, die Vorlage kam von Kai Westerhoff. Der Linksaußen wurde mit der Note 7,8 zum Spieler des Spiels gewählt.',
+        'Völkerding steht nun bei 19 Toren in 15 Ligaspielen und 22 in allen Pflichtspielen. Westerhoff kommt auf sechs Vorlagen in der Liga.',
+        'Marko Dedović und Malte Wengerowski kehrten in die Startelf zurück. Dedović blieb ohne Gegentor, Wengerowski machte zur Pause Platz für Jonas Eilers.',
+        'Rehden kam in Bersenbrück nicht über ein 0:0 hinaus. Lohne hat jetzt 38 Punkte, Rehden 34, Hildesheim 33. Am 22. November geht es zur Reserve von Eintracht Braunschweig.'
+      ],
+      daten:'Tore: 1:0 Bredol (35., Vorlage Völkerding), 2:0 Völkerding (65., Vorlage Westerhoff). Schüsse: Lohne 12 (7 aufs Tor), Heeslingen 7 (4). xG: 1,61 zu 0,52. Ballbesitz: Lohne 59 Prozent, Heeslingen 41 Prozent. Gelb: Völkerding (25.) für Lohne, Stöhr (38.), Köhler (87.) für Heeslingen.'
+    },
+    {
       datum:'2026-11-08',erschienen:'Montag, 9. November 2026',blatt:'Lohner Sportbote',
       titel:'Völkerding trifft früh und spät',
       unterzeile:'Blau-Weiß schlägt die Reserve von Drochtersen/Assel 2:0 und bleibt vorn',
@@ -238,6 +251,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2026-11-15',datumText:'15. November 2026',kategorie:'Spiel',
+      titel:'2:0 gegen Heeslingen: vier Punkte Vorsprung',
+      text:'Leonard Bredol trifft in der 35. Minute nach Vorlage von Jakob Völkerding, Völkerding selbst in der 65. nach Vorlage von Kai Westerhoff. Rehden spielt 0:0 in Bersenbrück. Lohne führt mit 38 Punkten vor Rehden (34) und Hildesheim (33). Am 22. November geht es nach Braunschweig zur Eintracht II.',
+      link:'karriere.html#presse-2026-11-15'
+    },
     {
       datum:'2026-11-08',datumText:'8. November 2026',kategorie:'Spiel',
       titel:'2:0 gegen Drochtersen II: Völkerding doppelt',
