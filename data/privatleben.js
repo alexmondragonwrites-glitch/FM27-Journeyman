@@ -56,6 +56,7 @@ window.FM_PRIVAT = {
     ['2022','Ende der Spielerkarriere und Studienbeginn'],['2024','Trennung von Julia'],
     ['2026-06','Studienabschluss','Sommer 2026'],['2026-08','Umzug nach Lohne'],
     ['2026-09-20','Beim Bäcker lernt Elias seine Nachbarin Nele kennen. Sie verabreden sich zum Deutsch- und Niederländischüben.'],
-    ['2026-10-04','Nach zwei Sprachabenden mit Nele schreibt Elias über die blaue Tasse und über eine Einladung nach Bremen, die er sich noch nicht auszusprechen traut.']
+    ['2026-10-04','Nach zwei Sprachabenden mit Nele schreibt Elias über die blaue Tasse und über eine Einladung nach Bremen, die er sich noch nicht auszusprechen traut.'],
+    ['2026-11-15','Beim Fan-Tag gegen Heeslingen sehen Elias’ Eltern ihn erstmals als Cheftrainer. Sie lernen Nele kennen. Sie fotografiert die beiden hinter Elias an der Seitenlinie und druckt ihm das Bild aus.']
   ]
 };

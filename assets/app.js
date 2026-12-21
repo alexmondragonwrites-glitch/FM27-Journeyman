@@ -101,7 +101,16 @@
     };
     setze('neuestes',eintraege.slice(0,3).map((e,i)=>karte(e,i===0)).join(''));
     setze('chronik',eintraege.map((e,i)=>karte(e,i===0)).join(''));
-    setze('notizen',[...(k.notizen||[])].sort((a,b)=>b.datum.localeCompare(a.datum)).map(n=>`<article class="notiz" id="notiz-${esc(n.datum)}"><p class="notiz-kopf">${esc(n.ort)}, <time>${esc(n.datumText)}</time></p><h3>${esc(n.titel)}</h3>${n.text.map(t=>`<p>${esc(t)}</p>`).join('')}<p class="notiz-name">Elias</p></article>`).join(''));
+    const notizText=n=>n.text.map((t,i)=>{
+      const bilder=(n.fotos||[]).filter(f=>f.nach===i+1);
+      const absatz='<p>'+esc(t)+'</p>';
+      if(!bilder.length)return absatz;
+      return absatz+'<div class="notiz-fotos">'+bilder.map(f=>{
+        const url='assets/bilder/'+encodeURIComponent(f.datei);
+        return `<figure><a href="${url}" target="_blank" rel="noopener"><img src="${url}" width="1536" height="1024" loading="lazy" alt="${esc(f.alt)}"></a><figcaption>${esc(f.zeile)}</figcaption></figure>`;
+      }).join('')+'</div>';
+    }).join('')+'<p class="notiz-name">Elias</p>'+(n.fotos?.length?'<p class="notiz-kopf">Neles Fotostrecke · KI-generierte Szenen zur fiktiven Geschichte</p>':'');
+    setze('notizen',[...(k.notizen||[])].sort((a,b)=>b.datum.localeCompare(a.datum)).map(n=>`<article class="notiz" id="notiz-${esc(n.datum)}"><p class="notiz-kopf">${esc(n.ort)}, <time>${esc(n.datumText)}</time></p><h3>${esc(n.titel)}</h3>${notizText(n)}</article>`).join(''));
     setze('presse',[...(k.presse||[])].sort((a,b)=>b.datum.localeCompare(a.datum)).map(p=>`<article class="zeitung" id="presse-${esc(p.datum)}"><header><strong>${esc(p.blatt)}</strong><time>${esc(p.erschienen)}</time></header><h3>${esc(p.titel)}</h3><p class="unterzeile">${esc(p.unterzeile)}</p><div class="spalten">${p.text.map(t=>`<p>${esc(t)}</p>`).join('')}</div><p class="spieldaten">${esc(p.daten)}</p></article>`).join(''));
     saison(k.aktuell);
     window.FM_PRIVAT_RENDER?.(k, {esc, tabelle});

@@ -45,6 +45,31 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      datum:'2026-11-15',datumText:'15. November 2026',ort:'Lohne',titel:'Das Foto',
+      text:[
+        'Heute vor genau drei Monaten habe ich hier unterschrieben. Heute waren meine Eltern zum ersten Mal bei einem Spiel, bei dem ich der Trainer war.',
+        'Gestern Abend hat Papa sich noch die Tabelle erklären lassen. Heute hat er sich nach fünf Minuten über den Schiedsrichter beschwert. Er lernt schnell.',
+        'Mama hat sich einen Schal von Blau-Weiß gekauft. Ihr sei kalt, hat sie gesagt. Sie hatte schon einen um.',
+        'Ich hatte Nele erzählt, dass Fan-Tag ist. Ich dachte, vielleicht kommt sie zur zweiten Halbzeit. Als ich am Stadion ankam, hockte sie mit der Kamera schon an der Bande.',
+        'Beim 1:0 von Leo habe ich kurz zur Tribüne geschaut. Papa hat mit beiden Händen einen Pass in die Luft gezeichnet. Ich hätte zu gern gehört, wie er Mama erklärt hat, was Jakob da gerade gemacht hat.',
+        'Nach dem Abpfiff habe ich Nele meinen Eltern vorgestellt. „Du bist also die junge Frau, die ihm Deutsch beibringt“, sagte Mama auf Englisch. „Ich versuche es zumindest“, sagte Nele auf Niederländisch.',
+        'Beim Essen kamen die beiden irgendwann auf die Geschichte mit dem Fußball und dem Aquarium in Mosambik. Die hatte ich in keiner der drei Sprachen erzählen wollen.',
+        'Als meine Eltern schon wieder auf dem Weg nach Rotterdam waren, schickte Nele mir die Bilder. Erst Jakob nach seinem Tor. Dann die Jungs vor den Fans.',
+        'Und dann kam noch eins.',
+        'Ich stehe an der Seitenlinie, die Hände in den Manteltaschen. Hinter mir sitzen Mama und Papa. Keiner von beiden schaut auf den Ball.',
+        'Vor vier Jahren saßen wir zu dritt in einem Behandlungszimmer. Ich weiß noch, dass ich mich bei ihnen entschuldigt habe. Sie waren meinetwegen in Rotterdam geblieben und jetzt würde ich es doch nicht zu den Profis schaffen.',
+        'Ich hatte ganz vergessen, was Papa damals gesagt hat. Heute, als ich ihn da auf dem Foto neben Mama sitzen sah, fiel es mir wieder ein.',
+        '„Elias, wir wollten dir doch bloß beim Spielen zusehen.“',
+        'Ich habe Nele gefragt, ob sie mir das Bild ausdrucken kann.',
+        '„Hab ich schon. Du brauchst nur noch einen Rahmen.“'
+      ],
+      fotos:[
+        {nach:8,datei:'fantag-tor.webp',alt:'Jakob jubelt mit ausgebreiteten Armen vor dem Tor.',zeile:'65. Minute · Jakob Völkerding trifft zum 2:0.'},
+        {nach:8,datei:'fantag-team.webp',alt:'Die Lohner Spieler applaudieren den Fans an der Bande.',zeile:'Nach dem Abpfiff · Ein Dank an die Tribüne.'},
+        {nach:10,datei:'fantag-eltern.webp',alt:'Elias verfolgt das Spiel. Hinter ihm schauen seine Eltern lächelnd zu ihm hinüber.',zeile:'Für Elias · Das Bild für den Rahmen.'}
+      ]
+    },
+    {
       datum:'2026-10-04',datumText:'4. Oktober 2026',ort:'Lohne',titel:'Die blaue Tasse',
       text:[
         'Ich habe zweimal abgespült.',
@@ -256,6 +281,12 @@ window.FM_KARRIERE={
       titel:'2:0 gegen Heeslingen: vier Punkte Vorsprung',
       text:'Leonard Bredol trifft in der 35. Minute nach Vorlage von Jakob Völkerding, Völkerding selbst in der 65. nach Vorlage von Kai Westerhoff. Rehden spielt 0:0 in Bersenbrück. Lohne führt mit 38 Punkten vor Rehden (34) und Hildesheim (33). Am 22. November geht es nach Braunschweig zur Eintracht II.',
       link:'karriere.html#presse-2026-11-15'
+    },
+    {
+      datum:'2026-11-15',datumText:'15. November 2026',kategorie:'Elias’ Notizen',
+      titel:'Das Foto',
+      text:'Zum Fan-Tag kommen meine Eltern aus Rotterdam. Nele bringt ihre Kamera mit. Erst am Abend sehe ich, wohin die beiden während des Spiels geschaut haben.',
+      link:'karriere.html#notiz-2026-11-15'
     },
     {
       datum:'2026-11-08',datumText:'8. November 2026',kategorie:'Spiel',

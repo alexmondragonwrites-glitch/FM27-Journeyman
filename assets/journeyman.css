@@ -157,3 +157,9 @@ a.news-card{cursor:pointer}
   .player-page .attribute-row{grid-template-columns:1fr;flex-wrap:wrap}
   .player-page .attribute-value{overflow-wrap:anywhere;white-space:normal}
 }
+
+.notiz-fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:16px;margin:20px 0 26px}
+.notiz-fotos figure{min-width:0;margin:0}
+.notiz-fotos img{display:block;width:100%;height:auto}
+.notiz-fotos figcaption{font-size:.92rem;line-height:1.45;color:var(--muted);margin-top:7px}
+.notiz-name+.notiz-kopf{margin-top:1rem}
