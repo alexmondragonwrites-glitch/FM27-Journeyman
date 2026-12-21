@@ -115,6 +115,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2026-11-29',erschienen:'Montag, 30. November 2026',blatt:'Lohner Sportbote',
+      titel:'Zwei Tore vor der Pause, zittern danach',
+      unterzeile:'Blau-Weiß schlägt Vorwärts Nordhorn 2:1, am Sonntag kommt Rehden',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne hat auch das sechste Ligaspiel in Folge gewonnen. Gegen Vorwärts Nordhorn setzte sich die Mannschaft von Elias van der Meer am Sonntag im windigen Heinz-Dettmer-Stadion mit 2:1 durch.',
+        'Beide Lohner Treffer erzielte Jakob Völkerding noch vor der Pause. In der 25. Minute bereitete Christian Düker vor, in der 43. Minute Julian Klich. Klich stand diesmal von Beginn an auf dem Platz. Völkerding hat nun 21 Tore in 17 Ligaspielen und 24 in allen Pflichtspielen. Er wurde zum Spieler des Spiels gewählt.',
+        'In der 58. Minute verkürzte Mustapha Yahaya. Es war das erste Gegentor für Lohne in der Liga seit dem 18. Oktober, dazwischen lagen fünf Spiele ohne Gegentreffer. Nordhorn traf am Sonntag außerdem zweimal Aluminium. Lohne brachte den Vorsprung über die Zeit.',
+        'Rehden und Wilhelmshaven trennten sich 0:0. Lohne hat 44 Punkte, Hildesheim 39, Rehden 36. Am 6. Dezember kommt Rehden zum Spitzenspiel nach Lohne. Das Hinspiel im August gewann Rehden 2:0, damals noch vor der Zeit von van der Meer.'
+      ],
+      daten:'Tore: 1:0 Völkerding (25., Vorlage Düker), 2:0 Völkerding (43., Vorlage Klich), 2:1 Yahaya (58.). Schüsse: Lohne 12 (6 aufs Tor), Nordhorn 11 (6). xG: 1,07 zu 0,51. Ballbesitz: Lohne 49 Prozent, Nordhorn 51 Prozent. Gelb: Neziri (56.), Wengerowski (66.) für Lohne, Yahaya (24.) für Nordhorn.'
+    },
+    {
       datum:'2026-11-22',erschienen:'Montag, 23. November 2026',blatt:'Lohner Sportbote',
       titel:'Ein frühes Tor reicht',
       unterzeile:'Blau-Weiß gewinnt 1:0 bei Braunschweig II und führt mit fünf Punkten',
@@ -289,6 +301,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2026-11-29',datumText:'29. November 2026',kategorie:'Spiel',
+      titel:'2:1 gegen Nordhorn: Völkerding trifft doppelt',
+      text:'Jakob Völkerding erzielt vor der Pause beide Tore und steht bei 21 Ligatreffern. Nordhorn verkürzt in der 58. Minute. Es ist Lohnes sechster Ligasieg in Folge. Vor dem Spitzenspiel gegen Rehden am 6. Dezember hat Lohne 44 Punkte, Hildesheim 39 und Rehden 36.',
+      link:'karriere.html#presse-2026-11-29'
+    },
     {
       datum:'2026-11-22',datumText:'22. November 2026',kategorie:'Spiel',
       titel:'1:0 in Braunschweig: fünf Punkte Vorsprung',
