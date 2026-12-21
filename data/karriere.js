@@ -115,6 +115,19 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2026-11-22',erschienen:'Montag, 23. November 2026',blatt:'Lohner Sportbote',
+      titel:'Ein frühes Tor reicht',
+      unterzeile:'Blau-Weiß gewinnt 1:0 bei Braunschweig II und führt mit fünf Punkten',
+      text:[
+        'BRAUNSCHWEIG. TuS Blau-Weiß Lohne hat auch bei der Reserve von Eintracht Braunschweig gewonnen. Am Sonntag siegte die Mannschaft von Elias van der Meer auf dem B-Platz des Eintracht-Stadions mit 1:0.',
+        'Das Tor des Tages fiel schon in der fünften Minute. Jakob Völkerding legte auf, Kai Westerhoff traf. Es war sein viertes Ligator. Wie schon gegen Heeslingen wurde der 32-Jährige zum Spieler des Spiels gewählt.',
+        'Braunschweig hatte mit 56 Prozent mehr Ballbesitz und kam auf zehn Schüsse. Nur einer davon ging auf das Tor von Marko Dedović. Lohne schoss elfmal und hatte sieben Ecken. Hinten rechts zeigte Malte Wengerowski über 90 Minuten eine starke Partie.',
+        'Lohne ist damit seit fünf Ligaspielen ohne Gegentor. Das letzte fiel am 18. Oktober beim 1:1 in Lüneburg.',
+        'Rehden spielte 1:1 bei Spelle-Venhaus und rutschte auf Platz drei. Neuer Zweiter ist Hildesheim. Lohne hat 41 Punkte, Hildesheim 36, Rehden 35. Am 29. November ist Vorwärts Nordhorn zu Gast.'
+      ],
+      daten:'Tor: 0:1 Westerhoff (5., Vorlage Völkerding). Schüsse: Braunschweig II 10 (1 aufs Tor), Lohne 11 (6). xG: 0,42 zu 1,25. Ballbesitz: Braunschweig II 56 Prozent, Lohne 44 Prozent. Gelb: Karaqi (72.) für Braunschweig II, Bodnar (69.) für Lohne.'
+    },
+    {
       datum:'2026-11-15',erschienen:'Montag, 16. November 2026',blatt:'Lohner Sportbote',
       titel:'Vier Punkte Vorsprung',
       unterzeile:'Blau-Weiß schlägt Heeslingen 2:0, Rehden spielt nur unentschieden',
@@ -276,6 +289,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2026-11-22',datumText:'22. November 2026',kategorie:'Spiel',
+      titel:'1:0 in Braunschweig: fünf Punkte Vorsprung',
+      text:'Kai Westerhoff trifft in der 5. Minute nach Vorlage von Jakob Völkerding. Es ist das fünfte Ligaspiel in Folge ohne Gegentor. Lohne führt mit 41 Punkten vor Hildesheim (36) und Rehden (35). Am 29. November kommt Vorwärts Nordhorn.',
+      link:'karriere.html#presse-2026-11-22'
+    },
     {
       datum:'2026-11-21',datumText:'21. November 2026',kategorie:'Verein',
       titel:'Lohne hat einen neuen Präsidenten',
