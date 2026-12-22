@@ -7,9 +7,9 @@
   --green:#d88b74;--gold:#e3b04b;--red:#b5483f;--sand:#faf7ef;--lachs:#edb6a6;
   --shadow:0 18px 48px rgba(20,38,59,.13);--surface-shadow:0 14px 38px rgba(20,38,59,.11);
 }
-#saison,#chronik-titel{scroll-margin-top:72px}
+#saison,#chronik-titel,#chronik{scroll-margin-top:72px}
 #lizenzen{scroll-margin-top:170px}
-@media(max-width:700px){#saison,#chronik-titel{scroll-margin-top:136px}}
+@media(max-width:700px){#saison,#chronik-titel,#chronik{scroll-margin-top:136px}}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .utility-bar{color:#d5cfc2;text-transform:uppercase}
 .site-header{background:var(--blue);box-shadow:0 4px 18px rgba(20,38,59,.22)}
@@ -110,7 +110,6 @@ a.news-card{cursor:pointer}
 .notizen{display:grid;gap:24px}
 .notiz{max-width:800px;background:#fff;box-shadow:var(--surface-shadow);border-left:7px solid var(--blue);padding:26px 34px 24px;scroll-margin-top:84px}
 .notiz p{max-width:68ch;margin:0 0 1em;font-size:1.04rem;line-height:1.65}
-.notiz h3{margin:4px 0 14px;font-size:1.55rem;line-height:1.2}
 .notiz .notiz-kopf{margin:0;color:var(--muted);font-size:.9rem}
 .notiz .notiz-name{margin:0;font-weight:800;color:var(--blue2)}
 @media(max-width:700px){.notiz{padding:20px 20px 18px;scroll-margin-top:148px}}
@@ -118,10 +117,7 @@ a.news-card{cursor:pointer}
 /* Lokalpresse */
 .presse{display:grid;gap:28px}
 .zeitung{background:#fbf8f0;color:#22201c;border:1px solid var(--line);box-shadow:var(--surface-shadow);padding:22px 30px 24px;font-family:Georgia,"Times New Roman",serif;font-variant-numeric:lining-nums;scroll-margin-top:84px}
-.zeitung header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 20px;padding-bottom:9px;border-bottom:4px double #22201c}
-.zeitung header strong{font-size:1.45rem;letter-spacing:-.01em}
 .zeitung time{font-size:.88rem;font-style:italic}
-.zeitung h3{margin:20px 0 6px;font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.12;text-wrap:balance}
 .zeitung .unterzeile{margin:0 0 16px;font-size:1.1rem;font-style:italic;line-height:1.4}
 .zeitung .spalten{columns:2 300px;column-gap:34px;column-rule:1px solid #d3cab8}
 .zeitung .spalten p{margin:0 0 .8em;line-height:1.58;hyphens:auto;orphans:2;widows:2}
@@ -163,3 +159,122 @@ a.news-card{cursor:pointer}
 .notiz-fotos img{display:block;width:100%;height:auto}
 .notiz-fotos figcaption{font-size:.92rem;line-height:1.45;color:var(--muted);margin-top:7px}
 .notiz-name+.notiz-kopf{margin-top:1rem}
+
+/* Navigation mit sieben Seiten: auf schmalen Schirmen seitlich verschiebbar, der Rand zeigt, dass es weitergeht */
+@media(max-width:750px){
+  .main-nav{gap:20px;padding-right:44px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent)}
+  .main-nav::-webkit-scrollbar{display:none}
+}
+
+/* Marke für Sieg, Unentschieden, Niederlage. Der Buchstabe trägt die Aussage, die Farbe hilft nur. */
+.marke{display:inline-grid;place-items:center;width:1.55em;height:1.55em;flex:none;border-radius:4px;color:#fff;font-size:.78rem;line-height:1;font-weight:900}
+.marke.S{background:#1f7a4d}.marke.U{background:#5f6b78}.marke.N{background:#b5483f}
+.ergebnis{display:inline-flex;align-items:center;gap:8px;font-weight:800;white-space:nowrap}
+a.ergebnis:hover span,.zeitstrahl h4 a:hover,.lagefelder a:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* Lagefelder auf der Startseite */
+.lagefelder strong{font-size:1.28rem;line-height:1.25!important}
+.lagefelder .marke{font-size:.72rem;vertical-align:.12em}
+.lagefelder small a{color:var(--blue2);font-weight:800;white-space:nowrap}
+
+/* Fieberkurve */
+.fieber{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr);background:#fff;box-shadow:var(--surface-shadow);border-top:6px solid var(--blue);padding:20px 24px 16px 12px}
+.fieber-achse{position:relative;height:var(--hoehe);color:var(--muted);font-size:.78rem;font-variant-numeric:tabular-nums}
+.fieber-achse span{position:absolute;right:12px;transform:translateY(-50%);line-height:1}
+.fieber-achse .fieber-titel{top:8px;right:4px;font-size:.72rem}
+.fieber-rolle{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+.fieber-innen{position:relative;min-width:calc(var(--anzahl)*42px)}
+.fieber svg{position:absolute;inset:0 auto auto 0;pointer-events:none}
+.fieber .stufe{stroke:#e8ebef;stroke-width:1}
+.fieber .beginn{stroke:var(--muted);stroke-width:1.5;stroke-dasharray:6 4}
+.fieber .beginn-text{fill:var(--muted);font-size:12.5px;font-weight:700}
+.fieber .lot{stroke:#aab4bf;stroke-width:1}
+.fieber .kurve{fill:none;stroke:var(--blue);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.fieber circle{fill:var(--blue);stroke:#fff;stroke-width:2}
+.fieber circle.an{stroke:var(--gold);stroke-width:3}
+.fieber .wert{fill:var(--ink);font-size:15px;font-weight:900;text-anchor:middle}
+.fieber-spiele{position:relative;display:grid;grid-template-columns:repeat(var(--anzahl),1fr)}
+.fieber-spiel{display:grid;justify-items:center;align-content:start;gap:5px;padding:calc(var(--hoehe) + 6px) 0 4px;font-size:.84rem}
+a.fieber-spiel:hover .fieber-stand{text-decoration:underline;text-underline-offset:3px}
+.fieber-spiel:focus-visible{outline-offset:-3px}
+.fieber-spiel .marke{width:1.75em;height:1.75em}
+.fieber-spiel.vorher .marke{background:#fff;color:var(--muted);box-shadow:inset 0 0 0 1.5px #9aa5b1}
+.fieber-stand{font-weight:800;font-variant-numeric:tabular-nums;line-height:1.2}
+.fieber-spiel.vorher .fieber-stand{color:var(--muted)}
+.fieber-monat{min-height:1.3em;color:var(--muted);font-size:.76rem;line-height:1.3}
+.fieber-hinweis{position:absolute;top:calc(var(--hoehe) - 66px);z-index:5;display:grid;width:max-content;max-width:min(270px,100%);padding:10px 14px;background:var(--navy);color:#fff;line-height:1.4;pointer-events:none;box-shadow:var(--shadow)}
+.fieber-hinweis[hidden]{display:none}
+.fieber-hinweis span{font-weight:700}
+.fieber-hinweis small{color:#cfd6dd}
+
+/* Saisonseite */
+#saison section{min-width:0}
+#saison .saison-raster{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:44px;margin-bottom:52px}
+#saison .saison-spalte{gap:44px}
+#saison .saison-raster:last-child{margin-bottom:0}
+.section-head.klein{margin-bottom:16px}
+.section-head.klein h2{margin:0;font-size:1.75rem;letter-spacing:-.03em;line-height:1.1}
+#saison .career-table td{padding:9px 10px}
+#saison .liga td:first-child,#saison .liga th:first-child{width:3.4em}
+.spielplan td small{display:block;color:var(--muted);line-height:1.35}
+.spielplan td:first-child{white-space:nowrap;color:var(--muted);font-size:.92rem}
+.spielplan td:last-child,.spielplan th:last-child{text-align:right}
+.spielplan td b{line-height:1.35}
+.balken{list-style:none;margin:0;padding:18px 20px;display:grid;gap:13px;background:#fff;box-shadow:var(--surface-shadow)}
+.balken li{display:grid;grid-template-columns:minmax(0,11.5em) minmax(0,1fr);gap:14px;align-items:center}
+.balken-name b,.balken-name small{display:block;line-height:1.3}
+.balken-name small{color:var(--muted)}
+.balken-bahn{display:flex;align-items:center;gap:9px}
+.balken-bahn i{height:14px;width:calc((100% - 2.6em)*var(--anteil));min-width:4px;border-radius:0 4px 4px 0;background:var(--blue)}
+.balken-bahn strong{font-size:1.05rem;line-height:1}
+@media(max-width:1000px){#saison .saison-raster{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){
+  #saison .liga :is(th,td):is(:nth-child(4),:nth-child(5),:nth-child(6)){display:none}
+  #saison .kader :is(th,td):nth-child(3){display:none}
+  #saison .career-table :is(th,td){padding:9px 7px}
+  .balken li{grid-template-columns:minmax(0,9.5em) minmax(0,1fr)}
+  .balken{padding:16px}
+  .fieber{grid-template-columns:36px minmax(0,1fr);padding:16px 12px 12px 6px}
+}
+
+/* Klappbare Berichte und Notizen */
+:is(.zeitung,.notiz)>summary{display:block;cursor:pointer;list-style:none}
+:is(.zeitung,.notiz)>summary::-webkit-details-marker{display:none}
+.zeitung .kopf{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 20px;padding-bottom:9px;border-bottom:4px double #22201c}
+.zeitung .kopf strong{font-size:1.45rem;letter-spacing:-.01em}
+.zeitung h2{margin:20px 0 6px;font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.12;text-wrap:balance}
+.zeitung:not([open]) h2{font-size:clamp(1.35rem,2.4vw,1.7rem);margin-top:14px}
+.zeitung:not([open]) .kopf{border-bottom:1px solid #22201c;padding-bottom:7px}
+.zeitung:not([open]) .kopf strong{font-size:1.05rem}
+.zeitung .unterzeile{display:block}
+.zeitung:not([open]) .unterzeile{margin-bottom:10px;font-size:1rem}
+.zeitung .partie{display:flex;align-items:center;gap:9px;margin-bottom:16px;font:700 .9rem/1.4 system-ui,"Segoe UI",sans-serif}
+.zeitung:not([open]) .partie{margin-bottom:0}
+.presse{gap:20px}
+:is(.zeitung,.notiz)>summary::after{content:"Weiterlesen";display:inline-block;margin-top:12px;font:800 .84rem/1.3 system-ui,"Segoe UI",sans-serif;color:var(--blue2);text-decoration:underline;text-underline-offset:3px}
+:is(.zeitung,.notiz)[open]>summary::after{content:none}
+.notiz h2{margin:4px 0 14px;font-size:1.55rem;line-height:1.2}
+.notiz .notiz-kopf{display:block}
+.notiz .anriss{display:block;max-width:68ch;color:var(--muted);line-height:1.6}
+.notiz[open] .anriss{display:none}
+
+/* Chronik als Zeitstrahl */
+.zeitstrahl{max-width:920px}
+.zeitstrahl h3{margin:34px 0 4px;font-size:1.2rem}
+.zeitstrahl>h3:first-child{margin-top:0}
+.zeitstrahl ol{list-style:none;margin:0;padding:0}
+.zeitstrahl li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:18px;padding:16px 0;border-top:1px solid #d5ccba}
+.zeitstrahl time{font-weight:800;color:var(--blue2);line-height:1.5}
+.zeitstrahl h4{margin:1px 0 4px;font-size:1.12rem;line-height:1.35}
+.zeitstrahl p{margin:0;max-width:68ch;color:var(--muted)}
+.zeit-art{font-size:.8rem;color:var(--muted)}
+.aeltere{margin-top:24px}
+.aeltere>summary{cursor:pointer;min-height:44px;display:inline-flex;align-items:center;padding:9px 16px;border:2px solid var(--blue2);color:var(--blue2);font-weight:800}
+.aeltere[open]>summary{margin-bottom:6px}
+@media(max-width:560px){.zeitstrahl li{grid-template-columns:minmax(0,1fr);gap:0}}
+#neuestes{grid-template-columns:repeat(3,minmax(0,1fr))}
+#neuestes .featured{grid-column:auto}
+@media(max-width:900px){#neuestes{grid-template-columns:minmax(0,1fr)}#neuestes .news-card{min-height:0}}
+
+/* „Tabellenführer“ ist ein langes Wort und braucht auf dem Handy eine kleinere Schrift */
+@media(max-width:560px){.club-hero h1[data-wert="heldTitel"]{--hero-title-size:min(2.75rem,10.8vw)}.club-hero .hero-content{padding-right:20px}}

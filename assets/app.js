@@ -2,15 +2,34 @@
   const $=(s,r=document)=>r.querySelector(s);
   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const leer=(titel,text)=>`<div class="leer"><b>${esc(titel)}</b><p>${esc(text)}</p></div>`;
-  const tabelle=(koepfe,zeilen,{fett=1,eigen=()=>false}={})=>`<div class="table-shell"><table class="career-table"><thead><tr>${koepfe.map(k=>`<th scope="col">${esc(k)}</th>`).join('')}</tr></thead><tbody>${zeilen.map(z=>`<tr${eigen(z)?' class="eigen"':''}>${z.slice(0,koepfe.length).map((f,i)=>`<td>${i===fett?`<b>${esc(f??'–')}</b>`:esc(f??'–')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const tabelle=(koepfe,zeilen,{fett=1,eigen=()=>false,klasse=''}={})=>`<div class="table-shell"><table class="career-table ${klasse}"><thead><tr>${koepfe.map(k=>`<th scope="col">${esc(k)}</th>`).join('')}</tr></thead><tbody>${zeilen.map(z=>`<tr${eigen(z)?' class="eigen"':''}>${z.slice(0,koepfe.length).map((f,i)=>`<td>${i===fett?`<b>${esc(f??'–')}</b>`:esc(f??'–')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+
+  const seite=location.pathname.split('/').pop()||'index.html';
+  /* Bis Dezember 2026 standen Berichte, Notizen und Saison auf der Karriereseite. Alte Verweise führen weiter ans Ziel. */
+  const umziehen=()=>{
+    const ziel={presse:'spielberichte.html',notiz:'notizen.html',saison:'saison.html'}[location.hash.slice(1).split('-')[0]];
+    if(ziel)location.replace(ziel+location.hash);
+  };
+  if(seite==='karriere.html'){umziehen();addEventListener('hashchange',umziehen);}
+
+  const MONATE=['Januar','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
+  const iso=d=>d.split('.').reverse().join('-');
+  const monatKurz=m=>MONATE[m-1].length>4?MONATE[m-1].slice(0,3)+'.':MONATE[m-1];
+  const tagMonat=(d,kurz)=>{const [tag,m]=d.split('.');return `${Number(tag)}. ${kurz?monatKurz(m):MONATE[m-1]}`;};
+  const AUSGANG={S:'Sieg',U:'Unentschieden',N:'Niederlage'};
+  const marke=a=>AUSGANG[a]?`<b class="marke ${a}" title="${AUSGANG[a]}">${a}</b>`:'';
+  const ort=s=>s.heim?'Heim':'Auswärts';
+  const menge=(n,eins,viele)=>`${n} ${n===1?eins:viele}`;
+  const punkte=n=>`${['null','einen','zwei','drei','vier','fünf','sechs','sieben','acht','neun','zehn','elf','zwölf'][n]??n} ${n===1?'Punkt':'Punkte'}`;
 
   function navigation(){
-    const seite=location.pathname.split('/').pop()||'index.html';
     const nav=$('.main-nav');
     if(!nav)return;
     nav.setAttribute('aria-label','Hauptnavigation');
-    nav.innerHTML=[['index.html','Start'],['trainer.html','Trainer'],['karriere.html','Karriere'],['privatleben.html','Privatleben']]
+    nav.innerHTML=[['index.html','Start'],['saison.html','Saison'],['spielberichte.html','Spielberichte'],['notizen.html','Notizen'],['karriere.html','Karriere'],['trainer.html','Trainer'],['privatleben.html','Privatleben']]
       .map(([href,name])=>`<a href="${href}"${href===seite?' class="active" aria-current="page"':''}>${name}</a>`).join('');
+    const aktiv=$('.active',nav);
+    if(aktiv)nav.scrollLeft=aktiv.offsetLeft-nav.offsetLeft-60;
   }
 
   /* Ergänzt karriere.js um das, was der Monitor aus dem Spielstand gelesen hat. Eigene Einträge haben Vorrang. */
@@ -27,15 +46,119 @@
     return {...k,stand:s.stand||k.stand,stationen:[...eigene,...gelesen],titel,aktuell:s.aktuell};
   }
 
-  function saison(a){
+  /* Ein Spiel als Ergebnis mit Marke, verlinkt auf den Spielbericht, wenn es einen gibt. */
+  const ergebnis=(s,link)=>{
+    const inhalt=`${marke(s.ausgang)}<span>${esc(s.ergebnis??'–')}</span>`;
+    return link?`<a class="ergebnis" href="${esc(link)}" title="Zum Spielbericht">${inhalt}</a>`:`<span class="ergebnis">${inhalt}</span>`;
+  };
+  const gegner=s=>`<b>${esc(s.gegner)}</b><small>${ort(s)} · ${esc(s.wettbewerb)}</small>`;
+  const raster=(koepfe,zeilen,klasse='')=>`<div class="table-shell"><table class="career-table ${klasse}"><thead><tr>${koepfe.map(k=>`<th scope="col">${esc(k)}</th>`).join('')}</tr></thead><tbody>${zeilen.map(z=>`<tr>${z.map(f=>`<td>${f}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+
+  /* Die besten fünf, bei Gleichstand auch mehr, höchstens acht. zeilen: [Name, Zusatz, Zahl] */
+  function rangliste(zeilen){
+    const sortiert=zeilen.filter(z=>z[2]>0).sort((x,y)=>y[2]-x[2]);
+    const grenze=sortiert[4]?.[2]??0;
+    let oben=sortiert.filter(z=>z[2]>=grenze);
+    if(oben.length>8)oben=sortiert.filter(z=>z[2]>grenze);
+    if(!oben.length)oben=sortiert.slice(0,5);
+    const meiste=oben[0]?.[2];
+    return `<ol class="balken">${oben.map(([name,zusatz,zahl])=>`<li><span class="balken-name"><b>${esc(name)}</b><small>${esc(zusatz)}</small></span><span class="balken-bahn"><i style="--anteil:${zahl/meiste}"></i><strong>${zahl}</strong></span></li>`).join('')}</ol>`;
+  }
+
+  /* Fieberkurve: Tabellenplatz nach jedem Ligaspiel, darunter die Ergebnisse. */
+  function fieberkurve(el,spiele,bericht){
+    const liga=spiele.filter(s=>s.spieltag);
+    const plaetze=liga.map(s=>s.platz).filter(Boolean);
+    const abschnitt=el.closest('section');
+    abschnitt.hidden=plaetze.length<2;
+    if(abschnitt.hidden)return;
+    const HOEHE=190,OBEN=44,UNTEN=16,tief=Math.max(5,...plaetze);
+    const y=platz=>OBEN+(platz-1)/(tief-1)*(HOEHE-OBEN-UNTEN);
+    const stufen=tief<=8?Array.from({length:tief},(_,i)=>i+1):[1,5,10,15,20].filter(p=>p<=tief);
+    const beginn=liga.findIndex(s=>!s.vorher);
+    const spalten=liga.map((s,i)=>{
+      const link=bericht(s),monat=s.datum.split('.')[1];
+      const name=`${s.spieltag}. Spieltag, ${tagMonat(s.datum)}: ${s.ergebnis} gegen ${s.gegner}, ${ort(s)}, ${AUSGANG[s.ausgang]??''}${s.platz?`, danach Platz ${s.platz}`:''}`;
+      const [auf,zu]=link?[`a href="${esc(link)}"`,'a']:['div tabindex="0" role="img"','div'];
+      return `<${auf} class="fieber-spiel${s.vorher?' vorher':''}" data-nr="${i}" aria-label="${esc(name)}">${marke(s.ausgang).replace(/ title="[^"]*"/,'')}<span class="fieber-stand">${esc(s.ergebnis)}</span><span class="fieber-monat">${i===0||liga[i-1].datum.split('.')[1]!==monat?monatKurz(monat):''}</span></${zu}>`;
+    }).join('');
+    el.classList.add('fieber');
+    el.style.setProperty('--hoehe',HOEHE+'px');
+    el.innerHTML=`<div class="fieber-achse" aria-hidden="true"><span class="fieber-titel">Platz</span>${stufen.map(p=>`<span style="top:${y(p)}px">${p}.</span>`).join('')}</div>
+      <div class="fieber-rolle"><div class="fieber-innen" style="--anzahl:${liga.length}"><svg aria-hidden="true"></svg><div class="fieber-spiele">${spalten}</div></div></div><div class="fieber-hinweis" hidden><strong></strong><span></span><small></small></div>`;
+    const rolle=$('.fieber-rolle',el),innen=$('.fieber-innen',el),svg=$('svg',el),hinweis=$('.fieber-hinweis',el);
+    const male=()=>{
+      const breite=innen.clientWidth,spalte=breite/liga.length,x=i=>(i+.5)*spalte;
+      svg.setAttribute('width',breite);svg.setAttribute('height',HOEHE);
+      let pfad='',auf=true;
+      liga.forEach((s,i)=>{if(!s.platz){auf=true;return;}pfad+=`${auf?'M':'L'}${x(i).toFixed(1)} ${y(s.platz).toFixed(1)}`;auf=false;});
+      const erster=liga.findIndex(s=>s.platz),letzter=liga.findLastIndex(s=>s.platz);
+      const zahl=i=>`<text class="wert" x="${x(i)}" y="${y(liga[i].platz)-13}">${liga[i].platz}.</text>`;
+      svg.innerHTML=`${stufen.map(p=>`<path class="stufe" d="M0 ${y(p)}H${breite}"/>`).join('')}
+        ${beginn>0?`<path class="beginn" d="M${beginn*spalte} 0V${HOEHE}"/><text class="beginn-text" x="${beginn*spalte+8}" y="13">Elias übernimmt</text>`:''}
+        <path class="lot" d=""/><path class="kurve" d="${pfad}"/>
+        ${liga.map((s,i)=>s.platz?`<circle data-punkt="${i}" cx="${x(i)}" cy="${y(s.platz)}" r="${i===letzter?6:4.5}"/>`:'').join('')}${zahl(erster)}${letzter!==erster?zahl(letzter):''}`;
+      return {x,spalte};
+    };
+    let lage=male();
+    rolle.scrollLeft=rolle.scrollWidth;
+    const zeige=ziel=>{
+      const i=Number(ziel.dataset.nr),s=liga[i];
+      $('strong',hinweis).textContent=s.platz?`Platz ${s.platz}`:'Platz nicht bekannt';
+      $('span',hinweis).textContent=`${s.ergebnis} gegen ${s.gegner}`;
+      $('small',hinweis).textContent=`${s.spieltag}. Spieltag · ${tagMonat(s.datum)} · ${ort(s)}`;
+      hinweis.hidden=false;
+      $('.lot',svg)?.setAttribute('d',`M${lage.x(i)} ${OBEN-10}V${HOEHE}`);
+      el.querySelectorAll('circle.an').forEach(c=>c.classList.remove('an'));
+      $(`[data-punkt="${i}"]`,svg)?.classList.add('an');
+      const mitte=ziel.getBoundingClientRect().left-el.getBoundingClientRect().left+lage.spalte/2;
+      hinweis.style.left=Math.min(Math.max(mitte-hinweis.offsetWidth/2,0),el.clientWidth-hinweis.offsetWidth)+'px';
+    };
+    const weg=()=>{hinweis.hidden=true;$('.lot',svg)?.setAttribute('d','');el.querySelectorAll('circle.an').forEach(c=>c.classList.remove('an'));};
+    el.querySelectorAll('.fieber-spiel').forEach(z=>{
+      z.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch')zeige(z);});
+      z.addEventListener('focus',()=>zeige(z));
+      z.addEventListener('blur',weg);
+    });
+    $('.fieber-spiele',el).addEventListener('pointerleave',weg);
+    el._waechter?.disconnect();
+    el._waechter=new ResizeObserver(()=>{weg();lage=male();});
+    el._waechter.observe(innen);
+  }
+
+  /* Vier Felder unter dem Kopf der Startseite. */
+  function lagefelder(k,station,spiele,bericht){
+    const a=k.aktuell,letztes=spiele.filter(s=>!s.vorher).at(-1),naechstes=a?.naechste?.[0];
+    const platzVon=name=>a?.tabelle?.find(z=>z[1]===name)?.[0];
+    const schuetze=[...(a?.kader||[])].sort((x,y)=>(y[4]||0)-(x[4]||0))[0];
+    const felder=[];
+    if(letztes){
+      const link=bericht(letztes);
+      felder.push(['Letztes Spiel',`${marke(letztes.ausgang)} ${esc(letztes.ergebnis)} gegen ${esc(letztes.gegner)}`,`${tagMonat(letztes.datum)} · ${ort(letztes)}${link?` · <a href="${esc(link)}">Zum Bericht →</a>`:''}`]);
+    }
+    if(naechstes)felder.push(['Nächstes Spiel',esc(naechstes.gegner),[tagMonat(naechstes.datum),ort(naechstes),platzVon(naechstes.gegner)&&naechstes.wettbewerb===a.liga&&`Platz ${platzVon(naechstes.gegner)}`].filter(Boolean).join(' · ')]);
+    if(station?.spiele)felder.push(['Bilanz mit Elias',menge(station.siege,'Sieg','Siege'),`${station.remis} Unentschieden, ${menge(station.niederlagen,'Niederlage','Niederlagen')}${station.tore==null?'':` · ${station.tore}:${station.gegentore} Tore`}`]);
+    if(schuetze?.[4])felder.push(['Bester Torschütze',esc(schuetze[0]),`${menge(schuetze[4],'Tor','Tore')} in ${menge(schuetze[3],'Pflichtspiel','Pflichtspielen')}`]);
+    if(felder.length<4)felder.push(['Trainerlizenz',esc(k.lizenzen?.at(-1)?.name??'Keine'),'']);
+    if(felder.length<4)felder.push(['Stationen',String(k.stationen.length),'']);
+    if(felder.length<4)felder.push(['Stand',esc(k.stand),'']);
+    return felder.slice(0,4).map(([name,wert,zusatz])=>`<article><span>${name}</span><strong>${wert}</strong>${zusatz?`<small>${zusatz}</small>`:''}</article>`).join('');
+  }
+
+  function saison(a,spiele,bericht){
     const el=document.getElementById('saison');
     if(!el)return;
-    el.hidden=!a;
-    if(!a)return;
-    const spiele=(titel,liste,letzte)=>liste?.length?`<div><h3>${titel}</h3>${tabelle(['Datum','Gegner',...(letzte?['Ergebnis']:[]),'Ort','Wettbewerb'],liste.map(s=>[s.datum,s.gegner,...(letzte?[[s.ausgang,s.ergebnis].filter(Boolean).join(' ')]:[]),s.heim?'Heim':'Auswärts',s.wettbewerb]))}</div>`:'';
-    const liga=a.tabelle?`<div><h3>Tabelle</h3>${tabelle(['Platz','Verein','Sp','S','U','N','Tore','Punkte'],a.tabelle,{eigen:z=>z[8]})}</div>`:'';
-    const kader=a.kader?.length?`<div><h3>Kader</h3>${tabelle(['Name','Position','Alter','Spiele','Tore','Vorlagen'],a.kader,{fett:0})}</div>`:'';
-    el.innerHTML=`<div class="section-head"><div><p class="kicker dark">${esc([a.liga,a.saison].filter(Boolean).join(' · '))}</p><h2>Laufende Saison</h2></div></div><div class="saison-raster"><div class="saison-spalte">${spiele('Letzte Ergebnisse',a.ergebnisse,true)}${spiele('Nächste Spiele',a.naechste,false)}</div>${liga}</div>${kader}`;
+    if(!a){el.innerHTML=leer('Gerade keine Saison','Sobald Elias einen Verein trainiert, stehen hier Spiele, Tabelle und Kader.');return;}
+    const kopf=(titel,vor)=>`<div class="section-head klein"><div><p class="kicker dark">${esc(vor)}</p><h2>${esc(titel)}</h2></div></div>`;
+    const platzVon=name=>a.tabelle?.find(z=>z[1]===name)?.[0];
+    const zusatz=z=>[z[1],menge(z[3],'Spiel','Spiele')].filter(Boolean).join(' · ');
+    const liga=a.tabelle?`<section>${kopf('Tabelle',a.liga||'Liga')}${tabelle(['Platz','Verein','Sp','S','U','N','Tore','Punkte'],a.tabelle,{eigen:z=>z[8],klasse:'liga'})}</section>`:'';
+    const tore=a.kader?.some(z=>z[4])?`<section>${kopf('Torjäger','Tore in Pflichtspielen')}${rangliste(a.kader.map(z=>[z[0],zusatz(z),z[4]]))}</section>`:'';
+    const vorlagen=a.kader?.some(z=>z[5])?`<section>${kopf('Vorlagen','Direkt vor dem Tor')}${rangliste(a.kader.map(z=>[z[0],zusatz(z),z[5]]))}</section>`:'';
+    const naechste=a.naechste?.length?`<section>${kopf('Nächste Spiele','Spielplan')}${raster(['Datum','Gegner','Platz'],a.naechste.map(s=>[esc(tagMonat(s.datum,true)),gegner(s),esc(s.wettbewerb===a.liga&&platzVon(s.gegner)||'–')]),'spielplan')}</section>`:'';
+    const alle=spiele.length?`<section>${kopf(a.verlauf?'Alle Spiele':'Letzte Spiele','Ergebnisse')}${raster(['Datum','Gegner','Ergebnis',...(a.verlauf?['Platz']:[])],[...spiele].reverse().map(s=>[esc(tagMonat(s.datum,true)),gegner(s),ergebnis(s,bericht(s)),...(a.verlauf?[esc(s.platz?s.platz+'.':'–')]:[])]),'spielplan')}</section>`:'';
+    const kader=a.kader?.length?`<section>${kopf('Kader','Erste Mannschaft')}${tabelle(['Name','Position','Alter','Spiele','Tore','Vorlagen'],a.kader,{fett:0,klasse:'kader'})}</section>`:'';
+    el.innerHTML=`<div class="saison-raster">${liga}<div class="saison-spalte">${tore}${vorlagen}</div></div><div class="saison-raster">${alle}<div class="saison-spalte">${naechste}${kader}</div></div>`;
   }
 
   function zeichnen(karriere,spielstand){
@@ -54,7 +177,16 @@
       if(wert)wurzel.setProperty(variable,wert);else wurzel.removeProperty(variable);
     }
 
-    const platz=aktuell&&k.aktuell?.tabelle?.find(z=>z[8]);
+    const a=k.aktuell,platz=aktuell&&a?.tabelle?.find(z=>z[8]);
+    const spiele=a?.verlauf??[...(a?.ergebnisse||[])].reverse();
+    const berichte=new Set((k.presse||[]).map(p=>p.datum));
+    const bericht=s=>berichte.has(iso(s.datum))?`spielberichte.html#presse-${iso(s.datum)}`:null;
+    const rivale=platz&&a.tabelle.find(z=>z[0]===(platz[0]===1?2:1));
+    const abstand=rivale?Math.abs(platz[7]-rivale[7]):null;
+    const heldText=!aktuell?'Elias sucht einen Posten als Cheftrainer, zuerst in Europa, auch im Amateurfußball.'
+      :[platz&&(platz[0]===1?`${aktuell.verein} führt nach ${menge(platz[2],'Ligaspiel','Ligaspielen')} die Tabelle an, ${abstand?punkte(abstand)+' vor':'punktgleich mit'} ${rivale[1]}.`
+        :`${aktuell.verein} steht nach ${menge(platz[2],'Ligaspiel','Ligaspielen')} auf Platz ${platz[0]}, ${abstand?punkte(abstand)+' hinter':'punktgleich mit'} ${rivale[1]}.`),
+        `Elias ist ${aktuell.von?`seit dem ${aktuell.von} `:''}Cheftrainer. Mit 20 musste er das Fußballspielen aufgeben.`].filter(Boolean).join(' ');
     const werte={
       verein:aktuell?aktuell.verein:'Vereinslos',
       vereinKlein:aktuell?[aktuell.liga,aktuell.land].filter(Boolean).join(' · '):'Sucht seinen ersten Cheftrainerposten',
@@ -62,6 +194,14 @@
         ?{lageTitel:'Tabelle',lage:`Platz ${platz[0]}`,lageKlein:`${platz[7]} ${platz[7]===1?'Punkt':'Punkte'} aus ${platz[2]} ${platz[2]===1?'Spiel':'Spielen'}`}
         :aktuell?{lageTitel:'Im Amt',lage:`seit ${aktuell.von}`,lageKlein:''}
         :{lageTitel:'Suche',lage:'Europa zuerst',lageKlein:'Bewerbungen weltweit'}),
+      heldKicker:aktuell?[aktuell.liga,a?.saison].filter(Boolean).join(' · '):'Zwischen zwei Vereinen',
+      heldTitel:!aktuell?'Auf Vereinssuche':platz?(platz[0]===1?'Tabellenführer':`Platz ${platz[0]}`):'Im Amt',
+      heldText,
+      saison:a?.saison??'',
+      punkte:platz?platz[7]:'–',
+      ligaspiele:platz?menge(platz[2],'Ligaspiel','Ligaspiele'):'',
+      ligaTore:platz?platz[6]:'–',
+      ligaBilanz:platz?`${platz[3]} – ${platz[4]} – ${platz[5]}`:'–',
       stand:k.stand,
       stationen:stationen.length,
       laender:new Set(stationen.map(s=>s.land)).size,
@@ -94,13 +234,23 @@
       setze('profilTendenzen',p.tendenzen.map(t=>`<span class="trait-pill">${esc(t)}</span>`).join(''));
     }
 
+    setze('lagefelder',lagefelder({...k,stationen},aktuell,spiele,bericht));
+    const kurve=document.getElementById('fieberkurve');
+    if(kurve)fieberkurve(kurve,spiele,bericht);
+
     const eintraege=[...(k.chronik||[])].sort((a,b)=>b.datum.localeCompare(a.datum));
     const karte=(e,gross)=>{
       const [auf,zu]=e.link?[`a href="${esc(e.link)}"`,'a']:['article','article'];
       return `<${auf} class="news-card${gross?' featured':''}"><time>${esc(e.datumText||e.datum)}</time><h3>${esc(e.titel)}</h3><p>${esc(e.text)}</p><span class="news-category">${esc(e.kategorie)}${e.link?' →':''}</span></${zu}>`;
     };
     setze('neuestes',eintraege.slice(0,3).map((e,i)=>karte(e,i===0)).join(''));
-    setze('chronik',eintraege.map((e,i)=>karte(e,i===0)).join(''));
+    const zeile=e=>{
+      const [jahr,monat,tag]=e.datum.split('-');
+      return `<li><time datetime="${esc(e.datum)}">${tag?`${Number(tag)}. ${monatKurz(monat)}`:esc(e.datumText||e.datum)}</time><div><span class="zeit-art">${esc(e.kategorie)}</span><h4>${e.link?`<a href="${esc(e.link)}">${esc(e.titel)}</a>`:esc(e.titel)}</h4><p>${esc(e.text)}</p></div></li>`;
+    };
+    const monate=liste=>Object.entries(Object.groupBy(liste,e=>e.datum.slice(0,7))).map(([m,l])=>`<h3>${l[0].datum.length>7?`${MONATE[m.slice(5)-1]} ${m.slice(0,4)}`:esc(l[0].datumText||m)}</h3><ol>${l.map(zeile).join('')}</ol>`).join('');
+    const frisch=eintraege.slice(0,8),aelter=eintraege.slice(8);
+    setze('chronik',monate(frisch)+(aelter.length?`<details class="aeltere"><summary>${menge(aelter.length,'älterer Eintrag','ältere Einträge')}</summary>${monate(aelter)}</details>`:''));
     const notizText=n=>n.text.map((t,i)=>{
       const bilder=(n.fotos||[]).filter(f=>f.nach===i+1);
       const absatz='<p>'+esc(t)+'</p>';
@@ -110,9 +260,9 @@
         return `<figure><a href="${url}" target="_blank" rel="noopener"><img src="${url}" width="1536" height="1024" loading="lazy" alt="${esc(f.alt)}"></a><figcaption>${esc(f.zeile)}</figcaption></figure>`;
       }).join('')+'</div>';
     }).join('')+'<p class="notiz-name">Elias</p>'+(n.fotos?.length?'<p class="notiz-kopf">Neles Fotostrecke · KI-generierte Szenen zur fiktiven Geschichte</p>':'');
-    setze('notizen',[...(k.notizen||[])].sort((a,b)=>b.datum.localeCompare(a.datum)).map(n=>`<article class="notiz" id="notiz-${esc(n.datum)}"><p class="notiz-kopf">${esc(n.ort)}, <time>${esc(n.datumText)}</time></p><h3>${esc(n.titel)}</h3>${notizText(n)}</article>`).join(''));
-    setze('presse',[...(k.presse||[])].sort((a,b)=>b.datum.localeCompare(a.datum)).map(p=>`<article class="zeitung" id="presse-${esc(p.datum)}"><header><strong>${esc(p.blatt)}</strong><time>${esc(p.erschienen)}</time></header><h3>${esc(p.titel)}</h3><p class="unterzeile">${esc(p.unterzeile)}</p><div class="spalten">${p.text.map(t=>`<p>${esc(t)}</p>`).join('')}</div><p class="spieldaten">${esc(p.daten)}</p></article>`).join(''));
-    saison(k.aktuell);
+    setze('notizen',[...(k.notizen||[])].sort((a,b)=>b.datum.localeCompare(a.datum)).map((n,i)=>`<details class="notiz" id="notiz-${esc(n.datum)}"${i?'':' open'}><summary><span class="notiz-kopf">${esc(n.ort)}, <time>${esc(n.datumText)}</time></span><h2>${esc(n.titel)}</h2><span class="anriss">${esc(n.text[0])}</span></summary>${notizText(n)}</details>`).join(''));
+    setze('presse',[...(k.presse||[])].sort((a,b)=>b.datum.localeCompare(a.datum)).map((p,i)=>{const s=spiele.find(x=>iso(x.datum)===p.datum);return `<details class="zeitung" id="presse-${esc(p.datum)}"${i?'':' open'}><summary><span class="kopf"><strong>${esc(p.blatt)}</strong><time>${esc(p.erschienen)}</time></span><h2>${esc(p.titel)}</h2><span class="unterzeile">${esc(p.unterzeile)}</span>${s?`<span class="partie">${marke(s.ausgang)}<span>${esc(s.ergebnis)} gegen ${esc(s.gegner)} · ${ort(s)}</span></span>`:''}</summary><div class="spalten">${p.text.map(t=>`<p>${esc(t)}</p>`).join('')}</div><p class="spieldaten">${esc(p.daten)}</p></details>`;}).join(''));
+    saison(a,spiele,bericht);
     window.FM_PRIVAT_RENDER?.(k, {esc, tabelle});
   }
 
@@ -161,6 +311,14 @@
   if(window.FM_KARRIERE)zeichnen(window.FM_KARRIERE,window.FM_SPIELSTAND);
   document.querySelectorAll('[data-szene]').forEach(szene);
   window.FM_ZEICHNEN=zeichnen;
-  /* Berichte und Notizen entstehen erst hier, der Browser kennt ihr Sprungziel beim Laden noch nicht. */
-  if(/^#(presse|notiz)-/.test(location.hash))document.getElementById(location.hash.slice(1))?.scrollIntoView({behavior:'instant'});
+  /* Berichte und Notizen entstehen erst hier, der Browser kennt ihr Sprungziel beim Laden noch nicht. Ein verlinkter Beitrag klappt auf. */
+  const springe=()=>{
+    const ziel=/^#(presse|notiz)-/.test(location.hash)&&document.getElementById(location.hash.slice(1));
+    if(!ziel)return;
+    ziel.parentElement.querySelectorAll('details[open]').forEach(d=>{d.open=d===ziel;});
+    ziel.open=true;
+    ziel.scrollIntoView({behavior:'instant'});
+  };
+  springe();
+  addEventListener('hashchange',springe);
 })();

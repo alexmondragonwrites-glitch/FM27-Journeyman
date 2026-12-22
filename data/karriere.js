@@ -115,6 +115,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2026-12-06',erschienen:'Montag, 7. Dezember 2026',blatt:'Lohner Sportbote',
+      titel:'Null zu null im Spitzenspiel',
+      unterzeile:'Blau-Weiß und Rehden trennen sich torlos, Hildesheim rückt näher',
+      text:[
+        'LOHNE. Das Spitzenspiel der Niedersachsenliga ist am Sonntag ohne Tore zu Ende gegangen. TuS Blau-Weiß Lohne und Rehden trennten sich im windigen Heinz-Dettmer-Stadion 0:0. Lohne bleibt Tabellenführer, der Vorsprung beträgt noch drei Punkte.',
+        'Beide Mannschaften schossen dreimal aufs Tor. Lohne kam auf zehn Abschlüsse, Rehden auf zwölf, acht davon aus der Distanz. Die einzige Großchance des Nachmittags hatte Rehden. In der Lohner Innenverteidigung überzeugte Christian Düker, er wurde zum Spieler des Spiels gewählt.',
+        'Elias van der Meer wechselte zweimal doppelt. In der 52. Minute kamen Rilind Neziri und Luke Bodnar für Leonard Bredol und Louis Thöle, in der 64. Minute Julian Klich und Jonas Eilers für Thorsten Tönnies und Nicolas Fenski. Die einzige Gelbe Karte sah Malte Wengerowski in der 80. Minute, es war seine vierte in dieser Ligasaison.',
+        'Für Lohne endet eine Serie von sechs Ligasiegen. Zu Hause hatte die Mannschaft bis dahin alle neun Ligaspiele der Saison gewonnen. Hildesheim siegte 3:1 bei der Reserve von Drochtersen/Assel und hat 42 Punkte, Lohne 45. Wilhelmshaven zog mit 37 Punkten dank der besseren Tordifferenz an Rehden vorbei. Am 13. Dezember spielt Lohne beim Tabellenletzten Vorsfelde, das nächste Ligaspiel danach folgt erst am 31. Januar.'
+      ],
+      daten:'Tore: keine. Schüsse: Lohne 10 (3 aufs Tor), Rehden 12 (3). xG: 1,09 zu 0,82. Ballbesitz: Lohne 52 Prozent, Rehden 48 Prozent. Gelb: Wengerowski (80.) für Lohne.'
+    },
+    {
       datum:'2026-11-29',erschienen:'Montag, 30. November 2026',blatt:'Lohner Sportbote',
       titel:'Zwei Tore vor der Pause, zittern danach',
       unterzeile:'Blau-Weiß schlägt Vorwärts Nordhorn 2:1, am Sonntag kommt Rehden',
@@ -302,16 +314,22 @@ window.FM_KARRIERE={
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
     {
+      datum:'2026-12-06',datumText:'6. Dezember 2026',kategorie:'Spiel',
+      titel:'0:0 gegen Rehden: noch drei Punkte Vorsprung',
+      text:'Im Spitzenspiel fällt kein Tor, Christian Düker wird Spieler des Spiels. Nach sechs Ligasiegen in Folge ist es wieder ein Unentschieden. Lohne führt mit 45 Punkten vor Hildesheim (42), Wilhelmshaven und Rehden haben je 37. Am 13. Dezember geht es nach Vorsfelde.',
+      link:'spielberichte.html#presse-2026-12-06'
+    },
+    {
       datum:'2026-11-29',datumText:'29. November 2026',kategorie:'Spiel',
       titel:'2:1 gegen Nordhorn: Völkerding trifft doppelt',
       text:'Jakob Völkerding erzielt vor der Pause beide Tore und steht bei 21 Ligatreffern. Nordhorn verkürzt in der 58. Minute. Es ist Lohnes sechster Ligasieg in Folge. Vor dem Spitzenspiel gegen Rehden am 6. Dezember hat Lohne 44 Punkte, Hildesheim 39 und Rehden 36.',
-      link:'karriere.html#presse-2026-11-29'
+      link:'spielberichte.html#presse-2026-11-29'
     },
     {
       datum:'2026-11-22',datumText:'22. November 2026',kategorie:'Spiel',
       titel:'1:0 in Braunschweig: fünf Punkte Vorsprung',
       text:'Kai Westerhoff trifft in der 5. Minute nach Vorlage von Jakob Völkerding. Es ist das fünfte Ligaspiel in Folge ohne Gegentor. Lohne führt mit 41 Punkten vor Hildesheim (36) und Rehden (35). Am 29. November kommt Vorwärts Nordhorn.',
-      link:'karriere.html#presse-2026-11-22'
+      link:'spielberichte.html#presse-2026-11-22'
     },
     {
       datum:'2026-11-21',datumText:'21. November 2026',kategorie:'Verein',
@@ -323,79 +341,79 @@ window.FM_KARRIERE={
       datum:'2026-11-15',datumText:'15. November 2026',kategorie:'Spiel',
       titel:'2:0 gegen Heeslingen: vier Punkte Vorsprung',
       text:'Leonard Bredol trifft in der 35. Minute nach Vorlage von Jakob Völkerding, Völkerding selbst in der 65. nach Vorlage von Kai Westerhoff. Rehden spielt 0:0 in Bersenbrück. Lohne führt mit 38 Punkten vor Rehden (34) und Hildesheim (33). Am 22. November geht es nach Braunschweig zur Eintracht II.',
-      link:'karriere.html#presse-2026-11-15'
+      link:'spielberichte.html#presse-2026-11-15'
     },
     {
       datum:'2026-11-15',datumText:'15. November 2026',kategorie:'Elias’ Notizen',
       titel:'Das Foto',
       text:'Zum Fan-Tag kommen meine Eltern aus Rotterdam. Nele bringt ihre Kamera mit. Erst am Abend sehe ich, wohin die beiden während des Spiels geschaut haben.',
-      link:'karriere.html#notiz-2026-11-15'
+      link:'notizen.html#notiz-2026-11-15'
     },
     {
       datum:'2026-11-08',datumText:'8. November 2026',kategorie:'Spiel',
       titel:'2:0 gegen Drochtersen II: Völkerding doppelt',
       text:'Jakob Völkerding trifft in der 10. Minute nach Vorlage von Kai Westerhoff und in der Nachspielzeit, er hat jetzt 18 Ligatore. Lohne bleibt mit 35 Punkten Erster vor Rehden (33). Am 15. November kommt Heeslingen.',
-      link:'karriere.html#presse-2026-11-08'
+      link:'spielberichte.html#presse-2026-11-08'
     },
     {
       datum:'2026-11-01',datumText:'1. November 2026',kategorie:'Spiel',
       titel:'1:0 in Hemmingen: wieder Tabellenführer',
       text:'Jakob Völkerding verwandelt in der 71. Minute einen Elfmeter. Weil Rehden 1:4 in Hildesheim verliert, steht Lohne mit 32 Punkten aus 13 Spielen auf Platz eins. Malte Wengerowski verletzt sich. Am 8. November kommt Drochtersen/Assel II.',
-      link:'karriere.html#presse-2026-11-01'
+      link:'spielberichte.html#presse-2026-11-01'
     },
     {
       datum:'2026-10-28',datumText:'28. Oktober 2026',kategorie:'Pokal',
       titel:'3:4 in Oldenburg: Lohne ist raus',
       text:'Zweimal geht Lohne beim VfL Oldenburg in Führung, am Ende gewinnt der Gastgeber. Jakob Völkerding trifft doppelt, Kai Westerhoff einmal. Für Elias ist es die erste Niederlage als Trainer, nach zehn Pflichtspielen ohne. Am 1. November geht es in der Liga nach Hemmingen.',
-      link:'karriere.html#presse-2026-10-28'
+      link:'spielberichte.html#presse-2026-10-28'
     },
     {
       datum:'2026-10-25',datumText:'25. Oktober 2026',kategorie:'Spiel',
       titel:'2:0 gegen Germania Egestorf',
       text:'Kai Westerhoff trifft in der 44. Minute, Jakob Völkerding verwandelt in der 58. Minute einen Elfmeter. Lohne gewinnt auch das sechste Heimspiel der Ligasaison und ist mit 29 Punkten Zweiter, einen Punkt hinter Rehden. Am 28. Oktober folgt der Pokal beim VfL Oldenburg.',
-      link:'karriere.html#presse-2026-10-25'
+      link:'spielberichte.html#presse-2026-10-25'
     },
     {
       datum:'2026-10-18',datumText:'18. Oktober 2026',kategorie:'Spiel',
       titel:'1:1 beim LSK Hansa',
       text:'Jakob Völkerding bringt Lohne in der 3. Minute in Führung, Malte Meyer gleicht in der 52. Minute aus. Mit 26 Punkten aus elf Spielen ist Lohne Zweiter hinter Rehden. Am 25. Oktober kommt Germania Egestorf.',
-      link:'karriere.html#presse-2026-10-18'
+      link:'spielberichte.html#presse-2026-10-18'
     },
     {
       datum:'2026-10-04',datumText:'4. Oktober 2026',kategorie:'Spiel',
       titel:'2:1 gegen Verden: Lohne ist Tabellenführer',
       text:'Leonard Bredol trifft in der 9. Minute per Kopf, Jakob Völkerding legt kurz vor der Pause nach. Verden verkürzt in der 81. Minute. Es ist der fünfte Ligasieg in Folge, mit 25 Punkten aus zehn Spielen steht Lohne auf Platz eins. Am 18. Oktober geht es zum LSK Hansa.',
-      link:'karriere.html#presse-2026-10-04'
+      link:'spielberichte.html#presse-2026-10-04'
     },
     {
       datum:'2026-10-04',datumText:'4. Oktober 2026',kategorie:'Elias’ Notizen',
       titel:'Die blaue Tasse',
       text:'Zweimal Deutsch mit Nele, zweimal abspülen. Und wie mir eine neue Kaffeemühle beim Lernen für die B-Lizenz geholfen hat.',
-      link:'karriere.html#notiz-2026-10-04'
+      link:'notizen.html#notiz-2026-10-04'
     },
     {
       datum:'2026-09-27',datumText:'27. September 2026',kategorie:'Spiel',
       titel:'2:0 in Wilhelmshaven: Völkerding trifft doppelt',
       text:'Lohne gewinnt beim Tabellendritten. Jakob Völkerding trifft in der 8. und 70. Minute, Kai Westerhoff und Julian Klich legen auf. Mit 22 Punkten aus neun Spielen bleibt Lohne Zweiter. Am 4. Oktober kommt Verden.',
-      link:'karriere.html#presse-2026-09-27'
+      link:'spielberichte.html#presse-2026-09-27'
     },
     {
       datum:'2026-09-23',datumText:'23. September 2026',kategorie:'Pokal',
       titel:'Elfmeterkrimi in Verden: Lohne ist eine Runde weiter',
       text:'Nach 90 Minuten steht es 0:0, das Elfmeterschießen gewinnt Lohne. Jakob Sieve steht zum ersten Mal in dieser Saison in einem Pflichtspiel im Tor und wird Spieler des Spiels. Am 27. September geht es in der Liga nach Wilhelmshaven.',
-      link:'karriere.html#presse-2026-09-23'
+      link:'spielberichte.html#presse-2026-09-23'
     },
     {
       datum:'2026-09-20',datumText:'20. September 2026',kategorie:'Spiel',
       titel:'4:1 gegen Spelle-Venhaus: der dritte Ligasieg in Folge',
       text:'Lohne liegt nach sechs Minuten zurück. Jakob Völkerding gleicht aus und trifft nach der Pause zum 2:1, Julian Klich und Leonard Bredol legen nach. Mit 19 Punkten aus acht Spielen ist Lohne Zweiter, drei Punkte hinter Rehden. Am 23. September folgt der Pokal in Verden.',
-      link:'karriere.html#presse-2026-09-20'
+      link:'spielberichte.html#presse-2026-09-20'
     },
     {
       datum:'2026-09-13',datumText:'13. September 2026',kategorie:'Spiel',
       titel:'5:2 in Hildesheim: vier Tore nach der Pause',
       text:'Zur Halbzeit liegt Lohne 1:2 zurück. Dann treffen Kai Westerhoff, zweimal Leonard Bredol und zum zweiten Mal an diesem Tag Jakob Völkerding. Für Hildesheim ist es die erste Niederlage der Ligasaison. Lohne bleibt Zweiter, am 20. September kommt Spelle-Venhaus.',
-      link:'karriere.html#presse-2026-09-13'
+      link:'spielberichte.html#presse-2026-09-13'
     },
     {
       datum:'2026-09-01',datumText:'1. September 2026',kategorie:'Trainer',
@@ -407,25 +425,25 @@ window.FM_KARRIERE={
       datum:'2026-08-30',datumText:'30. August 2026',kategorie:'Spiel',
       titel:'5:2 gegen Meppen II: erster Ligasieg im ersten Heimspiel',
       text:'Jakob Völkerding trifft in der 10. und 28. Minute und wird Spieler des Spiels. Auch Leonard Bredol und die eingewechselten Julian Klich und Nico Thoben treffen. Drei der fünf Tore schießen mit Völkerding und Klich zwei 18-Jährige. Lohne ist nach sechs Spielen Zweiter, drei Punkte hinter Rehden. Am 13. September geht es nach Hildesheim.',
-      link:'karriere.html#presse-2026-08-30'
+      link:'spielberichte.html#presse-2026-08-30'
     },
     {
       datum:'2026-08-23',datumText:'23. August 2026',kategorie:'Spiel',
       titel:'0:0 in Bersenbrück: ein Punkt beim Tabellennachbarn',
       text:'Im ersten Ligaspiel mit Elias hat Bersenbrück mehr vom Ball und trifft viermal Pfosten oder Latte. Zur Pause kommen Kai Westerhoff und Jonas Eilers, danach hat Lohne die besseren Chancen. Beide Mannschaften haben nun zehn Punkte aus fünf Spielen, Lohne steht auf Platz 4.',
-      link:'karriere.html#presse-2026-08-23'
+      link:'spielberichte.html#presse-2026-08-23'
     },
     {
       datum:'2026-08-15',datumText:'15. August 2026',kategorie:'Spiel',
       titel:'3:0 in Lehndorf: Elias gewinnt sein erstes Spiel',
       text:'Kai Westerhoff trifft in der 30. und 43. Minute, Jakob Völkerding legt in der 67. nach. Lohne steht in der nächsten Runde des Niedersachsenpokals. Am 23. August geht es in der Liga nach Bersenbrück.',
-      link:'karriere.html#saison'
+      link:'saison.html'
     },
     {
       datum:'2026-08-15',datumText:'15. August 2026',kategorie:'Verein',
       titel:'Elias unterschreibt bei TuS Blau-Weiß Lohne',
       text:'Sein erster Vertrag als Cheftrainer läuft bis zum 30. Juni 2027 und bringt ihm 650 € pro Woche. Lohne steht nach vier Spielen auf Platz 4 der Niedersachsenliga. Das erste Spiel mit Elias ist die Pokalpartie beim Lehndorfer TSV.',
-      link:'karriere.html#saison'
+      link:'saison.html'
     },
     {
       datum:'2026-06',datumText:'Sommer 2026',kategorie:'Trainer',

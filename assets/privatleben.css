@@ -44,7 +44,6 @@
  .privat .profile-facts div{min-width:0;overflow-wrap:anywhere;padding:12px}
  .privat .profile-title h1{font-size:clamp(1.95rem,9vw,3rem)}
  .privat .content-card h2{overflow-wrap:anywhere}
- .main-nav{flex-wrap:wrap}
 }
 #budget .pv-grid>div:first-child .pv-list div:nth-child(-n+2) dt:before{content:"";display:inline-block;width:.7em;height:.7em;margin-right:.55em;background:var(--blue)}
 #budget .pv-grid>div:first-child .pv-list div:nth-child(2) dt:before{background:var(--gold)}

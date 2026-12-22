@@ -6,9 +6,12 @@ Online: https://alexmondragonwrites-glitch.github.io/FM27-Journeyman/ (GitHub Pa
 
 | Datei | Inhalt |
 |---|---|
-| `index.html` | Start |
+| `index.html` | Start: Tabellenlage, letztes und nächstes Spiel, Weg durch die Tabelle, drei neueste Chronikeinträge |
+| `saison.html` | laufende Saison: Verlauf, Tabelle, Torjäger, Vorlagen, alle Spiele, Spielplan, Kader |
+| `spielberichte.html` | Spielberichte der Lokalpresse, der neueste offen |
+| `notizen.html` | Elias’ Notizen, die neueste offen |
 | `trainer.html` | Trainerdossier im Wortlaut |
-| `karriere.html` | Stationen, Bewerbungen, Lizenzen, Titel, Chronik |
+| `karriere.html` | Stationen, Chronik, Titel, Träume, Bewerbungen, Lizenzen |
 | `data/karriere.js` | **hier wird gepflegt**, was sich im Lauf der Karriere ändert |
 | `lore/elias-van-der-meer.md` | Dossier des Spielers im Wortlaut, verbindlich |
 | `data/spielstand.js` | schreibt der Monitor aus dem Spielstand, nicht von Hand ändern |
@@ -33,7 +36,7 @@ chronik:     {datum: '2026-07-14', datumText, kategorie, titel, text, link}
 
 Die Farben der laufenden Station färben Kopfzeile, Titelbereich und Akzente der ganzen Seite. Auf `haupt`, `dunkel` und `tief` steht weiße Schrift, helle Vereinsfarben also abdunkeln. `licht` ist der helle Ton für kleine Überschriften und die eigene Tabellenzeile.
 
-Zu jedem Pflichtspiel ab dem 23. August 2026 gehört ein kurzer Bericht unter `presse`. Das Blatt ist erfunden und heißt in Lohne „Lohner Sportbote“, bei einem neuen Verein bekommt es einen neuen Namen. Im Text stehen nur belegte Spieldaten, keine erfundenen Zitate oder Szenen. Der Chronikeintrag des Spiels verlinkt mit `karriere.html#presse-<Datum>` darauf.
+Zu jedem Pflichtspiel ab dem 23. August 2026 gehört ein kurzer Bericht unter `presse`. Das Blatt ist erfunden und heißt in Lohne „Lohner Sportbote“, bei einem neuen Verein bekommt es einen neuen Namen. Im Text stehen nur belegte Spieldaten, keine erfundenen Zitate oder Szenen. Der Chronikeintrag des Spiels verlinkt mit `spielberichte.html#presse-<Datum>` darauf, eine Notiz mit `notizen.html#notiz-<Datum>`. Saisonseite und Startseite verlinken jedes Spiel von selbst, sobald ein Bericht mit demselben Datum vorliegt. Alte Verweise auf `karriere.html#presse-…`, `#notiz-…` und `#saison` leitet `assets/app.js` weiter.
 
 Unter `notizen` erzählt Elias etwa einmal im Monat selbst. Spiele, Zahlen und Ereignisse müssen belegt sein, seine Gedanken folgen dem Dossier.
 
@@ -45,13 +48,13 @@ Der Monitor liefert Stand, bestätigte Stationen mit Bilanz, Titel und die laufe
 stationen: [{verein: 'TuS Blau-Weiß Lohne', farben: {haupt: '…', dunkel: '…', tief: '…', hell: '…', licht: '…'}}]
 ```
 
-Die Einleitungen auf `index.html` und `trainer.html` nennen den Verein im Text und ändern sich nicht von selbst, ebenso die Chronik. Bei einem Wechsel von Hand anpassen.
+Titel, Einleitung und Felder der Startseite entstehen aus dem Spielstand, auch ohne Verein. Der Weg durch die Tabelle braucht `aktuell.verlauf` in `data/spielstand.js`, das der Monitor seit dem 22.12.2026 schreibt. Fehlt es, blendet die Seite die Kurve aus. Die Einleitung auf `trainer.html` und die Chronik ändern sich nicht von selbst, bei einem Wechsel von Hand anpassen.
 
 Auf die Seite kommen nur Dossier, Angaben des Spielers und belegte Daten aus dem Spiel.
 
 ## Privatleben pflegen
 
-Die vierte Seite heißt `privatleben.html`. Das Spieldatum und der Beginn jeder Station stammen aus dem Monitor. In `data/karriere.js` ergänzt `vertrag` die Station um Wochenbrutto, ISO-Währung und geplantes Vertragsende. Ein bestätigter Abschied beendet die Station. Das Gehalt erscheint dadurch auch auf der Karriereseite.
+Das Privatleben steht auf `privatleben.html`. Das Spieldatum und der Beginn jeder Station stammen aus dem Monitor. In `data/karriere.js` ergänzt `vertrag` die Station um Wochenbrutto, ISO-Währung und geplantes Vertragsende. Ein bestätigter Abschied beendet die Station. Das Gehalt erscheint dadurch auch auf der Karriereseite.
 
 In `data/privatleben.js` neue Einträge anhängen und frühere Stände stehen lassen. Die Datumsfelder verwenden Jahr, Jahr-Monat oder Jahr-Monat-Tag mit führenden Nullen. Bei bekanntem Stichtag den Tag mit angeben. Monatsangaben gelten ab Monatsbeginn.
 
