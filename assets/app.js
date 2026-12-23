@@ -43,7 +43,8 @@
     });
     const titel=[...(k.titel||[])];
     for(const t of s.titel||[])if(!titel.some(e=>e.saison===t.saison&&e.name===t.name))titel.push(t);
-    return {...k,stand:s.stand||k.stand,stationen:[...eigene,...gelesen],titel,aktuell:s.aktuell};
+    return {...k,stand:s.stand||k.stand,stationen:[...eigene,...gelesen],titel,
+      aktuell:s.aktuell&&{...s.aktuell,kader:(s.aktuell.kader||[]).filter(z=>!(k.probetraining||[]).includes(z[0]))}};
   }
 
   /* Ein Spiel als Ergebnis mit Marke, verlinkt auf den Spielbericht, wenn es einen gibt. */

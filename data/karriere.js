@@ -14,6 +14,9 @@ window.FM_KARRIERE={
     tendenzen:['Spielt offensiven Fußball','Entwickelt Nachwuchsspieler','Holt das Optimum aus Standardsituationen heraus','Geborener Führungsspieler','Allseits bekannter Erfolgstyp']
   },
 
+  /* Der Spielstand führt Probespieler schon im Kader. Namen hier blendet die Seite dort aus. Nach der Unterschrift streichen. */
+  probetraining:['Tomás Hidalgo'],
+
   /* Eine Zeile je Verein. Ohne "bis" läuft die Station, dann gelten ihre Farben auf der ganzen Seite. */
   stationen:[
     /* Land, Liga, Zeitraum und Bilanz liefert der Monitor. Blau und Weiß nach dem Vereinsnamen, die Töne sind für diese Seite gewählt. */
@@ -422,6 +425,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-01-04',datumText:'4. Januar 2027',kategorie:'Verein',
+      titel:'Lucas Reis kommt, Hidalgo trainiert zur Probe',
+      text:'Lucas Reis (27) kommt vom portugiesischen Klub CD Santa Clara und unterschreibt bis 2029. Der Brasilianer spielt auf beiden Flügeln und im Sturm. Tomás Hidalgo (22) ist im Probetraining. Lohne hat dem vereinslosen Argentinier einen Vertrag angeboten.',
+      link:'saison.html'
+    },
     {
       datum:'2027-01-03',datumText:'3. Januar 2027',kategorie:'Vertrag',
       titel:'Elias bleibt bis Sommer 2028 in Lohne',
