@@ -15,7 +15,7 @@ window.FM_KARRIERE={
   },
 
   /* Der Spielstand führt Probespieler schon im Kader. Namen hier blendet die Seite dort aus. Nach der Unterschrift streichen. */
-  probetraining:['Tomás Hidalgo'],
+  probetraining:['Serhat Yüksel','Ignacio Cuffaro'],
 
   /* Eine Zeile je Verein. Ohne "bis" läuft die Station, dann gelten ihre Farben auf der ganzen Seite. */
   stationen:[

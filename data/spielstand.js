@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "5. Januar 2027",
+ "stand": "28. Januar 2027",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
@@ -23,6 +23,22 @@ window.FM_SPIELSTAND={
   "liga": "Niedersachsenliga",
   "saison": "2026/27",
   "ergebnisse": [
+   {
+    "datum": "23.01.2027",
+    "wettbewerb": "Testspiel",
+    "heim": true,
+    "gegner": "Garbsen",
+    "ergebnis": "2:0",
+    "ausgang": "S"
+   },
+   {
+    "datum": "09.01.2027",
+    "wettbewerb": "Testspiel",
+    "heim": true,
+    "gegner": "FSV Zwickau",
+    "ergebnis": "0:2",
+    "ausgang": "N"
+   },
    {
     "datum": "13.12.2026",
     "wettbewerb": "Niedersachsenliga",
@@ -86,33 +102,9 @@ window.FM_SPIELSTAND={
     "gegner": "VfL Oldenburg",
     "ergebnis": "3:4",
     "ausgang": "N"
-   },
-   {
-    "datum": "25.10.2026",
-    "wettbewerb": "Niedersachsenliga",
-    "heim": true,
-    "gegner": "Germania Egestorf",
-    "ergebnis": "2:0",
-    "ausgang": "S"
-   },
-   {
-    "datum": "18.10.2026",
-    "wettbewerb": "Niedersachsenliga",
-    "heim": false,
-    "gegner": "LSK Hansa",
-    "ergebnis": "1:1",
-    "ausgang": "U"
    }
   ],
   "naechste": [
-   {
-    "datum": "09.01.2027",
-    "wettbewerb": "Testspiel",
-    "heim": true,
-    "gegner": "FSV Zwickau",
-    "ergebnis": null,
-    "ausgang": null
-   },
    {
     "datum": "31.01.2027",
     "wettbewerb": "Niedersachsenliga",
@@ -142,6 +134,14 @@ window.FM_SPIELSTAND={
     "wettbewerb": "Niedersachsenliga",
     "heim": false,
     "gegner": "Spelle-Venhaus",
+    "ergebnis": null,
+    "ausgang": null
+   },
+   {
+    "datum": "28.02.2027",
+    "wettbewerb": "Niedersachsenliga",
+    "heim": true,
+    "gegner": "Wilhelmshaven",
     "ergebnis": null,
     "ausgang": null
    }
@@ -588,7 +588,7 @@ window.FM_SPIELSTAND={
    [
     "Louis Thöle",
     "LV",
-    19,
+    20,
     17,
     0,
     1
@@ -612,7 +612,7 @@ window.FM_SPIELSTAND={
    [
     "Jonas Eilers",
     "IV",
-    20,
+    21,
     21,
     0,
     0
@@ -622,6 +622,14 @@ window.FM_SPIELSTAND={
     "IV",
     23,
     20,
+    0,
+    0
+   ],
+   [
+    "Serhat Yüksel",
+    "IV",
+    22,
+    0,
     0,
     0
    ],
@@ -690,6 +698,22 @@ window.FM_SPIELSTAND={
     1
    ],
    [
+    "Ignacio Cuffaro",
+    "ZM, RM, RA",
+    30,
+    0,
+    0,
+    0
+   ],
+   [
+    "Ilias Splinter",
+    "ZM",
+    21,
+    0,
+    0,
+    0
+   ],
+   [
     "Julian Klich",
     "LA",
     18,
@@ -706,17 +730,17 @@ window.FM_SPIELSTAND={
     0
    ],
    [
-    "Samuel dos Santos",
-    "LA",
-    18,
+    "Pedro Fonseca",
+    "LA, RA",
+    29,
     0,
     0,
     0
    ],
    [
-    "Tomás Hidalgo",
+    "Samuel dos Santos",
     "LA",
-    22,
+    19,
     0,
     0,
     0
