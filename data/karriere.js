@@ -253,6 +253,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-02-07',erschienen:'Montag, 8. Februar 2027',blatt:'Lohner Sportbote',
+      titel:'Tönnies trifft und geht ins Tor',
+      unterzeile:'Blau-Weiß gewinnt 2:0 bei Meppen II, Torwart Marko Dedović bricht sich das Handgelenk',
+      text:[
+        'MEPPEN. TuS Blau-Weiß Lohne hat am Sonntag beim SV Meppen II mit 2:0 gewonnen und führt die Tabelle jetzt mit acht Punkten Vorsprung an. Torwart Marko Dedović zog sich dabei einen Bruch des Handgelenks zu.',
+        'In der ersten Halbzeit fiel auf dem B-Platz der Hänsch-Arena kein Tor. Gleich nach Wiederbeginn brachte Jakob Völkerding die Gäste in Führung, Christian Düker hatte den Treffer in der 46. Minute vorbereitet. Es war Völkerdings 25. Ligator. Düker wurde zum Spieler des Spiels gewählt.',
+        'In der 79. Minute erhöhte Thorsten Tönnies nach Vorlage von Lucas Reis. Der 35-Jährige war zur Pause gekommen und erzielte sein erstes Ligator der Saison. Sechs Minuten später musste Dedović vom Feld, er hatte sich beim Fangen eines Balles verletzt. Lohne hatte zu diesem Zeitpunkt schon fünfmal gewechselt und spielte zu zehnt weiter. Tönnies ging ins Tor und blieb ohne Gegentreffer.',
+        'Wie lange Dedović ausfällt, steht noch nicht fest. Ein Spezialist soll sich die Verletzung ansehen. Zweiter Torwart ist Jakob Sieve, der in dieser Saison einmal in der Liga gespielt hat. Hildesheim verlor in Braunschweig mit 1:2 und bleibt bei 46 Punkten, Lohne hat 54. Am 14. Februar empfängt Blau-Weiß den Tabellenzweiten.'
+      ],
+      daten:'Tore: 0:1 Völkerding (46., Vorlage Düker), 0:2 Tönnies (79., Vorlage Reis). Schüsse: Meppen II 9 (2 aufs Tor), Lohne 16 (8). xG: 0,80 zu 2,19. Ballbesitz: Meppen II 45 Prozent, Lohne 55 Prozent. Gelb: Bensmann (9.), Herrmann (15.), Beerlink (56.) für Meppen II, Westendorf (4.), Düker (16.) für Lohne.'
+    },
+    {
       datum:'2027-01-31',erschienen:'Montag, 1. Februar 2027',blatt:'Lohner Sportbote',
       titel:'Fonseca kommt und trifft zweimal',
       unterzeile:'Blau-Weiß dreht das Spiel gegen Bersenbrück zum 3:1 und führt mit fünf Punkten',
@@ -475,6 +487,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-02-07',datumText:'7. Februar 2027',kategorie:'Spiel',
+      titel:'2:0 bei Meppen II, Dedović verletzt',
+      text:'Jakob Völkerding und Thorsten Tönnies treffen in der zweiten Halbzeit. Marko Dedović bricht sich in der Schlussphase das Handgelenk. Weil Lohne schon fünfmal gewechselt hat, geht Tönnies für die letzten Minuten ins Tor. Vor dem Heimspiel gegen Hildesheim beträgt der Vorsprung acht Punkte.',
+      link:'spielberichte.html#presse-2027-02-07'
+    },
     {
       datum:'2027-01-31',datumText:'31. Januar 2027',kategorie:'Spiel',
       titel:'3:1 gegen Bersenbrück',
