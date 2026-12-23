@@ -5,7 +5,7 @@ window.FM_KARRIERE={
 
   /* Trainerprofil, abgelesen im Spiel. Bei neuen Werten "stand" mitziehen. */
   profil:{
-    stand:'Lizenz und Ansehen aus der Lehrgangsmeldung in der Winterpause 2026/27. Übrige Angaben aus dem Trainereditor vor dem Spielstart.',
+    stand:'Lizenz und Ansehen aus der Lehrgangsmeldung vom 2. Januar 2027. Übrige Angaben aus dem Trainereditor vor dem Spielstart.',
     angaben:{Geburtsdatum:'04.05.2002',Trainerlizenz:'Nationale B-Lizenz',Nationen:'Niederlande und Brasilien',Geburtsort:'Rotterdam',Lieblingsverein:'Sparta Rotterdam',Ansehen:'Lokal',Sprachen:'Niederländisch, Portugiesisch und Englisch'},
     attribute:{
       Coaching:{Offensive:'Ungeeignet',Defensive:'Ungeeignet',Fitness:'Ungeeignet','Torhüter':'Ungeeignet',Taktik:'Ungeeignet',Techniken:'Ungeeignet',Ballbesitz:'Ungeeignet',Standardsituationen:'Ungeeignet',Nachwuchsarbeit:'Mäßig'},
@@ -34,7 +34,7 @@ window.FM_KARRIERE={
 
   lizenzen:[
     {name:'Nationale C-Lizenz',erworben:'vor dem Spielstart',hinweis:'Den Lehrgang zur nationalen B-Lizenz hat Lohnes Vorstand am 1. September 2026 genehmigt.'},
-    {name:'Nationale B-Lizenz',erworben:'Winterpause 2026/27',hinweis:'Bestanden. Die nationale A-Lizenz ist als Nächstes möglich.'}
+    {name:'Nationale B-Lizenz',erworben:'1. Januar 2027',hinweis:'Seit dem 2. Januar 2027 nimmt Elias mit Zustimmung des Vorstands am Lehrgang für die nationale A-Lizenz teil.'}
   ],
 
   traeume:[
@@ -46,9 +46,21 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
-      "datum": "2026-12",
-      "datumText": "Winterpause 2026/27",
-      "sortDatum": "2026-12-13",
+      datum:'2027-01-02',datumText:'2. Januar 2027',ort:'Lohne',titel:'15:57 Uhr',
+      text:[
+        'Gestern habe ich mir nach dem Telefonat mit Mama vorgenommen, mich erst mal in Ruhe über die B-Lizenz zu freuen. Ich finde, bis heute um 15:57 Uhr ist mir das ganz gut gelungen.',
+        'Da kam die Nachricht von Nils Schlüter. Der Vorstand hat zugestimmt. Ich habe mit dem Lehrgang für die nationale A-Lizenz angefangen.',
+        'Im September, als ich wegen der B-Lizenz gefragt habe, war ich gerade zweieinhalb Wochen hier. Damals habe ich mir vorher aufgeschrieben, wie ich auf Deutsch erklären kann, warum sich das für den Verein lohnt. Den Zettel habe ich eben zwischen den Karteikarten wiedergefunden.',
+        '„Ich möchte lernen, wie ich jedem Spieler helfen kann.“',
+        'Das ist ein ziemlich großer Satz. Ich musste an Leo Wobbe denken. Wenn ich eine Übung für unsere Stürmer plane, habe ich meistens Jakob vor Augen. Ich könnte dir auf Anhieb drei Bälle beschreiben, die Jakob im Strafraum haben will.',
+        'Bei Leo müsste ich nachfragen.',
+        'Auf die erste Karte für den neuen Lehrgang habe ich deshalb nur zwei Wörter geschrieben.',
+        '„Leo fragen.“'
+      ]
+    },
+    {
+      "datum": "2027-01-01",
+      "datumText": "1. Januar 2027",
       "ort": "Lohne",
       "titel": "Die Karte mit dem Kaffeefleck",
       "text": [
@@ -387,13 +399,18 @@ window.FM_KARRIERE={
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
     {
-      "datum": "2026-12",
-      "datumText": "Winterpause 2026/27",
-      "sortDatum": "2026-12-13",
+      datum:'2027-01-02',datumText:'2. Januar 2027',kategorie:'Trainer',
+      titel:'Einen Tag später beginnt der A-Lehrgang',
+      text:'Am Neujahrstag hat Elias die nationale B-Lizenz bestanden. Jetzt meldet sich Sportdirektor Nils Schlüter schon wieder. Der Vorstand hat den nächsten Lehrgang genehmigt und Elias lernt bereits für die nationale A-Lizenz.',
+      link:'notizen.html#notiz-2027-01-02'
+    },
+    {
+      "datum": "2027-01-01",
+      "datumText": "1. Januar 2027",
       "kategorie": "Trainer",
       "titel": "Elias besteht die nationale B-Lizenz",
       "text": "Sportdirektor Nils Schlüter bestätigt den Abschluss. Elias darf jetzt die nationale A-Lizenz angehen. In seinen Notizen erzählt er, welche Karteikarte er behält.",
-      "link": "notizen.html#notiz-2026-12"
+      "link": "notizen.html#notiz-2027-01-01"
     },
     {
       "datum": "2026-12-13",

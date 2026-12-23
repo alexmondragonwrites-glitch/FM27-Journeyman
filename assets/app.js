@@ -161,6 +161,14 @@
     el.innerHTML=`<div class="saison-raster">${liga}<div class="saison-spalte">${tore}${vorlagen}</div></div><div class="saison-raster">${alle}<div class="saison-spalte">${naechste}${kader}</div></div>`;
   }
 
+  // Bestätigte Chronikeinträge können dem letzten Monitor-Export voraus sein.
+  function standAnzeige(k){
+    const m=/^(\d+)\. (\S+) (\d{4})$/.exec(k.stand);
+    if(!m||!MONATE.includes(m[2]))return k.stand;
+    const datum=[m[3],String(MONATE.indexOf(m[2])+1).padStart(2,'0'),m[1].padStart(2,'0')].join('-');
+    const neu=(k.chronik||[]).filter(e=>e.datumText&&e.datum.length===10&&e.datum>datum).sort((a,b)=>b.datum.localeCompare(a.datum))[0];
+    return neu?.datumText||k.stand;
+  }
   function zeichnen(karriere,spielstand){
     const k=verbinde(karriere,spielstand);
     const stationen=(k.stationen||[]).map(s=>{
@@ -202,7 +210,7 @@
       ligaspiele:platz?menge(platz[2],'Ligaspiel','Ligaspiele'):'',
       ligaTore:platz?platz[6]:'–',
       ligaBilanz:platz?`${platz[3]} – ${platz[4]} – ${platz[5]}`:'–',
-      stand:k.stand,
+      stand:standAnzeige(k),
       stationen:stationen.length,
       laender:new Set(stationen.map(s=>s.land)).size,
       spiele:summe('spiele'),
@@ -315,7 +323,8 @@
   window.FM_ZEICHNEN=zeichnen;
   /* Berichte und Notizen entstehen erst hier, der Browser kennt ihr Sprungziel beim Laden noch nicht. Ein verlinkter Beitrag klappt auf. */
   const springe=()=>{
-    const ziel=/^#(presse|notiz)-/.test(location.hash)&&document.getElementById(location.hash.slice(1));
+    const hash=location.hash==='#notiz-2026-12'?'#notiz-2027-01-01':location.hash;
+    const ziel=/^#(presse|notiz)-/.test(hash)&&document.getElementById(hash.slice(1));
     if(!ziel)return;
     ziel.parentElement.querySelectorAll('details[open]').forEach(d=>{d.open=d===ziel;});
     ziel.open=true;
