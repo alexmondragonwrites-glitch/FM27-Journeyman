@@ -115,6 +115,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2026-12-13',erschienen:'Montag, 14. Dezember 2026',blatt:'Lohner Sportbote',
+      titel:'Drei Tore in sechzehn Minuten',
+      unterzeile:'Blau-Weiß gewinnt 4:0 in Vorsfelde und geht als Tabellenführer in die Winterpause',
+      text:[
+        'VORSFELDE. TuS Blau-Weiß Lohne hat das letzte Ligaspiel des Jahres mit 4:0 gewonnen. Beim Tabellenletzten Vorsfelde stand es am Sonntag im böigen Drömlingstadion schon nach einer Viertelstunde 3:0.',
+        'Jakob Völkerding traf in der 4. Minute und zwei Minuten später nach Vorlage von Leonard Bredol noch einmal. In der 16. Minute erzielte Kai Westerhoff das dritte Tor. Danach kam Vorsfelde besser ins Spiel, blieb aber ohne Großchance. Zwei von elf Schüssen der Gastgeber gingen auf das Tor von Marko Dedović.',
+        'Nach gut einer Stunde brachte Elias van der Meer Jonas Eilers und Luke Bodnar. Bodnar bereitete wenig später Völkerdings dritten Treffer vor. In der 71. Minute ging Völkerding vom Platz, Leo Wobbe kam für ihn. Völkerding steht bei 24 Ligatoren und wurde zum Spieler des Spiels gewählt.',
+        'Es ist der höchste Ligasieg dieser Saison. Malte Wengerowski sah in der 37. Minute seine fünfte Gelbe Karte und fehlt im nächsten Ligaspiel. Hildesheim gewann ebenfalls und bleibt mit 45 Punkten drei Zähler hinter Lohne, Rehden hat 40. Am 9. Januar testet Lohne zu Hause gegen den FSV Zwickau, am 31. Januar kommt Bersenbrück zum ersten Ligaspiel des neuen Jahres.'
+      ],
+      daten:'Tore: 0:1 Völkerding (4.), 0:2 Völkerding (6., Vorlage Bredol), 0:3 Westerhoff (16.), 0:4 Völkerding (zweite Halbzeit, Vorlage Bodnar). Schüsse: Vorsfelde 11 (2 aufs Tor), Lohne 16 (13). xG: 0,30 zu 2,24. Ballbesitz: je 50 Prozent. Gelb: Thöle (2.), Wengerowski (37.), Düker (48.) für Lohne, drei Gelbe Karten für Vorsfelde.'
+    },
+    {
       datum:'2026-12-06',erschienen:'Montag, 7. Dezember 2026',blatt:'Lohner Sportbote',
       titel:'Null zu null im Spitzenspiel',
       unterzeile:'Blau-Weiß und Rehden trennen sich torlos, Hildesheim rückt näher',
@@ -313,6 +325,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2026-12-13',datumText:'13. Dezember 2026',kategorie:'Spiel',
+      titel:'4:0 in Vorsfelde: Tabellenführer zur Winterpause',
+      text:'Nach 16 Minuten steht es 3:0. Jakob Völkerding trifft dreimal und hat jetzt 24 Ligatore, Kai Westerhoff einmal. Es ist Lohnes höchster Ligasieg der Saison. Lohne führt mit 48 Punkten vor Hildesheim (45) und Rehden (40). In der Liga geht es am 31. Januar gegen Bersenbrück weiter.',
+      link:'spielberichte.html#presse-2026-12-13'
+    },
     {
       datum:'2026-12-06',datumText:'6. Dezember 2026',kategorie:'Spiel',
       titel:'0:0 gegen Rehden: noch drei Punkte Vorsprung',
