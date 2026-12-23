@@ -52,10 +52,11 @@ window.FM_KARRIERE={
         'Da kam die Nachricht von Nils Schlüter. Der Vorstand hat zugestimmt. Ich habe mit dem Lehrgang für die nationale A-Lizenz angefangen.',
         'Im September, als ich wegen der B-Lizenz gefragt habe, war ich gerade zweieinhalb Wochen hier. Damals habe ich mir vorher aufgeschrieben, wie ich auf Deutsch erklären kann, warum sich das für den Verein lohnt. Den Zettel habe ich eben zwischen den Karteikarten wiedergefunden.',
         '„Ich möchte lernen, wie ich jedem Spieler helfen kann.“',
-        'Das ist ein ziemlich großer Satz. Ich musste an Leo Wobbe denken. Wenn ich eine Übung für unsere Stürmer plane, habe ich meistens Jakob vor Augen. Ich könnte dir auf Anhieb drei Bälle beschreiben, die Jakob im Strafraum haben will.',
-        'Bei Leo müsste ich nachfragen.',
-        'Auf die erste Karte für den neuen Lehrgang habe ich deshalb nur zwei Wörter geschrieben.',
-        '„Leo fragen.“'
+        'Ausgerechnet das Wort „jedem“ hatte ich damals zweimal unterstrichen.',
+        'Ich habe versucht, mich an die letzten Einzelgespräche vor der Winterpause zu erinnern. Bei den meisten wusste ich noch ziemlich genau, was ich den Jungs gesagt hatte. Was sie mir geantwortet hatten, fiel mir schon schwerer.',
+        'Auf die erste Karte für den neuen Lehrgang habe ich eine Frage geschrieben.',
+        '„Was möchtest du bis zum Sommer besser können?“',
+        'Die Rückseite lasse ich frei. Da kommt die Antwort drauf.'
       ]
     },
     {
