@@ -273,7 +273,7 @@
     setze('notizen',[...(k.notizen||[])].sort(neuZuerst).map((n,i)=>`<details class="notiz" id="notiz-${esc(n.datum)}"${i?'':' open'}><summary><span class="notiz-kopf">${esc(n.ort)}, <time>${esc(n.datumText)}</time></span><h2>${esc(n.titel)}</h2><span class="anriss">${esc(n.text[0])}</span></summary>${notizText(n)}</details>`).join(''));
     setze('presse',[...(k.presse||[])].sort((a,b)=>b.datum.localeCompare(a.datum)).map((p,i)=>{const s=spiele.find(x=>iso(x.datum)===p.datum);return `<details class="zeitung" id="presse-${esc(p.datum)}"${i?'':' open'}><summary><span class="kopf"><strong>${esc(p.blatt)}</strong><time>${esc(p.erschienen)}</time></span><h2>${esc(p.titel)}</h2><span class="unterzeile">${esc(p.unterzeile)}</span>${s?`<span class="partie">${marke(s.ausgang)}<span>${esc(s.ergebnis)} gegen ${esc(s.gegner)} · ${ort(s)}</span></span>`:''}</summary><div class="spalten">${p.text.map(t=>`<p>${esc(t)}</p>`).join('')}</div><p class="spieldaten">${esc(p.daten)}</p></details>`;}).join(''));
     saison(a,spiele,bericht);
-    window.FM_PRIVAT_RENDER?.(k, {esc, tabelle});
+    window.FM_PRIVAT_RENDER?.({...k,stand:standAnzeige(k)}, {esc, tabelle});
   }
 
   /* Die Szene aus dem Dossier: ein Laufweg, zwei richtige Lösungen. */

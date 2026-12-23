@@ -65,8 +65,10 @@ window.FM_PRIVAT_RENDER = (k,{esc:e,tabelle}) => {
     const v=s.vertrag,g=n=>geld(v.waehrung,n);
     const ende=iso(s.bis)||v.ende;
     return `<aside class="pv-box"><p class="kicker dark">${ende<heute?'Früherer Vertrag':'Aktueller Vertrag'}</p><h3>${e(s.verein)}</h3>
-      <p>${datum(iso(s.von))} – ${datum(ende)}</p>${paare([['Brutto pro Woche',g(v.woche)],['Brutto pro Monat',g(v.woche*52/12)],['Brutto pro Jahr¹',g(v.woche*52)]])}
-      <small>¹ Hochrechnung auf 52 Wochen.</small></aside>`;
+      <p>${datum(v.ab||iso(s.von))} – ${datum(ende)}</p>${paare([['Brutto pro Woche',g(v.woche)],['Brutto pro Monat',g(v.woche*52/12)],['Brutto pro Jahr¹',g(v.woche*52)]])}
+      <small>¹ Hochrechnung auf 52 Wochen.</small>
+      ${v.aufstieg!=null&&v.abstieg!=null?`<p>Bei Aufstieg steigt das Gehalt um ${e(v.aufstieg)} %, bei Abstieg sinkt es um ${e(v.abstieg)} %.</p>`:''}
+      ${v.vorher?`<small>Erster Vertrag ab ${datum(iso(s.von))} · ursprünglich bis ${datum(v.vorher.ende)} · ${g(v.vorher.woche)} pro Woche</small>`:''}</aside>`;
   }).join('');
   if(budget){
     const b=budget,w=orte.find(o=>o.ab===b.wohnung);

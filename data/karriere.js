@@ -17,7 +17,7 @@ window.FM_KARRIERE={
   /* Eine Zeile je Verein. Ohne "bis" läuft die Station, dann gelten ihre Farben auf der ganzen Seite. */
   stationen:[
     /* Land, Liga, Zeitraum und Bilanz liefert der Monitor. Blau und Weiß nach dem Vereinsnamen, die Töne sind für diese Seite gewählt. */
-    {verein:'TuS Blau-Weiß Lohne',vertrag:{ende:'2027-06-30',woche:650,waehrung:'EUR'},
+    {verein:'TuS Blau-Weiß Lohne',vertrag:{ab:'2027-01-03',ende:'2028-06-30',woche:675,waehrung:'EUR',aufstieg:15,abstieg:35,vorher:{ende:'2027-06-30',woche:650}},
      farben:{haupt:'#1f55a5',dunkel:'#174485',tief:'#0c2650',hell:'#4a86d0',licht:'#b5d0f0'}}
   ],
 
@@ -45,6 +45,29 @@ window.FM_KARRIERE={
 
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
+    {
+      datum:'2027-01-03',datumText:'3. Januar 2027',ort:'Lohne',titel:'Noch ein Jahr',
+      text:[
+        'Ich bin vorhin eine Treppe zu weit nach oben gelaufen. Aus Gewohnheit. Eigentlich wollte ich zuerst bei Nele klingeln.',
+        'Michael Lehmann und ich haben uns heute geeinigt. Ich bleibe bis zum 30. Juni 2028 bei Blau-Weiß. Er hat mich einen knallharten Verhandlungspartner genannt. Ich bekomme jetzt 25 Euro mehr die Woche.',
+        'Über die 15 Prozent mehr bei einem Aufstieg haben wir auch gesprochen. Da musste ich aufpassen, dass ich nicht schon wieder anfange, ihm die Tabelle zu erklären. Die kennt er.',
+        'Auf dem Heimweg habe ich überlegt, seit wann ich eigentlich wusste, dass ich bleiben will. Im August hätte ich gesagt, ich brauche mindestens eine ganze Vorbereitung mit der Mannschaft. Die ersten vier Ligaspiele waren schon vorbei, als ich hier ankam. Einmal würde ich gern vom ersten Training im Sommer an dabei sein.',
+        'Das stimmt immer noch.',
+        'Ich bin also wieder eine Treppe runter.',
+        '„Ich habe verlängert.“',
+        '„Wie lange?“',
+        '„Bis Juni achtundzwanzig.“',
+        '„Dann lohnt es sich ja langsam, dir vernünftiges Deutsch beizubringen.“',
+        '„Ich dachte, das machen wir schon?“',
+        '„Ich wollte erst wissen, ob sich die Investition lohnt.“',
+        'Sie hatte die Tür noch in der Hand. Dann hat sie mich gefragt, ob ich für einen Moment so stehen bleiben könnte. Hinter mir fiel das Licht durchs Treppenhausfenster. Sie hat ihre Kamera geholt.',
+        'Ich wollte das Bild gleich sehen. Auf dem kleinen Bildschirm war vor allem zu erkennen, dass ich ziemlich breit gegrinst habe.',
+        '„Das kannst du doch keinem zeigen.“',
+        '„Hatte ich auch nicht vor.“',
+        'Heute Abend hat sie es mir geschickt. Ich habe es an Mama weitergeleitet. Die hat sofort angerufen.',
+        'Ich hatte ganz vergessen, ihr zu sagen, dass ich verlängert habe.'
+      ]
+    },
     {
       datum:'2027-01-02',datumText:'2. Januar 2027',ort:'Lohne',titel:'15:57 Uhr',
       text:[
@@ -399,6 +422,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-01-03',datumText:'3. Januar 2027',kategorie:'Vertrag',
+      titel:'Elias bleibt bis Sommer 2028 in Lohne',
+      text:'Elias und Präsident Michael Lehmann einigen sich auf ein weiteres Jahr bis zum 30. Juni 2028. Das Wochengehalt steigt von 650 auf 675 Euro. Wem Elias zuerst davon erzählen wollte, steht in seinen Notizen.',
+      link:'notizen.html#notiz-2027-01-03'
+    },
     {
       datum:'2027-01-02',datumText:'2. Januar 2027',kategorie:'Trainer',
       titel:'Einen Tag später beginnt der A-Lehrgang',
