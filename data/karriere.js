@@ -253,6 +253,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-01-31',erschienen:'Montag, 1. Februar 2027',blatt:'Lohner Sportbote',
+      titel:'Fonseca kommt und trifft zweimal',
+      unterzeile:'Blau-Weiß dreht das Spiel gegen Bersenbrück zum 3:1 und führt mit fünf Punkten',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne ist mit einem Sieg aus der Winterpause gekommen. Im böigen Heinz-Dettmer-Stadion gewann die Mannschaft von Elias van der Meer am Sonntag nach einem Rückstand mit 3:1 gegen Bersenbrück.',
+        'Die Gäste gingen in der 8. Minute in Führung, Jason Ejesieme traf nach Vorlage von Elia Zucht. Rilind Neziri glich in der 17. Minute aus. Danach hatte Lohne mehr vom Spiel, bis in die Schlussphase blieb es aber beim 1:1.',
+        'In der 59. Minute nahm van der Meer Torjäger Jakob Völkerding vom Feld und brachte Pedro Fonseca. Der 29-jährige Brasilianer ist seit dem 9. Januar im Verein und bestritt sein erstes Ligaspiel für Blau-Weiß. In der Schlussphase traf er zweimal kurz nacheinander, einen der beiden Treffer bereitete der zur Pause eingewechselte Nico Thoben vor. Fonseca wurde zum Spieler des Spiels gewählt.',
+        'Auch Lucas Reis und Ilias Splinter gaben ihr Ligadebüt, beide spielten durch. Kai Westerhoff sah in der 67. Minute seine fünfte Gelbe Karte und fehlt am 7. Februar beim SV Meppen II. Hildesheim spielte unentschieden und hat 46 Punkte, Lohne 51. Am 14. Februar treffen beide in Lohne aufeinander.'
+      ],
+      daten:'Tore: 0:1 Ejesieme (8., Vorlage Zucht), 1:1 Neziri (17.), 2:1 und 3:1 Fonseca (Schlussphase, eine Vorlage Thoben). Schüsse: Lohne 19 (11 aufs Tor), Bersenbrück 12 (7). xG: 2,72 zu 1,10. Ballbesitz: Lohne 51 Prozent, Bersenbrück 49 Prozent. Gelb: Bodnar (20.), Westendorf (42.), Westerhoff (67.) für Lohne, drei Gelbe Karten für Bersenbrück.'
+    },
+    {
       datum:'2026-12-13',erschienen:'Montag, 14. Dezember 2026',blatt:'Lohner Sportbote',
       titel:'Drei Tore in sechzehn Minuten',
       unterzeile:'Blau-Weiß gewinnt 4:0 in Vorsfelde und geht als Tabellenführer in die Winterpause',
@@ -463,6 +475,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-01-31',datumText:'31. Januar 2027',kategorie:'Spiel',
+      titel:'3:1 gegen Bersenbrück',
+      text:'Lohne liegt früh zurück, Rilind Neziri gleicht aus. Pedro Fonseca kommt in der 59. Minute für Jakob Völkerding und schießt in seinem ersten Ligaspiel die beiden Tore zum Sieg. Der Vorsprung auf Hildesheim wächst auf fünf Punkte.',
+      link:'spielberichte.html#presse-2027-01-31'
+    },
     {"datum":"2027-01-28","datumText":"28. Januar 2027","kategorie":"Hintergrund","titel":"„Und die wissen, wo Lohne liegt?“","text":"Lucas Reis wollte nur nach Lohne, wenn ein weiterer Brasilianer mitkommt. Wie Pedro Fonseca den Trainer ins Schwitzen brachte und ein Anruf in Rotterdam zu Ilias Splinter führte.","link":"wintertelefonate.html"},
     {
       datum:'2027-01-28',datumText:'28. Januar 2027',kategorie:'Elias’ Notizen',
