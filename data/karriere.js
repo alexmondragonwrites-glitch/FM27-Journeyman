@@ -14,7 +14,7 @@ window.FM_KARRIERE={
     tendenzen:['Spielt offensiven Fußball','Entwickelt Nachwuchsspieler','Holt das Optimum aus Standardsituationen heraus','Geborener Führungsspieler','Allseits bekannter Erfolgstyp']
   },
 
-  /* Der Spielstand führt Probespieler schon im Kader. Namen hier blendet die Seite dort aus. Nach der Unterschrift streichen. */
+  /* Der Export vom 28. Januar enthält noch beide Probespieler. Beide haben keinen Vertrag erhalten und bleiben aus der Kaderanzeige herausgefiltert. */
   probetraining:['Serhat Yüksel','Ignacio Cuffaro'],
 
   /* Eine Zeile je Verein. Ohne "bis" läuft die Station, dann gelten ihre Farben auf der ganzen Seite. */
@@ -48,6 +48,23 @@ window.FM_KARRIERE={
 
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
+    {
+      datum:'2027-01-28',datumText:'28. Januar 2027',ort:'Lohne',titel:'Vollzählig',
+      text:[
+        'Ich habe vorhin „Jetzt sind wir vollzählig“ auf meinen Trainingsplan geschrieben. Dann habe ich es wieder durchgestrichen.',
+        'Wir sind einundzwanzig. Zwei Torhüter, neunzehn Feldspieler. Wer mir im August gesagt hätte, dass ich im Januar darüber nachdenke, was ich bei einer Übung mit dem überzähligen Mann mache, dem hätte ich wahrscheinlich einen Kaffee ausgegeben.',
+        'Gestern hat Ilias Splinter unterschrieben. Bis 2029. Im Test gegen Garbsen hätte ich ihn nach dem 1:0 fast auf Niederländisch angebrüllt. Wir haben beide in den Niederlanden Fußball gelernt, er bei AZ, ich bei Sparta. Und wenn ich von der Seitenlinie „Ilias!“ rufe, dreht sich Jürgen jetzt manchmal zu mir um.',
+        'Ich freue mich auf die Arbeit mit ihm. Ich glaube, das darf ich auch an einem Tag schreiben, an dem ich immer wieder an Serhat Yüksel und Ignacio Cuffaro denken muss.',
+        'Für die beiden geht es nach dem Probetraining bei uns nicht weiter.',
+        'Bei Sparta konnte ich als Jugendspieler am Ende einer Einheit von der anderen Seite des Platzes erkennen, wen der Trainer noch sprechen wollte. Er nahm die Hand aus der Jackentasche und winkte mit zwei Fingern. Auf dem Weg zu ihm hat man im Kopf das ganze Training noch mal gespielt.',
+        'Seit ich auf der anderen Seite stehe, gehe ich zu den Spielern hin. Die paar Meter kann ich ihnen abnehmen.',
+        'Heute Abend habe ich Nele erzählt, dass der Kader für die Rückrunde steht. Sie hat gefragt, ob ich jetzt alle habe, die ich brauche.',
+        '„Ja“, habe ich gesagt. Diesmal musste ich über das deutsche Wort ein bisschen länger nachdenken, obwohl ich es kannte.',
+        'Am Sonntag kommt Bersenbrück. Gegen die haben wir im August mein erstes Ligaspiel gemacht. Damals haben sie viermal Pfosten oder Latte getroffen. Papa hat vorhin gefragt, ob die Tore in Lohne genauso breit sind wie dort.',
+        'Die Übung für morgen steht übrigens. Neun gegen neun und ein freier Mann, der immer mit der Mannschaft spielt, die den Ball hat. Die beiden Torhüter sind auch dabei.',
+        'Auf dem Trainingsplan steht jetzt oben einfach „21“.'
+      ]
+    },
     {
       datum:'2027-01-03',datumText:'3. Januar 2027',ort:'Lohne',titel:'Noch ein Jahr',
       text:[
@@ -425,6 +442,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-01-28',datumText:'28. Januar 2027',kategorie:'Elias’ Notizen',
+      titel:'Vollzählig',
+      text:'Lohne geht mit 21 Spielern in die zweite Saisonhälfte. Serhat Yüksel und Ignacio Cuffaro erhalten nach dem Probetraining keinen Vertrag. Elias erinnert sich an den langen Weg zu seinem Jugendtrainer bei Sparta.',
+      link:'notizen.html#notiz-2027-01-28'
+    },
     {
       datum:'2027-01-27',datumText:'27. Januar 2027',kategorie:'Verein',
       titel:'Mit Ilias Splinter ist der Kader komplett',
