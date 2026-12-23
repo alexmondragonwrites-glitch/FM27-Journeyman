@@ -45,6 +45,48 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      "datum": "2026-12-13",
+      "datumText": "13. Dezember 2026",
+      "ort": "Lohne",
+      "titel": "Die Rückfahrkarte",
+      "text": [
+        "Meine Mutter wollte wissen, wie lange ich über Weihnachten bleibe. Ich hatte die Rückfahrt schon rausgesucht. Die Hinfahrt noch nicht.",
+        "„Das ist ja mal was Neues“, sagte sie.",
+        "Früher habe ich in den Ferien immer versucht, noch einen Tag in Rotterdam rauszuhandeln. Einmal habe ich bei meinen Großeltern meinen Pass hinter die Heizung geschoben. Oma hat mir beim Suchen geholfen. Ich bin mir ziemlich sicher, dass sie wusste, wo er war.",
+        "Heute wollte Mama vor allem wissen, ob sie für Heiligabend mit mir rechnen kann. Kann sie. Dann hat sie das Telefon an Papa weitergereicht.",
+        "„Vier zu null“, sagte er. „Dreimal dieser Jakob. Wann darf eigentlich mal ein anderer?“",
+        "Ich habe ihm erklärt, dass Kai auch getroffen hat. Das wusste er. Er wollte mich nur ein bisschen ärgern. Inzwischen kennt er die halbe Mannschaft.",
+        "Jetzt ist es still hier. Bis zum nächsten Ligaspiel am 31. Januar sind es sieben Wochen. Auf dem Küchentisch liegen meine Karteikarten für die B-Lizenz. Ich habe sie eben in die Schublade gelegt. Für heute reicht es, dass ich weiß, wo sie sind.",
+        "Das Foto vom Fan-Tag steht inzwischen in einem schlichten Eichenrahmen auf meinem Schreibtisch. Als ich es eingerahmt habe, habe ich auf die Rückseite mit Bleistift „Lohne, 15. November 2026“ geschrieben. Darunter „Foto von Nele Winter“. Das macht meine Oma mit allen Bildern. Sonst weiß hinterher keiner mehr, wer hinter der Kamera stand.",
+        "Vorhin kam von unten eine Nachricht. „Diesen Donnerstag bei mir? Ich koche.“",
+        "Ich habe „Gerne“ geschrieben. Dann wollte ich wissen, wann wir uns nach den Feiertagen zum nächsten Mal zum Kaffee treffen würden.",
+        "Der erste Donnerstag nach Weihnachten ist Silvester."
+      ]
+    },
+    {
+      "datum": "2026-12-10",
+      "datumText": "10. Dezember 2026",
+      "ort": "Lohne",
+      "titel": "Acht Minuten",
+      "text": [
+        "Nele hat heute meine Karteikarten für die B-Lizenz vom Tisch geräumt. Sie brauchte Platz für zwölf Fotos von ihrer Schwester.",
+        "Auf dem ersten sitzt ihre Schwester in Utrecht am Küchenfenster. Eine Hand um die Kaffeetasse, die andere unter dem Kinn. Auf dem zweiten auch. Beim vierten habe ich angefangen, auf die Tasse zu achten.",
+        "„Du sollst eins aussuchen“, sagte Nele.",
+        "Ich habe das genommen, auf dem ihre Schwester lacht. Nele hat es sofort umgedreht. „Das nimmt jeder.“",
+        "„Warum fragst du mich dann?“",
+        "„Weil du bei einem Fußballspiel acht Minuten zurückspulst, wenn du wissen willst, warum einer plötzlich ganz allein vor dem Tor steht.“",
+        "Also haben wir die Bilder noch mal der Reihe nach hingelegt. Auf dem Foto kurz vor dem Lachen schaut ihre Schwester direkt in die Kamera. Am unteren Bildrand sieht man gerade noch, wie sie eine zweite Tasse über den Tisch schiebt.",
+        "„Die war für mich“, sagte Nele.",
+        "Sie möchte eine kleine Serie über die Leute machen, bei denen sie morgens einfach in der Küche sitzen kann. Im Januar will sie damit anfangen. Ich habe gefragt, wie viele Küchen sie schon hat.",
+        "„Mit deiner drei. Wenn ich darf.“",
+        "Ich habe ihr einen Schlüssel angeboten. Ich weiß bis jetzt nicht, wie ich auf die Idee gekommen bin. Sie wohnt eine Treppe tiefer.",
+        "„Klingeln reicht erst mal, Elias.“",
+        "Etwas später, an der Wohnungstür, habe ich sie noch gefragt, ob das mit dem Bestellen in Utrecht geklappt hat.",
+        "„Ja. Der Kellner hat die ganze Zeit Niederländisch mit mir gesprochen.“",
+        "Darauf bin ich diese Woche ziemlich stolz."
+      ]
+    },
+    {
       datum:'2026-11-15',datumText:'15. November 2026',ort:'Lohne',titel:'Das Foto',
       text:[
         'Heute vor genau drei Monaten habe ich hier unterschrieben. Heute waren meine Eltern zum ersten Mal bei einem Spiel, bei dem ich der Trainer war.',
@@ -326,10 +368,26 @@ window.FM_KARRIERE={
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
     {
+      "datum": "2026-12-13",
+      "datumText": "13. Dezember 2026",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Die Rückfahrkarte",
+      "text": "Nach dem 4:0 in Vorsfelde ruft Mama an. Sie will wissen, wann ich nach Rotterdam komme. Ich weiß bisher nur, wann ich wieder in Lohne sein möchte.",
+      "link": "notizen.html#notiz-2026-12-13"
+    },
+    {
       datum:'2026-12-13',datumText:'13. Dezember 2026',kategorie:'Spiel',
       titel:'4:0 in Vorsfelde: Tabellenführer zur Winterpause',
       text:'Nach 16 Minuten steht es 3:0. Jakob Völkerding trifft dreimal und hat jetzt 24 Ligatore, Kai Westerhoff einmal. Es ist Lohnes höchster Ligasieg der Saison. Lohne führt mit 48 Punkten vor Hildesheim (45) und Rehden (40). In der Liga geht es am 31. Januar gegen Bersenbrück weiter.',
       link:'spielberichte.html#presse-2026-12-13'
+    },
+    {
+      "datum": "2026-12-10",
+      "datumText": "10. Dezember 2026",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Acht Minuten",
+      "text": "Nele breitet zwölf Fotos aus Utrecht auf meinem Küchentisch aus. Ich soll eins aussuchen. Beim vierten achte ich nur noch auf die Kaffeetasse.",
+      "link": "notizen.html#notiz-2026-12-10"
     },
     {
       datum:'2026-12-06',datumText:'6. Dezember 2026',kategorie:'Spiel',

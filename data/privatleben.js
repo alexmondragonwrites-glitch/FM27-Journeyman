@@ -57,6 +57,8 @@ window.FM_PRIVAT = {
     ['2026-06','Studienabschluss','Sommer 2026'],['2026-08','Umzug nach Lohne'],
     ['2026-09-20','Beim Bäcker lernt Elias seine Nachbarin Nele kennen. Sie verabreden sich zum Deutsch- und Niederländischüben.'],
     ['2026-10-04','Nach zwei Sprachabenden mit Nele schreibt Elias über die blaue Tasse und über eine Einladung nach Bremen, die er sich noch nicht auszusprechen traut.'],
-    ['2026-11-15','Beim Fan-Tag gegen Heeslingen sehen Elias’ Eltern ihn erstmals als Cheftrainer. Sie lernen Nele kennen. Sie fotografiert die beiden hinter Elias an der Seitenlinie und druckt ihm das Bild aus.']
+    ['2026-11-15','Beim Fan-Tag gegen Heeslingen sehen Elias’ Eltern ihn erstmals als Cheftrainer. Sie lernen Nele kennen. Sie fotografiert die beiden hinter Elias an der Seitenlinie und druckt ihm das Bild aus.'],
+    ['2026-12-10','Nele zeigt Elias ihre Bilder aus Utrecht und fragt, ob sie für ihre neue Fotoserie auch in seiner Küche fotografieren darf.'],
+    ['2026-12-13','Zum Beginn der Winterpause plant Elias Weihnachten in Rotterdam. Neles Foto vom Fan-Tag steht jetzt gerahmt auf seinem Schreibtisch.']
   ]
 };
