@@ -426,6 +426,12 @@ window.FM_KARRIERE={
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
     {
+      datum:'2027-01-27',datumText:'27. Januar 2027',kategorie:'Verein',
+      titel:'Mit Ilias Splinter ist der Kader komplett',
+      text:'Ilias Splinter (21) unterschreibt nach seinem Probetraining bis 2029. Der Mittelfeldspieler wurde bei AZ Alkmaar ausgebildet und kommt ohne Ablöse. Vier Tage vorher hat er im Testspiel gegen Garbsen das 1:0 geschossen, am Ende stand es 2:0. Schon seit dem 9. Januar gehört der brasilianische Außenstürmer Pedro Fonseca (29) zur Mannschaft. Kai Westerhoff und Christian Düker haben bis 2029 verlängert. Tomás Hidalgo spielt jetzt beim Eimsbütteler TV.',
+      link:'saison.html'
+    },
+    {
       datum:'2027-01-04',datumText:'4. Januar 2027',kategorie:'Verein',
       titel:'Lucas Reis kommt, Hidalgo trainiert zur Probe',
       text:'Lucas Reis (27) kommt vom portugiesischen Klub CD Santa Clara und unterschreibt bis 2029. Der Brasilianer spielt auf beiden Flügeln und im Sturm. Tomás Hidalgo (22) ist im Probetraining. Lohne hat dem vereinslosen Argentinier einen Vertrag angeboten.',
