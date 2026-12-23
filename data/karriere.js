@@ -49,6 +49,27 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      "datum": "2027-01-27",
+      "datumText": "27. Januar 2027",
+      "ort": "Lohne",
+      "titel": "Donnerstags um sieben",
+      "text": [
+        "Nele wollte wissen, was ich Lucas eigentlich geantwortet habe. Auf die Frage, was ich abends mache.",
+        "Wir standen im Treppenhaus. Ich hatte noch die Jacke an und sie hielt mir meine blaue Tasse hin, die seit letztem Donnerstag bei ihr stand.",
+        "„Ich hab ihm von dir erzählt.“",
+        "„Ach.“",
+        "Ich habe dann ziemlich schnell hinterhergeschoben, dass es um den Sprachunterricht ging. Sie hat so lange gewartet, bis ich mich selbst reden hörte.",
+        "„Sprachunterricht, Elias?“",
+        "Als ich hier ankam, habe ich donnerstags meistens schon um halb sieben am Tisch gesessen. Vokabelheft, zwei Stifte, Kaffee. Ich wollte auf keinen Fall, dass sie das Gefühl hat, ich würde ihre Zeit verschwenden.",
+        "Letzte Woche haben wir uns eine Stunde lang Fotos von ihrer ersten eigenen Kamera angesehen. Mir fällt gerade auf, dass ich nicht mal weiß, wo das Heft ist.",
+        "„Und was genau hast du ihm über mich erzählt?“",
+        "„Dass ich nach unserem ersten Donnerstag auf dem Heimweg vom Training schon ausgerechnet habe, wie oft ich noch schlafen muss, bis wieder Donnerstag ist.“",
+        "Das habe ich auf Niederländisch gesagt. Ein bisschen feige vielleicht.",
+        "Sie hat mir die Tasse wieder aus der Hand genommen.",
+        "„Tot morgen, Elias. Om zeven uur.“"
+      ]
+    },
+    {
       datum:'2027-01-28',datumText:'28. Januar 2027',ort:'Lohne',titel:'Vollzählig',
       text:[
         'Ich habe vorhin „Jetzt sind wir vollzählig“ auf meinen Trainingsplan geschrieben. Dann habe ich es wieder durchgestrichen.',
@@ -442,6 +463,7 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {"datum":"2027-01-28","datumText":"28. Januar 2027","kategorie":"Hintergrund","titel":"„Und die wissen, wo Lohne liegt?“","text":"Lucas Reis wollte nur nach Lohne, wenn ein weiterer Brasilianer mitkommt. Wie Pedro Fonseca den Trainer ins Schwitzen brachte und ein Anruf in Rotterdam zu Ilias Splinter führte.","link":"wintertelefonate.html"},
     {
       datum:'2027-01-28',datumText:'28. Januar 2027',kategorie:'Elias’ Notizen',
       titel:'Vollzählig',
