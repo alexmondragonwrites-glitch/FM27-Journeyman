@@ -238,7 +238,9 @@
     const kurve=document.getElementById('fieberkurve');
     if(kurve)fieberkurve(kurve,spiele,bericht);
 
-    const eintraege=[...(k.chronik||[])].sort((a,b)=>b.datum.localeCompare(a.datum));
+    // Bei undatierten Notizen kann die Reihenfolge vom angezeigten Zeitraum abweichen.
+    const neuZuerst=(a,b)=>(b.sortDatum||b.datum).localeCompare(a.sortDatum||a.datum);
+    const eintraege=[...(k.chronik||[])].sort(neuZuerst);
     const karte=(e,gross)=>{
       const [auf,zu]=e.link?[`a href="${esc(e.link)}"`,'a']:['article','article'];
       return `<${auf} class="news-card${gross?' featured':''}"><time>${esc(e.datumText||e.datum)}</time><h3>${esc(e.titel)}</h3><p>${esc(e.text)}</p><span class="news-category">${esc(e.kategorie)}${e.link?' →':''}</span></${zu}>`;
@@ -248,7 +250,7 @@
       const [jahr,monat,tag]=e.datum.split('-');
       return `<li><time datetime="${esc(e.datum)}">${tag?`${Number(tag)}. ${monatKurz(monat)}`:esc(e.datumText||e.datum)}</time><div><span class="zeit-art">${esc(e.kategorie)}</span><h4>${e.link?`<a href="${esc(e.link)}">${esc(e.titel)}</a>`:esc(e.titel)}</h4><p>${esc(e.text)}</p></div></li>`;
     };
-    const monate=liste=>Object.entries(Object.groupBy(liste,e=>e.datum.slice(0,7))).map(([m,l])=>`<h3>${l[0].datum.length>7?`${MONATE[m.slice(5)-1]} ${m.slice(0,4)}`:esc(l[0].datumText||m)}</h3><ol>${l.map(zeile).join('')}</ol>`).join('');
+    const monate=liste=>Object.entries(Object.groupBy(liste,e=>e.datum.slice(0,7))).map(([m,l])=>`<h3>${l.some(e=>e.datum.length>7)?`${MONATE[m.slice(5)-1]} ${m.slice(0,4)}`:esc(l[0].datumText||m)}</h3><ol>${l.map(zeile).join('')}</ol>`).join('');
     const frisch=eintraege.slice(0,8),aelter=eintraege.slice(8);
     setze('chronik',monate(frisch)+(aelter.length?`<details class="aeltere"><summary>${menge(aelter.length,'älterer Eintrag','ältere Einträge')}</summary>${monate(aelter)}</details>`:''));
     const notizText=n=>n.text.map((t,i)=>{
@@ -260,7 +262,7 @@
         return `<figure><a href="${url}" target="_blank" rel="noopener"><img src="${url}" width="1536" height="1024" loading="lazy" alt="${esc(f.alt)}"></a><figcaption>${esc(f.zeile)}</figcaption></figure>`;
       }).join('')+'</div>';
     }).join('')+'<p class="notiz-name">Elias</p>'+(n.fotos?.length?'<p class="notiz-kopf">Neles Fotostrecke · KI-generierte Szenen zur fiktiven Geschichte</p>':'');
-    setze('notizen',[...(k.notizen||[])].sort((a,b)=>b.datum.localeCompare(a.datum)).map((n,i)=>`<details class="notiz" id="notiz-${esc(n.datum)}"${i?'':' open'}><summary><span class="notiz-kopf">${esc(n.ort)}, <time>${esc(n.datumText)}</time></span><h2>${esc(n.titel)}</h2><span class="anriss">${esc(n.text[0])}</span></summary>${notizText(n)}</details>`).join(''));
+    setze('notizen',[...(k.notizen||[])].sort(neuZuerst).map((n,i)=>`<details class="notiz" id="notiz-${esc(n.datum)}"${i?'':' open'}><summary><span class="notiz-kopf">${esc(n.ort)}, <time>${esc(n.datumText)}</time></span><h2>${esc(n.titel)}</h2><span class="anriss">${esc(n.text[0])}</span></summary>${notizText(n)}</details>`).join(''));
     setze('presse',[...(k.presse||[])].sort((a,b)=>b.datum.localeCompare(a.datum)).map((p,i)=>{const s=spiele.find(x=>iso(x.datum)===p.datum);return `<details class="zeitung" id="presse-${esc(p.datum)}"${i?'':' open'}><summary><span class="kopf"><strong>${esc(p.blatt)}</strong><time>${esc(p.erschienen)}</time></span><h2>${esc(p.titel)}</h2><span class="unterzeile">${esc(p.unterzeile)}</span>${s?`<span class="partie">${marke(s.ausgang)}<span>${esc(s.ergebnis)} gegen ${esc(s.gegner)} · ${ort(s)}</span></span>`:''}</summary><div class="spalten">${p.text.map(t=>`<p>${esc(t)}</p>`).join('')}</div><p class="spieldaten">${esc(p.daten)}</p></details>`;}).join(''));
     saison(a,spiele,bericht);
     window.FM_PRIVAT_RENDER?.(k, {esc, tabelle});
