@@ -443,6 +443,18 @@ window.FM_KARRIERE={
       "link": "notizen.html#notiz-2027-01-01"
     },
     {
+      datum:'2027-01-01',datumText:'1. Januar 2027',kategorie:'Verein',
+      titel:'Dos Santos kommt, Wobbe geht',
+      text:'Lohne leiht Samuel dos Santos bis zum 30. Juni vom SC Verl aus. Der 18-Jährige spielt links vorne und kann auch in den Sturm rücken. Leo Wobbe, ebenfalls 18, wechselt zum TuS Erndtebrück. Unter Elias wurde er in zwei Ligaspielen eingewechselt.',
+      link:'saison.html'
+    },
+    {
+      datum:'2026-12-30',datumText:'30. Dezember 2026',kategorie:'Verein',
+      titel:'Völkerding verlängert bis 2029',
+      text:'Zwischen Weihnachten und Neujahr unterschreiben vier Spieler neue Verträge. Jakob Völkerding, Leonard Bredol und Nico Thoben bleiben bis 2029, Jakub Westendorf bis 2028.',
+      link:'saison.html'
+    },
+    {
       "datum": "2026-12-13",
       "datumText": "13. Dezember 2026",
       "kategorie": "Elias’ Notizen",
