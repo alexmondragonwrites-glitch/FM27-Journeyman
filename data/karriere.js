@@ -355,6 +355,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-03-14',erschienen:'Montag, 15. März 2027',blatt:'Lohner Sportbote',
+      titel:'Verden gleicht in der Nachspielzeit aus',
+      unterzeile:'Blau-Weiß führt zweimal und kommt beim FC Verden 04 nicht über ein 2:2 hinaus',
+      text:[
+        'VERDEN. TuS Blau-Weiß Lohne hat beim FC Verden 04 zweimal geführt und am Ende einen Punkt mitgenommen. Am Sonntag trennten sich die Mannschaften bei windigem Wetter im Stadion am Berliner Ring 2:2. Den Ausgleich erzielte Dennis Hoins in der sechsten Minute der Nachspielzeit.',
+        'Vor der Pause spielte fast nur Lohne. Pedro Fonseca brachte die Gäste in der 43. Minute per Elfmeter in Führung. Ilias Splinter hatte da schon verletzt das Feld verlassen, für ihn war in der 34. Minute Leonard Bredol gekommen.',
+        'Verden brachte in der 58. Minute Hoins, und der Einwechselspieler prägte die Schlussphase. In der 71. Minute bereitete er das 1:1 durch Milan Berenschot vor. Rilind Neziri traf in der 87. Minute nach Vorarbeit von Malte Wengerowski zum 2:1, ehe Hoins selbst zum Endstand traf. Er wurde zum Spieler des Spiels gewählt. Lohne kam auf 21 Schüsse und vier Großchancen, Verden auf sieben Schüsse und eine Großchance.',
+        'Zwei Gegentore in einem Ligaspiel hatte Lohne zuletzt im September beim 5:2 in Hildesheim zugelassen. Mit 61 Punkten bleibt die Mannschaft von Elias van der Meer Tabellenführer. Hildesheim ist mit 53 Punkten wieder Zweiter, Wilhelmshaven und Rehden haben je 52. Am 28. März kommt der LSK Hansa ins Heinz-Dettmer-Stadion.'
+      ],
+      daten:'Tore: 0:1 Fonseca (43., Elfmeter), 1:1 Berenschot (71., Vorlage Hoins), 1:2 Neziri (87., Vorlage Wengerowski), 2:2 Hoins (90.+6). Schüsse: Verden 7 (5 aufs Tor), Lohne 21 (5). xG: 0,69 zu 3,16. Ballbesitz: Verden 41 Prozent, Lohne 59 Prozent. Gelb: Neziri (5.), Fonseca (9.), Düker (27.), Eilers (85.) für Lohne.'
+    },
+    {
       datum:'2027-02-28',erschienen:'Montag, 1. März 2027',blatt:'Lohner Sportbote',
       titel:'Mansaray trifft, Lohne bleibt ohne Tor',
       unterzeile:'0:1 gegen Wilhelmshaven, die erste Liganiederlage unter van der Meer',
@@ -637,6 +649,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-03-14',datumText:'14. März 2027',kategorie:'Spiel',
+      titel:'2:2 in Verden: Ausgleich in der Nachspielzeit',
+      text:'Pedro Fonseca trifft per Elfmeter, Rilind Neziri in der 87. Minute zum 2:1. In der sechsten Minute der Nachspielzeit gleicht Dennis Hoins für Verden aus. Lohne hat 61 Punkte und acht Vorsprung auf Hildesheim, fünf Spieltage stehen noch aus.',
+      link:'spielberichte.html#presse-2027-03-14'
+    },
     {
       datum:'2027-02-28',datumText:'28. Februar 2027',kategorie:'Elias’ Notizen',
       titel:'Wie lange ist eigentlich irgendwann?',
