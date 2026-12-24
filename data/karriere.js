@@ -49,6 +49,37 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      datum:'2027-02-14',datumText:'14. Februar 2027',ort:'Lohne',titel:'Bis zu deiner Tür',
+      text:[
+        'Ich habe Nele heute Abend gefragt, ob ich sie nach Hause bringen darf. Wir standen vor unserer Haustür.',
+        '„Wie weit denn?“',
+        '„Bis zu deiner Tür.“',
+        'Sie hat mir den Schlüssel gegeben.',
+        'Ein paar Stunden vorher saß ich noch in der Kabine und habe auf meinem Handy nachgesehen, ob es wirklich elf Punkte sind. Ich hatte die Tabelle schon auf dem Rechner offen. Völkerding macht sein 26. Tor und der andere Jakob steht zum zweiten Mal in dieser Saison im Tor und spielt zum zweiten Mal zu null. Ich hätte Sieve am liebsten mit nach draußen genommen, damit er hört, wie die Leute über ihn reden.',
+        'Nele hat am Ausgang gewartet. Als ich bei ihr war, hat sie mir erst mal den Kragen hinten aus der Jacke gezogen. Dann wollte sie wissen, ob ich heute Abend mit ihr essen gehe.',
+        '„Gerne. Soll ich was mitbringen?“',
+        '„Elias, ich möchte mit dir ausgehen.“',
+        '„Ach so.“',
+        '„Es ist Valentinstag.“',
+        '„Ja. Ich weiß.“',
+        'Ich wusste es seit ungefähr einer Sekunde.',
+        'Beim Essen hat sie mir erzählt, dass sie heute in der zweiten Halbzeit zum ersten Mal in ihrem Leben bei einem Fußballspiel auf die Uhr geschaut und sich gewünscht hat, dass es endlich vorbei ist.',
+        '„Wenn die noch eins machen, frage ich dich heute nicht mehr. Das hab ich mir fest vorgenommen.“',
+        '„Und wenn ich dich gefragt hätte?“',
+        'Sie hat ein Stück Brot durch die Soße gezogen und sich mit der Antwort ziemlich viel Zeit gelassen.',
+        '„Elias, ich wohne seit Monaten eine Treppe unter dir. Ich glaube, ich kann inzwischen ganz gut einschätzen, wie schnell du bist.“',
+        'Auf dem Rückweg hat sie ihre Hand in meine Manteltasche gesteckt. Meine war schon drin.',
+        'Und dann standen wir vor ihrer Wohnung. Genau da, wo sie im Januar das Foto von mir gemacht hat, als ich ihr von der Verlängerung erzählt habe.',
+        '„Darf ich dich küssen?“',
+        '„Ja.“',
+        'Mitten im Kuss ging das Licht im Treppenhaus aus. Ich habe hinter ihrem Rücken nach dem Schalter getastet und bei ihr geklingelt.',
+        'Ich weiß jetzt, wie es sich anfühlt, wenn jemand beim Küssen anfängt zu lachen.',
+        'Oben habe ich die Schuhe ausgezogen. Da hat es bei mir geklingelt.',
+        '„Hast du was vergessen?“',
+        '„Nein“, hat sie gesagt. „Ich wollte dich auch noch nach Hause bringen.“'
+      ]
+    },
+    {
       "datum": "2027-01-27",
       "datumText": "27. Januar 2027",
       "ort": "Lohne",
@@ -499,6 +530,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-02-14',datumText:'14. Februar 2027',kategorie:'Elias’ Notizen',
+      titel:'Bis zu deiner Tür',
+      text:'Nach dem Sieg gegen Hildesheim wartet Nele am Stadionausgang. Elias braucht einen Moment, bis er versteht, wozu sie ihn gerade eingeladen hat.',
+      link:'notizen.html#notiz-2027-02-14'
+    },
     {
       datum:'2027-02-14',datumText:'14. Februar 2027',kategorie:'Spiel',
       titel:'1:0 gegen Hildesheim: elf Punkte Vorsprung',
