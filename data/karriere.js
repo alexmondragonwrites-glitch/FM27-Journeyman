@@ -674,6 +674,11 @@ window.FM_KARRIERE={
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
     {
+      datum:'2027-04-04',datumText:'4. April 2027',kategorie:'Verein',
+      titel:'Lohne hat eine Jugendmannschaft',
+      text:'Blau-Weiß stellt eine eigene Jugendmannschaft mit 16 Spielern, alle sind 15 oder 16 Jahre alt. Torhüter Daniel Flick (16) und Rechtsverteidiger Ofek Mizrachi (15) haben Verträge bis 2029.'
+    },
+    {
       datum:'2027-03-28',datumText:'28. März 2027',kategorie:'Spiel',
       titel:'1:0 gegen LSK Hansa am Fan-Tag',
       text:'Luke Bodnar trifft in der 2. Minute nach Vorlage von Pedro Fonseca, es ist sein erstes Ligator der Saison. Marko Dedović hält die Führung fest. Mit 64 Punkten bleibt Lohne acht Punkte vor Hildesheim. Fünf Punkte aus den letzten vier Spielen reichen sicher zur Meisterschaft.',
