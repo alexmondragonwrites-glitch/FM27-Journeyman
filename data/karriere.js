@@ -284,6 +284,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-02-27',erschienen:'Samstag, 27. Februar 2027',blatt:'Lohner Sportbote · Sonderausgabe',
+      titel:'Völkerding fehlt gegen Wilhelmshaven',
+      unterzeile:'Der Torjäger verletzt sich einen Tag vor dem Spitzenspiel schwer im Training',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne muss am Sonntag gegen Wilhelmshaven ohne Jakob Völkerding auskommen. Der 19-jährige Stürmer hat sich am Samstag im Training schwer verletzt. Wie lange er ausfällt, stand bei Redaktionsschluss noch nicht fest.',
+        'Völkerding hat 26 der 48 Lohner Ligatore in dieser Saison geschossen, dazu kommen drei Treffer im Pokal. Bisher stand er in allen 26 Pflichtspielen in der Startelf. Sein letztes Tor war das 1:0 gegen Hildesheim am 14. Februar. Auch beim 2:0 im Hinspiel in Wilhelmshaven traf er zweimal.',
+        'In fünf Ligaspielen unter Elias van der Meer blieb Völkerding ohne eigenen Treffer. Lohne hat keines davon verloren, drei wurden gewonnen, zwei endeten 0:0. Beim 3:1 gegen Bersenbrück kam Pedro Fonseca für ihn ins Spiel und erzielte zwei Tore. Auch Lucas Reis kann in der Sturmmitte spielen.',
+        'Neben Völkerding fehlt am Sonntag Jakub Westendorf, er ist nach seiner fünften Gelben Karte gesperrt. Rilind Neziri hat sich am Samstag ebenfalls verletzt, bei ihm ist es eine leichte Blessur. Lohne geht mit zwölf Punkten Vorsprung in das Spiel gegen den Tabellenzweiten.'
+      ],
+      daten:'Jakob Völkerding 2026/27: Liga 23 Spiele, 26 Tore, 3 Vorlagen. Pokal 3 Spiele, 3 Tore. Alle Spiele von Beginn an.'
+    },
+    {
       datum:'2027-02-21',erschienen:'Montag, 22. Februar 2027',blatt:'Lohner Sportbote',
       titel:'Splinter trifft im Schnee',
       unterzeile:'Blau-Weiß gewinnt 1:0 bei Spelle-Venhaus und führt mit zwölf Punkten',
@@ -542,6 +554,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-02-27',datumText:'27. Februar 2027',kategorie:'Verein',
+      titel:'Völkerding schwer verletzt',
+      text:'Jakob Völkerding verletzt sich einen Tag vor dem Spiel gegen Wilhelmshaven im Training. Der 19-Jährige hat in dieser Saison 26 der 48 Lohner Ligatore geschossen und stand bisher in jedem Pflichtspiel in der Startelf. Wie lange er fehlt, ist noch offen.',
+      link:'spielberichte.html#presse-2027-02-27'
+    },
     {
       datum:'2027-02-21',datumText:'21. Februar 2027',kategorie:'Spiel',
       titel:'1:0 bei Spelle-Venhaus: zwölf Punkte Vorsprung',
