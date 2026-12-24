@@ -319,6 +319,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-02-28',erschienen:'Montag, 1. März 2027',blatt:'Lohner Sportbote',
+      titel:'Mansaray trifft, Lohne bleibt ohne Tor',
+      unterzeile:'0:1 gegen Wilhelmshaven, die erste Liganiederlage unter van der Meer',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne hat das Spitzenspiel gegen den SV Wilhelmshaven mit 0:1 verloren. Für Trainer Elias van der Meer war es am Sonntag im Heinz-Dettmer-Stadion die erste Niederlage in der Liga, nach 19 Spielen ohne. Zuvor hatte Lohne in dieser Ligasaison nur am 2. August verloren, mit 0:2 in Rehden.',
+        'Das Tor fiel in der 32. Minute. Efkan Erdoğan legte auf, Shamsu Mansaray traf für die Gäste. Wilhelmshaven war vor der Pause die gefährlichere Mannschaft und hatte im gesamten Spiel zwei Großchancen.',
+        'Ohne den verletzten Jakob Völkerding begann Lucas Reis im Sturm. Nach dem Seitenwechsel kam Lohne öfter nach vorn, die besten Gelegenheiten blieben aber aus. Sieben der zehn Schüsse gaben die Blau-Weißen aus der Distanz ab, vier gingen auf das Tor. Felix Bohe hielt sie alle und wurde zum Spieler des Spiels gewählt. Van der Meer brachte nach der Pause Jonas Eilers, Thorsten Tönnies, Samuel dos Santos, Julian Klich und Louis Thöle.',
+        'Lohne bleibt mit 60 Punkten Tabellenführer. Wilhelmshaven hat 51, Hildesheim nach einem 3:0 bei LSK Hansa 50 und Rehden 49. Sechs Spieltage stehen noch aus. Der nächste führt Lohne am 14. März nach Verden.'
+      ],
+      daten:'Tor: 0:1 Mansaray (32., Vorlage Erdoğan). Schüsse: Lohne 10 (4 aufs Tor), Wilhelmshaven 9 (5). xG: 0,25 zu 1,51. Ballbesitz: je 50 Prozent. Gelb: Fenski (44.), Bodnar (49.) für Lohne, Eilerts (20.), Papachristodoulou (37.) für Wilhelmshaven.'
+    },
+    {
       datum:'2027-02-27',erschienen:'Samstag, 27. Februar 2027',blatt:'Lohner Sportbote · Sonderausgabe',
       titel:'Völkerding fehlt gegen Wilhelmshaven',
       unterzeile:'Muskelbündelriss im Training: Lohnes Torjäger fällt mindestens sieben Wochen aus',
@@ -589,6 +601,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-02-28',datumText:'28. Februar 2027',kategorie:'Spiel',
+      titel:'0:1 gegen Wilhelmshaven: die erste Liganiederlage unter Elias',
+      text:'Shamsu Mansaray trifft in der 32. Minute für den Tabellenzweiten. Lohne spielt ohne den verletzten Jakob Völkerding und kommt kaum zu klaren Chancen. Nach 19 Ligaspielen ist es für Elias die erste Niederlage, der Vorsprung beträgt noch neun Punkte. Am 14. März geht es nach Verden.',
+      link:'spielberichte.html#presse-2027-02-28'
+    },
     {
       datum:'2027-02-28',datumText:'28. Februar 2027',kategorie:'Elias’ Notizen',
       titel:'Wie geht es dir, Jakob?',
