@@ -284,6 +284,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-02-21',erschienen:'Montag, 22. Februar 2027',blatt:'Lohner Sportbote',
+      titel:'Splinter trifft im Schnee',
+      unterzeile:'Blau-Weiß gewinnt 1:0 bei Spelle-Venhaus und führt mit zwölf Punkten',
+      text:[
+        'SPELLE. TuS Blau-Weiß Lohne hat auch auf verschneitem Platz gewonnen. Im Getränke Hoffmann Stadion setzte sich die Mannschaft von Elias van der Meer am Sonntag bei Spelle-Venhaus mit 1:0 durch. Es war der fünfte Ligasieg in Folge.',
+        'Ilias Splinter sah nach 14 Minuten Gelb. Zwanzig Minuten später erzielte der 21-Jährige das Tor des Tages, Lucas Reis hatte vorbereitet. Für Splinter war es im vierten Ligaspiel für Blau-Weiß der erste Treffer.',
+        'Nach der Pause wurde Spelle stärker und brachte insgesamt fünf Schüsse auf das Tor von Jakob Sieve, zwei mehr als Lohne auf der anderen Seite. Sieve hielt alle und wurde zum Spieler des Spiels gewählt. Der Vertreter des verletzten Marko Dedović hat in dieser Saison drei Ligaspiele bestritten und noch kein Gegentor bekommen. Zur Pause war Jonas Eilers für Nicolas Fenski in die Abwehr gekommen, im Lauf der zweiten Halbzeit wechselte van der Meer noch viermal.',
+        'Lohne hat jetzt 60 Punkte. Wilhelmshaven und Rehden gewannen ebenfalls und stehen bei je 48, Hildesheim folgt mit 47. Am 28. Februar kommt Wilhelmshaven als neuer Tabellenzweiter nach Lohne. Jakub Westendorf fehlt dann, er sah in Spelle seine fünfte Gelbe Karte.'
+      ],
+      daten:'Tor: 0:1 Splinter (34., Vorlage Reis). Schüsse: Spelle-Venhaus 10 (5 aufs Tor), Lohne 9 (3). xG: 0,60 zu 0,87. Ballbesitz: Spelle-Venhaus 46 Prozent, Lohne 54 Prozent. Gelb: Golkowski (18.), Winnemöller (45.+1), Ahillen (59.), Kühling (82.) für Spelle-Venhaus, Splinter (14.), Westendorf (52.) für Lohne.'
+    },
+    {
       datum:'2027-02-14',erschienen:'Montag, 15. Februar 2027',blatt:'Lohner Sportbote',
       titel:'Ein Tor für elf Punkte Vorsprung',
       unterzeile:'Blau-Weiß gewinnt das Spitzenspiel gegen Hildesheim 1:0, Jakob Völkerding trifft vor der Pause',
@@ -530,6 +542,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-02-21',datumText:'21. Februar 2027',kategorie:'Spiel',
+      titel:'1:0 bei Spelle-Venhaus: zwölf Punkte Vorsprung',
+      text:'Im Schnee von Spelle trifft Ilias Splinter in der 34. Minute zum ersten Mal für Lohne, Lucas Reis bereitet vor. Jakob Sieve bleibt auch in seinem dritten Ligaspiel der Saison ohne Gegentor. Jakub Westendorf sieht seine fünfte Gelbe Karte und fehlt gegen den neuen Tabellenzweiten Wilhelmshaven.',
+      link:'spielberichte.html#presse-2027-02-21'
+    },
     {
       datum:'2027-02-14',datumText:'14. Februar 2027',kategorie:'Elias’ Notizen',
       titel:'Bis zu deiner Tür',
