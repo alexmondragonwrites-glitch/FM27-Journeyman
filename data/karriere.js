@@ -355,6 +355,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-04-11',erschienen:'Montag, 12. April 2027',blatt:'Lohner Sportbote',
+      titel:'Vier Tore in Egestorf, Lohne fehlt noch ein Sieg',
+      unterzeile:'Blau-Weiß gewinnt 4:2 bei Germania Egestorf und kann gegen Hemmingen Meister werden',
+      text:[
+        'EGESTORF. TuS Blau-Weiß Lohne hat bei Germania Egestorf mit 4:2 gewonnen. Mit einem Sieg im letzten Heimspiel der Saison am 25. April gegen Hemmingen wäre der Mannschaft von Elias van der Meer die Meisterschaft in der Oberliga nicht mehr zu nehmen.',
+        'Dabei lag Lohne am Sonntag in der Joyetech Arena zuerst zurück. Ferdinand Takyi traf in der 12. Minute für Egestorf. Drei Minuten später legte Lucas Reis auf, und Ilias Splinter glich aus. In der 29. Minute brachte Innenverteidiger Nicolas Fenski die Gäste nach Vorarbeit von Pedro Fonseca in Führung.',
+        'Der eingewechselte Thorsten Tönnies erhöhte in der 70. Minute auf 3:1, wieder kam die Vorlage von Fonseca. Takyi verkürzte vier Minuten danach mit seinem zweiten Treffer und wurde später zum Spieler des Spiels gewählt. In der sechsten Minute der Nachspielzeit bereitete Tönnies das 4:2 durch Reis vor. Für Reis war es das erste Ligator im Lohner Trikot. Lohne hatte fünf Großchancen, Egestorf eine.',
+        'Lohne steht bei 67 Punkten. Hildesheim (59), Rehden (58) und Wilhelmshaven (56) haben ebenfalls gewonnen. Nach dem Spiel gegen Hemmingen folgen noch die Auswärtsspiele bei Drochtersen II und in Heeslingen.'
+      ],
+      daten:'Tore: 1:0 Takyi (12., Vorlage J. Grobelny), 1:1 Splinter (15., Vorlage Reis), 1:2 Fenski (29., Vorlage Fonseca), 1:3 Tönnies (70., Vorlage Fonseca), 2:3 Takyi (74., Vorlage Özdemir), 2:4 Reis (90.+6, Vorlage Tönnies). Schüsse: Egestorf 6 (3 aufs Tor), Lohne 16 (11). xG: 1,06 zu 2,73. Ballbesitz: Egestorf 43 Prozent, Lohne 57 Prozent. Gelb: Takyi (47.), Zürn (59.), Tidow (76.) für Egestorf, Reis (18.) für Lohne.'
+    },
+    {
       datum:'2027-03-28',erschienen:'Montag, 29. März 2027',blatt:'Lohner Sportbote',
       titel:'Bodnar trifft früh, Lohne gewinnt am Fan-Tag',
       unterzeile:'1:0 gegen den LSK Hansa, dem Tabellenführer fehlen noch fünf Punkte zum sicheren Titel',
@@ -673,6 +685,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-04-11',datumText:'11. April 2027',kategorie:'Spiel',
+      titel:'4:2 in Egestorf: noch ein Sieg bis zum Titel',
+      text:'Ilias Splinter, Nicolas Fenski, Thorsten Tönnies und Lucas Reis drehen das Spiel nach frühem Rückstand. Für Reis ist es das erste Ligator für Lohne, Pedro Fonseca bereitet zwei Treffer vor. Mit 67 Punkten und acht Vorsprung kann Lohne am 25. April zu Hause gegen Hemmingen Meister werden.',
+      link:'spielberichte.html#presse-2027-04-11'
+    },
     {
       datum:'2027-04-04',datumText:'4. April 2027',kategorie:'Verein',
       titel:'Lohne hat eine Jugendmannschaft',

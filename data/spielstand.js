@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "4. April 2027",
+ "stand": "11. April 2027",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
@@ -8,12 +8,12 @@ window.FM_SPIELSTAND={
    "liga": "Niedersachsenliga",
    "von": "15. August 2026",
    "bis": null,
-   "spiele": 25,
-   "siege": 18,
+   "spiele": 26,
+   "siege": 19,
    "remis": 5,
    "niederlagen": 2,
-   "tore": 49,
-   "gegentore": 16,
+   "tore": 53,
+   "gegentore": 18,
    "abschied": null
   }
  ],
@@ -23,6 +23,14 @@ window.FM_SPIELSTAND={
   "liga": "Niedersachsenliga",
   "saison": "2026/27",
   "ergebnisse": [
+   {
+    "datum": "11.04.2027",
+    "wettbewerb": "Niedersachsenliga",
+    "heim": false,
+    "gegner": "Germania Egestorf",
+    "ergebnis": "4:2",
+    "ausgang": "S"
+   },
    {
     "datum": "28.03.2027",
     "wettbewerb": "Niedersachsenliga",
@@ -94,25 +102,9 @@ window.FM_SPIELSTAND={
     "gegner": "FSV Zwickau",
     "ergebnis": "0:2",
     "ausgang": "N"
-   },
-   {
-    "datum": "13.12.2026",
-    "wettbewerb": "Niedersachsenliga",
-    "heim": false,
-    "gegner": "Vorsfelde",
-    "ergebnis": "4:0",
-    "ausgang": "S"
    }
   ],
   "naechste": [
-   {
-    "datum": "11.04.2027",
-    "wettbewerb": "Niedersachsenliga",
-    "heim": false,
-    "gegner": "Germania Egestorf",
-    "ergebnis": null,
-    "ausgang": null
-   },
    {
     "datum": "25.04.2027",
     "wettbewerb": "Niedersachsenliga",
@@ -457,182 +449,193 @@ window.FM_SPIELSTAND={
     "spieltag": 26,
     "platz": 1,
     "vorher": false
+   },
+   {
+    "datum": "11.04.2027",
+    "wettbewerb": "Niedersachsenliga",
+    "heim": false,
+    "gegner": "Germania Egestorf",
+    "ergebnis": "4:2",
+    "ausgang": "S",
+    "spieltag": 27,
+    "platz": 1,
+    "vorher": false
    }
   ],
   "tabelle": [
    [
     1,
     "Lohne",
-    26,
-    20,
+    27,
+    21,
     4,
     2,
-    "51:16",
-    64,
+    "55:18",
+    67,
     true
    ],
    [
     2,
     "VfV 06 Hildesheim",
-    26,
-    17,
+    27,
+    18,
     5,
     4,
-    "50:22",
-    56,
+    "52:22",
+    59,
     false
    ],
    [
     3,
     "Rehden",
-    26,
-    15,
+    27,
+    16,
     10,
     1,
-    "36:11",
-    55,
+    "40:11",
+    58,
     false
    ],
    [
     4,
     "Wilhelmshaven",
-    26,
-    15,
+    27,
+    16,
     8,
     3,
-    "46:14",
-    53,
+    "47:14",
+    56,
     false
    ],
    [
     5,
     "Braunschweig II",
-    26,
+    27,
     14,
-    4,
+    5,
     8,
-    "42:21",
-    46,
+    "43:22",
+    47,
     false
    ],
    [
     6,
     "Spelle-Venhaus",
-    26,
-    9,
+    27,
+    10,
     8,
     9,
-    "34:38",
-    35,
+    "37:39",
+    38,
     false
    ],
    [
     7,
     "Verden",
-    26,
+    27,
     9,
-    6,
+    7,
     11,
-    "45:37",
-    33,
+    "46:38",
+    34,
     false
    ],
    [
     8,
     "Hemmingen",
-    26,
+    27,
     9,
     5,
-    12,
-    "27:32",
+    13,
+    "27:34",
     32,
     false
    ],
    [
     9,
     "LSK Hansa",
-    26,
-    8,
+    27,
+    9,
     5,
     13,
-    "23:41",
-    29,
+    "25:42",
+    32,
     false
    ],
    [
     10,
-    "Bersenbrück",
-    26,
+    "Heeslingen",
+    27,
+    8,
     6,
-    10,
-    10,
-    "30:29",
-    28,
+    13,
+    "26:37",
+    30,
     false
    ],
    [
     11,
-    "SV Meppen II",
-    26,
+    "Bersenbrück",
+    27,
     6,
     10,
-    10,
-    "27:34",
+    11,
+    "31:31",
     28,
     false
    ],
    [
     12,
-    "Heeslingen",
-    26,
-    7,
-    6,
-    13,
-    "24:37",
+    "SV Meppen II",
     27,
+    6,
+    10,
+    11,
+    "27:35",
+    28,
     false
    ],
    [
     13,
     "Germania Egestorf",
-    26,
+    27,
     6,
     8,
-    12,
-    "26:39",
+    13,
+    "28:43",
     26,
     false
    ],
    [
     14,
     "Vorwärts Nordhorn",
-    26,
+    27,
     7,
     5,
-    14,
-    "26:48",
+    15,
+    "26:52",
     26,
     false
    ],
    [
     15,
     "Drochtersen II",
-    26,
+    27,
     6,
     5,
-    15,
-    "24:46",
+    16,
+    "24:48",
     23,
     false
    ],
    [
     16,
     "Vorsfelde",
-    26,
+    27,
     1,
     7,
-    18,
-    "17:63",
+    19,
+    "18:66",
     10,
     false
    ]
@@ -650,7 +653,7 @@ window.FM_SPIELSTAND={
     "Marko Dedović",
     "TW",
     29,
-    24,
+    25,
     0,
     1
    ],
@@ -658,7 +661,7 @@ window.FM_SPIELSTAND={
     "Louis Thöle",
     "LV",
     20,
-    21,
+    22,
     0,
     1
    ],
@@ -666,7 +669,7 @@ window.FM_SPIELSTAND={
     "Luke Bodnar",
     "LV",
     26,
-    23,
+    24,
     1,
     1
    ],
@@ -674,7 +677,7 @@ window.FM_SPIELSTAND={
     "Christian Düker",
     "IV, RV",
     31,
-    29,
+    30,
     0,
     2
    ],
@@ -682,7 +685,7 @@ window.FM_SPIELSTAND={
     "Jonas Eilers",
     "IV",
     21,
-    28,
+    29,
     0,
     0
    ],
@@ -690,15 +693,15 @@ window.FM_SPIELSTAND={
     "Nicolas Fenski",
     "IV",
     24,
-    27,
-    0,
+    28,
+    1,
     0
    ],
    [
     "Malte Wengerowski",
     "RV",
-    25,
-    27,
+    26,
+    28,
     1,
     3
    ],
@@ -706,7 +709,7 @@ window.FM_SPIELSTAND={
     "Jakub Westendorf",
     "DM",
     33,
-    28,
+    29,
     0,
     4
    ],
@@ -714,7 +717,7 @@ window.FM_SPIELSTAND={
     "Nico Thoben",
     "DM",
     27,
-    24,
+    25,
     1,
     3
    ],
@@ -722,7 +725,7 @@ window.FM_SPIELSTAND={
     "Rilind Neziri",
     "DM",
     32,
-    27,
+    28,
     3,
     2
    ],
@@ -730,7 +733,7 @@ window.FM_SPIELSTAND={
     "Kai Westerhoff",
     "LM",
     32,
-    27,
+    28,
     8,
     8
    ],
@@ -746,9 +749,9 @@ window.FM_SPIELSTAND={
     "Thorsten Tönnies",
     "LM",
     36,
-    29,
-    1,
-    6
+    30,
+    2,
+    7
    ],
    [
     "Ajlen Kameric",
@@ -762,8 +765,8 @@ window.FM_SPIELSTAND={
     "Ilias Splinter",
     "ZM",
     21,
-    7,
-    1,
+    8,
+    2,
     0
    ],
    [
@@ -778,17 +781,17 @@ window.FM_SPIELSTAND={
     "Lucas Reis",
     "LA",
     27,
-    7,
-    0,
-    2
+    8,
+    1,
+    3
    ],
    [
     "Pedro Fonseca",
     "LA, RA",
     29,
-    7,
+    8,
     3,
-    1
+    3
    ],
    [
     "Samuel dos Santos",
