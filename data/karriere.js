@@ -286,9 +286,9 @@ window.FM_KARRIERE={
     {
       datum:'2027-02-27',erschienen:'Samstag, 27. Februar 2027',blatt:'Lohner Sportbote · Sonderausgabe',
       titel:'Völkerding fehlt gegen Wilhelmshaven',
-      unterzeile:'Der Torjäger verletzt sich einen Tag vor dem Spitzenspiel schwer im Training',
+      unterzeile:'Muskelbündelriss im Training: Lohnes Torjäger fällt mindestens sieben Wochen aus',
       text:[
-        'LOHNE. TuS Blau-Weiß Lohne muss am Sonntag gegen Wilhelmshaven ohne Jakob Völkerding auskommen. Der 19-jährige Stürmer hat sich am Samstag im Training schwer verletzt. Wie lange er ausfällt, stand bei Redaktionsschluss noch nicht fest.',
+        'LOHNE. TuS Blau-Weiß Lohne muss am Sonntag gegen Wilhelmshaven ohne Jakob Völkerding auskommen. Der 19-jährige Stürmer hat sich am Samstag im Training bei einer schnellen Drehung einen Muskelbündelriss in der Bauchmuskulatur zugezogen. Er wird von einem Spezialisten behandelt und fällt voraussichtlich sieben Wochen bis drei Monate aus. Damit verpasst er mindestens vier der letzten sieben Ligaspiele, im ungünstigen Fall ist die Saison für ihn beendet.',
         'Völkerding hat 26 der 48 Lohner Ligatore in dieser Saison geschossen, dazu kommen drei Treffer im Pokal. Bisher stand er in allen 26 Pflichtspielen in der Startelf. Sein letztes Tor war das 1:0 gegen Hildesheim am 14. Februar. Auch beim 2:0 im Hinspiel in Wilhelmshaven traf er zweimal.',
         'In fünf Ligaspielen unter Elias van der Meer blieb Völkerding ohne eigenen Treffer. Lohne hat keines davon verloren, drei wurden gewonnen, zwei endeten 0:0. Beim 3:1 gegen Bersenbrück kam Pedro Fonseca für ihn ins Spiel und erzielte zwei Tore. Auch Lucas Reis kann in der Sturmmitte spielen.',
         'Neben Völkerding fehlt am Sonntag Jakub Westendorf, er ist nach seiner fünften Gelben Karte gesperrt. Rilind Neziri hat sich am Samstag ebenfalls verletzt, bei ihm ist es eine leichte Blessur. Lohne geht mit zwölf Punkten Vorsprung in das Spiel gegen den Tabellenzweiten.'
@@ -557,7 +557,7 @@ window.FM_KARRIERE={
     {
       datum:'2027-02-27',datumText:'27. Februar 2027',kategorie:'Verein',
       titel:'Völkerding schwer verletzt',
-      text:'Jakob Völkerding verletzt sich einen Tag vor dem Spiel gegen Wilhelmshaven im Training. Der 19-Jährige hat in dieser Saison 26 der 48 Lohner Ligatore geschossen und stand bisher in jedem Pflichtspiel in der Startelf. Wie lange er fehlt, ist noch offen.',
+      text:'Jakob Völkerding zieht sich einen Tag vor dem Spiel gegen Wilhelmshaven im Training einen Muskelbündelriss in der Bauchmuskulatur zu und fällt voraussichtlich sieben Wochen bis drei Monate aus. Der 19-Jährige hat in dieser Saison 26 der 48 Lohner Ligatore geschossen und stand bisher in jedem Pflichtspiel in der Startelf.',
       link:'spielberichte.html#presse-2027-02-27'
     },
     {
