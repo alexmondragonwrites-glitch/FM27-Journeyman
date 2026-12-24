@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "7. Februar 2027",
+ "stand": "14. Februar 2027",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
@@ -8,11 +8,11 @@ window.FM_SPIELSTAND={
    "liga": "Niedersachsenliga",
    "von": "15. August 2026",
    "bis": null,
-   "spiele": 20,
-   "siege": 15,
+   "spiele": 21,
+   "siege": 16,
    "remis": 4,
    "niederlagen": 1,
-   "tore": 44,
+   "tore": 45,
    "gegentore": 13,
    "abschied": null
   }
@@ -23,6 +23,14 @@ window.FM_SPIELSTAND={
   "liga": "Niedersachsenliga",
   "saison": "2026/27",
   "ergebnisse": [
+   {
+    "datum": "14.02.2027",
+    "wettbewerb": "Niedersachsenliga",
+    "heim": true,
+    "gegner": "VfV 06 Hildesheim",
+    "ergebnis": "1:0",
+    "ausgang": "S"
+   },
    {
     "datum": "07.02.2027",
     "wettbewerb": "Niedersachsenliga",
@@ -94,25 +102,9 @@ window.FM_SPIELSTAND={
     "gegner": "Heeslingen",
     "ergebnis": "2:0",
     "ausgang": "S"
-   },
-   {
-    "datum": "08.11.2026",
-    "wettbewerb": "Niedersachsenliga",
-    "heim": true,
-    "gegner": "Drochtersen II",
-    "ergebnis": "2:0",
-    "ausgang": "S"
    }
   ],
   "naechste": [
-   {
-    "datum": "14.02.2027",
-    "wettbewerb": "Niedersachsenliga",
-    "heim": true,
-    "gegner": "VfV 06 Hildesheim",
-    "ergebnis": null,
-    "ausgang": null
-   },
    {
     "datum": "21.02.2027",
     "wettbewerb": "Niedersachsenliga",
@@ -142,6 +134,14 @@ window.FM_SPIELSTAND={
     "wettbewerb": "Niedersachsenliga",
     "heim": true,
     "gegner": "LSK Hansa",
+    "ergebnis": null,
+    "ausgang": null
+   },
+   {
+    "datum": "11.04.2027",
+    "wettbewerb": "Niedersachsenliga",
+    "heim": false,
+    "gegner": "Germania Egestorf",
     "ergebnis": null,
     "ausgang": null
    }
@@ -410,183 +410,194 @@ window.FM_SPIELSTAND={
     "spieltag": 21,
     "platz": 1,
     "vorher": false
+   },
+   {
+    "datum": "14.02.2027",
+    "wettbewerb": "Niedersachsenliga",
+    "heim": true,
+    "gegner": "VfV 06 Hildesheim",
+    "ergebnis": "1:0",
+    "ausgang": "S",
+    "spieltag": 22,
+    "platz": 1,
+    "vorher": false
    }
   ],
   "tabelle": [
    [
     1,
     "Lohne",
-    21,
-    17,
+    22,
+    18,
     3,
     1,
-    "46:13",
-    54,
+    "47:13",
+    57,
     true
    ],
    [
     2,
     "VfV 06 Hildesheim",
-    21,
+    22,
     14,
     4,
-    3,
-    "41:20",
+    4,
+    "41:21",
     46,
     false
    ],
    [
     3,
-    "Rehden",
-    21,
-    12,
-    8,
-    1,
-    "28:9",
-    44,
+    "Wilhelmshaven",
+    22,
+    13,
+    6,
+    3,
+    "39:12",
+    45,
     false
    ],
    [
     4,
-    "Wilhelmshaven",
-    21,
+    "Rehden",
+    22,
     12,
-    6,
-    3,
-    "35:11",
-    42,
+    9,
+    1,
+    "28:9",
+    45,
     false
    ],
    [
     5,
     "Braunschweig II",
-    21,
-    10,
+    22,
+    11,
     3,
     8,
-    "34:19",
-    33,
+    "36:19",
+    36,
     false
    ],
    [
     6,
     "Spelle-Venhaus",
-    21,
+    22,
     9,
+    7,
     6,
-    6,
-    "31:32",
-    33,
+    "33:34",
+    34,
     false
    ],
    [
     7,
     "Hemmingen",
-    21,
+    22,
     8,
-    3,
+    4,
     10,
-    "21:25",
-    27,
+    "23:27",
+    28,
     false
    ],
    [
     8,
     "Verden",
-    21,
+    22,
     7,
-    4,
+    5,
     10,
     "37:32",
-    25,
+    26,
     false
    ],
    [
     9,
     "Bersenbrück",
-    21,
+    22,
     6,
-    7,
+    8,
     8,
     "26:22",
-    25,
+    26,
     false
    ],
    [
     10,
     "LSK Hansa",
-    21,
+    22,
     7,
-    4,
+    5,
     10,
     "22:36",
-    25,
+    26,
     false
    ],
    [
     11,
     "Vorwärts Nordhorn",
-    21,
+    22,
     7,
     3,
-    11,
-    "23:38",
+    12,
+    "23:40",
     24,
     false
    ],
    [
     12,
     "SV Meppen II",
-    21,
-    5,
-    7,
-    9,
-    "22:30",
     22,
+    5,
+    8,
+    9,
+    "24:32",
+    23,
     false
    ],
    [
     13,
     "Germania Egestorf",
-    21,
+    22,
     5,
-    6,
+    7,
     10,
-    "22:33",
-    21,
+    "24:35",
+    22,
     false
    ],
    [
     14,
     "Drochtersen II",
-    21,
+    22,
     5,
     5,
-    11,
-    "18:32",
+    12,
+    "19:36",
     20,
     false
    ],
    [
     15,
     "Heeslingen",
-    21,
+    22,
     4,
-    5,
+    6,
     12,
-    "16:30",
-    17,
+    "18:32",
+    18,
     false
    ],
    [
     16,
     "Vorsfelde",
-    21,
+    22,
     0,
-    6,
+    7,
     15,
-    "13:53",
-    6,
+    "15:55",
+    7,
     false
    ]
   ],
@@ -595,7 +606,7 @@ window.FM_SPIELSTAND={
     "Jakob Sieve",
     "TW",
     24,
-    3,
+    4,
     0,
     0
    ],
@@ -619,7 +630,7 @@ window.FM_SPIELSTAND={
     "Luke Bodnar",
     "LV",
     26,
-    18,
+    19,
     0,
     1
    ],
@@ -627,7 +638,7 @@ window.FM_SPIELSTAND={
     "Christian Düker",
     "IV, RV",
     31,
-    24,
+    25,
     0,
     2
    ],
@@ -635,7 +646,7 @@ window.FM_SPIELSTAND={
     "Jonas Eilers",
     "IV",
     21,
-    23,
+    24,
     0,
     0
    ],
@@ -643,7 +654,7 @@ window.FM_SPIELSTAND={
     "Nicolas Fenski",
     "IV",
     23,
-    22,
+    23,
     0,
     0
    ],
@@ -651,7 +662,7 @@ window.FM_SPIELSTAND={
     "Malte Wengerowski",
     "RV",
     25,
-    22,
+    23,
     1,
     2
    ],
@@ -659,7 +670,7 @@ window.FM_SPIELSTAND={
     "Jakub Westendorf",
     "DM",
     33,
-    24,
+    25,
     0,
     4
    ],
@@ -675,7 +686,7 @@ window.FM_SPIELSTAND={
     "Rilind Neziri",
     "DM",
     31,
-    23,
+    24,
     2,
     2
    ],
@@ -683,15 +694,15 @@ window.FM_SPIELSTAND={
     "Kai Westerhoff",
     "LM",
     32,
-    22,
+    23,
     8,
-    7
+    8
    ],
    [
     "Leonard Bredol",
     "LM",
     26,
-    24,
+    25,
     6,
     3
    ],
@@ -699,7 +710,7 @@ window.FM_SPIELSTAND={
     "Thorsten Tönnies",
     "LM",
     35,
-    24,
+    25,
     1,
     6
    ],
@@ -715,7 +726,7 @@ window.FM_SPIELSTAND={
     "Ilias Splinter",
     "ZM",
     21,
-    2,
+    3,
     0,
     0
    ],
@@ -731,7 +742,7 @@ window.FM_SPIELSTAND={
     "Lucas Reis",
     "LA",
     27,
-    2,
+    3,
     0,
     1
    ],
@@ -739,7 +750,7 @@ window.FM_SPIELSTAND={
     "Pedro Fonseca",
     "LA, RA",
     29,
-    2,
+    3,
     2,
     0
    ],
@@ -747,7 +758,7 @@ window.FM_SPIELSTAND={
     "Samuel dos Santos",
     "LA",
     19,
-    0,
+    1,
     0,
     0
    ],
@@ -755,8 +766,8 @@ window.FM_SPIELSTAND={
     "Jakob Völkerding",
     "ST",
     19,
-    24,
-    28,
+    25,
+    29,
     3
    ]
   ]

@@ -253,6 +253,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-02-14',erschienen:'Montag, 15. Februar 2027',blatt:'Lohner Sportbote',
+      titel:'Ein Tor für elf Punkte Vorsprung',
+      unterzeile:'Blau-Weiß gewinnt das Spitzenspiel gegen Hildesheim 1:0, Jakob Völkerding trifft vor der Pause',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne hat am Valentinstag das Spitzenspiel gegen den VfV 06 Hildesheim gewonnen. Im Heinz-Dettmer-Stadion reichte der Mannschaft von Elias van der Meer am Sonntag ein 1:0, um den Vorsprung auf den Tabellenzweiten auf elf Punkte auszubauen.',
+        'Das Tor des Tages fiel in der 40. Minute. Kai Westerhoff, nach seiner Gelbsperre zurück in der Startelf, legte auf, und Jakob Völkerding erzielte sein 26. Ligator. Hildesheim kam vor allem zu Beginn beider Halbzeiten nach vorn und traf einmal Pfosten oder Latte, auch Lohne hatte einmal Pech mit dem Aluminium.',
+        'Im Tor vertrat Jakob Sieve den verletzten Marko Dedović und blieb in seinem zweiten Ligaspiel der Saison zum zweiten Mal ohne Gegentor. Auf seinen Kasten kamen zwei der 13 Hildesheimer Schüsse. In der 57. Minute wechselte van der Meer dreimal und brachte Jonas Eilers, Leonard Bredol und Pedro Fonseca. Eilers kam für den verwarnten Nicolas Fenski und wurde zum Spieler des Spiels gewählt.',
+        'Lohne hat jetzt 57 Punkte. Dahinter stehen Hildesheim mit 46 sowie Wilhelmshaven und Rehden mit je 45 Zählern eng zusammen. Am 21. Februar spielt Blau-Weiß bei Spelle-Venhaus, eine Woche später kommt Wilhelmshaven nach Lohne.'
+      ],
+      daten:'Tor: 1:0 Völkerding (40., Vorlage Westerhoff). Schüsse: Lohne 17 (8 aufs Tor), Hildesheim 13 (2). xG: 1,42 zu 0,95. Ballbesitz: Lohne 56 Prozent, Hildesheim 44 Prozent. Gelb: Fenski (17.), Wengerowski (64.), Fonseca (80.) für Lohne.'
+    },
+    {
       datum:'2027-02-07',erschienen:'Montag, 8. Februar 2027',blatt:'Lohner Sportbote',
       titel:'Tönnies trifft und geht ins Tor',
       unterzeile:'Blau-Weiß gewinnt 2:0 bei Meppen II, Torwart Marko Dedović bricht sich das Handgelenk',
@@ -271,10 +283,10 @@ window.FM_KARRIERE={
       text:[
         'LOHNE. TuS Blau-Weiß Lohne ist mit einem Sieg aus der Winterpause gekommen. Im böigen Heinz-Dettmer-Stadion gewann die Mannschaft von Elias van der Meer am Sonntag nach einem Rückstand mit 3:1 gegen Bersenbrück.',
         'Die Gäste gingen in der 8. Minute in Führung, Jason Ejesieme traf nach Vorlage von Elia Zucht. Rilind Neziri glich in der 17. Minute aus. Danach hatte Lohne mehr vom Spiel, bis in die Schlussphase blieb es aber beim 1:1.',
-        'In der 59. Minute nahm van der Meer Torjäger Jakob Völkerding vom Feld und brachte Pedro Fonseca. Der 29-jährige Brasilianer ist seit dem 9. Januar im Verein und bestritt sein erstes Ligaspiel für Blau-Weiß. In der Schlussphase traf er zweimal kurz nacheinander, einen der beiden Treffer bereitete der zur Pause eingewechselte Nico Thoben vor. Fonseca wurde zum Spieler des Spiels gewählt.',
+        'In der 59. Minute nahm van der Meer Torjäger Jakob Völkerding vom Feld und brachte Pedro Fonseca. Der 29-jährige Brasilianer ist seit dem 9. Januar im Verein und bestritt sein erstes Ligaspiel für Blau-Weiß. In der 80. und 82. Minute traf er zweimal, den zweiten Treffer bereitete der zur Pause eingewechselte Nico Thoben vor. Fonseca wurde zum Spieler des Spiels gewählt.',
         'Auch Lucas Reis und Ilias Splinter gaben ihr Ligadebüt, beide spielten durch. Kai Westerhoff sah in der 67. Minute seine fünfte Gelbe Karte und fehlt am 7. Februar beim SV Meppen II. Hildesheim spielte unentschieden und hat 46 Punkte, Lohne 51. Am 14. Februar treffen beide in Lohne aufeinander.'
       ],
-      daten:'Tore: 0:1 Ejesieme (8., Vorlage Zucht), 1:1 Neziri (17.), 2:1 und 3:1 Fonseca (Schlussphase, eine Vorlage Thoben). Schüsse: Lohne 19 (11 aufs Tor), Bersenbrück 12 (7). xG: 2,72 zu 1,10. Ballbesitz: Lohne 51 Prozent, Bersenbrück 49 Prozent. Gelb: Bodnar (20.), Westendorf (42.), Westerhoff (67.) für Lohne, drei Gelbe Karten für Bersenbrück.'
+      daten:'Tore: 0:1 Ejesieme (8., Vorlage Zucht), 1:1 Neziri (17.), 2:1 Fonseca (80.), 3:1 Fonseca (82., Vorlage Thoben). Schüsse: Lohne 19 (11 aufs Tor), Bersenbrück 12 (7). xG: 2,72 zu 1,10. Ballbesitz: Lohne 51 Prozent, Bersenbrück 49 Prozent. Gelb: Bodnar (20.), Westendorf (42.), Westerhoff (67.) für Lohne, drei Gelbe Karten für Bersenbrück.'
     },
     {
       datum:'2026-12-13',erschienen:'Montag, 14. Dezember 2026',blatt:'Lohner Sportbote',
@@ -487,6 +499,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-02-14',datumText:'14. Februar 2027',kategorie:'Spiel',
+      titel:'1:0 gegen Hildesheim: elf Punkte Vorsprung',
+      text:'Jakob Völkerding trifft in der 40. Minute nach Vorlage von Kai Westerhoff. Jakob Sieve vertritt Marko Dedović im Tor und bleibt ohne Gegentor. Lohne gewinnt damit beide Ligaspiele gegen den Tabellenzweiten und hat 57 Punkte.',
+      link:'spielberichte.html#presse-2027-02-14'
+    },
     {
       datum:'2027-02-07',datumText:'7. Februar 2027',kategorie:'Spiel',
       titel:'2:0 bei Meppen II, Dedović verletzt',
