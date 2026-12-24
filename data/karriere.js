@@ -49,6 +49,53 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      "datum": "2027-04-14",
+      "datumText": "14. April 2027",
+      "ort": "Lohne",
+      "titel": "Fußballschuhe",
+      "text": [
+        "Papa hat mich heute gefragt, was er am fünfundzwanzigsten anziehen soll.",
+        "Ich habe ihm gesagt, dass wir noch elf Tage Zeit haben und ich ihm am Freitag vorher den Wetterbericht schicke.",
+        "„Elias, ich wollte wissen, ob ich mein gutes Jackett mitbringen soll.“",
+        "Jetzt weiß ich wenigstens, von wem ich das habe. Ich hatte heute Morgen schon zwei Hemden auf dem Bett liegen.",
+        "Nele hat sich für das hellblaue entschieden. Sie hat es an den Schrank gehängt und sich auf die Stelle gesetzt, wo vorher das weiße lag.",
+        "„Hast du dir schon überlegt, was du machst, wenn ihr gewinnt?“",
+        "„Ich glaube, ich suche erst mal Jakob.“",
+        "„Und dann?“",
+        "Ich habe ihr erzählt, dass ich als Junge ziemlich genau wusste, wie das gehen würde. Ich würde beim Abpfiff den Ball mitnehmen. Alle anderen würden zum Torwart rennen und ich würde schnell den Ball unter mein Trikot stecken. Sonst nimmt den am Ende noch der Schiedsrichter mit.",
+        "„Und wo stehst du in dem Moment?“",
+        "„Ungefähr am Mittelkreis.“",
+        "„Das ist aber ein ganz schönes Stück von deiner Bank.“",
+        "Da habe ich zum ersten Mal gemerkt, dass ich in der Vorstellung immer noch Fußballschuhe anhabe.",
+        "Ich habe lange gedacht, wenn ich irgendwann wieder jeden Morgen zum Fußball fahren könnte, wäre mir ziemlich egal, auf welcher Seite der Linie ich stehe. Inzwischen weiß ich, dass ich morgens unglaublich gern Trainer bin. Für die ersten zehn Sekunden nach so einem Abpfiff hätte ich trotzdem gern beides.",
+        "Nele hat eine Weile mit dem untersten Knopf von meinem Hemd gespielt.",
+        "„Soll ich dir sagen, was ich mir für den Fall schon überlegt habe?“",
+        "„Ja.“",
+        "„Ich stelle mich mit der Kamera auf die andere Seite. Alle werden zum Ball gucken. Ich will ein Foto von deinem Vater, wenn er dich sucht.“",
+        "Ich habe Papa vorhin noch mal angerufen. Er bringt das Jackett mit."
+      ]
+    },
+    {
+      "datum": "2027-04-11",
+      "datumText": "11. April 2027",
+      "ort": "Auf der Rückfahrt aus Egestorf",
+      "titel": "Das erste Tor noch mal",
+      "text": [
+        "Lucas hat gerade gebeten, ob er auf meinem Laptop sein erstes Tor für Lohne sehen kann. Ich bin bis zur sechsten Minute der Nachspielzeit vorgegangen. Er hat sich das 4:2 zweimal angesehen und dann gesagt, er möchte jetzt bitte das erste Tor noch mal sehen.",
+        "„Das war doch dein erstes.“",
+        "„Unser erstes, Elias.“",
+        "Ich bin zurück in die fünfzehnte Minute. Lucas legt auf, Ilias macht das 1:1. Auf dem Bildschirm sieht man am unteren Rand noch ein Stück von meiner Jacke. Ich zeige mit beiden Händen irgendwohin. Ich hoffe sehr, dass es ungefähr die Richtung ist, in die Lucas den Ball spielt.",
+        "„Mach mal langsam.“",
+        "An der Stelle, an der Ilias losläuft, hat Lucas mit dem Fingernagel auf den Bildschirm getippt.",
+        "„Wie in Spelle.“",
+        "Ich habe das Spiel aus Spelle aufgemacht. Pedro hing inzwischen über der Rückenlehne und Ilias saß auf der anderen Seite vom Gang. Wir haben die beiden Tore ein paarmal hintereinander laufen lassen. Dann haben sie angefangen, darüber zu streiten, wer von den beiden den anderen zuerst gesehen hat.",
+        "Vor sechs Wochen habe ich mir nach Wilhelmshaven den ganzen Abend den Kopf darüber zerbrochen, wie ich Lucas beibringen soll, was Jakob macht. Ich hatte sogar schon die Szenen für ihn zusammengeschnitten.",
+        "Heute hat mir Lucas gezeigt, was er mit Ilias macht.",
+        "Die drei sind inzwischen wieder hinten. Ich habe eben den Ordner mit den Szenen für Lucas aufgemacht. Er heißt „Jakob“.",
+        "Das ist mir beim Speichern tatsächlich nicht aufgefallen."
+      ]
+    },
+    {
       datum:'2027-02-28-abends',datumText:'28. Februar 2027, abends',ort:'Lohne',titel:'Wie lange ist eigentlich irgendwann?',
       text:[
         'Auf dem Heimweg habe ich mir ausgemalt, wie schön es wäre, einmal im Leben drei richtig gute Mittelstürmer zu haben. Bis zur Haustür war ich bei zwei. Dem dritten hätte ich ja auch erklären müssen, warum er sonntags auf der Tribüne sitzt.',
@@ -685,6 +732,30 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      "datum": "2027-04-14",
+      "datumText": "14. April 2027",
+      "kategorie": "Hintergrund",
+      "titel": "Drei Anrufe im Winter, sechs Tore im Frühling",
+      "text": "Ein Punkt aus den ersten beiden Spielen ohne Völkerding. Dann bereitet Fonseca drei Tore vor und Reis trifft endlich selbst. Was die Winterzugänge in Lohne verändert haben.",
+      "link": "wintertransfers.html"
+    },
+    {
+      "datum": "2027-04-14",
+      "datumText": "14. April 2027",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Fußballschuhe",
+      "text": "Elf Tage vor Hemmingen fragt Papa nach seinem guten Jackett. Nele weiß schon, wohin sie ihre Kamera richten würde.",
+      "link": "notizen.html#notiz-2027-04-14"
+    },
+    {
+      "datum": "2027-04-11",
+      "datumText": "11. April 2027",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Das erste Tor noch mal",
+      "text": "Auf der Rückfahrt aus Egestorf will Lucas Reis das erste Tor noch einmal sehen. Elias spult an die falsche Stelle.",
+      "link": "notizen.html#notiz-2027-04-11"
+    },
     {
       datum:'2027-04-14',datumText:'14. April 2027',kategorie:'Verein',
       titel:'Simone Cannizzaro kommt im Sommer',
