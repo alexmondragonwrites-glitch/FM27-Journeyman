@@ -14,8 +14,8 @@ window.FM_KARRIERE={
     tendenzen:['Spielt offensiven Fußball','Entwickelt Nachwuchsspieler','Holt das Optimum aus Standardsituationen heraus','Geborener Führungsspieler','Allseits bekannter Erfolgstyp']
   },
 
-  /* Der Export vom 28. Januar enthält noch beide Probespieler. Beide haben keinen Vertrag erhalten und bleiben aus der Kaderanzeige herausgefiltert. */
-  probetraining:['Serhat Yüksel','Ignacio Cuffaro'],
+  /* Der Export vom 28. Januar enthält noch beide Probespieler. Beide haben keinen Vertrag erhalten und bleiben aus der Kaderanzeige herausgefiltert. Simone Cannizzaro ist seit dem 26. März zum Probetraining da. */
+  probetraining:['Serhat Yüksel','Ignacio Cuffaro','Simone Cannizzaro'],
 
   /* Eine Zeile je Verein. Ohne "bis" läuft die Station, dann gelten ihre Farben auf der ganzen Seite. */
   stationen:[
@@ -355,6 +355,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-03-28',erschienen:'Montag, 29. März 2027',blatt:'Lohner Sportbote',
+      titel:'Bodnar trifft früh, Lohne gewinnt am Fan-Tag',
+      unterzeile:'1:0 gegen den LSK Hansa, dem Tabellenführer fehlen noch fünf Punkte zum sicheren Titel',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne hat sein Heimspiel am Fan-Tag gewonnen. Gegen den LSK Hansa reichte am Sonntag im Heinz-Dettmer-Stadion ein Tor aus der 2. Minute zum 1:0. Luke Bodnar traf nach Vorarbeit von Pedro Fonseca. Für den Linksverteidiger war es das erste Ligator der Saison.',
+        'Danach wurde es enger. Vor allem kurz vor und kurz nach der Pause kam Hansa zu guten Gelegenheiten, zwei Großchancen blieben ungenutzt. Marko Dedović hielt alle fünf Schüsse auf sein Tor. Malte Meyer, der 14 der 23 Lüneburger Ligatore erzielt hat, blieb diesmal ohne Treffer.',
+        'Elias van der Meer wechselte in der 51. Minute Jonas Eilers und Nico Thoben ein, später kamen Kai Westerhoff, Leonard Bredol und Louis Thöle. In der zweiten Halbzeit hatte Lohne über weite Strecken wieder mehr vom Spiel. Innenverteidiger Christian Düker wurde zum Spieler des Spiels gewählt.',
+        'Lohne hat nun 64 Punkte. Hildesheim gewann ebenfalls und bleibt mit 56 Punkten Zweiter. Rehden ist mit 55 Punkten an Wilhelmshaven (53) vorbeigezogen, das in Braunschweig 1:1 spielte. Vier Spieltage stehen noch aus. Am 11. April tritt Lohne bei Germania Egestorf an.'
+      ],
+      daten:'Tor: 1:0 Bodnar (2., Vorlage Fonseca). Schüsse: Lohne 12 (7 aufs Tor), LSK Hansa 11 (5). xG: 1,28 zu 1,09. Ballbesitz: Lohne 58 Prozent, LSK Hansa 42 Prozent. Gelb: Tönnies (58.), Düker (62.), Fonseca (73.), Thoben (75.) für Lohne, Muhlack (22.), Hasse (45.+2) für LSK Hansa.'
+    },
+    {
       datum:'2027-03-27',erschienen:'Samstag, 27. März 2027',blatt:'Lohner Sportbote',
       titel:'Fan-Tag gegen den LSK Hansa',
       unterzeile:'Blau-Weiß lädt am Sonntag ins Heinz-Dettmer-Stadion, für Einheimische gibt es Freikarten',
@@ -661,6 +673,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-03-28',datumText:'28. März 2027',kategorie:'Spiel',
+      titel:'1:0 gegen LSK Hansa am Fan-Tag',
+      text:'Luke Bodnar trifft in der 2. Minute nach Vorlage von Pedro Fonseca, es ist sein erstes Ligator der Saison. Marko Dedović hält die Führung fest. Mit 64 Punkten bleibt Lohne acht Punkte vor Hildesheim. Fünf Punkte aus den letzten vier Spielen reichen sicher zur Meisterschaft.',
+      link:'spielberichte.html#presse-2027-03-28'
+    },
     {
       datum:'2027-03-27',datumText:'27. März 2027',kategorie:'Verein',
       titel:'Fan-Tag gegen den LSK Hansa',
