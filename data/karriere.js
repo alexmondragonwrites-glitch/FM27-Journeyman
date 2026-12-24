@@ -355,6 +355,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-03-27',erschienen:'Samstag, 27. März 2027',blatt:'Lohner Sportbote',
+      titel:'Fan-Tag gegen den LSK Hansa',
+      unterzeile:'Blau-Weiß lädt am Sonntag ins Heinz-Dettmer-Stadion, für Einheimische gibt es Freikarten',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne macht das Heimspiel gegen den LSK Hansa zum Fan-Tag. Der Vorstand möchte am Sonntag für den Verein werben und neue Fans gewinnen. Einheimische können sich um Freikarten bewerben. Anstoß im Heinz-Dettmer-Stadion ist um 15 Uhr, Platz ist für 7.150 Zuschauer.',
+        'Einen Fan-Tag gab es in dieser Saison schon einmal. Am 15. November gewann Lohne dabei 2:0 gegen Heeslingen, die Tore schossen Leonard Bredol und Jakob Völkerding. Völkerding fehlt diesmal, er fällt mit einem Muskelbündelriss noch länger aus.',
+        'Fünf Spieltage vor dem Saisonende führt die Mannschaft von Elias van der Meer die Oberliga mit 61 Punkten an. Hildesheim hat acht Punkte Rückstand, Wilhelmshaven und Rehden haben neun. Elf der bisherigen 13 Heimspiele in der Liga hat Lohne gewonnen. Das letzte ging allerdings mit 0:1 gegen Wilhelmshaven verloren, danach folgte das 2:2 in Verden.',
+        'Der LSK Hansa steht auf dem neunten Platz und hat zuletzt 1:0 in Spelle gewonnen. Malte Meyer erzielte 14 der 23 Lüneburger Ligatore, auch beim 1:1 im Hinspiel traf er. Nach dem Sonntag bleibt für Lohne in dieser Saison noch ein Heimspiel, am 25. April kommt Hemmingen.'
+      ],
+      daten:'TuS Blau-Weiß Lohne gegen LSK Hansa, Oberliga Niedersachsen. Sonntag, 28. März 2027, 15 Uhr, Heinz-Dettmer-Stadion. Hinspiel: 1:1 am 18. Oktober.'
+    },
+    {
       datum:'2027-03-14',erschienen:'Montag, 15. März 2027',blatt:'Lohner Sportbote',
       titel:'Verden gleicht in der Nachspielzeit aus',
       unterzeile:'Blau-Weiß führt zweimal und kommt beim FC Verden 04 nicht über ein 2:2 hinaus',
@@ -649,6 +661,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-03-27',datumText:'27. März 2027',kategorie:'Verein',
+      titel:'Fan-Tag gegen den LSK Hansa',
+      text:'Der Vorstand erklärt das Heimspiel am 28. März zum Fan-Tag, Einheimische können sich um Freikarten bewerben. Beim ersten Fan-Tag der Saison gewann Lohne am 15. November 2:0 gegen Heeslingen.',
+      link:'spielberichte.html#presse-2027-03-27'
+    },
     {
       datum:'2027-03-14',datumText:'14. März 2027',kategorie:'Spiel',
       titel:'2:2 in Verden: Ausgleich in der Nachspielzeit',
