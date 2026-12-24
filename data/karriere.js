@@ -49,6 +49,42 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      datum:'2027-02-28-abends',datumText:'28. Februar 2027, abends',ort:'Lohne',titel:'Wie lange ist eigentlich irgendwann?',
+      text:[
+        'Auf dem Heimweg habe ich mir ausgemalt, wie schön es wäre, einmal im Leben drei richtig gute Mittelstürmer zu haben. Bis zur Haustür war ich bei zwei. Dem dritten hätte ich ja auch erklären müssen, warum er sonntags auf der Tribüne sitzt.',
+        'Nele hat mir aufgemacht und mir ein Geschirrtuch in die Hand gedrückt. Sie hatte gekocht. Ich war mit Abtrocknen dran.',
+        '„War’s schlimm?“',
+        '„Sieben von zehn.“',
+        '„So schlimm?“',
+        '„Sieben von zehn Schüssen waren von außerhalb des Strafraums.“',
+        '„Ach, Elias.“',
+        'Ich hätte ihr gern erklärt, warum Lucas heute da vorne so allein war. Ich habe ihn selbst in die Mitte gestellt. Und dann habe ich von draußen immer wieder mit beiden Händen angezeigt, er soll sich den Ball weiter hinten holen. Wer ihn vorne kriegen sollte, wenn Lucas ihn hinten holt, habe ich ihm offenbar freigestellt.',
+        'Marko verletzt. Jakob verletzt. Jakub gesperrt. Die drei Namen hatte ich nach dem Abpfiff sofort parat. Für die Frage, was ich in der halben Stunde vor der Pause eigentlich gemacht habe, musste ich mir erst das Spiel noch mal ansehen.',
+        'Irgendwann beim Abtrocknen habe ich gesagt, dass ich gern mal bei einem Verein arbeiten würde, bei dem man im Winter einen Stürmer holen kann, bevor man dringend einen braucht.',
+        'Nele hat das Wasser abgestellt.',
+        '„Wie lange ist eigentlich irgendwann?“',
+        '„Was?“',
+        '„Du sagst immer, irgendwann willst du in Portugal arbeiten. Irgendwann in Brasilien. Ich hab mich gefragt, wie lange das von heute aus ist.“',
+        '„Bis zum Sommer achtundzwanzig bin ich hier.“',
+        '„Ich weiß, wie lange dein Vertrag läuft.“',
+        'Sie hat mir den letzten Teller gegeben. Ich habe ihn abgetrocknet und wieder zu den nassen gestellt.',
+        'Als Michael mir im Januar den Vertrag angeboten hat, habe ich auf dem Heimweg schon überlegt, gegen wen wir im Sommer testen könnten. Heute habe ich zum ersten Mal überlegt, ob ich hier auch noch unterschreiben würde, wenn wir aufsteigen und Nils mir dann sagt, für die Regionalliga haben wir ungefähr genauso viel Geld wie jetzt.',
+        '„Ich weiß es nicht, Nele.“',
+        '„Okay.“',
+        '„Wie lange hast du denn gedacht?“',
+        '„Bis vor zwei Wochen war mir das ziemlich egal.“',
+        'Ich habe sie angesehen.',
+        '„Also, ob du nach Portugal gehst oder nach Brasilien. Dass du hierbleibst, war mir schon ein bisschen länger wichtig.“',
+        'Wir haben uns in ihrer Küche auf den Boden gesetzt, mit dem Rücken an die Schränke. Nach einer Weile hat sie mir erzählt, dass sie mit ihrer Schwester im Herbst ein paar Tage ans Meer fahren will. Die beiden wollten heute Morgen die Wohnung buchen.',
+        '„Und dann habe ich bei der Suche drei Erwachsene eingegeben. Einfach so. Ich hab dich ja noch nicht mal gefragt.“',
+        '„Wann im Herbst?“',
+        '„Das ist jetzt wirklich das Erste, was du wissen willst?“',
+        'Ich habe mein Handy aus der Tasche gezogen. Nele hat angefangen zu lachen. Sie dachte, ich wollte in den Spielplan schauen.',
+        'Ich wollte ihr das Foto zeigen, das Mama mir heute Morgen geschickt hat. Es zeigt zwei Fahrräder vor der Garage in Rotterdam. Darunter steht auf Niederländisch eine Frage, die ich Nele dann übersetzt habe.',
+        '„Wie groß ist sie eigentlich?“'
+      ]
+    },
+    {
       datum:'2027-02-28',datumText:'28. Februar 2027',ort:'Lohne',titel:'Wie geht es dir, Jakob?',
       text:[
         'Gestern Abend habe ich bei Nele auf dem Sofa ausgerechnet, wie viele Spiele Jakob noch machen könnte, wenn es bei den sieben Wochen bleibt. Ich war gerade zum dritten Mal beim Spielplan, als sie mir über die Schulter geschaut hat.',
@@ -601,6 +637,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-02-28',datumText:'28. Februar 2027',kategorie:'Elias’ Notizen',
+      titel:'Wie lange ist eigentlich irgendwann?',
+      text:'Am Abend nach dem 0:1 gegen Wilhelmshaven trocknet Elias bei Nele Geschirr ab. Sie möchte wissen, wann er seine Pläne für Portugal und Brasilien eigentlich wahr machen will.',
+      link:'notizen.html#notiz-2027-02-28-abends'
+    },
     {
       datum:'2027-02-28',datumText:'28. Februar 2027',kategorie:'Spiel',
       titel:'0:1 gegen Wilhelmshaven: die erste Liganiederlage unter Elias',
