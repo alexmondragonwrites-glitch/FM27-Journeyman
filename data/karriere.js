@@ -49,6 +49,41 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      datum:'2027-02-28',datumText:'28. Februar 2027',ort:'Lohne',titel:'Wie geht es dir, Jakob?',
+      text:[
+        'Gestern Abend habe ich bei Nele auf dem Sofa ausgerechnet, wie viele Spiele Jakob noch machen könnte, wenn es bei den sieben Wochen bleibt. Ich war gerade zum dritten Mal beim Spielplan, als sie mir über die Schulter geschaut hat.',
+        '„Und wie geht’s ihm?“',
+        '„Sieben Wochen, wenn wir Glück haben. Es können auch drei Monate werden.“',
+        '„Das hast du mir unten an der Tür schon erzählt.“',
+        'Ich habe das Handy auf den Tisch gelegt. Ich wusste es wirklich nicht.',
+        'Nach dem Training hatte ich mit dem Physio gesprochen, mit Jürgen, mit Nils und zwischendurch auch mit Jakob. Ich hatte ihn gefragt, bei welcher Bewegung es passiert war und ob ihn jemand nach Hause fahren konnte.',
+        'Nele hat ihre Füße unter meine Beine geschoben. Die waren eiskalt. Wir haben eine Weile so dagesessen, und dann habe ich ihr von einem Mittwoch bei Sparta erzählt.',
+        'Mittwochs sind wir nach dem Training immer zusammen essen gegangen. In der Reha war ich meistens früher fertig als die anderen. Also habe ich geduscht und vor der Kabine gewartet. An dem Mittwoch kam einer nach dem anderen raus, jeder wollte wissen, wie lange es bei mir noch dauert. Ich habe bestimmt achtmal dieselbe Antwort gegeben.',
+        'Und dann sind sie alle essen gegangen.',
+        '„Bist du ihnen hinterher?“',
+        '„Nein.“',
+        '„Warum nicht?“',
+        '„Ich wusste nicht, ob ich noch mitgemeint war.“',
+        'Den Satz habe ich gestern zum ersten Mal laut gesagt. Nele hat meine Hand genommen. Irgendwann habe ich gemerkt, dass ich mit ihrem Daumen immer wieder dieselbe kleine Bewegung mache, als würde ich auf dem Handy durch den Spielplan blättern.',
+        'Heute Morgen habe ich Jakob angerufen.',
+        '„Wie geht es dir, Jakob?“',
+        '„Der Spezialist hat gesagt …“',
+        '„Ich weiß. Wie geht’s dir?“',
+        '„Ach so.“',
+        'Dann hat er erst mal ordentlich geflucht. Über diese blöde Drehung im Training. Über die vier Tore, die ihm noch bis dreißig fehlen. Und darüber, dass er ausgerechnet gegen Wilhelmshaven zuschauen muss. Im Hinspiel hat er denen beide Tore eingeschenkt.',
+        'Ich hatte mir für den Fall, dass er Angst um seine Zukunft hat, gestern Abend allerhand zurechtgelegt. Jakob war vor allem stinksauer, weil er sich für heute einen dritten Treffer gegen Wilhelmshaven ausgerechnet hatte.',
+        'Als wir schon fast fertig waren, hat er noch gefragt, ob er nachher zur Besprechung kommen kann.',
+        '„Klar. Warum fragst du?“',
+        '„Du hast gestern in die Gruppe geschrieben, alle, die heute spielen, sollen eine Viertelstunde früher da sein.“',
+        'Ich habe nachgesehen. Genau so hatte ich es geschrieben.',
+        '„Jakob?“',
+        '„Ja?“',
+        '„Wenn du magst, komm noch ein bisschen früher. Ich würde gerne wissen, wie du heute das dritte Tor gemacht hättest.“',
+        'Vorhin hat er mir zwei Ausschnitte aus dem Hinspiel geschickt. Unter dem ersten steht, ich soll auf Pause drücken, sobald Kai den Kopf hebt.',
+        'Ich habe jetzt dreimal zu spät auf Pause gedrückt. Ich gucke immer auf Jakob.'
+      ]
+    },
+    {
       datum:'2027-02-14',datumText:'14. Februar 2027',ort:'Lohne',titel:'Bis zu deiner Tür',
       text:[
         'Ich habe Nele heute Abend gefragt, ob ich sie nach Hause bringen darf. Wir standen vor unserer Haustür.',
@@ -554,6 +589,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-02-28',datumText:'28. Februar 2027',kategorie:'Elias’ Notizen',
+      titel:'Wie geht es dir, Jakob?',
+      text:'Nele fragt, wie es Jakob nach seiner Verletzung geht. Elias kennt die Ausfallzeit. Für die Antwort braucht er eine Nacht und einen Anruf vor dem Spiel gegen Wilhelmshaven.',
+      link:'notizen.html#notiz-2027-02-28'
+    },
     {
       datum:'2027-02-27',datumText:'27. Februar 2027',kategorie:'Verein',
       titel:'Völkerding schwer verletzt',
