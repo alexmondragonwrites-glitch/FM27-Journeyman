@@ -686,6 +686,11 @@ window.FM_KARRIERE={
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
     {
+      datum:'2027-04-14',datumText:'14. April 2027',kategorie:'Verein',
+      titel:'Simone Cannizzaro kommt im Sommer',
+      text:'Der 18-jährige Mittelstürmer wechselt zum 1. Juli von Bayer 04 Leverkusen nach Lohne und erhält einen Amateurvertrag. Seit Ende März trainiert er zur Probe bei Blau-Weiß mit.'
+    },
+    {
       datum:'2027-04-11',datumText:'11. April 2027',kategorie:'Spiel',
       titel:'4:2 in Egestorf: noch ein Sieg bis zum Titel',
       text:'Ilias Splinter, Nicolas Fenski, Thorsten Tönnies und Lucas Reis drehen das Spiel nach frühem Rückstand. Für Reis ist es das erste Ligator für Lohne, Pedro Fonseca bereitet zwei Treffer vor. Mit 67 Punkten und acht Vorsprung kann Lohne am 25. April zu Hause gegen Hemmingen Meister werden.',
