@@ -52,6 +52,41 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      datum:'2027-07-02',datumText:'2. Juli 2027, abends',ort:'Lohne',titel:'Ein Platz in der Reihe',
+      text:[
+        'Michael hat die acht Verträge heute nebeneinander auf seinen Tisch gelegt. Sie haben nicht ganz draufgepasst. Den von Simone hat er auf die Fensterbank gelegt.',
+        'Er ist mit dem Finger die Geburtsdaten entlanggegangen.',
+        '„Elias, von denen ist ja keiner älter als vierundzwanzig.“',
+        '„Simone ist achtzehn.“',
+        '„Und wer zeigt denen jetzt, wo alles ist? Das hat doch immer Thorsten gemacht.“',
+        'Daran hatte ich selber erst gestern Vormittag gedacht, als Boran-Firat mit seiner Tasche vor dem Heizungsraum stand. Christian Düker hat ihn dann mitgenommen und die anderen gleich dazu.',
+        'Michael gefällt, was wir da zusammengestellt haben. Er hat es zweimal gesagt. Beim zweiten Mal hatte er schon den Taschenrechner in der Hand.',
+        'Dann habe ich ihm von dem neunten erzählt. Oğuzcan Büyükarslan, dreiundzwanzig, gerade auf Probe bei uns. Linksfuß, spielt rechts, schnell. Ziemlich genau so einen hatte ich im Juni für Thomas auf den Zettel geschrieben. Mit seinem Berater sind wir uns einig. Oğuzcan überlegt noch.',
+        'Michael hat sich die Prämien durchgelesen. Alle.',
+        '„Im Januar habe ich zu dir gesagt, du wärst ein knallharter Verhandlungspartner.“',
+        '„Ja.“',
+        '„Da kannte ich diesen Berater noch nicht.“',
+        'An der Tür hat er mich gefragt, ob ich mir das mit meinem eigenen Vertrag noch mal überlegt hätte. Ich habe gesagt, dass ich erst mal spielen will. Er hat genickt und weitergerechnet.',
+        'Nele hat die acht gestern fotografiert, für die Seite vom Verein. Heute Abend hat sie mir die Bilder gezeigt.',
+        '„Bei Mikail musste ich auf die Bank steigen.“',
+        'Er ist einen Meter vierundneunzig.',
+        '„Und der hier hat mich gefragt, ob ich auch neu bin.“',
+        'Das war Drew. Er stand vorher in Louisville unter Vertrag. Nele hat ihm gesagt, dass sie hier wohnt, und da wollte er wissen, wo man in Lohne sonntags frühstücken kann. Ich hätte ihm den Bäcker genannt, bei dem ich sie kennengelernt habe. Den hatte sie ihm auch schon aufgeschrieben.',
+        'Auf fast allen Bildern stehen sie ganz gerade. Nele hat aber weiterfotografiert, als sie dachten, sie wären fertig. Da hält Andrew das Trikot von Seung-Heon hoch, damit der sich seinen Namen hinten drauf ansehen kann. Dennis und Jonah reden mit den Händen. Wahrscheinlich ging es darum, wer von beiden stehen bleibt, wenn der andere nach vorne läuft.',
+        '„Die mag ich lieber“, hat sie gesagt. „Der Verein nimmt bestimmt die geraden.“',
+        'Ich habe gefragt, ob ich die anderen haben kann. Dann habe ich ihr von Oğuzcan erzählt.',
+        '„Steht das schon fest?“',
+        '„Nein. Ich wollte es dir vorher sagen.“',
+        'Sie hat den Laptop ein Stück zur Seite geschoben.',
+        '„Und wenn er absagt?“',
+        '„Dann spielt Pedro erst mal weiter rechts und ich schreibe Thomas einen neuen Zettel.“',
+        '„Bist du aufgeregt?“',
+        '„Ja. Morgen kommt Havelse. Da sehe ich die meisten zum ersten Mal zusammen auf dem Platz.“',
+        'Sie kann morgen nicht dabei sein, sie fotografiert eine Taufe. Ich soll ihr schreiben, wie es ausgegangen ist. Und ob Oğuzcan sich gemeldet hat.',
+        'In der Reihe mit den Porträts hat sie ihm schon mal einen Platz frei gelassen, zwischen Boran-Firat und Simone.'
+      ]
+    },
+    {
       datum:'2027-06-bis-juni',sortDatum:'2027-06-20T23:59',datumText:'Juni 2027',ort:'Lohne',titel:'Bis Juni',
       text:[
         'Ich weiß jetzt, was Nele am 8. Juli 2028 macht. Sie fotografiert eine Hochzeit.',
@@ -1160,6 +1195,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-07-02',datumText:'2. Juli 2027',kategorie:'Elias’ Notizen',
+      titel:'Ein Platz in der Reihe',
+      text:'Präsident Michael Lehmann breitet die Verträge der acht Neuen auf seinem Tisch aus und holt den Taschenrechner. Nele hat die Spieler fotografiert und weitergemacht, als sie dachten, sie wären fertig.',
+      link:'notizen.html#notiz-2027-07-02'
+    },
     {
       datum:'2027-07-01',datumText:'1. Juli 2027',kategorie:'Verein',
       titel:'Acht Neue für die Regionalliga',
