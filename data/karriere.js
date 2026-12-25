@@ -52,6 +52,84 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      "datum": "2027-05-regionalliga",
+      "datumText": "Nach dem Saisonrückblick im Mai 2027",
+      "titel": "Der erste Dienstag",
+      "sortDatum": "2027-05-16T23:00",
+      "ort": "Lohne",
+      "text": [
+        "Ich habe heute zum ersten Mal „Regionalliga“ auf einen Trainingsplan geschrieben. Oben rechts, wo ich sonst das Datum eintrage. Das Datum weiß ich noch nicht.",
+        "Michael hat mir den Saisonrückblick geschickt. Bei der Gesamtbewertung steht eine Eins mit einem Plus dahinter. Er schreibt, dass ich für diesen Verein zweifellos der richtige Trainer bin.",
+        "Ich habe „zweifellos“ nachgeschlagen. Ich wusste ungefähr, was es heißt. Ich wollte es genau wissen.",
+        "Ein Stück weiter unten steht, was wir nächste Saison schaffen sollen.",
+        "„Klassenerhalt in der Regionalliga.“",
+        "Ich habe Jürgen angerufen und ihn gefragt, was er am ersten Dienstag machen würde, wenn wir alle wieder da sind.",
+        "„Erst mal gucken, wer alles wieder da ist.“",
+        "Das Gespräch hätte ich mir sparen können. Ich saß seit einer halben Stunde vor der Kaderliste. Neben jeden Namen hatte ich zwei Kästchen gemalt. Eines für „Traue ich ihm die Regionalliga zu?“ und eines für „Brauchen wir auf der Position noch jemanden?“",
+        "Im August waren schon vier Ligaspiele vorbei, als ich hier ankam. Die Jungs hatten sich längst umgezogen, als Jürgen mit mir in die Kabine kam. Ich weiß noch, dass ich die ganze Zeit den Autoschlüssel in der Hand hatte und mich nicht getraut habe, ihn irgendwo hinzulegen.",
+        "Damals hätte ich viel dafür gegeben, hinterher zu erfahren, wer von denen mir die Oberliga zutraut.",
+        "Heute durfte ich die Kreuze machen.",
+        "Ich habe Nele beim Abendessen von der Liste erzählt. Sie wollte wissen, was ich bei Daniel angekreuzt habe.",
+        "„Der ist sechzehn.“",
+        "„Das weiß ich. Was hast du angekreuzt?“",
+        "„Noch gar nichts.“",
+        "Ich weiß, dass zwei Spiele ohne Gegentor verdammt wenig sind, um zu entscheiden, ob einer in der Regionalliga ins Tor gehört. Ich weiß auch, wie ich geguckt hätte, wenn mir mit sechzehn einer nach zwei solchen Spielen gesagt hätte, ich soll jetzt erst mal wieder zu den anderen Kindern.",
+        "Nach dem Essen habe ich mir einen Ball genommen und Nele in der Küche gezeigt, was ich am ersten Dienstag ausprobieren will. Zwei Stürmer laufen den Torwart an. Einer unserer Innenverteidiger macht die Seite auf. Der Sechser muss sich so spät wie möglich aus dem Rücken des zweiten Stürmers lösen.",
+        "„Wer bin ich?“, hat Nele gefragt.",
+        "„Du bist der zweite Stürmer.“",
+        "„Und wer ist im Tor?“",
+        "„Daniel. Pass auf, wenn du jetzt hier rübergehst, kann Daniel mit dem ersten Kontakt …“",
+        "Sie hat mir den Ball unter dem Fuß weggezogen.",
+        "„Dann weißt du ja wenigstens, wer am Dienstag dabei ist.“",
+        "Auf dem Trainingsplan steht jetzt unter Regionalliga ein einziger Name. Ich möchte sehen, welchen Pass er spielt."
+      ]
+    },
+    {
+      "datum": "2027-05-preisverleihung",
+      "datumText": "Preisverleihung im Mai 2027",
+      "titel": "Ein Tor",
+      "sortDatum": "2027-05-16T22:00",
+      "ort": "Lohne",
+      "text": [
+        "Beim dritten Mal ist Jakob gar nicht mehr richtig aufgestanden. Er hat sich mit beiden Händen auf der Tischkante abgestützt und erst mal abgewartet, ob sie wirklich wieder seinen Namen sagen.",
+        "Sie haben.",
+        "Spieler der Fans. Talent der Saison. Und das Tor der Saison hat er auch noch geschossen. Ausgerechnet das in Heeslingen. Nummer neunundzwanzig.",
+        "Ich habe ihm beim Tragen geholfen.",
+        "„Fehlt dir noch was, Völki?“",
+        "„Ein Tor.“",
+        "Unterm Strich hat er zweiunddreißig gemacht. Ich habe versucht, ihm die drei im Pokal noch mal einzeln zu verkaufen. Keine Chance.",
+        "Thorsten hat mit fünfunddreißig die meisten Tore vorbereitet. Neun Stück. Irgendwer wollte wissen, ob er nächstes Jahr die zehn schafft. Er hat gesagt, das hängt ganz davon ab, wie oft er wieder ins Tor muss.",
+        "Als Ilias Splinter zum Transfer der Saison gewählt wurde, habe ich meinen alten Trainer bei Sparta angeschrieben. Von ihm hatte ich im Januar den Tipp bekommen. Damals habe ich ihm ein Foto von der Unterschrift geschickt und einen Daumen zurückbekommen.",
+        "Diesmal habe ich gewartet, bis Ilias mit am Tisch saß. Ich wollte ihm zeigen, wie gesprächig die Leute in Rotterdam sind.",
+        "Es kam eine Sprachnachricht. Zwei Minuten und vierzehn Sekunden.",
+        "Wir haben sie uns draußen vor dem Stadion angehört. Er wollte wissen, ob Ilias immer noch so früh den Kopf dreht, bevor er den Ball bekommt. Ob er sich inzwischen auch mit rechts nach innen traut. Und ob er in Lohne jemanden hat, mit dem er abends mal was unternehmen kann.",
+        "Bei der letzten Frage hat mir Ilias das Handy aus der Hand genommen und selber geantwortet.",
+        "Ich stand daneben und habe gemerkt, dass ich die ersten beiden Fragen ziemlich ausführlich hätte beantworten können."
+      ]
+    },
+    {
+      "datum": "2027-05-16",
+      "datumText": "16. Mai 2027",
+      "titel": "Die Null mit nach Hause",
+      "ort": "Auf der Rückfahrt aus Heeslingen",
+      "text": [
+        "Daniel hat mich im Bus gefragt, ob er ein Foto von der Statistik haben kann. Ich habe ihm die Seite auf dem Laptop aufgemacht, auf der sein Name steht. Er wollte die andere. Die mit den beiden Vereinswappen.",
+        "„Da steht doch gar nicht, dass du mitgespielt hast.“",
+        "„Meine Mutter weiß das.“",
+        "Er hat mit zwei Fingern das Bild auf seinem Handy größer gezogen. Links unter Heeslingen stand bei „Schüsse aufs Tor“ eine Zehn. Oben neben dem Wappen eine Null. Er hat so lange am Ausschnitt herumgeschoben, bis beides drauf war.",
+        "Letzte Woche in Drochtersen drei aufs Tor. Heute zehn. Zwei Spiele, kein Gegentor. Ich habe ihn gefragt, ob seine Mutter sich für die Zahlen interessiert.",
+        "„Die hat vor dem Spiel gesagt, wenn ich heute einen reinlasse, ist das auch nicht schlimm.“",
+        "Er hat ihr das Foto geschickt. Ohne Text.",
+        "Vorne im Bus hat Jakob noch mit Jonas Eilers darüber diskutiert, ob er beim 2:0 in der Mitte frei gewesen wäre. Jonas hatte das Tor selber gemacht und war zum Spieler des Spiels gewählt worden. Er hat Jakob ganz in Ruhe ausreden lassen.",
+        "„Ja“, hat er dann gesagt.",
+        "Wir sind mit 73 Punkten Meister. Zehn vor dem Zweiten. Einer ärgert sich über das eine Tor, das ihm fehlt, und einer schickt seiner Mutter eine Null.",
+        "Ich habe Daniel gebeten, mir das Bild auch zu schicken.",
+        "„Für Ihre Mutter?“",
+        "Es war das erste Mal seit Wochen, dass mich einer gesiezt hat. Ich war so verdutzt, dass ich Ja gesagt habe.",
+        "Mama hat eben geantwortet. Sie möchte wissen, wie der Junge heißt, der bei uns im Tor stand."
+      ]
+    },
+    {
       datum:'2027-05-09',datumText:'9. Mai 2027, abends',ort:'Lohne',titel:'Die zwei sind für mich',
       text:[
         'Völki hat heute auf dem Weg in die Kabine zwei Finger hochgehalten. Ich habe ihm beide Daumen gezeigt. Er ist extra noch mal umgedreht.',
@@ -890,6 +968,32 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      "datum": "2027-05",
+      "datumText": "Nach dem Saisonrückblick im Mai 2027",
+      "titel": "Der erste Dienstag",
+      "sortDatum": "2027-05-16T23:00",
+      "kategorie": "Elias’ Notizen",
+      "text": "Der Vorstand gibt den Klassenerhalt in der Regionalliga als Ziel aus. Elias hat für den ersten Trainingsabend schon eine Übung im Kopf. Nele will wissen, wer sie mitmachen darf.",
+      "link": "notizen.html#notiz-2027-05-regionalliga"
+    },
+    {
+      "datum": "2027-05",
+      "datumText": "Preisverleihung im Mai 2027",
+      "titel": "Ein Tor",
+      "sortDatum": "2027-05-16T22:00",
+      "kategorie": "Elias’ Notizen",
+      "text": "Jakob räumt bei der Preisverleihung ab. Ilias Splinter wird Transfer der Saison. Auf Elias’ Handy meldet sich ein alter Bekannter aus Rotterdam.",
+      "link": "notizen.html#notiz-2027-05-preisverleihung"
+    },
+    {
+      "datum": "2027-05-16",
+      "datumText": "16. Mai 2027",
+      "titel": "Die Null mit nach Hause",
+      "kategorie": "Elias’ Notizen",
+      "text": "Beim 2:0 in Heeslingen trifft Völki zum 29. Mal in der Liga. Daniel Flick hält auch im zweiten Spiel die Null. Auf der Rückfahrt geht es um ein Foto.",
+      "link": "notizen.html#notiz-2027-05-16"
+    },
     {
       datum:'2027-05-16',datumText:'16. Mai 2027',kategorie:'Spiel',
       titel:'2:0 in Heeslingen, Lohne beendet die Saison mit 73 Punkten',
