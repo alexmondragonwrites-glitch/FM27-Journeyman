@@ -52,6 +52,36 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      datum:'2027-05-09',datumText:'9. Mai 2027, abends',ort:'Lohne',titel:'Die zwei sind für mich',
+      text:[
+        'Völki hat heute auf dem Weg in die Kabine zwei Finger hochgehalten. Ich habe ihm beide Daumen gezeigt. Er ist extra noch mal umgedreht.',
+        '„Nicht die zwei von heute, Trainer. Die zwei, die noch fehlen.“',
+        'Als ob ich das nicht wüsste.',
+        'In der zehnten Minute legt er Nico das 2:0 auf. Da habe ich mich das erste Mal hingesetzt. Bis dahin hatte ich bei jeder Drehung von Jakob die Hände in den Jackentaschen zu Fäusten geballt. Ich habe das erst gemerkt, als ich den Stift rausholen wollte.',
+        'Beim ersten Tor von ihm bin ich aufgesprungen. Beim zweiten habe ich mich zu Jürgen umgedreht und wir haben beide angefangen zu lachen. Über zwei Monate warten wir drauf, dass der Junge wieder von Anfang an spielen kann, und dann macht er das alles noch vor der Pause.',
+        'Auf der Rückfahrt hat mir Nils erzählt, was Jakob nach dem Spiel über mich gesagt hat. Dass ich ihm während der Verletzung beigestanden hätte und dass er hofft, mir das Vertrauen mit weiteren guten Spielen zurückzahlen zu können.',
+        'An dem Wort „zurückzahlen“ bin ich hängen geblieben.',
+        'Ich habe ihm eine Nachricht geschrieben. Viel zu lang. Dann noch eine, die sich beim zweiten Lesen angehört hat, als würde ich ihm erklären, wie man sich richtig bedankt. Die habe ich auch gelöscht.',
+        'Zu Hause habe ich Nele davon erzählt.',
+        '„Was hast du denn gemacht in den zwei Monaten?“, hat sie gefragt.',
+        '„Ich weiß nicht. Wir haben viel telefoniert. Ein paarmal zusammen gegessen.“',
+        '„Wo?“',
+        '„Meistens beim Italiener. Mittwochs, wenn er mit der Reha fertig war. Da hatten wir manchmal eine Stunde, bevor die anderen kamen.“',
+        'Nele hat mich so komisch angesehen.',
+        '„Was denn?“',
+        '„Mittwochs, Elias.“',
+        'Ich hatte ihr im Februar von diesem einen Mittwoch bei Sparta erzählt. Wie ich frisch geduscht vor der Kabine gewartet hatte und die Jungs ohne mich essen gegangen waren. Mir ist das in den ganzen Wochen mit Jakob kein einziges Mal eingefallen.',
+        '„Habt ihr denn immer über Fußball geredet?“',
+        '„Am Anfang schon. Dann hat er angefangen, mich mit den deutschen Führerscheinfragen auf seinem Handy zu prüfen.“',
+        'Ich kenne jetzt den Bremsweg bei fünfzig. Jakob musste mir allerdings erst erklären, was eine Gefahrenbremsung ist.',
+        'Vorhin habe ich ihm doch noch geschrieben.',
+        '„Danke für das, was du heute gesagt hast. Hat mir viel bedeutet. Aber du schuldest mir keine zwei Tore in Heeslingen.“',
+        '„Weiß ich doch, Trainer. Die zwei sind für mich.“',
+        'Ein paar Minuten später kam noch eine Nachricht.',
+        '„Mittwoch trotzdem?“'
+      ]
+    },
+    {
       datum:'2027-fruehjahr',sortDatum:'2027-04-25T23:59',datumText:'Nach der Meisterschaft 2027',ort:'Lohne',titel:'15:57 Uhr. Schon wieder.',
       text:[
         'Ich habe vorhin nachgesehen, ob Nils mir im Januar wirklich um genau dieselbe Uhrzeit geschrieben hat. Hat er.',
@@ -839,6 +869,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-05-09',datumText:'9. Mai 2027',kategorie:'Elias’ Notizen',
+      titel:'Die zwei sind für mich',
+      text:'Völki trifft zweimal und bedankt sich nach dem Spiel für den Rückhalt während seiner Verletzung. Elias ringt mit einer Antwort. Nele fällt etwas auf, das ihm wochenlang entgangen ist.',
+      link:'notizen.html#notiz-2027-05-09'
+    },
     {
       datum:'2027-05-09',datumText:'9. Mai 2027',kategorie:'Spiel',
       titel:'5:0 bei Drochtersen II, Völkerding ist zurück',
