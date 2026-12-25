@@ -59,6 +59,14 @@ window.FM_KARRIERE={
         'Als ob ich das nicht wüsste.',
         'In der zehnten Minute legt er Nico das 2:0 auf. Da habe ich mich das erste Mal hingesetzt. Bis dahin hatte ich bei jeder Drehung von Jakob die Hände in den Jackentaschen zu Fäusten geballt. Ich habe das erst gemerkt, als ich den Stift rausholen wollte.',
         'Beim ersten Tor von ihm bin ich aufgesprungen. Beim zweiten habe ich mich zu Jürgen umgedreht und wir haben beide angefangen zu lachen. Über zwei Monate warten wir drauf, dass der Junge wieder von Anfang an spielen kann, und dann macht er das alles noch vor der Pause.',
+        'Eine Minute vor Schluss macht Kai das 5:0. Ich wollte gerade zu Jürgen sagen, dass jetzt wohl nichts mehr anbrennt. Da höre ich von hinten Daniel Flick über den ganzen Platz brüllen, die Jungs sollen gefälligst wieder auf ihre Positionen gehen.',
+        'Vor fünf Wochen haben wir überhaupt erst eine Jugendmannschaft bekommen. Jetzt ist der Junge mit sechzehn bei uns, steht zum ersten Mal für uns in einem Pflichtspiel im Tor und scheucht ein paar gestandene Oberligameister aus der Jubeltraube.',
+        'Drei Schüsse auf sein Tor. Alle drei gehalten.',
+        'Ich bin nach dem Abpfiff zu ihm rüber und habe ihn gefragt, ob er eigentlich mitbekommen hat, wie hoch wir führen.',
+        '„Ja, Trainer. Aber für mich stand’s noch null zu null.“',
+        'Da musste ich an unser Gespräch vor dem Spiel denken. Ich hatte ihm gesagt, dass er ruhig laut werden darf, auch wenn die anderen alle älter sind.',
+        '„Und, Daniel? Hören sie auf dich?“',
+        '„Beim zweiten Mal schon.“',
         'Auf der Rückfahrt hat mir Nils erzählt, was Jakob nach dem Spiel über mich gesagt hat. Dass ich ihm während der Verletzung beigestanden hätte und dass er hofft, mir das Vertrauen mit weiteren guten Spielen zurückzahlen zu können.',
         'An dem Wort „zurückzahlen“ bin ich hängen geblieben.',
         'Ich habe ihm eine Nachricht geschrieben. Viel zu lang. Dann noch eine, die sich beim zweiten Lesen angehört hat, als würde ich ihm erklären, wie man sich richtig bedankt. Die habe ich auch gelöscht.',
@@ -872,7 +880,7 @@ window.FM_KARRIERE={
     {
       datum:'2027-05-09',datumText:'9. Mai 2027',kategorie:'Elias’ Notizen',
       titel:'Die zwei sind für mich',
-      text:'Völki trifft zweimal und bedankt sich nach dem Spiel für den Rückhalt während seiner Verletzung. Elias ringt mit einer Antwort. Nele fällt etwas auf, das ihm wochenlang entgangen ist.',
+      text:'Völki fehlen noch zwei Tore bis zur 30. Daniel Flick will bei seinem Debüt unbedingt die Null halten. Und Elias erfährt auf der Rückfahrt, was Jakob über ihn gesagt hat.',
       link:'notizen.html#notiz-2027-05-09'
     },
     {
