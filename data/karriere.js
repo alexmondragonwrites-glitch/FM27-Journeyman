@@ -15,7 +15,7 @@ window.FM_KARRIERE={
   },
 
   /* Der Export vom 28. Januar enthält noch beide Probespieler. Beide haben keinen Vertrag erhalten und bleiben aus der Kaderanzeige herausgefiltert. Simone Cannizzaro ist seit dem 26. März zum Probetraining da. */
-  probetraining:['Serhat Yüksel','Ignacio Cuffaro','Simone Cannizzaro','Illia Vdovychenko'],
+  probetraining:['Serhat Yüksel','Ignacio Cuffaro','Simone Cannizzaro','Illia Vdovychenko','Serkan Temin','David Siebert','Andrew Johnson'],
 
   /* Eine Zeile je Verein. Ohne "bis" läuft die Station, dann gelten ihre Farben auf der ganzen Seite. */
   stationen:[
@@ -968,6 +968,11 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-05',datumText:'Ende Mai 2027',kategorie:'Verein',sortDatum:'2027-05-30',
+      titel:'Lohne und Wilhelmshaven steigen auf',
+      text:'Der Meister und der Zweite der Oberliga Niedersachsen spielen in der neuen Saison beide in der Regionalliga. In der Oberliga hat Lohne in Wilhelmshaven 2:0 gewonnen und das Rückspiel zu Hause 0:1 verloren.'
+    },
     {
       datum:'2027-05-16',datumText:'Saison 2026/27',kategorie:'Saisonrückblick',sortDatum:'2027-05-16T23:30',
       titel:'Meister 2026/27: die Saison in Bildern',

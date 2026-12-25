@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "16. Mai 2027",
+ "stand": "30. Mai 2027",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
@@ -692,10 +692,18 @@ window.FM_SPIELSTAND={
    [
     "Luke Bodnar",
     "LV",
-    26,
+    27,
     26,
     1,
     1
+   ],
+   [
+    "Andrew Johnson",
+    "IV",
+    23,
+    0,
+    0,
+    0
    ],
    [
     "Christian Düker",
@@ -762,6 +770,14 @@ window.FM_SPIELSTAND={
     2
    ],
    [
+    "Serkan Temin",
+    "DM",
+    26,
+    0,
+    0,
+    0
+   ],
+   [
     "Kai Westerhoff",
     "LM",
     32,
@@ -796,9 +812,17 @@ window.FM_SPIELSTAND={
    [
     "Ilias Splinter",
     "ZM",
-    21,
+    22,
     11,
     5,
+    0
+   ],
+   [
+    "David Siebert",
+    "RM",
+    26,
+    0,
+    0,
     0
    ],
    [
@@ -812,7 +836,7 @@ window.FM_SPIELSTAND={
    [
     "Lucas Reis",
     "LA",
-    27,
+    28,
     11,
     1,
     4
@@ -820,7 +844,7 @@ window.FM_SPIELSTAND={
    [
     "Pedro Fonseca",
     "LA, RA",
-    29,
+    30,
     10,
     3,
     5
