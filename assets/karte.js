@@ -53,12 +53,13 @@
   }
   /* --- Auswärtsfahrten --- */
   const jeOrt=new Map(),fahrten=(window.FM_SPIELE||[]).filter(s=>!s[1]&&O.orte[O.gegner[s[2]]]);
+  const ohneOrt=[...new Set((window.FM_SPIELE||[]).filter(s=>!s[1]&&!O.orte[O.gegner[s[2]]]).map(s=>s[2]))];   // Ort fehlt noch in data/orte.js
   for(const s of fahrten){const o=O.gegner[s[2]];jeOrt.set(o,[...(jeOrt.get(o)||[]),s]);}
   const zahl=a=>fahrten.filter(s=>ausgang(s)===a).length,strecke=fahrten.reduce((n,s)=>n+2*km(heute.lage,O.orte[O.gegner[s[2]]]),0);
   const berichte=new Set((K.presse||[]).map(p=>p.datum));
-  const nordwest=[{ort:heute.ort,lage:heute.lage,art:'jetzt',html:`<h2>${fahrten.length} Fahrten</h2><p class="wk-zeit">seit ${fahrten.length?tag(fahrten[0][0]):''}</p><p>${zahl('sieg')} Siege, ${zahl('remis')} Unentschieden, ${zahl('niederlage')} ${zahl('niederlage')===1?'Niederlage':'Niederlagen'}. Hin und zurück sind das ${ganz(Math.round(strecke/10)*10)} Kilometer Luftlinie.</p><ul class="wk-legende"><li class="sieg">Sieg</li><li class="remis">Unentschieden</li><li class="niederlage">Niederlage</li></ul>`},
+  const nordwest=[{ort:heute.ort,lage:heute.lage,art:'jetzt',html:`<h2>${fahrten.length} Fahrten</h2><p class="wk-zeit">seit ${fahrten.length?tag(fahrten[0][0]):''}</p><p>${zahl('sieg')} Siege, ${zahl('remis')} Unentschieden, ${zahl('niederlage')} ${zahl('niederlage')===1?'Niederlage':'Niederlagen'}. Hin und zurück sind das ${ganz(Math.round(strecke/10)*10)} Kilometer Luftlinie.${ohneOrt.length?` Noch ohne Punkt auf der Karte: ${ohneOrt.map(esc).join(', ')}.`:''}</p><ul class="wk-legende"><li class="sieg">Sieg</li><li class="remis">Unentschieden</li><li class="niederlage">Niederlage</li></ul>`},
     ...[...jeOrt].map(([ort,sp])=>({ort,lage:O.orte[ort],art:ausgang(sp.at(-1)),weg:heute.lage,
-      html:`<h2>${esc(ort)}</h2><p class="wk-zeit">${ganz(km(heute.lage,O.orte[ort]))} Kilometer Luftlinie</p>${sp.map(s=>`<p><strong>${esc(s[2])} – Lohne ${s[4]}:${s[3]}</strong><br>${tag(s[0])}${s[6]?`, ${s[6][1]}:${s[6][0]} im Elfmeterschießen`:''}<br><a href="spiel.html?tag=${s[0]}">Spiel in 3D</a>${berichte.has(s[0])?` <a href="spielberichte.html#presse-${s[0]}">Bericht</a>`:''}</p>`).join('')}`}))];
+      html:`<h2>${esc(ort)}</h2><p class="wk-zeit">${ganz(km(heute.lage,O.orte[ort]))} Kilometer Luftlinie</p>${sp.map(s=>`<p><strong>${esc(s[2])} – ${esc(s[7]||'Lohne')} ${s[4]}:${s[3]}</strong><br>${tag(s[0])}${s[6]?`, ${s[6][1]}:${s[6][0]} im Elfmeterschießen`:''}<br><a href="spiel.html?tag=${s[0]}">Spiel in 3D</a>${berichte.has(s[0])?` <a href="spielberichte.html#presse-${s[0]}">Bericht</a>`:''}</p>`).join('')}`}))];
 
   const SICHT={europa,nordwest};
   for(const [name,punkte] of Object.entries(SICHT)){

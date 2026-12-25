@@ -25,7 +25,7 @@
   function navigation(){
     const nav=$('.main-nav');
     if(!nav)return;
-    const aktivSeite={'stadt.html':'karriere.html','rueckblick-2026-27.html':'saison.html','wintertelefonate.html':'karriere.html','wintertransfers.html':'karriere.html','toennies-abschied.html':'karriere.html','trophaeen.html':'karriere.html'}[seite]||seite;
+    const aktivSeite={'wohnung.html':'privatleben.html','stadt.html':'karriere.html','rueckblick-2026-27.html':'saison.html','wintertelefonate.html':'karriere.html','wintertransfers.html':'karriere.html','toennies-abschied.html':'karriere.html','trophaeen.html':'karriere.html'}[seite]||seite;
     nav.setAttribute('aria-label','Hauptnavigation');
     nav.innerHTML=[['index.html','Start'],['saison.html','Saison'],['dossier.html','Mannschaft'],['spielberichte.html','Spielberichte'],['notizen.html','Notizen'],['karriere.html','Karriere'],['trainer.html','Trainer'],['privatleben.html','Privatleben']]
       .map(([href,name])=>`<a href="${href}"${href===aktivSeite?' class="active"':''}${href===seite?' aria-current="page"':''}>${name}</a>`).join('');
@@ -417,3 +417,10 @@
   springe();
   addEventListener('hashchange',springe);
 })();
+
+/* Fehlt zu einem Spieler oder Bericht noch das Bild, springt ein schlichtes ein. So bleibt die Seite vollständig, bis das echte da ist. */
+addEventListener('error',e=>{
+  const b=e.target,m=b?.tagName==='IMG'&&!b.dataset.ersatz&&/assets\/bilder\/(spieler|presse)\//.exec(b.src);
+  if(!m)return;
+  b.dataset.ersatz='1';b.removeAttribute('srcset');b.src=m[1]==='spieler'?'assets/bilder/spieler/ohne-figur.webp':'assets/bilder/presse/ohne-bild.webp';
+},true);

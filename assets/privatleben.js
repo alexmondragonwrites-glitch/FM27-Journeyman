@@ -57,7 +57,7 @@ window.FM_PRIVAT_RENDER = (k,{esc:e,tabelle}) => {
   set('wohnen',[...orte].reverse().map((w,i)=>{
     const g=n=>geld(w.waehrung,n);
     return kopf(i?'Früherer Wohnort':'Aktueller Wohnort',w.ort+' – '+w.land)+
-      `<div class="pv-grid"><div><h3>Seit ${datum(w.ab)}</h3>${w.text.map(t=>`<p>${e(t)}</p>`).join('')}</div>
+      `<div class="pv-grid"><div><h3>Seit ${datum(w.ab)}</h3>${w.text.map(t=>`<p>${e(t)}</p>`).join('')}${w.seite?`<p><a href="${e(w.seite)}"><strong>Rundgang durch die Wohnung</strong></a></p>`:''}</div>
       <aside class="pv-box"><h3>${e(w.art)}</h3>${paare([['Wohnfläche',w.flaeche+' m²'],['Zimmer',w.zimmer],['Kaltmiete',g(w.kalt)],['Warmmiete',g(w.warm)],['Mietkaution',g(w.kaution)],['Mobilität',w.mobil]])}</aside></div>`;
   }).join(''));
   const jobs=k.stationen.filter(s=>s.vertrag&&iso(s.von)&&iso(s.von)<=heute);

@@ -3,7 +3,7 @@
   const TEXTE=window.FM_SPIELER_TEXTE||{},D=window.FM_SPIELER,T=TEXTE[D?.kurzname],$=(s,e=document)=>e.querySelector(s);
   const ort=$('#dossier');
   const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  const bild=(k,name,mehr='')=>`<img src="assets/bilder/spieler/${k}.webp" alt="${esc(name)} von hinten im Lohner Trikot" ${mehr}>`;
+  const bild=(k,name,mehr='')=>`<img src="assets/bilder/spieler/${k}.webp" alt="${esc(name)} von hinten im Trikot" ${mehr}>`;
 
   /* Ohne Namen in der Adresse: die ganze Mannschaft */
   const REIHEN=['Tor','Abwehr','Mittelfeld','Angriff','Abgänge'];
@@ -12,7 +12,7 @@
     document.body.classList.add('do-alle');
     const karte=([k,t],i)=>`<li><a href="dossier.html?name=${k}">${bild(k,`${t.vorname} ${t.nachname}`,i>5?'loading="lazy"':'')}<span><small>${esc(t.vorname)}</small><b>${esc(t.nachname)}</b><em>${esc(t.rolle)}</em></span></a></li>`;
     let nr=0;
-    ort.innerHTML=`<header class="mannschaft-kopf"><h1>Die Mannschaft</h1><p>Der Lohner Kader für die Regionalliga und vier, die in der Meistersaison dabei waren.</p></header>
+    ort.innerHTML=`<header class="mannschaft-kopf"><h1>Die Mannschaft</h1><p>Der Kader von heute und alle, die unter Elias dabei waren.</p></header>
     ${REIHEN.map(r=>`<section class="mannschaft"><h2>${r}</h2><ul>${Object.entries(TEXTE).filter(([,t])=>t.reihe===r).map(e=>karte(e,nr++)).join('')}</ul></section>`).join('')}
     <p class="section-wrap do-hinweis">Die Figuren sind gestaltet: Gesicht, Haare und Trikot beschreibt der Spielstand nicht.</p>`;
     return;
@@ -126,18 +126,18 @@
     <h1><span class="vor">${esc(T.vorname)}</span> <span class="nach" style="--n:${Math.max(7,T.nachname.length)}">${esc(T.nachname)}</span></h1>
     ${bild(D.kurzname,D.name,'class="do-figur"')}
     <div class="do-vorn">
-      <p class="do-zeile">${esc(T.zeile)}</p>
+      ${T.zeile?`<p class="do-zeile">${esc(T.zeile)}</p>`:''}
       <p class="do-zahl"><strong>${T.zahl[0]}</strong><span>${esc(T.zahl[1])}</span></p>
     </div>
   </section>
   <dl class="do-akte">${akte.map(([a,b])=>`<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>
-  <section class="section-wrap do-geschichte"><h2>${esc(T.kopf)}</h2><div>${T.text.map(p=>`<p>${esc(p)}</p>`).join('')}</div></section>
+  ${T.text.length?`<section class="section-wrap do-geschichte"><h2>${esc(T.kopf)}</h2><div>${T.text.map(p=>`<p>${esc(p)}</p>`).join('')}</div></section>`:''}
   ${liga&&dabei.length?leistung()+saison():''}
 
   <section class="do-attribute"><div class="section-wrap">
     <h2>${weg?'Was er konnte':'Was er kann'}</h2>
     <ul class="staerken">${T.staerken.map(n=>{const a=wert(n);return `<li><strong>${a.wert}</strong><div><b>${esc(n)}</b><span>${wort(a.wert)}</span><small>${rang(a)}</small></div></li>`;}).join('')}</ul>
-    <div class="gruppen${tw?' vier':''}">${gruppen.map(g=>`<section><h3>${g.titel}</h3><p>${esc(T.worte[g.titel]||'')}</p>
+    <div class="gruppen${tw?' vier':''}">${gruppen.map(g=>`<section><h3>${g.titel}</h3>${T.worte[g.titel]?`<p>${esc(T.worte[g.titel])}</p>`:''}
       <ul>${[...g.werte].sort((a,b)=>b.wert-a.wert).map(zeile).join('')}</ul></section>`).join('')}</div>
     <p class="klein">Skala von 1 bis 20: ab 15 herausragend, ab 13 stark, ab 11 gut, ab 9 ordentlich, ab 6 mäßig, darunter schwach.${tw?' Neigungen zeigen, wie oft er etwas tut.':''} Der Strich im Balken ist der Schnitt der ${D.vergleich} ${feld} ${damals}.${alle.some(a=>a.neu)?` Plus und Minus zeigen die Veränderung seit ${MONATE[D.attribute_seit.slice(5,7)-1]} ${D.attribute_seit.slice(0,4)}.`:''} Stand ${tag(D.stand)}.</p>
   </div></section>

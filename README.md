@@ -17,6 +17,7 @@ Online: https://alexmondragonwrites-glitch.github.io/FM27-Journeyman/ (GitHub Pa
 | `data/karriere.js` | **hier wird gepflegt**, was sich im Lauf der Karriere ändert |
 | `lore/elias-van-der-meer.md` | Dossier des Spielers im Wortlaut, verbindlich |
 | `data/spielstand.js` | schreibt der Monitor aus dem Spielstand, nicht von Hand ändern |
+| `data/wohnung.js` | Rundgang durch Elias’ Wohnung (`wohnung.html`): Plätze, Woche, Jahr. Modell aus `buehne/wohnung.py` (lokal), Möbelmodelle Poly Haven (CC0) |
 | `data/staedte.js` | Stadtporträts Lohne und Rotterdam (`stadt.html`): Orte, Zahlen, Texte, Quellen. Modelle aus Daten von OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL) |
 | `data/orte.js` | Orte für die Karte auf `karriere.html` (Stationen, Angebote, Auswärtsgegner); Kartengrundlage Natural Earth, gemeinfrei |
 | `assets/zeitung.js` | Titelblatt und Archiv der Spielberichte, Texte aus `presse` in `karriere.js`, Bildzeilen aus `data/pressefotos.js` |
@@ -24,6 +25,7 @@ Online: https://alexmondragonwrites-glitch.github.io/FM27-Journeyman/ (GitHub Pa
 | `trophaeen.html` | Trophäenschrank (`vitrine` und `traeume` in `karriere.js`) und Rekordtafel |
 | `data/rekorde.js` | Bestwerte der Pflichtspiele, schreibt `monitor/rekorde.py` |
 | `data/saisons.js` | abgeschlossene Saisons, archiviert der Monitor beim Saisonwechsel |
+| `data/spieler/kader.js` | schreibt `monitor/dossier.py`: Spieler ohne eigenen Text und Abgänge |
 | `monitor/` | liest neben dem Spiel jeden neuen Spielstand, Start mit `monitor/START.bat` (Anleitung: `monitor/README.md`) |
 | `taktik/` | Taktikblätter je Verein, aus den Attributen des Kaders abgeleitet |
 | `BRIEFING.md` | Briefing des Monitors, freigegeben am 19.12.2026 |
@@ -71,3 +73,10 @@ In `data/privatleben.js` neue Einträge anhängen und frühere Stände stehen la
 - `start` beschreibt die einmaligen Umzugsbuchungen. Die Kaution bleibt gebunden. Unter `staende` für jeden belegten Monats- oder Jahresabschluss ein Objekt mit `ab`, `waehrung`, `bank`, `kaution`, `wertpapiere`, `immobilien`, `schulden` und `hinweis` eintragen. Alle Beträge als positive Bestände oder null Euro (Zahl 0) erfassen. Schulden werden abgezogen. Optional nennt `betrag` die vorzeichenbehaftete Kontobewegung. Bei Währungswechsel beginnt eine eigene Kurve ohne automatische Umrechnung.
 - `beziehungen` enthält je Beziehung Beginn, optionales Ende, Texte und optional einen eigenen Status. Ohne laufende Beziehung erscheint Single. Die private Chronik steht unabhängig davon unter `ereignisse` als Liste aus Datum, Ereignis und optionalem Datumstext.
 - Das letzte belegte Vermögen gilt bis zum nächsten Eintrag. Weder Rechnerzeit noch Monatsüberschuss erzeugen Buchungen. Alle Angaben sind öffentlich sichtbare Rollenspieldaten der fiktiven Figur.
+
+## Was von selbst läuft
+
+Der Monitor ruft nach jedem neuen Spielstand `monitor/ablauf.py` auf (von Hand: `SEITE_AUFFRISCHEN.bat`). Es schreibt 3D-Spielseiten, Dossiers und Rekorde neu, nur lokal.
+Fehlen Text, Pressebild, Figur oder Ort, zeigt die Seite einen schlichten Ersatz. Von Hand kommen: Berichte, Notizen und Chronik (`data/karriere.js`), Überschriften zu Spielen (`data/spiele/texte.js`), Dossiertexte (`data/spieler/texte.js`), Orte neuer Gegner (`data/orte.js`), Pressebilder und Figuren (`buehne/`).
+
+Vor jedem Hochladen: `SEITE_PRUEFEN.bat` (oder `node monitor/seite_pruefen.js`). Fehler müssen weg, die Liste „OFFEN“ nennt fehlende Handarbeit.

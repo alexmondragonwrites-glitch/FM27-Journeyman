@@ -1,0 +1,38 @@
+/* Elias' Wohnung (assets/wohnung.js), nutzt Zahlen und Leben-Abschnitt aus stadt.css */
+.wohnung{position:relative;background:#02060f;color:#fff;--gold:#ffd88a}
+.wo-buehne{position:relative;overflow:hidden;height:min(50vw,820px)}
+.wo-raum{position:absolute;left:0;top:0;width:100%;aspect-ratio:16/9;transform-origin:0 0;--z:1}
+.wo-raum.bereit{transition:transform 1.1s cubic-bezier(.3,.7,.15,1)}
+.wo-raum img{display:block;width:100%;height:100%}
+.wo-buehne::after{content:"";position:absolute;inset:auto 0 0;height:22%;pointer-events:none;background:linear-gradient(transparent,#02060f)}
+.wo-punkt{position:absolute;width:0;height:0;padding:0;border:0;background:none;color:#fff;font-family:inherit;font-size:1rem;font-weight:700;line-height:1.2;cursor:pointer;transform:scale(calc(1/var(--z)))}
+.wo-punkt::before{content:"";position:absolute;inset:-22px}
+.wo-punkt i{position:absolute;left:-9px;top:-9px;width:18px;height:18px;box-sizing:border-box;border-radius:50%;background:var(--gold);border:3px solid #02060f;box-shadow:0 0 0 2px var(--gold)}
+.wo-punkt span{position:absolute;left:0;top:17px;transform:translateX(-50%);padding:3px 9px;border-radius:3px;background:rgba(2,6,15,.86);white-space:nowrap}
+.wo-punkt:is(:hover,[aria-pressed=true]) i{background:#fff}
+.wo-punkt:focus-visible{outline:0}.wo-punkt:focus-visible i{outline:3px solid #fff;outline-offset:5px}
+.nah .wo-punkt[aria-pressed=true]:not(:focus-visible) i,.nah .wo-punkt[aria-pressed=true] span{display:none}
+.wo-punkt.rechts span{left:17px;top:0;transform:translateY(-50%)}
+.wo-text{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,5vw,80px);align-items:start;margin-top:clamp(-70px,-4vw,-20px);padding-bottom:clamp(36px,4vw,60px);z-index:1}
+.wo-text h1{margin:0;font-size:clamp(2.5rem,5.4vw,5.2rem);line-height:.96;letter-spacing:-.055em;text-wrap:balance}
+.wo-knoepfe{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.wo-knoepfe button{min-height:46px;padding:0 20px;border:2px solid #fff;border-radius:3px;background:none;color:#fff;font-family:inherit;font-size:1rem;font-weight:750;cursor:pointer}
+.wo-knoepfe #weiter{border-color:var(--gold);background:var(--gold);color:#071a3a}.wo-knoepfe button[hidden]{display:none}
+.wo-knoepfe button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#tafel{min-height:15.5rem}#tafel h2{margin:0;font-size:clamp(1.6rem,2.4vw,2.2rem);letter-spacing:-.03em;line-height:1.1}
+#tafel p{max-width:60ch;margin:12px 0 0;font-size:1.08rem;line-height:1.6}#tafel a{color:var(--gold);font-weight:700;text-underline-offset:4px}
+.wohnung .wo-zeile{color:#c4d5ec;font-weight:650}#tafel .wo-zeile{margin-top:6px}
+.wo-donnerstag{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.wo-donnerstag figure{margin:0}.wo-donnerstag img{display:block;width:100%;height:auto}.wo-donnerstag figcaption{margin-top:8px;font-size:.9rem;color:#4a5b6b}
+:is(.wo-donnerstag,.wo-jahr) h2{margin:0 0 22px;font-size:clamp(2rem,3.8vw,3.5rem);line-height:1;letter-spacing:-.05em;text-wrap:balance}
+:is(.wo-donnerstag,.wo-jahr) p{max-width:62ch;margin:0 0 14px;font-size:1.08rem;line-height:1.65}
+:is(.wo-donnerstag,.wo-jahr) a{color:#1f55a7;font-weight:700;text-underline-offset:4px}
+.wo-woche article{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:20px;padding:22px 0;border-top:1px solid rgba(255,255,255,.28)}
+.wo-woche article:first-child{padding-top:0;border:0}
+.wo-woche h3{margin:0;font-size:1.3rem;line-height:1.3}.wo-woche article p{margin:0 0 8px}.wo-woche .wo-zeile{color:#c4d5ec}.wo-woche a{color:#ffd88a;font-weight:700;text-underline-offset:4px}
+.wo-jahr ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px clamp(24px,4vw,56px);margin:0 0 44px;padding:0;list-style:none}
+.wo-jahr li{padding-top:16px;border-top:3px solid #1f55a7}.wo-jahr h3{margin:0 0 8px;font-size:1.25rem}
+.wo-jahr .wo-hinweis{max-width:90ch;font-size:.93rem;line-height:1.6;color:#4a5b6b}.wo-hinweis a{color:inherit;font-weight:400}
+@media(max-width:1000px){.wo-buehne{height:62vw}.wo-raum{width:112%}.wo-jahr ol{grid-template-columns:1fr 1fr}.wo-punkt{font-size:.88rem}}
+@media(max-width:700px){.wo-buehne{height:72vw}.wo-raum{width:124%}.wo-punkt span{display:none}.wo-punkt i{left:-8px;top:-8px;width:16px;height:16px}.wo-text,.wo-donnerstag,.wo-jahr ol{grid-template-columns:1fr}.wo-text{margin-top:-8px}.wo-text>div:first-child{display:contents}.wo-knoepfe{order:3;margin-top:0}.wo-text h1{order:0}#tafel{order:2;min-height:0}.wo-woche article{grid-template-columns:1fr;gap:4px}}
+@media(prefers-reduced-motion:reduce){.wo-raum.bereit{transition:none}}

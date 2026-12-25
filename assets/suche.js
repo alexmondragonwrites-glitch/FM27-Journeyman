@@ -28,9 +28,9 @@
       liste.push({art,titel,neben,link,datum,bild,text,t:einfach(titel),n:einfach(`${neben} ${zahlen(datum)}`).s,k:text.map(einfach)});
     };
     for(const [k,s] of Object.entries(T))dazu('Spieler',`${s.vorname} ${s.nachname}`.trim(),s.rolle,[s.zeile,...(s.text||[]),...Object.values(s.worte||{}),...(s.momente||[]).map(m=>`${m[1]}. ${m[2]}`)],`dossier.html?name=${k}`,'',`assets/bilder/spieler/${k}.webp`);
-    for(const [d,heim,gegner,wir,sie,,elf] of window.FM_SPIELE||[]){
+    for(const [d,heim,gegner,wir,sie,,elf,verein='Lohne'] of window.FM_SPIELE||[]){
       const x=X[d]||{};
-      dazu('Spiele',heim?`Lohne – ${gegner} ${wir}:${sie}`:`${gegner} – Lohne ${sie}:${wir}`,`${tag(d)}${elf?', Elfmeterschießen':''}`,[x.kopf,x.unterzeile,...Object.values(x.titel||{}),...Object.values(x.texte||{}),x.schluss&&`${x.schluss.titel}. ${x.schluss.text}`],`spiel.html?tag=${d}`,d);
+      dazu('Spiele',heim?`${verein} – ${gegner} ${wir}:${sie}`:`${gegner} – ${verein} ${sie}:${wir}`,`${tag(d)}${elf?', Elfmeterschießen':''}`,[x.kopf,x.unterzeile,...Object.values(x.titel||{}),...Object.values(x.texte||{}),x.schluss&&`${x.schluss.titel}. ${x.schluss.text}`],`spiel.html?tag=${d}`,d);
     }
     for(const p of K.presse||[])dazu('Berichte',p.titel,`${p.blatt}, ${tag(p.datum)}`,[p.unterzeile,...p.text,p.daten],`spielberichte.html#presse-${p.datum}`,p.datum);
     for(const n of K.notizen||[])dazu('Notizen',n.titel,`${n.ort}, ${n.datumText}`,n.text,`notizen.html#notiz-${n.datum}`,n.datum);
@@ -44,6 +44,7 @@
       ['Trainerdossier','Elias van der Meer','trainer.html','Elias Trainer Taktik Spielidee Attribute Lebenslauf'],
       ['Karriere','Stationen, Bewerbungen und Lizenzen','karriere.html','Vertrag Gehalt Lizenz Bewerbung Träume Titel Karte Europakarte Auswärtsfahrten Kilometer'],
       ['Lohne','Stadtporträt: Stadion, Wohnung, Einwohner','stadt.html?ort=lohne','Lohne Stadt Einwohner Stadtteile Stadion Bahnhof Museum Wohnung'],
+      ['Elias’ Wohnung','Rundgang durch die Wohnung in Lohne','wohnung.html','Wohnung Zuhause Küche Schreibtisch Balkon Gitarre Alltag Donnerstag Nele'],
       ['Rotterdam','Stadtporträt: Het Kasteel, Hafen, Einwohner','stadt.html?ort=rotterdam','Rotterdam Stadt Einwohner Sparta Kasteel Spangen Hafen Euromast'],
       ['Privatleben','Wohnung und Budget','privatleben.html','Wohnung Miete Budget Ersparnisse Nele'],
       ['Die Wintertransfers','Telefonate im Winter','wintertelefonate.html','Fonseca Reis Splinter Transfer'],
@@ -197,7 +198,7 @@
     if(eintraege){zeige();return;}
     lage.textContent='Lädt …';
     try{
-      await Promise.all([lade('data/spieler/texte.js',()=>window.FM_SPIELER_TEXTE),lade('data/spiele/liste.js',()=>window.FM_SPIELE),lade('data/spiele/texte.js',()=>window.FM_SPIELTEXTE)]);
+      await Promise.all([lade('data/spieler/texte.js',()=>window.FM_SPIELER_TEXTE).then(()=>lade('data/spieler/kader.js',()=>window.FM_KADER)),lade('data/spiele/liste.js',()=>window.FM_SPIELE),lade('data/spiele/texte.js',()=>window.FM_SPIELTEXTE)]);
       lage.textContent='';
       sammle();zeige();
     }catch(fehler){lage.textContent='Die Suche konnte ihre Daten nicht laden. Lade die Seite neu und versuch es noch einmal.';}

@@ -3,7 +3,7 @@ window.FM_PRIVAT = {
   wohnorte: [{
     ab:'2026-08', ort:'Lohne (Oldenburg)', land:'Deutschland', waehrung:'EUR',
     kalt:500, warm:680, kaution:1500, flaeche:52, zimmer:2,
-    art:'Mietwohnung in Zentrumsnähe', mobil:'Kein eigenes Auto',
+    art:'Mietwohnung in Zentrumsnähe', mobil:'Kein eigenes Auto', seite:'wohnung.html',
     text:[
       'Zum ersten Mal richtet Elias in Deutschland einen eigenen Haushalt ein. Im hellen Wohnzimmer fällt das Licht vom Balkon auf den Holzboden. Am Schreibtisch hält er Spielszenen an, spult zurück und zeichnet Laufwege nach. Die akustische Gitarre lehnt am Bücherregal. Für die Kunstdrucke sucht er noch den richtigen Platz.',
       'Geboren ist er in Rotterdam. Die humanitäre Arbeit seiner Eltern führte ihn schon als Kind von Land zu Land. In Europas alten Städten kann er Stunden damit verbringen, Fassaden zu studieren und sich auf dem Weg zu einem Konzert in den Gassen zu verlieren.',

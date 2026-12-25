@@ -6,12 +6,14 @@
   const alle=[...(window.FM_KARRIERE?.presse||[])].sort((a,b)=>b.datum.localeCompare(a.datum));   // neueste zuerst
   const blatt=document.getElementById('ausgabe'),liste=document.getElementById('archivliste'),vor=document.getElementById('vorige'),nach=document.getElementById('naechste');
   if(!alle.length||!blatt)return;
+  /* Noch kein eigenes Pressebild: das Stadion */
+  const bild=(p,klein='')=>`assets/bilder/presse/${FOTOS[p.datum]?p.datum:'ohne-bild'}${klein}.webp`;
   const ziel=p=>`#presse-${p.datum}`;
   const tag=d=>{const [,m,t]=d.split('-');return `${+t}. ${MONATE[m-1]}`;};
   const partie=p=>{
     const s=SPIELE.get(p.datum);if(!s)return null;
-    const [,heim,gegner,wir,sie,,elf]=s;
-    return {links:heim?'Lohne':gegner,rechts:heim?gegner:'Lohne',stand:heim?`${wir}:${sie}`:`${sie}:${wir}`,elf:elf?(heim?elf:[...elf].reverse()).join(':'):''};
+    const [,heim,gegner,wir,sie,,elf,verein='Lohne']=s;
+    return {links:heim?verein:gegner,rechts:heim?gegner:verein,stand:heim?`${wir}:${sie}`:`${sie}:${wir}`,elf:elf?(heim?elf:[...elf].reverse()).join(':'):''};
   };
   /* „LOHNE. Text“ → Ortsmarke hervorheben */
   const absatz=t=>{const m=/^([A-ZÄÖÜẞ][A-ZÄÖÜẞ\-/ ]{2,}\.)\s/.exec(t);return m?`<p><b class="ortsmarke">${esc(m[1])}</b> ${esc(t.slice(m[0].length))}</p>`:`<p>${esc(t)}</p>`;};
@@ -20,7 +22,7 @@
     const teile=String(t||'').split(/(?<=\.)\s+(?=[A-ZÄÖÜx][^.:]{1,42}:\s)/);
     return teile.map(x=>{const m=/^([^.:]{2,43}):\s+([\s\S]+)$/.exec(x);return m?`<div><dt>${esc(m[1])}</dt><dd>${esc(m[2].replace(/\.$/,''))}</dd></div>`:`<div><dd>${esc(x)}</dd></div>`;}).join('');
   };
-  const anreisser=p=>`<li><a href="${ziel(p)}">${FOTOS[p.datum]?`<img src="assets/bilder/presse/${p.datum}-klein.webp" width="420" height="280" loading="lazy" alt="">`:''}<strong>${esc(p.titel)}</strong><span>${tag(p.datum)}</span></a></li>`;
+  const anreisser=p=>`<li><a href="${ziel(p)}"><img src="${bild(p,'-klein')}" width="420" height="280" loading="lazy" alt=""><strong>${esc(p.titel)}</strong><span>${tag(p.datum)}</span></a></li>`;
 
   function zeige(p,wechsel){
     const i=alle.indexOf(p),s=partie(p),foto=FOTOS[p.datum],sonder=/Sonderausgabe/.test(p.blatt),nummer=alle.length-i;
@@ -29,7 +31,7 @@
     blatt.innerHTML=`<header class="blattkopf"><p class="blattname">${esc(p.blatt.replace(/ · Sonderausgabe$/,''))}</p><p class="blattzeile"><span>${esc(p.erschienen)}</span>${sonder?'<strong>Sonderausgabe</strong>':''}<span>Ausgabe ${nummer}</span></p></header>
 <h2>${esc(p.titel)}</h2><p class="unterzeile">${esc(p.unterzeile)}</p>
 <div class="satz">
-${foto?`<figure><img src="assets/bilder/presse/${p.datum}.webp" width="1200" height="800" alt=""><figcaption>${esc(foto)}</figcaption></figure>`:''}
+<figure><img src="${bild(p)}" width="1200" height="800" alt=""><figcaption>${esc(foto||'Symbolbild: das Heinz-Dettmer-Stadion unter Flutlicht.')}</figcaption></figure>
 <div class="spalten">${p.text.map(absatz).join('')}</div>
 <aside>${s?`<div class="endstand"><span>${esc(s.links)}</span><strong>${s.stand}</strong><span>${esc(s.rechts)}</span>${s.elf?`<small>${s.elf} im Elfmeterschießen</small>`:''}</div>`:''}
 ${p.daten?`<h3>${s?'Zahlen zum Spiel':'Zum Thema'}</h3><dl>${zahlen(p.daten)}</dl>`:''}
@@ -47,7 +49,7 @@ ${nachbarn.length?`<h3>Aus anderen Ausgaben</h3><ul class="anreisser">${nachbarn
 
   liste.innerHTML=`<ul>${alle.map(q=>{
     const s=partie(q);
-    return `<li><a href="${ziel(q)}"><span class="mini${/Sonderausgabe/.test(q.blatt)?' sonder':''}"><span class="mini-kopf">${esc(q.blatt.replace(/ · .*/,''))}</span><strong>${esc(q.titel)}</strong>${FOTOS[q.datum]?`<img src="assets/bilder/presse/${q.datum}-klein.webp" width="420" height="280" loading="lazy" alt="">`:''}<i aria-hidden="true"></i></span><span class="mini-fuss">${s?`<b>${esc(s.links)} – ${esc(s.rechts)} ${s.stand}</b>`:''}<span>${tag(q.datum)} ${q.datum.slice(0,4)}</span></span></a></li>`;
+    return `<li><a href="${ziel(q)}"><span class="mini${/Sonderausgabe/.test(q.blatt)?' sonder':''}"><span class="mini-kopf">${esc(q.blatt.replace(/ · .*/,''))}</span><strong>${esc(q.titel)}</strong><img src="${bild(q,'-klein')}" width="420" height="280" loading="lazy" alt=""><i aria-hidden="true"></i></span><span class="mini-fuss">${s?`<b>${esc(s.links)} – ${esc(s.rechts)} ${s.stand}</b>`:''}<span>${tag(q.datum)} ${q.datum.slice(0,4)}</span></span></a></li>`;
   }).join('')}</ul>`;
 
   let jetzt=null;
