@@ -43,6 +43,8 @@
       ['Mannschaft','Alle Dossiers','dossier.html','Kader Spieler Aufstellung'],
       ['Trainerdossier','Elias van der Meer','trainer.html','Elias Trainer Taktik Spielidee Attribute Lebenslauf'],
       ['Karriere','Stationen, Bewerbungen und Lizenzen','karriere.html','Vertrag Gehalt Lizenz Bewerbung Träume Titel Karte Europakarte Auswärtsfahrten Kilometer'],
+      ['Lohne','Stadtporträt: Stadion, Wohnung, Einwohner','stadt.html?ort=lohne','Lohne Stadt Einwohner Stadtteile Stadion Bahnhof Museum Wohnung'],
+      ['Rotterdam','Stadtporträt: Het Kasteel, Hafen, Einwohner','stadt.html?ort=rotterdam','Rotterdam Stadt Einwohner Sparta Kasteel Spangen Hafen Euromast'],
       ['Privatleben','Wohnung und Budget','privatleben.html','Wohnung Miete Budget Ersparnisse Nele'],
       ['Die Wintertransfers','Telefonate im Winter','wintertelefonate.html','Fonseca Reis Splinter Transfer'],
       ['Drei Anrufe im Winter, sechs Tore im Frühling','Artikel','wintertransfers.html','Fonseca Reis Splinter Transfer'],

@@ -1,5 +1,26 @@
 /* Karte auf der Karriereseite: Elias' Stationen in Europa und Lohnes Auswärtsfahrten. Orte aus data/orte.js, Spiele aus data/spiele/liste.js */
 (()=>{
+  /* Beschriftung rechts, links, unten oder oben, wo sie nichts verdeckt */
+  window.FM_KARTE_BESCHRIFTE=function(el,ebene){
+    const belegt=[],bild=el.querySelector('.wk-bild'),rand=bild.getBoundingClientRect(),knoepfe=[...ebene.querySelectorAll('.wk-punkt')];
+    const w=ebene.offsetWidth,h=ebene.offsetHeight,ex=ebene.offsetLeft,ey=ebene.offsetTop;
+    const orte=knoepfe.map(b=>[ex+parseFloat(b.style.left)*w/100,ey+parseFloat(b.style.top)*h/100]);
+    orte.forEach(([x,y])=>belegt.push([x-9,y-9,x+9,y+9]));
+    const text=el.querySelector('.wk-text').getBoundingClientRect(),wahl=[];
+    if(getComputedStyle(el.querySelector('.wk-text')).position==='absolute')belegt.push([text.left-rand.left,text.top-rand.top,text.right-rand.left,text.bottom-rand.top]);
+    knoepfe.forEach((b,i)=>{
+      const s=b.querySelector('span'),bw=s.offsetWidth,bh=s.offsetHeight,[x,y]=orte[i];let beste=null;
+      const wege=[['rechts',x+13,y-bh/2],['links',x-13-bw,y-bh/2],['unten',x-bw/2,y+12],['oben',x-bw/2,y-12-bh]];
+      if(b.classList.contains('jetzt'))wege.unshift(wege.splice(2,1)[0]);
+      for(const [lage,l,t] of wege){
+        const r=[l,t,l+bw,t+bh],stoss=belegt.reduce((n,q)=>n+Math.max(0,Math.min(r[2],q[2])-Math.max(r[0],q[0]))*Math.max(0,Math.min(r[3],q[3])-Math.max(r[1],q[1])),0)+(l<4||r[2]>rand.width-4?4000:0);
+        if(!beste||stoss<beste.stoss)beste={lage,r,stoss};
+      }
+      b.dataset.lage=beste.lage;
+      const zu=beste.stoss>70&&!b.classList.contains('jetzt');   // kein freier Platz: Name erst beim Antippen
+      b.classList.toggle('eng',zu);if(!zu)belegt.push(beste.r);
+    });
+  };
   const O=window.FM_ORTE,K=window.FM_KARRIERE,el=document.getElementById('weltkarte');
   if(!O||!K||!el)return;
   const esc=v=>String(v??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -23,7 +44,7 @@
   const europa=st.map((s,i)=>{
     const titel=s.verein?(K.titel||[]).filter(t=>t.verein===s.verein):[];
     return {ort:s.ort,lage:s.lage,art:s===heute?'jetzt':'station',weg:i?st[i-1].lage:null,
-      html:`<h2>${esc(s.verein||s.ort)}</h2><p class="wk-zeit">${esc(s.zeit)}</p><p>${esc(s.text)}</p>${titel.map(t=>`<p><strong>${esc(t.name)} ${esc(t.saison)}</strong></p>`).join('')}${i?`<p>${ganz(km(st[i-1].lage,s.lage))} Kilometer Luftlinie von ${esc(st[i-1].ort)}.</p>`:''}<p><a href="${esc(s.link[0])}">${esc(s.link[1])}</a></p>`};
+      html:`<h2>${esc(s.verein||s.ort)}</h2><p class="wk-zeit">${esc(s.zeit)}</p><p>${esc(s.text)}</p>${titel.map(t=>`<p><strong>${esc(t.name)} ${esc(t.saison)}</strong></p>`).join('')}${i?`<p>${ganz(km(st[i-1].lage,s.lage))} Kilometer Luftlinie von ${esc(st[i-1].ort)}.</p>`:''}<p>${s.links.map(l=>`<a href="${esc(l[0])}">${esc(l[1])}</a>`).join('')}</p>`};
   });
   for(const b of K.bewerbungen||[]){
     const o=O.angebote[b.verein];if(!o||/, angenommen/.test(b.ergebnis))continue;
@@ -53,30 +74,10 @@ ${punkte.filter(p=>!p.fern).map(p=>`<button type="button" class="wk-punkt ${p.ar
   fern.innerHTML=europa.filter(p=>p.fern).map(p=>`<button type="button" class="wk-punkt angebot" data-nr="${europa.indexOf(p)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5 6 18M6 8v10h10"/></svg><span>${esc(p.ort)}<small>${esc(p.zusatz)}</small></span></button>`).join('');
 
   let sicht='europa';
+  const beschrifte=()=>window.FM_KARTE_BESCHRIFTE(el,bild.querySelector('.wk-ebene.'+sicht));
   function waehle(nr){
     const p=SICHT[sicht][nr];tafel.innerHTML=p.html;
     el.querySelectorAll('.wk-punkt').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.nr===nr&&(b.closest('.wk-ebene')?.classList.contains(sicht)??sicht==='europa'))));
-  }
-  /* Beschriftung rechts, links, unten oder oben, wo sie nichts verdeckt */
-  function beschrifte(){
-    const belegt=[],rand=bild.getBoundingClientRect(),ebene=bild.querySelector('.wk-ebene.'+sicht),knoepfe=[...ebene.querySelectorAll('.wk-punkt')];
-    const w=ebene.offsetWidth,h=ebene.offsetHeight,ex=ebene.offsetLeft,ey=ebene.offsetTop;
-    const orte=knoepfe.map(b=>[ex+parseFloat(b.style.left)*w/100,ey+parseFloat(b.style.top)*h/100]);
-    orte.forEach(([x,y])=>belegt.push([x-9,y-9,x+9,y+9]));
-    const text=el.querySelector('.wk-text').getBoundingClientRect(),wahl=[];
-    if(getComputedStyle(el.querySelector('.wk-text')).position==='absolute')belegt.push([text.left-rand.left,text.top-rand.top,text.right-rand.left,text.bottom-rand.top]);
-    knoepfe.forEach((b,i)=>{
-      const s=b.querySelector('span'),bw=s.offsetWidth,bh=s.offsetHeight,[x,y]=orte[i];let beste=null;
-      const wege=[['rechts',x+13,y-bh/2],['links',x-13-bw,y-bh/2],['unten',x-bw/2,y+12],['oben',x-bw/2,y-12-bh]];
-      if(b.classList.contains('jetzt'))wege.unshift(wege.splice(2,1)[0]);
-      for(const [lage,l,t] of wege){
-        const r=[l,t,l+bw,t+bh],stoss=belegt.reduce((n,q)=>n+Math.max(0,Math.min(r[2],q[2])-Math.max(r[0],q[0]))*Math.max(0,Math.min(r[3],q[3])-Math.max(r[1],q[1])),0)+(l<4||r[2]>rand.width-4?4000:0);
-        if(!beste||stoss<beste.stoss)beste={lage,r,stoss};
-      }
-      b.dataset.lage=beste.lage;
-      const zu=beste.stoss>70&&!b.classList.contains('jetzt');   // kein freier Platz: Name erst beim Antippen
-      b.classList.toggle('eng',zu);if(!zu)belegt.push(beste.r);
-    });
   }
   function zeige(neu){
     sicht=neu;el.dataset.sicht=neu;

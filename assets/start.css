@@ -6,6 +6,7 @@
 .st-bis{font-size:clamp(1.5rem,3.2vw,3rem);font-weight:650;letter-spacing:-.025em;color:#dfeaff;margin-top:-.9em;padding-right:4em}
 .st-reihe{position:absolute;z-index:-1;left:50%;bottom:0;display:flex;justify-content:center;width:97vw;transform:translate(calc(-50% + var(--mx)*26px),calc(var(--s)*20px))}
 .st-reihe a{flex:0 0 17.2%;margin:0 -2.45%;display:block;transition:transform .35s cubic-bezier(.2,.7,.2,1);transform-origin:50% 100%;filter:drop-shadow(0 0 26px rgba(10,24,52,.7))}
+.st-reihe:has(a:nth-child(9)) a{flex-basis:15.7%;margin:0 -2.4%}
 .st-reihe a:nth-child(even){z-index:-1;transform:translateY(-7%)}
 .st-reihe img{display:block;width:100%;height:auto}
 .st-reihe a:is(:hover,:focus-visible){transform:translateY(-4%) scale(1.05);z-index:1}
@@ -49,6 +50,7 @@
   .st-zahl{font-size:min(calc(180vw/var(--n)),30svh)}
   .st-reihe{flex-wrap:wrap;bottom:9%;width:min(97vw,72svh)}
   .st-reihe a{flex-basis:33%;margin:0 -4.8%}
+  .st-reihe:has(a:nth-child(9)) a{flex-basis:28%;margin:0 -4.2%}.st-reihe:has(a:nth-child(9)) a:nth-child(-n+5){margin-bottom:-15%;z-index:-2}
   .st-reihe a:nth-child(-n+4){margin-bottom:-18%;z-index:-2}.st-reihe a:nth-child(n+5){z-index:0}
   .st-reihe a:nth-child(even){transform:none}
   .st-buehne::after{height:38%}

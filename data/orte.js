@@ -4,8 +4,8 @@
    Neues Land: STATIONEN in buehne/karte.py ergänzen und die Karte neu rendern. */
 window.FM_ORTE={
   stationen:[
-    {ort:'Rotterdam',lage:[4.48,51.92],zeit:'geboren 2002, zurück 2017',text:'Hier kommt Elias am 4. Mai 2002 zur Welt. Die Arbeit seiner Eltern führt die Familie durch viele Länder. Mit 15 kehrt er zurück und spielt in der Jugend von Sparta. Später trainiert er dort Jugendgruppen.',link:['trainer.html','Zum Trainerdossier']},
-    {ort:'Lohne',lage:[8.238,52.667],verein:'TuS Blau-Weiß Lohne',zeit:'seit 15. August 2026',text:'Seine erste Mannschaft als Cheftrainer.',link:['saison.html','Zur Saison']}
+    {ort:'Rotterdam',lage:[4.48,51.92],zeit:'geboren 2002, zurück 2017',text:'Hier kommt Elias am 4. Mai 2002 zur Welt. Die Arbeit seiner Eltern führt die Familie durch viele Länder. Mit 15 kehrt er zurück und spielt in der Jugend von Sparta. Später trainiert er dort Jugendgruppen.',links:[['stadt.html?ort=rotterdam','Rotterdam ansehen'],['trainer.html','Zum Trainerdossier']]},
+    {ort:'Lohne',lage:[8.238,52.667],verein:'TuS Blau-Weiß Lohne',zeit:'seit 15. August 2026',text:'Seine erste Mannschaft als Cheftrainer.',links:[['stadt.html?ort=lohne','Lohne ansehen'],['saison.html','Zur Saison']]}
   ],
   angebote:{
     'Lüneburger SK Hansa':['Lüneburg',[10.41,53.25]],

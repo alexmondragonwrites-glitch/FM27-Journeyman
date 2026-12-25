@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "7. Juli 2027",
+ "stand": "10. Juli 2027",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
@@ -23,6 +23,14 @@ window.FM_SPIELSTAND={
   "liga": "Regionalliga Nord",
   "saison": "2027/28",
   "ergebnisse": [
+   {
+    "datum": "07.07.2027",
+    "wettbewerb": "Testspiel",
+    "heim": false,
+    "gegner": "Schönberg 95",
+    "ergebnis": "7:0",
+    "ausgang": "S"
+   },
    {
     "datum": "03.07.2027",
     "wettbewerb": "Testspiel",
@@ -94,25 +102,9 @@ window.FM_SPIELSTAND={
     "gegner": "Wilhelmshaven",
     "ergebnis": "0:1",
     "ausgang": "N"
-   },
-   {
-    "datum": "21.02.2027",
-    "wettbewerb": "Niedersachsenliga",
-    "heim": false,
-    "gegner": "Spelle-Venhaus",
-    "ergebnis": "1:0",
-    "ausgang": "S"
    }
   ],
   "naechste": [
-   {
-    "datum": "07.07.2027",
-    "wettbewerb": "Testspiel",
-    "heim": false,
-    "gegner": "Schönberg 95",
-    "ergebnis": null,
-    "ausgang": null
-   },
    {
     "datum": "10.07.2027",
     "wettbewerb": "Testspiel",
@@ -142,6 +134,14 @@ window.FM_SPIELSTAND={
     "wettbewerb": "Regionalliga Nord",
     "heim": false,
     "gegner": "Hamburger SV II",
+    "ergebnis": null,
+    "ausgang": null
+   },
+   {
+    "datum": "07.08.2027",
+    "wettbewerb": "Regionalliga Nord",
+    "heim": true,
+    "gegner": "Lübeck",
     "ergebnis": null,
     "ausgang": null
    }
@@ -241,14 +241,6 @@ window.FM_SPIELSTAND={
     "Jakub Westendorf",
     "DM",
     34,
-    0,
-    0,
-    0
-   ],
-   [
-    "Jelco Schamp",
-    "DM, ZM",
-    25,
     0,
     0,
     0

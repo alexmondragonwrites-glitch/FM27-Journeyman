@@ -25,7 +25,7 @@
   function navigation(){
     const nav=$('.main-nav');
     if(!nav)return;
-    const aktivSeite={'rueckblick-2026-27.html':'saison.html','wintertelefonate.html':'karriere.html','wintertransfers.html':'karriere.html','toennies-abschied.html':'karriere.html','trophaeen.html':'karriere.html'}[seite]||seite;
+    const aktivSeite={'stadt.html':'karriere.html','rueckblick-2026-27.html':'saison.html','wintertelefonate.html':'karriere.html','wintertransfers.html':'karriere.html','toennies-abschied.html':'karriere.html','trophaeen.html':'karriere.html'}[seite]||seite;
     nav.setAttribute('aria-label','Hauptnavigation');
     nav.innerHTML=[['index.html','Start'],['saison.html','Saison'],['dossier.html','Mannschaft'],['spielberichte.html','Spielberichte'],['notizen.html','Notizen'],['karriere.html','Karriere'],['trainer.html','Trainer'],['privatleben.html','Privatleben']]
       .map(([href,name])=>`<a href="${href}"${href===aktivSeite?' class="active"':''}${href===seite?' aria-current="page"':''}>${name}</a>`).join('');

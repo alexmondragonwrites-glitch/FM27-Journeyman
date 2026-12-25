@@ -17,7 +17,7 @@ window.FM_KARRIERE={
   // Startseite im Sommer: Countdown, Zu- und Abgänge (assets/start.js). Gilt nur für die genannte Saison.
   sommer:{
     saison:'2027/28',ab:'01.06.2027',startort:'Oldenburg',
-    text:'Seit dem 1. Juli gelten ihre Verträge. Sieben haben bis 2029 unterschrieben, Simone Cannizzaro kommt als Amateur.',
+    text:'Acht sind seit dem 1. Juli da, sieben davon mit Vertrag bis 2029 und Simone Cannizzaro als Amateur. Am 9. Juli kam Oğuzcan Büyükarslan dazu, er hat bis 2030 unterschrieben.',
     zugaenge:[
       {name:'Andrew Johnson'},
       {name:'Drew Baiera',hinweis:'zuletzt Louisville City'},
@@ -26,7 +26,8 @@ window.FM_KARRIERE={
       {name:'Mikail Baytar',hinweis:'vom SC Herford'},
       {name:'Baek Seung-Heon'},
       {name:'Boran-Firat Coskun',hinweis:'von Werder Bremen'},
-      {name:'Simone Cannizzaro',hinweis:'von Bayer 04 Leverkusen'}
+      {name:'Simone Cannizzaro',hinweis:'von Bayer 04 Leverkusen'},
+      {name:'Oğuzcan Büyükarslan',hinweis:'zuletzt Velbert 02'}
     ],
     abgaenge:[
       {name:'Thorsten Tönnies',hinweis:'Karriereende nach 443 Ligaspielen'},
@@ -35,7 +36,7 @@ window.FM_KARRIERE={
     ]
   },
   /* Spieler im Probetraining stehen im Spielstand im Kader und werden hier aus der Kaderanzeige herausgefiltert. Wer fest unterschreibt, muss aus der Liste. */
-  probetraining:['Serhat Yüksel','Ignacio Cuffaro','Illia Vdovychenko','Serkan Temin','David Siebert','Ayukayoh Mengot','David Pabón','Johannes Kerlen','Diego Hübner','Mathéo Parmentier','Jelco Schamp','Anas Boukara','Julien-Noah Kracht','Liridon Krasniq','Pascal Moll','Maximilian Seemüller','Oğuzcan Büyükarslan'],
+  probetraining:['Serhat Yüksel','Ignacio Cuffaro','Illia Vdovychenko','Serkan Temin','David Siebert','Ayukayoh Mengot','David Pabón','Johannes Kerlen','Diego Hübner','Mathéo Parmentier','Jelco Schamp','Anas Boukara','Julien-Noah Kracht','Liridon Krasniq','Pascal Moll','Maximilian Seemüller'],
 
   /* Eine Zeile je Verein. Ohne "bis" läuft die Station, dann gelten ihre Farben auf der ganzen Seite. */
   stationen:[

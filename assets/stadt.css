@@ -1,0 +1,33 @@
+/* Stadtporträts (assets/stadt.js), baut auf karte.css auf */
+.weltkarte.lohne,.weltkarte.rotterdam{background:#030814}
+.wk-wahl a{display:flex;align-items:center;min-height:44px;border-bottom:3px solid transparent;color:#c4d5ec;font-size:1.05rem;font-weight:750;text-decoration:none}
+.wk-wahl a[aria-current]{color:#fff;border-color:var(--gold)}.wk-wahl a:hover{color:#fff}.wk-wahl a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.stadt .wk-punkt i{box-shadow:0 0 0 3px #030814,0 0 14px 4px rgba(3,8,20,.8)}
+.stadt .wk-punkt.jetzt i{box-shadow:0 0 0 3px #030814,0 0 0 8px rgba(255,216,138,.5)}
+.stadt .wk-punkt.ungefaehr i{left:-19px;top:-19px;width:38px;height:38px;background:rgba(3,8,20,.45);border:3px dashed var(--gold)}
+.stadt .wk-punkt.ungefaehr[data-lage=rechts] span{left:25px}.stadt .wk-punkt.ungefaehr[data-lage=links] span{right:25px}.stadt .wk-punkt.ungefaehr[data-lage=unten] span{top:22px}.stadt .wk-punkt.ungefaehr[data-lage=oben] span{bottom:22px}
+.stadt .wk-punkt span{padding:3px 8px;border-radius:3px;background:rgba(3,8,20,.8);text-shadow:none}
+.wk-text h1{overflow-wrap:normal}
+@media(min-width:1001px){.stadt::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#030814 6%,rgba(3,8,20,.82) 24%,transparent 42%)}.stadt .wk-punkt{z-index:1}}
+
+.sd-zahlen{background:#071a3a;color:#fff}
+.sd-zahlen dl{display:grid;grid-template-columns:repeat(4,1fr);gap:30px clamp(20px,3vw,48px);margin-top:0;margin-bottom:0;padding-top:clamp(34px,4vw,56px);padding-bottom:clamp(34px,4vw,56px)}
+.sd-zahlen dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.sd-zahlen dd{margin:0;font-size:clamp(1.8rem,3vw,2.9rem);font-weight:800;line-height:1.05;letter-spacing:-.04em}
+.sd-zahlen dt{margin-top:8px;color:#c4d5ec;line-height:1.4}
+.sd-aufbau{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(30px,6vw,96px);align-items:end}
+:is(.sd-aufbau,.sd-leben,.sd-vergleich) h2{margin:0 0 22px;font-size:clamp(2rem,3.8vw,3.5rem);line-height:1;letter-spacing:-.05em;text-wrap:balance}
+:is(.sd-aufbau,.sd-leben,.sd-vergleich) p{max-width:66ch;margin:0 0 16px;font-size:1.08rem;line-height:1.65}
+.sd-aufbau aside{padding-top:18px;border-top:3px solid var(--blue,#1f55a7)}
+.sd-aufbau h3{margin:0 0 8px;font-size:1.25rem}
+.sd-leben{background:#0b2a5c;color:#fff}
+.sd-leben>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,80px)}
+.sd-links{display:flex;flex-wrap:wrap;gap:4px 24px}.sd-links a{padding:9px 0;color:#ffd88a;font-weight:700;text-underline-offset:4px}
+.sd-felder{display:flex;flex-wrap:wrap;gap:24px 48px;margin:26px 0 44px}
+.sd-felder b{display:block;margin-bottom:10px}
+.sd-felder span{display:flex;flex-wrap:wrap;gap:7px}.sd-felder div{min-width:0}.sd-felder div:last-child{flex:1 1 300px}.sd-felder div:last-child span{max-width:605px}
+.sd-felder i{width:44px;height:44px;background:#1f55a7}.sd-felder i.gold{background:#e0a53a}
+.sd-vergleich .sd-quellen{max-width:90ch;font-size:.93rem;line-height:1.6;color:#4a5b6b}.sd-quellen a{color:inherit}
+
+@media(max-width:1000px){.wk-ebene.stadt{width:150%}.lohne .wk-ebene.stadt{left:-38%}.rotterdam .wk-ebene.stadt{width:132%;left:-29%}.sd-zahlen dl{grid-template-columns:1fr 1fr}.sd-aufbau,.sd-leben>div{grid-template-columns:1fr}.stadt .wk-punkt{font-size:.92rem}}
+@media(max-width:600px){.lohne .wk-ebene.stadt{width:190%;left:-72%}.rotterdam .wk-ebene.stadt{width:160%;left:-44%}.weltkarte.lohne .wk-bild{aspect-ratio:1/1.069}.weltkarte.rotterdam .wk-bild{aspect-ratio:1/.9}.stadt .wk-punkt{font-size:.82rem}.stadt .wk-punkt.jetzt span{font-size:.98rem}.sd-felder i{width:34px;height:34px}}

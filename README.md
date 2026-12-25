@@ -17,6 +17,7 @@ Online: https://alexmondragonwrites-glitch.github.io/FM27-Journeyman/ (GitHub Pa
 | `data/karriere.js` | **hier wird gepflegt**, was sich im Lauf der Karriere ändert |
 | `lore/elias-van-der-meer.md` | Dossier des Spielers im Wortlaut, verbindlich |
 | `data/spielstand.js` | schreibt der Monitor aus dem Spielstand, nicht von Hand ändern |
+| `data/staedte.js` | Stadtporträts Lohne und Rotterdam (`stadt.html`): Orte, Zahlen, Texte, Quellen. Modelle aus Daten von OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL) |
 | `data/orte.js` | Orte für die Karte auf `karriere.html` (Stationen, Angebote, Auswärtsgegner); Kartengrundlage Natural Earth, gemeinfrei |
 | `assets/zeitung.js` | Titelblatt und Archiv der Spielberichte, Texte aus `presse` in `karriere.js`, Bildzeilen aus `data/pressefotos.js` |
 | `assets/suche.js` | Suche im Kopf aller Seiten, liest die vorhandenen Datendateien |

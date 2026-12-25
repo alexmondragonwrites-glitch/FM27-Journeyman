@@ -488,7 +488,7 @@ window.FM_SPIELER_TEXTE={
     text:[
       'Pedro Fonseca stand schon in Elias’ Heft, als Lucas Reis einen zweiten Brasilianer zur Bedingung machte. Seit dem 9. Januar gehört er zur Mannschaft. Gegen Bersenbrück kam er nach einer Stunde für Völkerding und schoss in der 80. und 82. Minute beide Tore zum 3:1.',
       'In zehn Ligaspielen sammelte er drei Tore und fünf Vorlagen. Er legte für Luke Bodnar, Nicolas Fenski, Thorsten Tönnies und zweimal für Ilias Splinter auf. In Drochtersen verletzte er sich im Mai früh.',
-      'Mit dreißig ist er der Erfahrene unter den Angreifern. Solange rechts außen niemand dazukommt, plant Elias dort erst einmal mit ihm.'
+      'Mit dreißig ist er der Erfahrene unter den Angreifern. Bis Anfang Juli plante Elias rechts außen fest mit ihm. Seit dem 9. Juli gibt es dort mit Oğuzcan Büyükarslan einen zweiten Mann.'
     ],
     staerken:['Elfmeter','Führungsqualitäten','Dribbling'],
     worte:{
@@ -544,6 +544,26 @@ window.FM_SPIELER_TEXTE={
       ['2027-07-02','Das Porträt','„Bei Mikail musste ich auf die Bank steigen“, erzählt Nele am Abend.','notizen.html#notiz-2027-07-02']
     ],
     zitat:{text:['„Bei Mikail musste ich auf die Bank steigen.“'],quelle:'Nele über die Fotos der Neuen',link:'notizen.html#notiz-2027-07-02'}
+  },
+  'oguzcan-bueyuekarslan':{
+    vorname:'Oğuzcan',nachname:'Büyükarslan',rolle:'Rechtsaußen',reihe:'Angriff',
+    zeile:'Der Linksfuß für die rechte Seite. Drei andere Vereine bekamen eine Absage.',
+    zahl:[14,'Beweglichkeit'],
+    kopf:'Er hat überlegt',
+    text:[
+      'Oğuzcan Büyükarslan ist 23, Linksfuß und spielt rechts, zuletzt für Velbert 02. So einen Spieler hatte sich Elias im Juni auf den Zettel geschrieben. Am 3. Juli stand er im Test gegen Havelse als Probespieler in der Startelf und spielte eine Halbzeit.',
+      'Mit dem Berater war sich Lohne Anfang Juli schon einig, Oğuzcan überlegte noch. Am 9. Juli unterschrieb er bis 2030. Dem FC Flénu, Racing Luxemburg und Mandel United sagte er ab. Eine Ablöse kostet er nicht.'
+    ],
+    staerken:['Teamwork','Beweglichkeit','Einsatzfreude'],
+    worte:{
+      Technik:'Flanken und Dribblings gehören zu den besseren im Kader, auch vom Elfmeterpunkt ist er brauchbar. Vor dem Tor fehlt noch etwas.',
+      Kopf:'Er arbeitet viel für die Mannschaft und ahnt früh, wohin der Ball geht. Die Konzentration lässt manchmal nach.',
+      Körper:'Sehr wendig und ordentlich schnell. Für neunzig Minuten braucht er noch Ausdauer.'
+    },
+    momente:[
+      ['2027-07-02','Der neunte','Elias erzählt dem Präsidenten von ihm. Oğuzcan überlegt noch.','notizen.html#notiz-2027-07-02'],
+      ['2027-07-09','Vertrag bis 2030','Er sagt drei Vereinen ab und unterschreibt in Lohne.','spielberichte.html#presse-2027-07-09']
+    ]
   },
   'baek-seung-heon':{
     vorname:'Seung-Heon',nachname:'Baek',rolle:'Linksaußen',reihe:'Angriff',
