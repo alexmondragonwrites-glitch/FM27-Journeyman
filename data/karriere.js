@@ -813,6 +813,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-07-17',erschienen:'Montag, 19. Juli 2027',blatt:'Lohner Sportbote',
+      titel:'Völkerding trifft, Lohne gewinnt zum Auftakt',
+      unterzeile:'Blau-Weiß startet mit einem 1:0 beim VfB Oldenburg in die Regionalliga Nord',
+      text:[
+        'OLDENBURG. TuS Blau-Weiß Lohne hat sein erstes Spiel in der Regionalliga Nord gewonnen. Der Aufsteiger setzte sich am Samstag im Marschweg-Stadion mit 1:0 beim VfB Oldenburg durch. Jakob Völkerding traf in der elften Minute nach Vorlage von Malte Wengerowski. In der Oberliga hatte er in der vergangenen Saison 29 Tore erzielt.',
+        'Die Führung hielt bis zum Schluss, obwohl Oldenburg mehr Schüsse abgab. Seine stärkste Phase hatte der VfB kurz nach der Pause, auch in den letzten Minuten drängte er noch einmal. Fünf Bälle kamen auf das Lohner Tor, Marko Dedović hielt sie alle. Von 22 Oldenburger Flanken fand eine einen Mitspieler. Lohne hatte die besseren Gelegenheiten, zwei Großchancen gegenüber einer.',
+        'Elias van der Meer stellte fünf Sommerzugänge in die Startelf: Andrew Johnson, Mikail Baytar, Dennis Lütke-Frie, Baek Seung-Heon und Oğuzcan Büyükarslan. Johnson spielte in der Innenverteidigung durch und gehörte zu den besten Lohnern. In der 55. Minute kamen Nicolas Fenski und Pedro Fonseca, acht Minuten später Nico Thoben und Kai Westerhoff. Westerhoff schoss noch dreimal. Jonah Wagner wurde in der 85. Minute eingewechselt. Zum Spieler des Spiels wurde Wengerowski gewählt.',
+        'Nach dem ersten Spieltag steht Lohne mit drei Punkten auf dem siebten Platz. Das erste Heimspiel folgt am Freitag, dem 23. Juli. Um 19.30 Uhr kommt Norderstedt.'
+      ],
+      daten:'Tor: 0:1 Völkerding (11., Vorlage Wengerowski). Schüsse: Oldenburg 14 (5 aufs Tor), Lohne 10 (4). xG: 0,88 zu 1,11. Ballbesitz: Oldenburg 52 Prozent, Lohne 48 Prozent. Ecken: 8 zu 6. Gelb: Mai (18.) für Oldenburg, Düker (40.) für Lohne.'
+    },
+    {
       datum:'2027-07-09',erschienen:'Freitag, 9. Juli 2027',blatt:'Lohner Sportbote',
       titel:'Büyükarslan macht den Kader komplett',
       unterzeile:'Der Linksfuß für die rechte Seite unterschreibt bei Blau-Weiß Lohne bis 2030',
@@ -1267,6 +1279,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-07-17',datumText:'17. Juli 2027',kategorie:'Spiel',
+      titel:'Auftaktsieg in Oldenburg',
+      text:'Lohne gewinnt sein erstes Spiel in der Regionalliga Nord mit 1:0 beim VfB Oldenburg. Jakob Völkerding trifft in der elften Minute, Malte Wengerowski bereitet das Tor vor.',
+      link:'spielberichte.html#presse-2027-07-17'
+    },
     {
       datum:'2027-07-09',datumText:'9. Juli 2027',kategorie:'Verein',
       titel:'Büyükarslan macht den Kader komplett',

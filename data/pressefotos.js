@@ -36,5 +36,6 @@ window.FM_PRESSEFOTOS={
  "2027-06-20": "Die Meisterschale der Oberliga Niedersachsen.",
  "2027-06-29": "Thorsten Tönnies, 443 Ligaspiele.",
  "2027-07-01": "Die acht Zugänge im Lohner Trikot.",
- "2027-07-09": "Unterschrieben bis 2030: Oğuzcan Büyükarslan."
+ "2027-07-09": "Unterschrieben bis 2030: Oğuzcan Büyükarslan.",
+ "2027-07-17": "11. Minute: Jakob Völkerding trifft zum 0:1."
 };

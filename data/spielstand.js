@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "10. Juli 2027",
+ "stand": "17. Juli 2027",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
@@ -8,11 +8,11 @@ window.FM_SPIELSTAND={
    "liga": "Regionalliga Nord",
    "von": "15. August 2026",
    "bis": null,
-   "spiele": 29,
-   "siege": 21,
+   "spiele": 30,
+   "siege": 22,
    "remis": 5,
    "niederlagen": 3,
-   "tore": 62,
+   "tore": 63,
    "gegentore": 21,
    "abschied": null
   }
@@ -23,6 +23,22 @@ window.FM_SPIELSTAND={
   "liga": "Regionalliga Nord",
   "saison": "2027/28",
   "ergebnisse": [
+   {
+    "datum": "17.07.2027",
+    "wettbewerb": "Regionalliga Nord",
+    "heim": false,
+    "gegner": "VfB Oldenburg",
+    "ergebnis": "1:0",
+    "ausgang": "S"
+   },
+   {
+    "datum": "10.07.2027",
+    "wettbewerb": "Testspiel",
+    "heim": false,
+    "gegner": "Velbert 02",
+    "ergebnis": "1:1",
+    "ausgang": "U"
+   },
    {
     "datum": "07.07.2027",
     "wettbewerb": "Testspiel",
@@ -86,41 +102,9 @@ window.FM_SPIELSTAND={
     "gegner": "LSK Hansa",
     "ergebnis": "1:0",
     "ausgang": "S"
-   },
-   {
-    "datum": "14.03.2027",
-    "wettbewerb": "Niedersachsenliga",
-    "heim": false,
-    "gegner": "Verden",
-    "ergebnis": "2:2",
-    "ausgang": "U"
-   },
-   {
-    "datum": "28.02.2027",
-    "wettbewerb": "Niedersachsenliga",
-    "heim": true,
-    "gegner": "Wilhelmshaven",
-    "ergebnis": "0:1",
-    "ausgang": "N"
    }
   ],
   "naechste": [
-   {
-    "datum": "10.07.2027",
-    "wettbewerb": "Testspiel",
-    "heim": false,
-    "gegner": "Velbert 02",
-    "ergebnis": null,
-    "ausgang": null
-   },
-   {
-    "datum": "17.07.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": false,
-    "gegner": "VfB Oldenburg",
-    "ergebnis": null,
-    "ausgang": null
-   },
    {
     "datum": "23.07.2027",
     "wettbewerb": "Regionalliga Nord",
@@ -144,10 +128,138 @@ window.FM_SPIELSTAND={
     "gegner": "Lübeck",
     "ergebnis": null,
     "ausgang": null
+   },
+   {
+    "datum": "21.08.2027",
+    "wettbewerb": "Regionalliga Nord",
+    "heim": false,
+    "gegner": "Phönix Lübeck",
+    "ergebnis": null,
+    "ausgang": null
+   },
+   {
+    "datum": "28.08.2027",
+    "wettbewerb": "Regionalliga Nord",
+    "heim": true,
+    "gegner": "Drochtersen",
+    "ergebnis": null,
+    "ausgang": null
    }
   ],
-  "verlauf": [],
-  "tabelle": null,
+  "verlauf": [
+   {
+    "datum": "17.07.2027",
+    "wettbewerb": "Regionalliga Nord",
+    "heim": false,
+    "gegner": "VfB Oldenburg",
+    "ergebnis": "1:0",
+    "ausgang": "S",
+    "spieltag": 1,
+    "platz": 7,
+    "vorher": false
+   }
+  ],
+  "tabelle": [
+   [
+    1,
+    "Kiel II",
+    1,
+    1,
+    0,
+    0,
+    "3:0",
+    3,
+    false
+   ],
+   [
+    2,
+    "Drochtersen",
+    1,
+    1,
+    0,
+    0,
+    "3:1",
+    3,
+    false
+   ],
+   [
+    3,
+    "Phönix Lübeck",
+    1,
+    1,
+    0,
+    0,
+    "2:0",
+    3,
+    false
+   ],
+   [
+    4,
+    "Emden",
+    1,
+    1,
+    0,
+    0,
+    "2:1",
+    3,
+    false
+   ],
+   [
+    5,
+    "St Pauli II",
+    1,
+    1,
+    0,
+    0,
+    "2:1",
+    3,
+    false
+   ],
+   [
+    6,
+    "Hamburger SV II",
+    1,
+    1,
+    0,
+    0,
+    "2:1",
+    3,
+    false
+   ],
+   [
+    7,
+    "Lohne",
+    1,
+    1,
+    0,
+    0,
+    "1:0",
+    3,
+    true
+   ],
+   [
+    8,
+    "Werder Bremen II",
+    1,
+    1,
+    0,
+    0,
+    "1:0",
+    3,
+    false
+   ],
+   [
+    9,
+    "Jeddeloh",
+    1,
+    1,
+    0,
+    0,
+    "1:0",
+    3,
+    false
+   ]
+  ],
   "kader": [
    [
     "Daniel Flick",
@@ -169,7 +281,7 @@ window.FM_SPIELSTAND={
     "Marko Dedović",
     "TW",
     29,
-    0,
+    1,
     0,
     0
    ],
@@ -185,7 +297,7 @@ window.FM_SPIELSTAND={
     "Andrew Johnson",
     "IV",
     23,
-    0,
+    1,
     0,
     0
    ],
@@ -193,7 +305,7 @@ window.FM_SPIELSTAND={
     "Christian Düker",
     "IV, RV",
     32,
-    0,
+    1,
     0,
     0
    ],
@@ -209,7 +321,7 @@ window.FM_SPIELSTAND={
     "Nicolas Fenski",
     "IV",
     24,
-    0,
+    1,
     0,
     0
    ],
@@ -225,15 +337,15 @@ window.FM_SPIELSTAND={
     "Malte Wengerowski",
     "RV",
     26,
+    1,
     0,
-    0,
-    0
+    1
    ],
    [
     "Dennis Lütke-Frie",
     "DM, ZM",
     24,
-    0,
+    1,
     0,
     0
    ],
@@ -249,7 +361,7 @@ window.FM_SPIELSTAND={
     "Jonah Wagner",
     "DM, ZM",
     23,
-    0,
+    1,
     0,
     0
    ],
@@ -257,7 +369,7 @@ window.FM_SPIELSTAND={
     "Nico Thoben",
     "DM",
     27,
-    0,
+    1,
     0,
     0
    ],
@@ -265,7 +377,7 @@ window.FM_SPIELSTAND={
     "Rilind Neziri",
     "DM",
     32,
-    0,
+    1,
     0,
     0
    ],
@@ -273,7 +385,7 @@ window.FM_SPIELSTAND={
     "Kai Westerhoff",
     "LM",
     33,
-    0,
+    1,
     0,
     0
    ],
@@ -297,7 +409,7 @@ window.FM_SPIELSTAND={
     "Ilias Splinter",
     "ZM",
     22,
-    0,
+    1,
     0,
     0
    ],
@@ -313,7 +425,7 @@ window.FM_SPIELSTAND={
     "Baek Seung-Heon",
     "LA",
     22,
-    0,
+    1,
     0,
     0
    ],
@@ -337,7 +449,7 @@ window.FM_SPIELSTAND={
     "Mikail Baytar",
     "LA",
     21,
-    0,
+    1,
     0,
     0
    ],
@@ -345,7 +457,7 @@ window.FM_SPIELSTAND={
     "Pedro Fonseca",
     "LA, RA",
     30,
-    0,
+    1,
     0,
     0
    ],
@@ -385,7 +497,7 @@ window.FM_SPIELSTAND={
     "Oğuzcan Büyükarslan",
     "RA",
     23,
-    0,
+    1,
     0,
     0
    ],
@@ -401,8 +513,8 @@ window.FM_SPIELSTAND={
     "Jakob Völkerding",
     "ST",
     19,
-    0,
-    0,
+    1,
+    1,
     0
    ],
    [

@@ -246,5 +246,19 @@ window.FM_SPIELTEXTE={
     texte:{'11.':'Cannizzaro legt auf, Thoben trifft.','20.':'Neun Minuten nach seiner Vorlage trifft Cannizzaro selbst.','25.':'Thoben bereitet vor, und Lohne führt nach 25 Minuten mit drei Toren.','Pause':'Sieben Spieler kommen neu ins Spiel, darunter Völkerding und Westerhoff.','68.':'Thoben trifft zum zweiten Mal an diesem Abend.','82.':'Westerhoff legt auf, Völkerding trifft.','84.':'Zwei Minuten später trifft Völkerding wieder, diesmal nach Vorlage von Reis.','90.+1':'In der Nachspielzeit gelingt Thoben sein drittes Tor.'},
     titel:{'Pause':'Sieben Wechsel zur Halbzeit'},held:{'Pause':'Jakob Völkerding'},
     schluss:{titel:'Sieben Tore in Schönberg',text:'Nico Thoben trifft dreimal, Jakob Völkerding zweimal. Schönberg kommt im ganzen Spiel auf einen Schuss.'}
+  },
+  '2027-07-10':{
+    kopf:'Letzter Test in Velbert',
+    unterzeile:'Eine Woche vor dem Ligastart spielt Lohne noch einmal zur Probe. Für Oğuzcan Büyükarslan geht es gleich nach seiner Unterschrift zu seinem früheren Verein.',
+    texte:{'42.':'Zur Halbzeit kommen acht frische Spieler, in der 65. Minute folgt Eilers für Düker.','74.':'Westerhoff legt auf, Völkerding trifft. Beide sind seit der Pause auf dem Platz.','90.':'Hilger gleicht in der letzten Minute aus.'},
+    titel:{'42.':'Neun Wechsel in Velbert'},held:{'42.':'Jakob Völkerding'},
+    schluss:{titel:'Der Ausgleich kommt spät',text:'Lohne schießt 17-mal, Velbert siebenmal. Am Samstag beginnt in Oldenburg die Regionalliga.'}
+  },
+  '2027-07-17':{
+    kopf:'Der erste Spieltag',
+    unterzeile:'Samstag, 14 Uhr, in Oldenburg: Lohne beginnt seine Saison in der Regionalliga Nord. Fünf Sommerzugänge stehen in der Startelf.',
+    texte:{'1.':'In der ersten Minute stellt Elias auf Ausgewogen um, in der zehnten passt er die Taktik noch einmal an.','11.':'Wengerowski bereitet vor, Völkerding trifft. Es ist Lohnes erstes Tor der neuen Ligasaison.','55.':'Fonseca und Fenski kommen zuerst, acht Minuten später Thoben und Westerhoff. Für die letzten Minuten ersetzt Wagner Splinter.'},
+    titel:{'1.':'Elias stellt früh um','55.':'Frische Kräfte für die letzte halbe Stunde'},held:{'55.':'Kai Westerhoff'},
+    schluss:{titel:'Drei Punkte zum Auftakt',text:'Dedović hält alle fünf Bälle, die auf sein Tor kommen. Am Freitag kommt Norderstedt zum ersten Heimspiel nach Lohne.'}
   }
 };
