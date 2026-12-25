@@ -260,5 +260,12 @@ window.FM_SPIELTEXTE={
     texte:{'1.':'In der ersten Minute stellt Elias auf Ausgewogen um, in der zehnten passt er die Taktik noch einmal an.','11.':'Wengerowski bereitet vor, Völkerding trifft. Es ist Lohnes erstes Tor der neuen Ligasaison.','55.':'Fonseca und Fenski kommen zuerst, acht Minuten später Thoben und Westerhoff. Für die letzten Minuten ersetzt Wagner Splinter.'},
     titel:{'1.':'Elias stellt früh um','55.':'Frische Kräfte für die letzte halbe Stunde'},held:{'55.':'Kai Westerhoff'},
     schluss:{titel:'Drei Punkte zum Auftakt',text:'Dedović hält alle fünf Bälle, die auf sein Tor kommen. Am Freitag kommt Norderstedt zum ersten Heimspiel nach Lohne.'}
+  },
+  '2027-07-23':{
+    kopf:'Freitagabend in Lohne',
+    unterzeile:'Um halb acht beginnt das erste Heimspiel in der Regionalliga Nord. Norderstedt hat zum Auftakt verloren, Lohne gewonnen.',
+    texte:{'13.V':'Kurz vor dem ersten Tor stellt Elias von Kontrolliert auf Ausgewogen um.','13.':'Baek legt auf, Völkerding trifft.','31.':'Diesmal kommt die Vorlage von Splinter. Es ist Völkerdings drittes Tor im zweiten Ligaspiel.','Pause':'Wengerowski hat Gelb gesehen und bleibt draußen. Für Baiera ist es das erste Ligaspiel in Lohne. In der 52. Minute kommen auch Fonseca und Lütke-Frie.','60.':'Krüger verkürzt nach Vorlage von Ghubasaryan.','67.':'Thoben löst Neziri auf der Sechs ab, Baytar kommt für die letzten Minuten.'},
+    titel:{'13.V':'Elias stellt um','Pause':'Baiera kommt zur Pause','67.':'Frische Beine für den Schluss'},held:{'Pause':'Drew Baiera','67.':'Nico Thoben'},
+    schluss:{titel:'Zwei Spiele, sechs Punkte',text:'Völkerding trifft doppelt, und Lohne steht vorerst an der Spitze. In acht Tagen geht es zum Hamburger SV II.'}
   }
 };

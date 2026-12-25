@@ -142,7 +142,7 @@
     if(spieleZahl){
       const start=summe('startelf'),e=!tw&&erfolge(tore,summe('vorlagen')),beste=dabei.length>2&&[...dabei].sort((a,b)=>b.werte.note-a.werte.note)[0];
       const wie=start===spieleZahl?(start>1?', immer von Beginn an':', und zwar von Beginn an'):start?`, davon ${wieOft(start)} von Beginn an`:start===0&&spieleZahl>1?', immer von der Bank':', von der Bank';
-      satz.push(pflicht.length===1?`Im ersten Pflichtspiel ${start?'stand er in der Startelf':'wurde er eingewechselt'}.`:`In ${zahlwort(pflicht.length)} Pflichtspielen kam er ${wieOft(spieleZahl)} zum Einsatz${wie}.`);
+      satz.push(pflicht.length===1?`Im ersten Pflichtspiel ${start?'stand er in der Startelf':'wurde er eingewechselt'}.`:spieleZahl===pflicht.length?`${pflicht.length===2?'In beiden Pflichtspielen':`In allen ${zahlwort(pflicht.length)} Pflichtspielen`} ${start===spieleZahl?'stand er in der Startelf':`war er dabei${wie}`}.`:`In ${zahlwort(pflicht.length)} Pflichtspielen kam er ${wieOft(spieleZahl)} zum Einsatz${wie}.`);
       if(e)satz.push(`Seine Bilanz bisher: ${e}.`);
       if(tw)satz.push(zuNull.length?`Ohne Gegentor blieb er ${wieOft(zuNull.length)}.`:'Ein Spiel ohne Gegentor war noch nicht dabei.');
       if(beste)satz.push(`Seine beste Note bekam er beim ${partieKurz(beste)}: ${komma(beste.werte.note,1)}.`);

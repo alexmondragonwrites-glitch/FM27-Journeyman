@@ -834,6 +834,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-07-23',erschienen:'Samstag, 24. Juli 2027',blatt:'Lohner Sportbote',
+      titel:'Völkerding trifft zweimal, Lohne steht oben',
+      unterzeile:'Blau-Weiß gewinnt das erste Heimspiel der Regionalligasaison 2:1 gegen Norderstedt',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne hat auch das zweite Spiel in der Regionalliga Nord gewonnen. Am Freitagabend schlug der Aufsteiger im Heinz-Dettmer-Stadion Norderstedt mit 2:1. Beide Tore schoss Jakob Völkerding. In der 13. Minute traf er nach Vorlage von Baek Seung-Heon, in der 31. nach Vorlage von Ilias Splinter.',
+        'Lohne hatte 63 Prozent Ballbesitz und traf zweimal Aluminium. Norderstedt schoss seltener, kam aber zu den beiden größten Chancen des Spiels. In der 60. Minute verkürzte Lukas Krüger nach Vorlage von Erjanik Ghubasaryan auf 2:1. Danach gehörte das Spiel wieder überwiegend den Lohnern, ein drittes Tor gelang ihnen nicht.',
+        'Malte Wengerowski sah in der 15. Minute Gelb und blieb nach der Pause draußen, für ihn kam Drew Baiera. Der Amerikaner machte sein erstes Ligaspiel für Lohne. In der 52. Minute folgten Pedro Fonseca und Dennis Lütke-Frie, später Nico Thoben und Mikail Baytar. Völkerding wurde zum Spieler des Spiels gewählt. Er hat alle drei Lohner Tore dieser Ligasaison erzielt.',
+        'Mit sechs Punkten steht Lohne an der Spitze der Tabelle. Die anderen Mannschaften haben ihr zweites Spiel noch vor sich. Für Blau-Weiß geht es am Samstag, dem 31. Juli, um 14 Uhr beim Hamburger SV II weiter.'
+      ],
+      daten:'Tore: 1:0 Völkerding (13., Vorlage Baek), 2:0 Völkerding (31., Vorlage Splinter), 2:1 Krüger (60., Vorlage Ghubasaryan). Schüsse: Lohne 14 (6 aufs Tor), Norderstedt 10 (4). xG: 0,96 zu 0,95. Ballbesitz: Lohne 63 Prozent, Norderstedt 37 Prozent. Ecken: 4 zu 2. Gelb: Wengerowski (15.) für Lohne.'
+    },
+    {
       datum:'2027-07-17',erschienen:'Montag, 19. Juli 2027',blatt:'Lohner Sportbote',
       titel:'Völkerding trifft, Lohne gewinnt zum Auftakt',
       unterzeile:'Blau-Weiß startet mit einem 1:0 beim VfB Oldenburg in die Regionalliga Nord',
@@ -1300,6 +1312,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-07-23',datumText:'23. Juli 2027',kategorie:'Spiel',
+      titel:'Zweites Spiel, zweiter Sieg',
+      text:'Lohne gewinnt das erste Heimspiel in der Regionalliga Nord 2:1 gegen Norderstedt. Jakob Völkerding trifft in der 13. und in der 31. Minute.',
+      link:'spielberichte.html#presse-2027-07-23'
+    },
     {
       datum:'2027-07-17',datumText:'17. Juli 2027',kategorie:'Spiel',
       titel:'Auftaktsieg in Oldenburg',
