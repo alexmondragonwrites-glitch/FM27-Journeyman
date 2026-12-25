@@ -301,3 +301,10 @@ a.fieber-spiel:hover .fieber-stand{text-decoration:underline;text-underline-offs
 .vitrine-verweis strong{display:block;margin-bottom:8px;font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.04;letter-spacing:-.035em}
 .vitrine-verweis:hover strong{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
 @media(max-width:700px){.vitrine-verweis{min-height:380px;align-items:flex-end;background:linear-gradient(0deg,#081a36 26%,#081a3600 60%),url(bilder/vitrine/schale.webp) 50% 0/100% auto no-repeat #081a36}}
+
+/* Suchknopf im Kopf */
+.such-knopf{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;margin:-4px 0;padding:0;border:0;background:none;color:#fff;font:inherit;font-size:.95rem;font-weight:750;cursor:pointer}
+.such-knopf svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round}
+.such-knopf:hover{text-decoration:underline;text-underline-offset:5px}
+@media(min-width:1101px){.site-header .main-nav{margin-left:auto}}
+@media(max-width:1100px){.site-header{position:sticky}.such-knopf{position:absolute;top:10px;right:clamp(18px,4vw,72px);margin:0}}

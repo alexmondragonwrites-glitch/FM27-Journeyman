@@ -29,6 +29,24 @@
     nav.setAttribute('aria-label','Hauptnavigation');
     nav.innerHTML=[['index.html','Start'],['saison.html','Saison'],['dossier.html','Mannschaft'],['spielberichte.html','Spielberichte'],['notizen.html','Notizen'],['karriere.html','Karriere'],['trainer.html','Trainer'],['privatleben.html','Privatleben']]
       .map(([href,name])=>`<a href="${href}"${href===aktivSeite?' class="active"':''}${href===seite?' aria-current="page"':''}>${name}</a>`).join('');
+    const suche=document.createElement('button');
+    suche.type='button';suche.className='such-knopf';suche.title='Suche (Taste /)';
+    suche.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>Suche';
+    nav.after(suche);
+    /* Die Suche lädt sich erst beim ersten Öffnen */
+    let geladen;
+    const oeffne=()=>{
+      geladen??=Promise.all([
+        new Promise((ok,weg)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='assets/suche.css';l.onload=ok;l.onerror=weg;document.head.append(l);}),
+        new Promise((ok,weg)=>{const s=document.createElement('script');s.src='assets/suche.js';s.onload=ok;s.onerror=weg;document.head.append(s);})
+      ]);
+      geladen.then(()=>window.FM_SUCHE(),()=>{geladen=null;});
+    };
+    suche.addEventListener('click',oeffne);
+    addEventListener('keydown',e=>{
+      const tippt=e.target.closest?.('input,textarea,select,[contenteditable]');
+      if((e.key==='/'&&!tippt&&!e.ctrlKey&&!e.altKey&&!e.metaKey)||(e.key.toLowerCase()==='k'&&(e.ctrlKey||e.metaKey))){e.preventDefault();oeffne();}
+    });
     const aktiv=$('.active',nav);
     if(aktiv)nav.scrollLeft=aktiv.offsetLeft-nav.offsetLeft-60;
   }
