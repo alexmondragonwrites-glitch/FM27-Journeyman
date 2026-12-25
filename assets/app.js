@@ -25,9 +25,10 @@
   function navigation(){
     const nav=$('.main-nav');
     if(!nav)return;
+    const aktivSeite={'rueckblick-2026-27.html':'saison.html','wintertelefonate.html':'karriere.html','wintertransfers.html':'karriere.html'}[seite]||seite;
     nav.setAttribute('aria-label','Hauptnavigation');
     nav.innerHTML=[['index.html','Start'],['saison.html','Saison'],['spielberichte.html','Spielberichte'],['notizen.html','Notizen'],['karriere.html','Karriere'],['trainer.html','Trainer'],['privatleben.html','Privatleben']]
-      .map(([href,name])=>`<a href="${href}"${href===seite?' class="active" aria-current="page"':''}>${name}</a>`).join('');
+      .map(([href,name])=>`<a href="${href}"${href===aktivSeite?' class="active"':''}${href===seite?' aria-current="page"':''}>${name}</a>`).join('');
     const aktiv=$('.active',nav);
     if(aktiv)nav.scrollLeft=aktiv.offsetLeft-nav.offsetLeft-60;
   }
@@ -170,6 +171,16 @@
     const neu=(k.chronik||[]).filter(e=>e.datumText&&e.datum.length===10&&e.datum>datum).sort((a,b)=>b.datum.localeCompare(a.datum))[0];
     return neu?.datumText||k.stand;
   }
+  function alterJahre(gebStr,standStr){
+    const gm=/^(\d{1,2})\.(\d{1,2})\.(\d{4})$/.exec(gebStr||'');
+    const sm=/^(\d{1,2})\.\s*(\S+)\s+(\d{4})$/.exec(standStr||'');
+    if(!gm||!sm)return null;
+    const monat=MONATE.indexOf(sm[2])+1;
+    if(!monat)return null;
+    const gebIso=`${gm[3]}-${gm[2].padStart(2,'0')}-${gm[1].padStart(2,'0')}`;
+    const standIso=`${sm[3]}-${String(monat).padStart(2,'0')}-${sm[1].padStart(2,'0')}`;
+    return Number(sm[3])-Number(gm[3])-(standIso.slice(5)<gebIso.slice(5)?1:0);
+  }
   function zeichnen(karriere,spielstand){
     const k=verbinde(karriere,spielstand);
     const stationen=(k.stationen||[]).map(s=>{
@@ -199,6 +210,9 @@
         :platz[0]===1?`${aktuell.verein} führt nach ${menge(platz[2],'Ligaspiel','Ligaspielen')} die Tabelle an, ${abstand?punkte(abstand)+' vor':'punktgleich mit'} ${rivale[1]}.`
         :`${aktuell.verein} steht nach ${menge(platz[2],'Ligaspiel','Ligaspielen')} auf Platz ${platz[0]}, ${abstand?punkte(abstand)+' hinter':'punktgleich mit'} ${rivale[1]}.`),
         `Elias ist ${aktuell.von?`seit dem ${aktuell.von} `:''}Cheftrainer. Mit 20 musste er das Fußballspielen aufgeben.`].filter(Boolean).join(' ');
+    const standText=standAnzeige(k);
+    const alterZahl=alterJahre(k.profil?.angaben?.Geburtsdatum,standText);
+    const geburtsort=k.profil?.angaben?.Geburtsort||'Rotterdam';
     const werte={
       verein:aktuell?aktuell.verein:'Vereinslos',
       vereinKlein:aktuell?[aktuell.liga,aktuell.land].filter(Boolean).join(' · '):'Sucht seinen ersten Cheftrainerposten',
@@ -214,7 +228,9 @@
       ligaspiele:platz?menge(platz[2],'Ligaspiel','Ligaspiele'):'',
       ligaTore:platz?platz[6]:'–',
       ligaBilanz:platz?`${platz[3]} – ${platz[4]} – ${platz[5]}`:'–',
-      stand:standAnzeige(k),
+      stand:standText,
+      alter:alterZahl!=null?`${alterZahl} Jahre`:'24 Jahre',
+      alterOrt:`${alterZahl!=null?`${alterZahl} Jahre`:'24 Jahre'} · ${geburtsort}`,
       stationen:stationen.length,
       laender:new Set(stationen.map(s=>s.land)).size,
       spiele:summe('spiele'),

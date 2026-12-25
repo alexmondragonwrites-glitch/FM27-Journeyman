@@ -40,10 +40,13 @@
  .pv-cost,.pv-list{font-size:.85rem}
  .pv-cost th,.pv-cost td,.privat .pv-grid .career-table :is(td,th){padding:9px 4px;white-space:normal;overflow-wrap:anywhere}
  .pv-cost tbody td:nth-child(2){width:18%}
- .pv-cost td:nth-last-child(-n+2){white-space:nowrap}
+ .pv-cost td:nth-last-child(-n+2),.privat .pv-grid .pv-hist :is(th,td):nth-child(n+2){white-space:nowrap}
  .privat .profile-facts div{min-width:0;overflow-wrap:anywhere;padding:12px}
  .privat .profile-title h1{font-size:clamp(1.95rem,9vw,3rem)}
  .privat .content-card h2{overflow-wrap:anywhere}
 }
+.pv-hist td:first-child b{display:block}
+.pv-hist td:first-child small{display:block;color:var(--muted);font-size:.84em;line-height:1.4;margin-top:2px}
+.pv-hist :is(th,td):nth-child(n+2){text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 #budget .pv-grid>div:first-child .pv-list div:nth-child(-n+2) dt:before{content:"";display:inline-block;width:.7em;height:.7em;margin-right:.55em;background:var(--blue)}
 #budget .pv-grid>div:first-child .pv-list div:nth-child(2) dt:before{background:var(--gold)}

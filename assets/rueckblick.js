@@ -254,7 +254,7 @@
         s('tspan',{},t,name===OHNE?name:schmal?nach(name):name);
         s('tspan',{class:'zahl',dx:6},t,n);
         const eigene=paare.filter(p=>p[anker==='end'?0:1]===name).sort((p,q)=>q[2]-p[2]);
-        mitHinweis(g,[name===OHNE?'Tore ohne Vorlage':name,...eigene.slice(0,7).map(p=>[String(p[2]),p[anker==='end'?1:0]]),eigene.length>7?`und ${eigene.length-7} weitere`:null],`${name}: ${n} ${anker==='end'?(name===OHNE?'Tore':'Vorlagen'):'Tore'}`);
+        mitHinweis(g,[name===OHNE?'Tore ohne Vorlage':name,...eigene.slice(0,7).map(p=>[String(p[2]),p[anker==='end'?1:0]]),eigene.length>7?`und ${eigene.length-7} weitere`:null],`${name}: ${n} ${anker==='end'?(name===OHNE?(n===1?'Tor':'Tore'):(n===1?'Vorlage':'Vorlagen')):(n===1?'Tor':'Tore')}`);
         const an=()=>svg.querySelectorAll('.band').forEach(q=>q.classList.toggle('blass',q.dataset[anker==='end'?'von':'an']!==name));
         const aus=()=>svg.querySelectorAll('.band').forEach(q=>q.classList.remove('blass'));
         g.addEventListener('pointerenter',an);g.addEventListener('pointerleave',aus);g.addEventListener('focus',an);g.addEventListener('blur',aus);

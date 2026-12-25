@@ -19,6 +19,15 @@ window.FM_PRIVAT = {
       ['Restaurants und Cafés',120],['Kultur und Freizeit',80],
       ['Reisen und Heimatbesuche',100],['Sonstiges',65]
     ]
+  },{
+    ab:'2027-01', wohnung:'2026-08', waehrung:'EUR', netto:2010,
+    annahmen:'Nach der Vertragsverlängerung auf 675 € pro Woche. Steuerklasse 1, kinderlos, gesetzlich krankenversichert, keine Kirchensteuer.',
+    kosten:[
+      ['Strom',45],['Internet und Mobilfunk',45],['Lebensmittel',310],
+      ['Versicherungen und Rundfunk',35],['Mobilität',100],['Kleidung',60],
+      ['Restaurants und Cafés',150],['Kultur und Freizeit',80],
+      ['Reisen und Heimatbesuche',120],['Sonstiges',65]
+    ]
   }],
   // Die erste Bilanz entsteht aus den Umzugsbuchungen. Weitere Stände sind vollständige Momentaufnahmen.
   start:{
@@ -26,7 +35,32 @@ window.FM_PRIVAT = {
     wertpapiere:0, immobilien:0, schulden:0,
     hinweis:'Nach dem Umzug, vor dem ersten Gehalt'
   },
-  staende:[],
+  staende:[
+    {
+      ab:'2026-09-30', waehrung:'EUR', bank:3750, kaution:1500, wertpapiere:0, immobilien:0, schulden:0, betrag:350,
+      hinweis:'Erste Gehälter; Nachkäufe für Küche und B-Lizenz'
+    },
+    {
+      ab:'2026-12-31', waehrung:'EUR', bank:4330, kaution:1500, wertpapiere:0, immobilien:0, schulden:0, betrag:580,
+      hinweis:'Jahresabschluss nach Weihnachten in Rotterdam, Eichenrahmen und Winterkleidung'
+    },
+    {
+      ab:'2027-02-28', waehrung:'EUR', bank:4810, kaution:1500, wertpapiere:0, immobilien:0, schulden:0, betrag:480,
+      hinweis:'Neues Gehalt seit Januar; Valentinstag mit Nele und A-Lizenz-Unterlagen'
+    },
+    {
+      ab:'2027-04-30', waehrung:'EUR', bank:4160, kaution:1500, wertpapiere:1000, immobilien:0, schulden:0, betrag:-650,
+      hinweis:'Erste 1.000 € im Welt-ETF; Elternbesuch, Meisterschaftsrunde und neues Hemd'
+    },
+    {
+      ab:'2027-05-31', waehrung:'EUR', bank:4050, kaution:1500, wertpapiere:1150, immobilien:0, schulden:0, betrag:-110,
+      hinweis:'150 € ETF-Sparplan; 25. Geburtstag und Kurzurlaub mit Nele in Rotterdam'
+    },
+    {
+      ab:'2027-06-20', waehrung:'EUR', bank:4090, kaution:1500, wertpapiere:1320, immobilien:0, schulden:0, betrag:40,
+      hinweis:'Rücklagen vor der Regionalliga; 150 € ETF-Sparplan und Kursplus (+20 €)'
+    }
+  ],
   orientierung:'heterosexuell',
   begegnungen:[{
     ab:'2026-11-01', id:'nele-winter', name:'Nele Winter', titel:'Nachbarin und Sprachpartnerin',
@@ -38,6 +72,14 @@ window.FM_PRIVAT = {
     ]
   }],
   beziehungen:[{
+    id:'nele-winter', name:'Nele Winter', von:'2027-02-14', status:'In einer Beziehung',
+    titel:'Eine Treppe tiefer',
+    bio:'Jahrgang 2002 · Lohne · Selbstständige Fotografin',
+    text:[
+      'Aus den gemeinsamen Donnerstagen mit blauer Tasse, Karteikarten und Sprachaustausch wurde im Februar mehr. Nach dem 1:0 gegen Hildesheim am Valentinstag gingen die beiden zusammen essen – seitdem gehören die vierzehn Stufen zwischen ihren Wohnungen zum Alltag.',
+      'Nele fotografiert Hochzeiten, Familien und kleine Veranstaltungen und arbeitet parallel an eigenen Dokumentar- und Porträtserien. Mit Elias teilt sie den Blick für leise Momente und die Lust auf andere Städte. Im Mai waren beide gemeinsam bei seinen Eltern in Rotterdam; im Sommer prüft sie ein Studio in Utrecht, in das sie sich tageweise einmieten kann.'
+    ]
+  },{
     name:'Julia de Jong', von:'2019', bis:'2024', titel:'Die erste große Liebe',
     bio:'Geboren 2002 in Rotterdam · Medizinstudentin',
     text:'Julia war da, als Elias sich das Knie verletzte. Sie erlebte die langen Monate der Reha mit und den Tag, an dem er seine Spielerkarriere aufgab. Erst im Studium merkten die beiden, wie unterschiedlich sie sich die Zeit danach vorstellten. Julia sah ihre Zukunft in Rotterdam. Elias wollte wissen, wie weit ihn der Trainerberuf in andere Länder führen würde.',
@@ -59,6 +101,12 @@ window.FM_PRIVAT = {
     ['2026-10-04','Nach zwei Sprachabenden mit Nele schreibt Elias über die blaue Tasse und über eine Einladung nach Bremen, die er sich noch nicht auszusprechen traut.'],
     ['2026-11-15','Beim Fan-Tag gegen Heeslingen sehen Elias’ Eltern ihn erstmals als Cheftrainer. Sie lernen Nele kennen. Sie fotografiert die beiden hinter Elias an der Seitenlinie und druckt ihm das Bild aus.'],
     ['2026-12-10','Nele zeigt Elias ihre Bilder aus Utrecht und fragt, ob sie für ihre neue Fotoserie auch in seiner Küche fotografieren darf.'],
-    ['2026-12-13','Zum Beginn der Winterpause plant Elias Weihnachten in Rotterdam. Neles Foto vom Fan-Tag steht jetzt gerahmt auf seinem Schreibtisch.']
+    ['2026-12-13','Zum Beginn der Winterpause plant Elias Weihnachten in Rotterdam. Neles Foto vom Fan-Tag steht jetzt gerahmt auf seinem Schreibtisch.'],
+    ['2027-01-03','Nach der Vertragsverlängerung bis Juni 2028 läuft Elias aus Gewohnheit eine Treppe zu weit. Nele fotografiert ihn im hellen Treppenhaus.'],
+    ['2027-02-14','Nach dem 1:0 gegen Hildesheim gehen Elias und Nele am Valentinstag gemeinsam essen – aus Nachbarn wird ein Paar.'],
+    ['2027-04-25','Trotz des 2:3 gegen Hemmingen wird Lohne Meister. Elias’ Eltern sitzen abends mit Nele in seiner Küche; seine Mutter macht das gemeinsame Foto.'],
+    ['2027-05-04','Elias wird 25 Jahre alt.'],
+    ['2027-05-27','Gemeinsamer Kurzurlaub mit Nele bei seinen Eltern in Rotterdam, Fahrradtour zum Hafen und erste Porträts für Neles neue Serie.'],
+    ['2027-06-20','Blau-Weiß Lohne beschließt den Profibetrieb für die Regionalliga. Elias lehnt eine vorzeitige Vertragsverlängerung ab, und Nele erzählt ihm von ihren Studio-Plänen in Utrecht.']
   ]
 };

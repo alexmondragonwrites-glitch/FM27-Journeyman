@@ -33,18 +33,18 @@ window.FM_PRIVAT_RENDER = (k,{esc:e,tabelle}) => {
   const punkte=[];
   if(wohnung){
     let bank=0,kaution=0;
-    const buchung=(name,betrag,bindung=0)=>{
+    const buchung=(name,betrag,bindung=0,vermerk='–')=>{
       bank+=betrag;
       kaution+=bindung;
-      punkte.push({...start,ab:wohnung.ab,waehrung:wohnung.waehrung,bank,kaution,name,betrag});
+      punkte.push({...start,ab:wohnung.ab,waehrung:wohnung.waehrung,bank,kaution,name,betrag,vermerk});
     };
-    buchung('Ersparnisse',start.erspart);
-    buchung('Jobsuche',-start.jobsuche);
-    buchung('Mietkaution',-wohnung.kaution,wohnung.kaution);
-    buchung('Möbel und Einrichtung',-start.moebel);
-    buchung('Umzug',-start.umzug);
+    buchung('Ersparnisse',start.erspart,0,'Startkapital aus Rotterdam');
+    buchung('Jobsuche',-start.jobsuche,0,'Übergang vor erstem Vertrag');
+    buchung('Mietkaution',-wohnung.kaution,wohnung.kaution,'Gebunden, bleibt Eigentum');
+    buchung('Möbel und Einrichtung',-start.moebel,0,'Erstausstattung Wohnung');
+    buchung('Umzug',-start.umzug,0,'Umzug nach Lohne');
   }
-  for(const s of bisHeute(p.staende))punkte.push({...s,name:datum(s.ab)});
+  for(const s of bisHeute(p.staende))punkte.push({...s,name:datum(s.ab),vermerk:s.hinweis||'–'});
   const wert=s=>s.bank+s.kaution+s.wertpapiere+s.immobilien-s.schulden;
   const stand=punkte.at(-1);
   const bGeld=n=>geld(budget.waehrung,n);
@@ -109,9 +109,10 @@ window.FM_PRIVAT_RENDER = (k,{esc:e,tabelle}) => {
       if(gruppen.at(-1)?.[0].waehrung!==s.waehrung)gruppen.push([]);
       gruppen.at(-1).push(s);
     }
+    const fluss=(w,n)=>n==null?'–':(n>0?'+':'')+geld(w,n);
     const historie=gruppen.map(l=>`<h3>Finanzchronik · ${e(l[0].waehrung)}</h3>
       ${l.length>1?kurve(l):''}
-      ${tabelle(['Etappe','Kontofluss','Vermögen'],l.map(s=>[s.name,s.betrag==null?'–':geld(s.waehrung,s.betrag),geld(s.waehrung,wert(s))]),{fett:2})}`).join('');
+      <div class="table-shell"><table class="career-table pv-hist"><thead><tr><th scope="col">Etappe</th><th scope="col">Kontofluss</th><th scope="col">Vermögen</th></tr></thead><tbody>${l.map(s=>`<tr><td><b>${e(s.name)}</b>${s.vermerk?`<small>${e(s.vermerk)}</small>`:''}</td><td>${e(fluss(s.waehrung,s.betrag))}</td><td><b>${e(geld(s.waehrung,wert(s)))}</b></td></tr>`).join('')}</tbody></table></div>`).join('');
     set('vermoegen',kopf('Dokumentierte Stände · Rollenspielsimulation','Vermögen und Finanzchronik')+
       `<div class="pv-grid"><div>${historie}</div><aside class="pv-box"><p class="kicker dark">Stand · ${datum(stand.ab)}</p>
       <h3>${e(stand.hinweis)}</h3>${paare([['Bankguthaben',g(stand.bank)],['Gebundene Mietkaution',g(stand.kaution)],['Wertpapiere',g(stand.wertpapiere)],['Immobilien',g(stand.immobilien)],['Schulden',g(stand.schulden)],['Finanzvermögen',g(wert(stand))]])}
@@ -119,15 +120,16 @@ window.FM_PRIVAT_RENDER = (k,{esc:e,tabelle}) => {
   }
   set('mensch',kopf('Persönlich','Der Mensch hinter dem Trainer')+
     `<div class="pv-stories">${p.portraet.map(([titel,text])=>`<article><h3>${e(titel)}</h3><p>${e(text)}</p></article>`).join('')}</div>`);
-  const begegnungen=bisHeute(p.begegnungen||[]).reverse().map(b=>`
+  const beziehungsNamen=new Set(beziehungen.map(r=>r.name));
+  const begegnungen=bisHeute(p.begegnungen||[]).filter(b=>!beziehungsNamen.has(b.name)).reverse().map(b=>`
     <article id="${e(b.id)}"><p class="kicker dark">${e(b.titel)}</p>
     <h3>${e(b.name)}</h3><small>${e(b.bio)}</small>
     ${b.text.map(absatz=>`<p>${e(absatz)}</p>`).join('')}</article>`).join('');
   set('liebe',kopf('Beziehungen',status+' · '+p.orientierung)+begegnungen+beziehungen.map(r=>`
-    <article><p class="kicker dark">${e(r.titel)} · ${datum(r.von)} – ${r.bis&&r.bis<=heute?datum(r.bis):'heute'}</p>
-    <h3>${e(r.name)}</h3><small>${e(r.bio)}</small><p>${e(r.text)}</p>
-    ${r.zitat&&r.bis<=heute?`<div class="dossier-banner"><div><blockquote class="dossier-quote">${e(r.zitat)}</blockquote></div></div>`:''}
-    ${r.danach&&r.bis<=heute?`<p>${e(r.danach)}</p>`:''}</article>`).join(''));
+    <article${r.id?` id="${e(r.id)}"`:''}><p class="kicker dark">${e(r.titel)} · ${datum(r.von)} – ${r.bis&&r.bis<=heute?datum(r.bis):'heute'}</p>
+    <h3>${e(r.name)}</h3><small>${e(r.bio)}</small>${(Array.isArray(r.text)?r.text:[r.text]).map(absatz=>`<p>${e(absatz)}</p>`).join('')}
+    ${r.zitat&&r.bis&&r.bis<=heute?`<div class="dossier-banner"><div><blockquote class="dossier-quote">${e(r.zitat)}</blockquote></div></div>`:''}
+    ${r.danach&&r.bis&&r.bis<=heute?`<p>${e(r.danach)}</p>`:''}</article>`).join(''));
   set('privat-chronik',kopf('Lebensweg','Persönliche Chronik')+
     `<div class="lebensweg">${p.ereignisse.filter(([d])=>d<=heute).sort(([a],[b])=>a.localeCompare(b))
       .map(([d,text,label])=>`<article><b>${e(label||datum(d))}</b><p>${e(text)}</p></article>`).join('')}</div>`);
