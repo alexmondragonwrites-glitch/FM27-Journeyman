@@ -14,8 +14,8 @@ window.FM_KARRIERE={
     tendenzen:['Spielt offensiven Fußball','Entwickelt Nachwuchsspieler','Holt das Optimum aus Standardsituationen heraus','Geborener Führungsspieler','Allseits bekannter Erfolgstyp']
   },
 
-  /* Der Export vom 28. Januar enthält noch beide Probespieler. Beide haben keinen Vertrag erhalten und bleiben aus der Kaderanzeige herausgefiltert. Simone Cannizzaro ist seit dem 26. März zum Probetraining da. */
-  probetraining:['Serhat Yüksel','Ignacio Cuffaro','Simone Cannizzaro','Illia Vdovychenko','Serkan Temin','David Siebert','Andrew Johnson','Ayukayoh Mengot','David Pabón','Johannes Kerlen','Diego Hübner','Mathéo Parmentier','Jelco Schamp','Baek Seung-Heon'],
+  /* Spieler im Probetraining stehen im Spielstand im Kader und werden hier aus der Kaderanzeige herausgefiltert. Wer fest unterschreibt, muss aus der Liste. */
+  probetraining:['Serhat Yüksel','Ignacio Cuffaro','Illia Vdovychenko','Serkan Temin','David Siebert','Ayukayoh Mengot','David Pabón','Johannes Kerlen','Diego Hübner','Mathéo Parmentier','Jelco Schamp'],
 
   /* Eine Zeile je Verein. Ohne "bis" läuft die Station, dann gelten ihre Farben auf der ganzen Seite. */
   stationen:[
@@ -730,6 +730,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-07-01',erschienen:'Donnerstag, 1. Juli 2027',blatt:'Lohner Sportbote',
+      titel:'Acht Neue für die Regionalliga',
+      unterzeile:'Blau-Weiß Lohne verstärkt Abwehr, Mittelfeld und Angriff',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne geht mit acht neuen Spielern in die Regionalliga Nord. Seit heute gelten ihre Verträge. Sieben Zugänge haben bis 2029 unterschrieben, Simone Cannizzaro kommt als Amateur.',
+        'In der Abwehr sind Andrew Johnson (23) für die Mitte und Drew Baiera (20) für die rechte Seite dabei, der zuletzt bei Louisville City unter Vertrag stand. Im Mittelfeld kommen Dennis Lütke-Frie (24) und Jonah Wagner (23). Beide können im Zentrum und auf der Sechs spielen. Wagner wechselt vom SV Westfalia Rhynern.',
+        'Auf den Flügeln hat Elias van der Meer drei neue Möglichkeiten. Mikail Baytar (21) kommt vom SC Herford und spielt links, dort ist auch Baek Seung-Heon (22) zu Hause. Boran-Firat Coskun (19) wechselt von Werder Bremen und ist für rechts vorgesehen. Baek bereitete am Sonntag beim 4:0 im Testspiel gegen Brakel schon ein Tor vor. Für den Sturm kommt der 18-jährige Cannizzaro von Bayer 04 Leverkusen.',
+        'Linksverteidiger Luke Bodnar hat seinen Vertrag bis 2029 verlängert. Thorsten Tönnies hat seine Karriere beendet, Louis Thöle geht zu Blau-Weiß Bornreihe, und die Leihe von Samuel dos Santos ist ausgelaufen. Am Samstag testet Lohne zu Hause gegen den TSV Havelse. Die Liga beginnt am 17. Juli beim VfB Oldenburg.'
+      ],
+      daten:'Zugänge: Johnson, Baiera, Lütke-Frie, Wagner, Baytar, Baek, Coskun, Cannizzaro. Abgänge: Tönnies, Thöle, dos Santos.'
+    },
+    {
       datum:'2027-06-29',erschienen:'Dienstag, 29. Juni 2027',blatt:'Lohner Sportbote',
       titel:'Nach 443 Spielen ist Schluss: Tönnies hängt die Schuhe an den Nagel',
       unterzeile:'Lohnes Kapitän beendet nach 21 Jahren, 83 Ligatoren und vier Titeln seine aktive Laufbahn',
@@ -1148,6 +1160,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-07-01',datumText:'1. Juli 2027',kategorie:'Verein',
+      titel:'Acht Neue für die Regionalliga',
+      text:'Andrew Johnson, Drew Baiera, Dennis Lütke-Frie, Jonah Wagner, Mikail Baytar, Baek Seung-Heon, Boran-Firat Coskun und Simone Cannizzaro gehören ab heute zum Verein. Luke Bodnar verlängert bis 2029. Thorsten Tönnies, Louis Thöle und Samuel dos Santos sind nicht mehr dabei.',
+      link:'spielberichte.html#presse-2027-07-01'
+    },
     {
       datum:'2027-06-29',sortDatum:'2027-06-29T18:00',datumText:'29. Juni 2027',kategorie:'Interview',
       titel:'„Die Handschuhe hänge ich daneben“',

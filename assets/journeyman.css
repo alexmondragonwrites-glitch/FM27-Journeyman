@@ -97,6 +97,7 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 .leer b{display:block;font-size:1.15rem;margin-bottom:4px}
 .leer p{margin:0;color:var(--muted);max-width:70ch}
 .section-wrap.dicht{padding-top:0}
+.section-wrap[hidden]+.section-wrap.dicht{padding-top:var(--space-section)} /* vor dem ersten Ligaspiel fehlt die Kurve darüber */
 .traum-status{display:inline-flex;margin-top:12px}
 .kasse{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .kasse .content-card,.kasse .focus-card{margin:0}
