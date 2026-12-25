@@ -730,6 +730,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-06-29',erschienen:'Dienstag, 29. Juni 2027',blatt:'Lohner Sportbote',
+      titel:'Nach 443 Spielen ist Schluss: Tönnies hängt die Schuhe an den Nagel',
+      unterzeile:'Lohnes Kapitän beendet nach 21 Jahren, 83 Ligatoren und vier Titeln seine aktive Laufbahn',
+      text:[
+        'LOHNE. Thorsten Tönnies hat seine aktive Laufbahn beendet. Der 36-jährige Kapitän von TuS Blau-Weiß Lohne schließt damit eine 21-jährige Karriere ab, in der er von 2006 bis 2027 auf 443 Ligaeinsätze und 83 Tore kam.',
+        'Geboren am 13. März 1991 in Lohne, begann der linke Mittelfeldspieler 2006/07 bei Blau-Weiß und wechselte 2007/08 zum SV Werder Bremen, wo er ohne Pflichtspieleinsatz blieb. Über den BSV Schwarz-Weiß Rehden (2011/12, 32 Ligaspiele, zehn Tore) führte ihn sein Weg zum VfB Oldenburg. Für Rehden hatte Tönnies am 14. August 2011 gegen den VfL Osnabrück II sein erstes Tor im Seniorenbereich erzielt.',
+        'In Oldenburg spielte Tönnies ab 2012/13 sechs Jahre lang und bestritt 176 Partien mit 24 Toren, ehe er 2018/19 zum SSV Jeddeloh II wechselte (64 Ligaspiele, sechs Treffer). Zur Saison 2021/22 kehrte er nach Lohne zurück und absolvierte dort noch einmal 171 Ligaspiele, in denen er 43 Tore erzielte.',
+        'Sämtliche vier Titel seiner Karriere gewann Tönnies mit Blau-Weiß Lohne: den Verbandspokal Niedersachsen (Amateure) 2022, die Oberliga Niedersachsen 2022 und 2027 sowie den Verbandspokal Niedersachsen 2025. In der abgelaufenen Meistersaison stand er als einziger Lohner in allen 30 Ligaspielen auf dem Platz und bereitete wettbewerbsübergreifend neun Treffer vor. Eine Anschlussaufgabe im Verein oder anderswo hat er bislang nicht übernommen.'
+      ],
+      daten:'Karriere (2006–2027): 443 Ligaspiele, 83 Tore. Stationen: TuS Blau-Weiß Lohne (2006/07), SV Werder Bremen (2007/08, 0/0), BSV Schwarz-Weiß Rehden (2011/12, 32/10), VfB Oldenburg (2012–2018, 176/24), SSV Jeddeloh II (2018–2021, 64/6), TuS Blau-Weiß Lohne (2021–2027, 171/43). Titel: Oberliga Niedersachsen 2022 und 2027, Verbandspokal (Amateure) 2022, Verbandspokal Niedersachsen 2025.'
+    },
+    {
       datum:'2027-06-20',erschienen:'Sonntag, 20. Juni 2027',blatt:'Lohner Sportbote',
       titel:'Blau-Weiß Lohne wird Profiverein',
       unterzeile:'Der Vorstand um Präsident Michael Lehmann stellt den Aufsteiger auf Vollzeitbetrieb um',
@@ -1136,6 +1148,18 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-06-29',sortDatum:'2027-06-29T18:00',datumText:'29. Juni 2027',kategorie:'Interview',
+      titel:'„Die Handschuhe hänge ich daneben“',
+      text:'Nach 21 Jahren, 443 Ligaspielen, 83 Toren und vier Titeln hört Thorsten Tönnies auf. Im Abschiedsinterview spricht Lohnes Kapitän über Rehden, Oldenburg, die Schlussminuten in Meppen und einen Sommer ohne Spielplan.',
+      link:'toennies-abschied.html'
+    },
+    {
+      datum:'2027-06-29',sortDatum:'2027-06-29T12:00',datumText:'29. Juni 2027',kategorie:'Verein',
+      titel:'Thorsten Tönnies beendet nach 443 Spielen seine Karriere',
+      text:'Mit dem 29. Juni endet die 21-jährige Laufbahn des 36-Jährigen. Alle vier Titel gewann er mit Blau-Weiß Lohne, eine Rolle hinter den Kulissen übernimmt er vorerst nicht.',
+      link:'spielberichte.html#presse-2027-06-29'
+    },
     {
       datum:'2027-06',sortDatum:'2027-06-20T23:59',datumText:'Juni 2027',kategorie:'Elias’ Notizen',
       titel:'Bis Juni',
