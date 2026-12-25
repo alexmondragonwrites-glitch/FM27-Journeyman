@@ -17,6 +17,7 @@ Online: https://alexmondragonwrites-glitch.github.io/FM27-Journeyman/ (GitHub Pa
 | `data/karriere.js` | **hier wird gepflegt**, was sich im Lauf der Karriere ändert |
 | `lore/elias-van-der-meer.md` | Dossier des Spielers im Wortlaut, verbindlich |
 | `data/spielstand.js` | schreibt der Monitor aus dem Spielstand, nicht von Hand ändern |
+| `assets/zeitung.js` | Titelblatt und Archiv der Spielberichte, Texte aus `presse` in `karriere.js`, Bildzeilen aus `data/pressefotos.js` |
 | `assets/suche.js` | Suche im Kopf aller Seiten, liest die vorhandenen Datendateien |
 | `trophaeen.html` | Trophäenschrank (`vitrine` und `traeume` in `karriere.js`) und Rekordtafel |
 | `data/rekorde.js` | Bestwerte der Pflichtspiele, schreibt `monitor/rekorde.py` |

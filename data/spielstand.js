@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "3. Juli 2027",
+ "stand": "7. Juli 2027",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
@@ -23,6 +23,14 @@ window.FM_SPIELSTAND={
   "liga": "Regionalliga Nord",
   "saison": "2027/28",
   "ergebnisse": [
+   {
+    "datum": "03.07.2027",
+    "wettbewerb": "Testspiel",
+    "heim": true,
+    "gegner": "TSV Havelse",
+    "ergebnis": "0:1",
+    "ausgang": "N"
+   },
    {
     "datum": "27.06.2027",
     "wettbewerb": "Testspiel",
@@ -94,25 +102,9 @@ window.FM_SPIELSTAND={
     "gegner": "Spelle-Venhaus",
     "ergebnis": "1:0",
     "ausgang": "S"
-   },
-   {
-    "datum": "14.02.2027",
-    "wettbewerb": "Niedersachsenliga",
-    "heim": true,
-    "gegner": "VfV 06 Hildesheim",
-    "ergebnis": "1:0",
-    "ausgang": "S"
    }
   ],
   "naechste": [
-   {
-    "datum": "03.07.2027",
-    "wettbewerb": "Testspiel",
-    "heim": true,
-    "gegner": "TSV Havelse",
-    "ergebnis": null,
-    "ausgang": null
-   },
    {
     "datum": "07.07.2027",
     "wettbewerb": "Testspiel",
@@ -142,6 +134,14 @@ window.FM_SPIELSTAND={
     "wettbewerb": "Regionalliga Nord",
     "heim": true,
     "gegner": "Norderstedt",
+    "ergebnis": null,
+    "ausgang": null
+   },
+   {
+    "datum": "31.07.2027",
+    "wettbewerb": "Regionalliga Nord",
+    "heim": false,
+    "gegner": "Hamburger SV II",
     "ergebnis": null,
     "ausgang": null
    }
@@ -225,14 +225,6 @@ window.FM_SPIELSTAND={
     "Malte Wengerowski",
     "RV",
     26,
-    0,
-    0,
-    0
-   ],
-   [
-    "David Pabón",
-    "DM, ZM",
-    24,
     0,
     0,
     0

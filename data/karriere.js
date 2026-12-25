@@ -35,7 +35,7 @@ window.FM_KARRIERE={
     ]
   },
   /* Spieler im Probetraining stehen im Spielstand im Kader und werden hier aus der Kaderanzeige herausgefiltert. Wer fest unterschreibt, muss aus der Liste. */
-  probetraining:['Serhat Yüksel','Ignacio Cuffaro','Illia Vdovychenko','Serkan Temin','David Siebert','Ayukayoh Mengot','David Pabón','Johannes Kerlen','Diego Hübner','Mathéo Parmentier','Jelco Schamp','Anas Boukara','Julien-Noah Kracht','Liridon Krasniq','Pascal Moll','Maximilian Seemüller'],
+  probetraining:['Serhat Yüksel','Ignacio Cuffaro','Illia Vdovychenko','Serkan Temin','David Siebert','Ayukayoh Mengot','David Pabón','Johannes Kerlen','Diego Hübner','Mathéo Parmentier','Jelco Schamp','Anas Boukara','Julien-Noah Kracht','Liridon Krasniq','Pascal Moll','Maximilian Seemüller','Oğuzcan Büyükarslan'],
 
   /* Eine Zeile je Verein. Ohne "bis" läuft die Station, dann gelten ihre Farben auf der ganzen Seite. */
   stationen:[

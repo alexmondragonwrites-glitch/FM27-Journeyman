@@ -347,7 +347,6 @@
       }).join('')+'</div>';
     }).join('')+'<p class="notiz-name">Elias</p>'+(n.fotos?.length?'<p class="notiz-kopf">Neles Fotostrecke · KI-generierte Szenen zur fiktiven Geschichte</p>':'');
     setze('notizen',[...(k.notizen||[])].sort(neuZuerst).map((n,i)=>`<details class="notiz" id="notiz-${esc(n.datum)}"${i?'':' open'}><summary><span class="notiz-kopf">${esc(n.ort)}, <time>${esc(n.datumText)}</time></span><h2>${esc(n.titel)}</h2><span class="anriss">${esc(n.text[0])}</span></summary>${notizText(n)}</details>`).join(''));
-    setze('presse',[...(k.presse||[])].sort((a,b)=>b.datum.localeCompare(a.datum)).map((p,i)=>{const s=[...spiele,...ARCHIV.flatMap(x=>x.verlauf)].find(x=>iso(x.datum)===p.datum);return `<details class="zeitung" id="presse-${esc(p.datum)}"${i?'':' open'}><summary><span class="kopf"><strong>${esc(p.blatt)}</strong><time>${esc(p.erschienen)}</time></span><h2>${esc(p.titel)}</h2><span class="unterzeile">${esc(p.unterzeile)}</span>${s?`<span class="partie">${marke(s.ausgang)}<span>${esc(s.ergebnis)} gegen ${esc(s.gegner)} · ${ort(s)}</span></span>`:''}</summary><div class="spalten">${p.text.map(t=>`<p>${esc(t)}</p>`).join('')}</div><p class="spieldaten">${esc(p.daten)}</p>${(window.FM_SPIELE||[]).some(x=>x[0]===p.datum)?`<p class="zum-spiel"><a href="spiel.html?tag=${esc(p.datum)}">Das Spiel in 3D ansehen</a></p>`:''}</details>`;}).join(''));
     saisonwahl(laufend,k.titel);
     if(seite==='saison.html'){
       document.title=`${gewaehlt?`Saison ${gewaehlt.saison}`:'Saison'} | Elias van der Meer`;
@@ -406,10 +405,10 @@
   if(window.FM_KARRIERE)zeichnen(window.FM_KARRIERE,window.FM_SPIELSTAND);
   document.querySelectorAll('[data-szene]').forEach(szene);
   window.FM_ZEICHNEN=zeichnen;
-  /* Berichte und Notizen entstehen erst hier, der Browser kennt ihr Sprungziel beim Laden noch nicht. Ein verlinkter Beitrag klappt auf. */
+  /* Notizen entstehen erst hier, der Browser kennt ihr Sprungziel beim Laden noch nicht. Ein verlinkter Beitrag klappt auf. */
   const springe=()=>{
     const hash=location.hash==='#notiz-2026-12'?'#notiz-2027-01-01':location.hash;
-    const ziel=/^#(presse|notiz)-/.test(hash)&&document.getElementById(hash.slice(1));
+    const ziel=/^#notiz-/.test(hash)&&document.getElementById(hash.slice(1));
     if(!ziel)return;
     ziel.parentElement.querySelectorAll('details[open]').forEach(d=>{d.open=d===ziel;});
     ziel.open=true;
