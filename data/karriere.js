@@ -5,7 +5,7 @@ window.FM_KARRIERE={
 
   /* Trainerprofil, abgelesen im Spiel. Bei neuen Werten "stand" mitziehen. */
   profil:{
-    stand:'Lizenz und Ansehen laut Lehrgangsmeldungen nach der Meisterschaft 2027. Übrige Angaben aus dem Trainereditor vor dem Spielstart.',
+    stand:'Lizenz und Ansehen aus der Lehrgangsmeldung vom 1. Mai 2027. Übrige Angaben aus dem Trainereditor vor dem Spielstart.',
     angaben:{Geburtsdatum:'04.05.2002',Trainerlizenz:'Nationale A-Lizenz',Nationen:'Niederlande und Brasilien',Geburtsort:'Rotterdam',Lieblingsverein:'Sparta Rotterdam',Ansehen:'Regional',Sprachen:'Niederländisch, Portugiesisch und Englisch'},
     attribute:{
       Coaching:{Offensive:'Ungeeignet',Defensive:'Ungeeignet',Fitness:'Ungeeignet','Torhüter':'Ungeeignet',Taktik:'Ungeeignet',Techniken:'Ungeeignet',Ballbesitz:'Ungeeignet',Standardsituationen:'Ungeeignet',Nachwuchsarbeit:'Mäßig'},
@@ -39,8 +39,8 @@ window.FM_KARRIERE={
 
   lizenzen:[
     {name:'Nationale C-Lizenz',erworben:'vor dem Spielstart',hinweis:'Den Lehrgang zur nationalen B-Lizenz hat Lohnes Vorstand am 1. September 2026 genehmigt.'},
-    {name:'Nationale B-Lizenz',erworben:'1. Januar 2027',hinweis:'Am 2. Januar 2027 begann der Lehrgang für die nationale A-Lizenz.'},
-    {name:'Nationale A-Lizenz',erworben:'Frühjahr 2027',hinweis:'Der Lehrgang für die internationale C-Lizenz läuft.'}
+    {name:'Nationale B-Lizenz',erworben:'1. Januar 2027',hinweis:'Den Lehrgang zur nationalen A-Lizenz hat Elias am 2. Januar 2027 mit Zustimmung des Vorstands begonnen.'},
+    {name:'Nationale A-Lizenz',erworben:'1. Mai 2027',hinweis:'Seit Anfang Mai 2027 lernt Elias mit Zustimmung des Vorstands für die internationale C-Lizenz.'}
   ],
 
   traeume:[
@@ -814,6 +814,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-05-01',datumText:'1. Mai 2027',kategorie:'Trainer',
+      titel:'Elias besteht die nationale A-Lizenz',
+      text:'Sechs Tage nach der Meisterschaft bestätigt Sportdirektor Nils Schlüter den Abschluss des Lehrgangs, den Elias im Januar begonnen hat. Der Vorstand hat auch schon den nächsten genehmigt, jetzt lernt Elias für die internationale C-Lizenz. Sein Ansehen als Trainer gilt inzwischen als regional, im Januar war es noch lokal.',
+      link:'karriere.html#lizenzen'
+    },
     {
       datum:'2027',sortDatum:'2027-04-25T23:59',datumText:'Nach der Meisterschaft 2027',kategorie:'Elias’ Notizen',
       titel:'15:57 Uhr. Schon wieder.',

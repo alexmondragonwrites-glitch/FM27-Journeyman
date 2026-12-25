@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "25. April 2027",
+ "stand": "1. Mai 2027",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
@@ -644,6 +644,14 @@ window.FM_SPIELSTAND={
    ]
   ],
   "kader": [
+   [
+    "Daniel Flick",
+    "TW",
+    16,
+    0,
+    0,
+    0
+   ],
    [
     "Jakob Sieve",
     "TW",
