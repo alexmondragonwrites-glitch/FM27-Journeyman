@@ -1250,6 +1250,18 @@ window.FM_KARRIERE={
         'Torwart Marko Dedović blieb damit auch im zweiten Pflichtspiel unter dem neuen Trainer ohne Gegentor. Lohne ist mit zehn Punkten aus fünf Spielen Vierter. Am kommenden Sonntag ist der SV Meppen II zu Gast.'
       ],
       daten:'Tore: keine. Schüsse: 13:13. Ballbesitz: Bersenbrück 57 Prozent, Lohne 43 Prozent.'
+    },
+    {
+      datum:'2026-08-15',erschienen:'Montag, 17. August 2026',blatt:'Lohner Sportbote',
+      titel:'Westerhoff trifft doppelt',
+      unterzeile:'Lohne gewinnt im Niedersachsenpokal 3:0 in Lehndorf, Elias van der Meer sein erstes Spiel als Cheftrainer',
+      text:[
+        'LEHNDORF. TuS Blau-Weiß Lohne steht in der nächsten Runde des Niedersachsenpokals. Beim Lehndorfer TSV gewann die Mannschaft am Samstag mit 3:0. Für den neuen Trainer Elias van der Meer war es das erste Spiel als Cheftrainer.',
+        'Eine halbe Stunde lang hielt Lehndorf das 0:0. Dann brachte Kai Westerhoff die Blau-Weißen in Führung. Kurz vor der Pause traf er nach Vorarbeit von Rilind Neziri zum zweiten Mal.',
+        'Zur Halbzeit nahm van der Meer Thorsten Tönnies vom Feld und brachte Louis Thöle. Westerhoff wechselte dabei vom linken auf den rechten Flügel. In der 67. Minute legte er für Jakob Völkerding auf, der das 3:0 erzielte.',
+        'Lohne kam auf 19 Schüsse, Lehndorf auf sechs. Einer davon ging auf das Tor von Marko Dedović. Zwölfmal liefen die Blau-Weißen ins Abseits. Am kommenden Sonntag geht es in der Liga nach Bersenbrück.'
+      ],
+      daten:'Tore: 0:1 Westerhoff (30.), 0:2 Westerhoff (43.), 0:3 Völkerding (67.). Schüsse: 6:19. Ballbesitz: Lehndorf 47 Prozent, Lohne 53 Prozent.'
     }
   ],
 
@@ -1734,7 +1746,7 @@ window.FM_KARRIERE={
       datum:'2026-08-15',datumText:'15. August 2026',kategorie:'Spiel',
       titel:'3:0 in Lehndorf: Elias gewinnt sein erstes Spiel',
       text:'Kai Westerhoff trifft in der 30. und 43. Minute, Jakob Völkerding legt in der 67. nach. Lohne steht in der nächsten Runde des Niedersachsenpokals. Am 23. August geht es in der Liga nach Bersenbrück.',
-      link:'saison.html?saison=2026-27'
+      link:'spielberichte.html#presse-2026-08-15'
     },
     {
       datum:'2026-08-15',datumText:'15. August 2026',kategorie:'Verein',

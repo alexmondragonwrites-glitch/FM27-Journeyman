@@ -1,5 +1,6 @@
 /* Schreibt buehne/pressefotos.py: Bildzeilen zu assets/bilder/presse/<Datum>.webp */
 window.FM_PRESSEFOTOS={
+ "2026-08-15": "30. Minute: Kai Westerhoff trifft zum 0:1.",
  "2026-08-23": "Vor dem Anstoß in Bersenbrück.",
  "2026-08-30": "Jubel im Mittelkreis nach dem Abpfiff.",
  "2026-09-13": "73. Minute: Leonard Bredol trifft vom Elfmeterpunkt zum 2:3.",
@@ -34,5 +35,6 @@ window.FM_PRESSEFOTOS={
  "2027-06-16": "Der Kapitän hört auf: Thorsten Tönnies.",
  "2027-06-20": "Die Meisterschale der Oberliga Niedersachsen.",
  "2027-06-29": "Thorsten Tönnies, 443 Ligaspiele.",
- "2027-07-01": "Die acht Zugänge im Lohner Trikot."
+ "2027-07-01": "Die acht Zugänge im Lohner Trikot.",
+ "2027-07-09": "Unterschrieben bis 2030: Oğuzcan Büyükarslan."
 };

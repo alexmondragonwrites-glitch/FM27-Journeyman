@@ -232,5 +232,19 @@ window.FM_SPIELTEXTE={
     },
     titel:{'52.':'Bodnar muss vom Platz','64.':'Eilers für die Abwehr','67.W':'Elias stellt zurück','89.':'Völkerding ist wieder da'},
     schluss:{titel:'Lohne ist Meister',text:'Hildesheim und Rehden gewinnen ebenfalls nicht. Zwei Spieltage vor Schluss ist Lohne mit 67 Punkten nicht mehr einzuholen. Es ist der erste Titel für Elias als Trainer.',froh:true,konfetti:true}
+  },
+  '2027-07-03':{
+    kopf:'Der Gast aus Havelse',
+    unterzeile:'Zwei Wochen vor dem Ligastart kommt der TSV Havelse nach Lohne. Oğuzcan Büyükarslan ist auf Probe da und steht in der Startelf.',
+    texte:{'20.':'Müller trifft nach Vorlage von Wriedt. Es bleibt das einzige Tor des Nachmittags.','20.W':'Zur Halbzeit kommen acht frische Spieler, auch im Tor wird gewechselt. Ab der 69. Minute spielen Fenski und Eilers in der Innenverteidigung.'},
+    titel:{'20.W':'Zehn Wechsel gegen Havelse'},
+    schluss:{titel:'Knapp verloren',text:'Havelse schießt 16-mal, Lohne zwölfmal. Am Mittwoch geht es zum nächsten Test nach Schönberg.'}
+  },
+  '2027-07-07':{
+    kopf:'Ein Abend in Schönberg',
+    unterzeile:'Mittwochabend, Anstoß um halb neun. Zehn Tage später beginnt für Lohne die Regionalliga.',
+    texte:{'11.':'Cannizzaro legt auf, Thoben trifft.','20.':'Neun Minuten nach seiner Vorlage trifft Cannizzaro selbst.','25.':'Thoben bereitet vor, und Lohne führt nach 25 Minuten mit drei Toren.','Pause':'Sieben Spieler kommen neu ins Spiel, darunter Völkerding und Westerhoff.','68.':'Thoben trifft zum zweiten Mal an diesem Abend.','82.':'Westerhoff legt auf, Völkerding trifft.','84.':'Zwei Minuten später trifft Völkerding wieder, diesmal nach Vorlage von Reis.','90.+1':'In der Nachspielzeit gelingt Thoben sein drittes Tor.'},
+    titel:{'Pause':'Sieben Wechsel zur Halbzeit'},held:{'Pause':'Jakob Völkerding'},
+    schluss:{titel:'Sieben Tore in Schönberg',text:'Nico Thoben trifft dreimal, Jakob Völkerding zweimal. Schönberg kommt im ganzen Spiel auf einen Schuss.'}
   }
 };
