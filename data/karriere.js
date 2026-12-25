@@ -791,6 +791,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-07-09',erschienen:'Freitag, 9. Juli 2027',blatt:'Lohner Sportbote',
+      titel:'Büyükarslan macht den Kader komplett',
+      unterzeile:'Der Linksfuß für die rechte Seite unterschreibt bei Blau-Weiß Lohne bis 2030',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne hat Oğuzcan Büyükarslan verpflichtet. Der 23-Jährige unterschrieb bis 2030, eine Ablöse wird nicht fällig. Damit steht der Kader für die erste Saison in der Regionalliga Nord.',
+        'Büyükarslan ist Linksfuß und spielt rechts außen. Ausgebildet wurde er bei Rot-Weiss Essen, zuletzt stand er bei Velbert 02 unter Vertrag. In Lohne war er seit dem 2. Juli auf Probe und stand am Tag darauf beim 0:1 gegen den TSV Havelse in der Startelf. Angebote hatte er auch vom FC Flénu, von Racing Luxemburg und von Mandel United.',
+        'Zur ersten Mannschaft gehören jetzt 28 Spieler, im Schnitt sind sie 24 Jahre alt. Neun von ihnen sind in diesem Sommer dazugekommen. Büyükarslan hat von allen den längsten Vertrag.',
+        'In den Testspielen gewann Lohne 4:0 gegen Brakel und verlor 0:1 gegen Havelse. Am Mittwoch folgte ein 7:0 bei Schönberg 95. Jakob Völkerding kommt in der Vorbereitung auf vier Tore, Nico Thoben auf drei. Morgen steht der letzte Test an, und für Büyükarslan geht es gleich zu seinem früheren Verein nach Velbert. Eine Woche später beginnt die Liga beim VfB Oldenburg.'
+      ],
+      daten:'Oğuzcan Büyükarslan, 23 Jahre, 1,82 m, Rechtsaußen, Vertrag bis 30. Juni 2030. Kader: 28 Spieler.'
+    },
+    {
       datum:'2027-07-01',erschienen:'Donnerstag, 1. Juli 2027',blatt:'Lohner Sportbote',
       titel:'Acht Neue für die Regionalliga',
       unterzeile:'Blau-Weiß Lohne verstärkt Abwehr, Mittelfeld und Angriff',
@@ -1221,6 +1233,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-07-09',datumText:'9. Juli 2027',kategorie:'Verein',
+      titel:'Büyükarslan macht den Kader komplett',
+      text:'Oğuzcan Büyükarslan unterschreibt bis 2030. Der 23-jährige Linksfuß kommt ablösefrei und ist für die rechte Seite eingeplant. Mit ihm stehen 28 Spieler im Kader für die Regionalliga.',
+      link:'spielberichte.html#presse-2027-07-09'
+    },
     {
       datum:'2027-07-02',datumText:'2. Juli 2027',kategorie:'Elias’ Notizen',
       titel:'Ein Platz in der Reihe',
