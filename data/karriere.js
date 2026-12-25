@@ -79,6 +79,27 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+  "datum": "2027-07-10",
+  "datumText": "10. Juli 2027, morgens",
+  "ort": "Lohne",
+  "titel": "Beim Bäcker",
+  "text": [
+    "Beim Bäcker hat mich heute ein Mann gefragt, ob wir jetzt eigentlich jeden Morgen trainieren. Ich hatte ihn schon ein paarmal auf der Tribüne gesehen.",
+    "„Das ist der Plan“, habe ich gesagt.",
+    "„Und der Thorsten? Kommt der wenigstens noch gucken?“",
+    "Das wusste ich nicht. Ich hoffe es.",
+    "Hinter mir stand ein Junge mit einem Lohne-Trikot. Er wollte wissen, ob Jakob auch in der Regionalliga noch die Tore schießt. Ich habe ihm gesagt, dass Jakob das bestimmt vorhat. Versprechen wollte ich ihm nichts.",
+    "Der Mann hat seine Brötchen genommen und gesagt: „Ihr müsst nicht gleich wieder aufsteigen. Bleibt erst mal drin.“",
+    "Das war mir lieber als die Frage nach dem nächsten Aufstieg.",
+    "Auf dem Rückweg habe ich Nele getroffen. Ich habe ihr von dem Jungen erzählt.",
+    "„Und du?“, hat sie gefragt. „Hast du eigentlich schon ein Trikot von Lohne?“",
+    "Ich habe eins im Schrank. Getragen habe ich es noch nie.",
+    "Neun Neue haben wir diesen Sommer geholt. Für mich sind das neun Namen, neun Verträge und eine Menge Fragen darüber, wie wir spielen wollen. Für den Mann beim Bäcker fehlt erst einmal Thorsten.",
+    "Ich glaube, ich muss den Neuen nicht nur erklären, wie wir Fußball spielen. Ich muss ihnen auch zeigen, für wen.",
+    "Nächste Woche fahren wir nach Oldenburg. Heute geht es erst einmal nach Velbert. Ich habe die Brötchen nach oben gebracht."
+  ]
+},
+    {
       datum:'2027-07-02',datumText:'2. Juli 2027, abends',ort:'Lohne',titel:'Ein Platz in der Reihe',
       text:[
         'Michael hat die acht Verträge heute nebeneinander auf seinen Tisch gelegt. Sie haben nicht ganz draufgepasst. Den von Simone hat er auf die Fensterbank gelegt.',
