@@ -52,6 +52,44 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      datum:'2027-06-bis-juni',sortDatum:'2027-06-20T23:59',datumText:'Juni 2027',ort:'Lohne',titel:'Bis Juni',
+      text:[
+        'Ich weiß jetzt, was Nele am 8. Juli 2028 macht. Sie fotografiert eine Hochzeit.',
+        'Wir saßen bei ihr am Tisch. Sie hatte den Kalender auf dem Laptop offen und wollte wissen, ob ich ihr beim Aussuchen der Bilder für das Brautpaar helfen würde. Die beiden wollten vorher ein paar Porträts von ihr sehen.',
+        'Ich habe gesagt, dass ich da vielleicht gar nicht mehr hier bin.',
+        '„Heute Abend, Elias. Die Bilder aussuchen.“',
+        'Es hätte bessere Gelegenheiten gegeben, ihr das mit dem Vertrag zu erzählen.',
+        'Lohne hat mir angeboten, noch einmal zu verlängern. Ich habe vorerst abgelehnt. Mein Vertrag läuft bis zum 30. Juni 2028. Ich will erst mal sehen, wie wir uns in der Regionalliga schlagen. Und ich bin neugierig, wer sich vielleicht im Laufe des Jahres bei mir meldet.',
+        'Den letzten Satz habe ich erst gesagt, als sie mich ein zweites Mal gefragt hat.',
+        '„Hast du schon mit jemandem darüber gesprochen?“',
+        '„Mit dir jetzt.“',
+        '„Ich meine, bevor du abgesagt hast.“',
+        'Ich habe ihr von einem Telefonat mit Papa erzählt. Er hatte mir geraten, mir ein paar Tage Zeit zu lassen.',
+        '„Ach, dein Vater wusste es.“',
+        'Sie hat den Laptop ein Stück zu sich gezogen. Auf dem Bildschirm waren zwölf kleine Bilder von einem Mann am Hafen in Rotterdam. Ich kannte bisher nur das eine, auf dem er seine Kappe noch aufhat.',
+        '„Nele, ich kann doch jetzt nicht für Jahre hier unterschreiben, bloß weil wir beide …“',
+        '„Was, wir beide?“',
+        'Ich weiß bis jetzt nicht, wie ich den Satz zu Ende bringen wollte.',
+        '„Ich hätte dir wahrscheinlich sogar geraten, noch zu warten“, hat sie gesagt. „Aber ich hätte schon gerne mit dir darüber geredet, als du selber noch nicht wusstest, was du machst.“',
+        'Im Januar bin ich mit der Nachricht von der Verlängerung eine Treppe zu weit gelaufen. Damals konnte ich es kaum erwarten, wieder runterzukommen und ihr davon zu erzählen.',
+        'Diesmal hatte ich mir für den Weg nach unten schon Antworten auf sämtliche Fragen zurechtgelegt. Auf die mit Papa war ich nicht gekommen.',
+        '„Es tut mir leid, Nele.“',
+        '„Mir auch. Ich hatte mich heute auf dich gefreut.“',
+        'Das hat ziemlich wehgetan.',
+        'Ich habe gefragt, ob ich gehen soll. Sie hat eine Weile überlegt.',
+        '„Ich will die Bilder heute noch abschicken. Wenn du bleibst, dann hilf mir bitte.“',
+        'Wir haben uns alle zwölf in groß angesehen. Auf dem siebten setzt er gerade die Kappe ab. Seine Haare stehen auf einer Seite hoch und er guckt Nele an, als hätte sie ihm gerade etwas ziemlich Unverschämtes vorgeschlagen. Das haben wir genommen.',
+        'Als die Mail raus war, habe ich sie gefragt, ob sie nächstes Jahr eigentlich mehr Hochzeiten fotografieren möchte.',
+        '„Ja. Meine Schwester hat mir einen Link zu einem Studio geschickt. Da kann man sich tageweise einmieten. Ich überlege, ob ich das mal ausprobiere.“',
+        '„Wo denn?“',
+        '„In Utrecht.“',
+        'Ich muss ziemlich blöd geguckt haben.',
+        '„Wie oft wärst du dann da?“',
+        '„Weiß ich noch nicht.“ Sie hat den Laptop wieder aufgeklappt und zwischen uns gestellt.',
+        '„Willst du mal sehen?“'
+      ]
+    },
+    {
       "datum": "2027-06-20",
       "datumText": "20. Juni 2027, abends",
       "titel": "Eine Treppe über dir",
@@ -1087,6 +1125,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-06',sortDatum:'2027-06-20T23:59',datumText:'Juni 2027',kategorie:'Elias’ Notizen',
+      titel:'Bis Juni',
+      text:'Elias hat das Angebot zur Vertragsverlängerung vorerst abgelehnt. Sein Vertrag läuft bis zum 30. Juni 2028. Als er Nele davon erzählt, möchte sie wissen, wen er vor seiner Entscheidung um Rat gefragt hat.',
+      link:'notizen.html#notiz-2027-06-bis-juni'
+    },
     {
       "datum": "2027-06-20",
       "datumText": "20. Juni 2027",
