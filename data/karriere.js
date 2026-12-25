@@ -969,6 +969,12 @@ window.FM_KARRIERE={
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
     {
+      datum:'2027-05-16',datumText:'Saison 2026/27',kategorie:'Saisonrückblick',sortDatum:'2027-05-16T23:30',
+      titel:'Meister 2026/27: die Saison in Bildern',
+      text:'Alle 64 Ligatore, das Titelrennen, Jakob Völkerdings 29 Treffer und die Noten jedes Spielers. Dazu die Auszeichnungen und zehn Stationen von August bis Mai.',
+      link:'rueckblick-2026-27.html'
+    },
+    {
       "datum": "2027-05",
       "datumText": "Nach dem Saisonrückblick im Mai 2027",
       "titel": "Der erste Dienstag",

@@ -1,0 +1,228 @@
+/* Saisonrückblick: Aufbau und Grafiken. Farben für Lohne und Gegner sind auf hellem und dunklem Grund geprüft. */
+.rb{--wir:#1f55a5;--sie:#d0582f;--text:#14263b;--leise:#586674;--gitter:#e3e6ea;--grund:#fff;--s1:#93b8e6;--s2:#6698d6;--s3:#3f75bf;--s4:#1f55a5;--s5:#102f63;overflow-x:clip}
+.rb .nacht{--wir:#4d8fe0;--sie:#dd6b3a;--text:#fff;--leise:#b4c3d6;--gitter:#ffffff1c;--grund:#0c1b30}
+.rb h1,.rb h2,.rb h3{text-wrap:balance}
+.rb p{text-wrap:pretty}
+
+/* Kopf */
+.rb-kopf{position:relative;display:grid;align-items:center;min-height:clamp(520px,46.6vw,860px);background:#071427;color:#fff;overflow:hidden}
+.rb-kopf picture,.rb-kopf img{position:absolute;inset:0;width:100%;height:100%}
+.rb-kopf img{object-fit:cover;object-position:70% 60%}
+.rb-kopf:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#071427eb 0%,#071427c2 30%,#07142740 52%,#07142700 66%),linear-gradient(0deg,#071427 0%,#07142700 16%)}
+.rb-kopf>div{position:relative;z-index:2;width:min(1180px,calc(100% - 36px));margin:auto;padding:60px 0 80px}
+.rb-kopf h1{max-width:9ch;margin:0 0 20px;font-size:clamp(3rem,7.2vw,6.6rem);line-height:.9;letter-spacing:-.052em;text-transform:uppercase}
+.rb-kopf p:not(.kicker){max-width:31rem;margin:0;font-size:clamp(1.05rem,1.35vw,1.25rem);line-height:1.55;color:#e4ebf4}
+
+/* Vier Zahlen */
+.rb-werte{position:relative;z-index:3;display:grid;grid-template-columns:repeat(4,1fr);width:min(1180px,calc(100% - 36px));margin:-44px auto 0;background:#fff;box-shadow:0 18px 48px rgba(20,38,59,.18)}
+.rb-werte div{padding:24px 26px 22px;border-left:1px solid var(--line)}
+.rb-werte div:first-child{border-left:0}
+.rb-werte strong{display:block;font-size:clamp(2.1rem,3.6vw,3.3rem);line-height:1;letter-spacing:-.045em;color:var(--text)}
+.rb-werte span{display:block;margin-top:8px;color:var(--leise);line-height:1.4}
+
+/* Kapitel */
+.rb-kapitel{padding:clamp(64px,8vw,112px) 0}
+.rb-kapitel>div{width:min(1180px,calc(100% - 36px));margin:auto}
+.rb-kapitel.nacht{background:radial-gradient(1100px 700px at 74% 18%,#163a6c,#0c1b30 72%);color:#fff}
+.rb-kapitel:not(.nacht,.weiss){--gitter:#ddd6c8;--grund:#f3eee4}
+.rb-kapitel.weiss{background:#fff}
+.rb-text{max-width:44rem;margin-bottom:34px}
+.rb-text h2{margin:0 0 14px;font-size:clamp(2rem,4vw,3.4rem);line-height:1;letter-spacing:-.045em}
+.rb-text p{margin:0 0 .8em;font-size:clamp(1.03rem,1.2vw,1.15rem);line-height:1.62}
+.rb-text p:last-child{margin-bottom:0}
+.nacht .rb-text p{color:#d5deea}
+.rb-neben{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.75fr);gap:clamp(24px,4vw,64px);align-items:center}
+.rb-neben.gleich{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.rb-neben .rb-text{margin:0}
+.rb-legende{display:flex;flex-wrap:wrap;gap:8px 22px;margin:18px 0 0;padding:0;list-style:none;color:var(--leise);font-size:.93rem}
+.rb-legende li{display:flex;align-items:center;gap:8px}
+.rb-legende i{width:12px;height:12px;border-radius:50%;background:var(--wir)}
+.rb-legende i.sie{background:var(--sie)}
+.rb-legende i.blass{opacity:.45}
+.rb-quelle{margin:14px 0 0;color:var(--leise);font-size:.88rem;line-height:1.5}
+
+/* Gemeinsame Teile der Grafiken */
+.rb svg{display:block;max-width:100%;overflow:visible;font-family:inherit}
+.rb svg text{fill:var(--text)}
+.rb svg .achse{fill:var(--leise);font-size:12.5px;font-variant-numeric:tabular-nums}
+.rb svg .notiz{fill:var(--leise);font-size:13px;font-weight:700}
+.rb svg .gitter{stroke:var(--gitter);stroke-width:1}
+.rb svg .fang{fill:transparent;stroke:none}
+.rb svg .wir{fill:var(--wir)}
+.rb svg .sie{fill:var(--sie)}
+.rb svg :focus{outline:none}
+.rb svg :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.rb-hinweis{position:fixed;z-index:60;width:max-content;max-width:min(290px,calc(100vw - 16px));padding:11px 15px 12px;border-radius:6px;background:#0c1b30;color:#fff;box-shadow:0 12px 34px #0006,0 0 0 1px #ffffff24;font-size:.9rem;line-height:1.45;pointer-events:none}
+.rb-hinweis[hidden]{display:none}
+.rb-hinweis strong{display:block;font-size:1rem;line-height:1.35}
+.rb-hinweis p{margin:2px 0 0;color:#c8d3e1}
+.rb-hinweis .reihe{display:flex;align-items:center;gap:8px}
+.rb-hinweis .reihe i{flex:none;width:12px;height:3px;border-radius:2px}
+.rb-hinweis .reihe b{color:#fff}
+.rb-zahlen{margin-top:20px;font-size:.92rem}
+.rb-zahlen summary{width:max-content;padding:9px 0;color:var(--leise);font-weight:700;cursor:pointer}
+.rb-zahlen summary:hover{color:var(--text)}
+.rb-rolle{max-height:400px;overflow:auto;border:1px solid var(--gitter)}
+.rb-zahlen table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.rb-zahlen th,.rb-zahlen td{padding:8px 12px;border-bottom:1px solid var(--gitter);text-align:left;white-space:nowrap}
+.rb-zahlen th{position:sticky;top:0;background:var(--grund);color:var(--text)}
+
+/* Saisonrad */
+#rad{width:min(100%,780px);margin:auto}
+#rad svg{width:100%;height:auto}
+#rad .ring{fill:none;stroke:#ffffff12;stroke-width:1}
+#rad .sockel{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round}
+#rad .gegner{fill:#b4c3d6;font-size:15px;font-weight:600}
+#rad .feld{fill:#fff;fill-opacity:0;transition:fill-opacity .15s}
+#rad .strahl:hover .feld,#rad .strahl:focus-visible .feld{fill-opacity:.09}
+#rad .strahl:hover .gegner,#rad .strahl:focus-visible .gegner{fill:#fff}
+#rad .strahl:focus-visible{outline:none}
+#rad .strahl:focus-visible .feld{stroke:var(--gold);stroke-width:2}
+#rad .vorher :is(.wir,.sie,.sockel){opacity:.45}
+#rad .gross{font-size:128px;font-weight:900;letter-spacing:-.06em}
+#rad .klein{fill:#b4c3d6;font-size:26px;font-weight:700}
+
+/* Titelrennen */
+.rb-wahl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.rb-wahl button{min-height:42px;padding:8px 16px;border:1px solid #c5ccd4;border-radius:99px;background:#fff;color:var(--text);font:inherit;font-weight:700;cursor:pointer}
+.rb-wahl button:hover{border-color:var(--text)}
+.rb-wahl button[aria-pressed=true]{border-color:var(--text);background:var(--text);color:#fff}
+#rennen .linie{fill:none;stroke:#b9c1ca;stroke-width:2;stroke-linejoin:round;stroke-linecap:round;transition:stroke .2s}
+#rennen .linie.an{stroke:var(--sie);stroke-width:3}
+#rennen .lohne{stroke:var(--wir);stroke-width:4;stroke-linecap:round}
+#rennen .lohne-ende{fill:var(--wir);stroke:var(--grund);stroke-width:2}
+#rennen .marke{stroke:#9aa5b1;stroke-width:1.5;stroke-dasharray:6 4}
+#rennen .ende{fill:var(--leise);font-size:14.5px}
+#rennen .ende.fett,#rennen .ende.an{fill:var(--text);font-weight:800}
+#rennen .lot{stroke:var(--text);stroke-width:1}
+#rennen .fang{cursor:crosshair;touch-action:pan-y}
+
+/* Völkerding */
+.rb-riese{display:block;margin:0 0 6px;font-size:clamp(6rem,14vw,12rem);font-weight:900;line-height:.8;letter-spacing:-.07em;color:var(--text)}
+#voelki .wasch{fill:var(--wir);fill-opacity:.09}
+#voelki .spur{fill:none;stroke:var(--wir);stroke-width:2;stroke-linejoin:round;opacity:.45}
+#voelki .ball{stroke:#fff;stroke-width:2}
+#voelki .tor:hover .ball,#minuten .tor:hover circle:last-child{stroke:var(--text);stroke-width:2}
+#voelki .pause{fill:#14263b;fill-opacity:.07}
+#voelki .ziel{stroke:var(--leise);stroke-width:1.5;stroke-dasharray:6 4}
+#voelki .endwert{font-size:30px;font-weight:900;letter-spacing:-.04em;}
+
+/* Vorlagen */
+#netz .kopf{fill:var(--leise);font-size:13px;font-weight:700}
+#netz .knoten text{font-size:14.5px}
+#netz .knoten .zahl{font-weight:900;font-variant-numeric:tabular-nums}
+#netz .balken{fill:#5d7288}
+#netz .stern .balken{fill:var(--wir)}
+#netz .stern text{font-weight:800}
+#netz .ohne .balken{fill:#b9c1ca}
+#netz .band{fill:#8296ab;fill-opacity:.36;transition:fill-opacity .2s}
+#netz .band.stern{fill:var(--wir);fill-opacity:.62}
+#netz .band.ohne{fill:#b9c1ca;fill-opacity:.34}
+#netz .band.stern.ohne{fill:var(--wir);fill-opacity:.24}
+#netz .band.blass{fill-opacity:.07}
+#netz .band:hover{fill-opacity:.85}
+
+/* Minuten */
+#minuten .viertel{fill:#ffffff09}
+#minuten .viertel.beste{fill:#4d8fe02b}
+#minuten .summe{font-size:24px;font-weight:900;letter-spacing:-.03em}
+#minuten .summe.gegen{fill:#c8d3e1;font-size:18px}
+#minuten .uhr{fill:#ffffff14}
+#minuten .uhrzeit{fill:#d5deea;font-size:12.5px;font-weight:700}
+
+/* Chancen */
+#chancen .null{stroke:#8d9aa8;stroke-width:1}
+#chancen .spalte:hover path{filter:brightness(1.22)}
+
+/* Elf */
+#elf svg{margin:auto}
+#elf .kreide{fill:none;stroke:#fff;stroke-opacity:.42;stroke-width:2}
+#elf .scheibe{fill:url(#trikot);stroke:#fff;stroke-width:2.5}
+#elf .stern .scheibe{stroke:var(--gold);stroke-width:4}
+#elf .note{fill:#fff;font-weight:900;font-variant-numeric:tabular-nums}
+#elf .name{fill:#fff;font-weight:800;paint-order:stroke;stroke:#0c3520;stroke-width:3px;stroke-linejoin:round}
+#elf .min{fill:#d9ecdf;paint-order:stroke;stroke:#0c3520;stroke-width:3px;stroke-linejoin:round}
+#elf .mann:hover .scheibe{filter:brightness(1.18)}
+
+/* Noten */
+.rb-skala{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 18px;color:var(--leise);font-size:.92rem}
+.rb-skala span{display:flex;align-items:center;gap:8px}
+.rb-noten{overflow-x:auto;padding-bottom:8px;scrollbar-width:thin}
+.rb-noten table{width:100%;min-width:900px;border-spacing:0;table-layout:fixed}
+.rb-noten th,.rb-noten td{padding:1.5px;font-weight:400;text-align:left}
+.rb-noten thead th{overflow:visible;padding-bottom:6px;color:var(--leise);font-size:.82rem;white-space:nowrap}
+.rb-noten .name{position:sticky;left:0;z-index:2;width:172px;padding-right:12px;background:#fff;font-size:.92rem;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rb-noten td i,.rb-skala i{display:grid;place-items:center;height:24px;border-radius:4px;font-style:normal;font-size:.8rem;font-weight:900;line-height:1}
+.rb-skala i{width:24px}
+.rb-noten td i:not(.aus):hover{box-shadow:0 0 0 2px #14263b}
+.s1{background:var(--s1);color:#14263b}.s2{background:var(--s2);color:#14263b}.s3{background:var(--s3);color:#fff}.s4{background:var(--s4);color:#fff}.s5{background:var(--s5);color:#fff}
+.rb i.aus{background:#eef0f3}
+.rb td i.treffer:empty:after,.rb-skala i.treffer:after{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.rb-skala i.treffer{background:var(--s5);color:#fff}
+.rb-nur-lesen{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.rb-noten td{position:relative}
+
+/* Auszeichnungen und Stationen */
+.rb-mitbild{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
+.rb-foto{position:sticky;top:96px;margin:0}
+.rb-foto img{display:block;width:100%;height:auto}
+.rb-foto figcaption{margin-top:10px;color:var(--leise);font-size:.9rem;line-height:1.5}
+.rb-preise{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,3.4vw,52px);margin:0;padding:0;list-style:none}
+.rb-preise li{padding-top:20px;border-top:3px solid var(--gold)}
+.rb-preise strong{display:block;margin-bottom:8px;font-size:clamp(1.35rem,2.2vw,1.9rem);line-height:1.1;letter-spacing:-.03em}
+.rb-preise p{margin:0;color:#d5deea;line-height:1.6}
+.rb-weg{margin:0;padding:0;list-style:none}
+.rb-weg li{position:relative;display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 34px;padding:0 0 30px}
+.rb-weg li:before{content:"";position:absolute;left:158px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--wir);box-shadow:0 0 0 3px var(--paper)}
+.rb-weg li:after{content:"";position:absolute;left:162.5px;top:22px;bottom:-6px;width:2px;background:#c9d3df}
+.rb-weg li:last-child{padding-bottom:0}
+.rb-weg li:last-child:after{display:none}
+.rb-weg time{color:var(--leise);font-weight:700;line-height:1.6;text-align:right;padding-right:10px}
+.rb-weg div{padding-left:6px}
+.rb-weg h3{margin:0 0 4px;font-size:1.2rem;line-height:1.3}
+.rb-weg p{margin:0;max-width:60ch;line-height:1.6}
+.rb a:not([class]){text-underline-offset:3px}
+.rb-weg a,.rb-text a{color:var(--blue2);text-decoration:underline;font-weight:700}
+.nacht .rb-text a,.rb-preise a{color:#b5d0f0;text-decoration:underline}
+.rb-weiter{display:inline-block;margin-top:20px;padding:14px 24px;border-radius:4px;background:#fff;color:#14263b!important;font-weight:800;text-decoration:none!important}
+.rb-weiter:hover{background:#dbe8f8}
+
+/* Bewegung, nur wenn sie erlaubt ist */
+@keyframes rb-pop{from{opacity:0;transform:scale(0)}70%{transform:scale(1.18)}to{opacity:1;transform:none}}
+@keyframes rb-zug{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes rb-auf{from{opacity:0}to{opacity:1}}
+@keyframes rb-wachs{from{transform:scaleY(0)}to{transform:none}}
+.rb-bewegt .rb-grafik:not(.da) :is(.pop,.auf,.wachs,.zug){opacity:0}
+.rb-bewegt .rb-grafik.da:not(.ruhe) .pop{transform-box:fill-box;transform-origin:center;animation:rb-pop .45s ease-out backwards}
+.rb-bewegt .rb-grafik.da:not(.ruhe) .auf{animation:rb-auf .7s ease-out backwards}
+.rb-bewegt .rb-grafik.da:not(.ruhe) .wachs{animation:rb-wachs .55s cubic-bezier(.2,.8,.3,1) backwards}
+.rb-bewegt .rb-grafik.da:not(.ruhe) .zug{stroke-dasharray:1;animation:rb-zug 1.8s ease-in-out backwards}
+
+@media(max-width:900px){
+  .rb-foto{position:static}
+  .rb-neben,.rb-neben.gleich,.rb-mitbild{grid-template-columns:minmax(0,1fr)}
+  .rb-preise{grid-template-columns:minmax(0,1fr)}
+  .rb-werte{grid-template-columns:1fr 1fr}
+  .rb-werte div:nth-child(3){border-left:0}
+  .rb-werte div:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media(max-width:700px){
+  .rb-kopf{display:block;min-height:0;padding-top:74vw}
+  .rb-kopf picture{height:86vw;inset:0 0 auto}
+  .rb-kopf img{object-position:100% 60%}
+  .rb-kopf:after{background:linear-gradient(180deg,#07142700 46vw,#071427 85vw)}
+  .rb-kopf>div{padding:0 0 78px;width:calc(100% - 24px)}
+  .rb-kapitel>div,.rb-werte{width:calc(100% - 24px)}
+  .rb-werte div{padding:18px 16px}
+  #rad .gross{font-size:120px}
+  #netz .knoten text{font-size:13px}
+  #minuten .summe{font-size:20px}
+  .rb-noten .name{width:134px;font-size:.8rem}
+  .rb-noten table{min-width:800px}
+  .rb-weg li{grid-template-columns:minmax(0,1fr);padding-left:28px;gap:0}
+  .rb-weg li:before{left:3px}
+  .rb-weg li:after{left:7.5px}
+  .rb-weg time{text-align:left}
+  .rb-weg div{padding-left:0}
+}
+@media(prefers-reduced-motion:reduce){.rb *{transition:none!important}}

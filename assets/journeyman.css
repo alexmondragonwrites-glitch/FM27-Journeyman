@@ -207,6 +207,13 @@ a.fieber-spiel:hover .fieber-stand{text-decoration:underline;text-underline-offs
 .fieber-hinweis span{font-weight:700}
 .fieber-hinweis small{color:#cfd6dd}
 
+/* Verweis auf den Saisonrückblick */
+.rueckblick-verweis{display:flex;align-items:center;width:min(1180px,calc(100% - 36px));min-height:230px;margin:44px auto 0;padding:28px clamp(22px,4vw,48px);background:linear-gradient(90deg,#071427f0 0%,#071427b8 38%,#07142700 66%),url(bilder/meisterschale-1400.webp) 70% 56%/cover;color:#fff;box-shadow:var(--shadow)}
+.rueckblick-verweis span{max-width:23rem;line-height:1.55}
+.rueckblick-verweis strong{display:block;margin-bottom:8px;font-size:clamp(1.7rem,3.2vw,2.6rem);line-height:1;letter-spacing:-.04em}
+.rueckblick-verweis:hover strong{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+@media(max-width:700px){.rueckblick-verweis{width:calc(100% - 24px);min-height:330px;align-items:flex-end;background:linear-gradient(0deg,#071427f5 22%,#07142700 66%),url(bilder/meisterschale-1400.webp) 96% 40%/auto 78% no-repeat #071427}}
+
 /* Saisonseite */
 #saison section{min-width:0}
 #saison .saison-raster{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:44px;margin-bottom:52px}
