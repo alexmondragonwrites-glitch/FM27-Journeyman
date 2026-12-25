@@ -5,8 +5,8 @@ window.FM_KARRIERE={
 
   /* Trainerprofil, abgelesen im Spiel. Bei neuen Werten "stand" mitziehen. */
   profil:{
-    stand:'Lizenz und Ansehen aus der Lehrgangsmeldung vom 2. Januar 2027. Übrige Angaben aus dem Trainereditor vor dem Spielstart.',
-    angaben:{Geburtsdatum:'04.05.2002',Trainerlizenz:'Nationale B-Lizenz',Nationen:'Niederlande und Brasilien',Geburtsort:'Rotterdam',Lieblingsverein:'Sparta Rotterdam',Ansehen:'Lokal',Sprachen:'Niederländisch, Portugiesisch und Englisch'},
+    stand:'Lizenz und Ansehen laut Lehrgangsmeldungen nach der Meisterschaft 2027. Übrige Angaben aus dem Trainereditor vor dem Spielstart.',
+    angaben:{Geburtsdatum:'04.05.2002',Trainerlizenz:'Nationale A-Lizenz',Nationen:'Niederlande und Brasilien',Geburtsort:'Rotterdam',Lieblingsverein:'Sparta Rotterdam',Ansehen:'Regional',Sprachen:'Niederländisch, Portugiesisch und Englisch'},
     attribute:{
       Coaching:{Offensive:'Ungeeignet',Defensive:'Ungeeignet',Fitness:'Ungeeignet','Torhüter':'Ungeeignet',Taktik:'Ungeeignet',Techniken:'Ungeeignet',Ballbesitz:'Ungeeignet',Standardsituationen:'Ungeeignet',Nachwuchsarbeit:'Mäßig'},
       Mental:{'Anpassungsfähigkeit':'Mäßig','Autorität':'Ungeeignet',Zielstrebigkeit:'Ungeeignet','Führungsqualitäten':'Mäßig','Motivationsfähigkeit':'Mäßig'}
@@ -39,7 +39,8 @@ window.FM_KARRIERE={
 
   lizenzen:[
     {name:'Nationale C-Lizenz',erworben:'vor dem Spielstart',hinweis:'Den Lehrgang zur nationalen B-Lizenz hat Lohnes Vorstand am 1. September 2026 genehmigt.'},
-    {name:'Nationale B-Lizenz',erworben:'1. Januar 2027',hinweis:'Seit dem 2. Januar 2027 nimmt Elias mit Zustimmung des Vorstands am Lehrgang für die nationale A-Lizenz teil.'}
+    {name:'Nationale B-Lizenz',erworben:'1. Januar 2027',hinweis:'Am 2. Januar 2027 begann der Lehrgang für die nationale A-Lizenz.'},
+    {name:'Nationale A-Lizenz',erworben:'Frühjahr 2027',hinweis:'Der Lehrgang für die internationale C-Lizenz läuft.'}
   ],
 
   traeume:[
@@ -50,6 +51,39 @@ window.FM_KARRIERE={
 
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
+    {
+      datum:'2027-fruehjahr',sortDatum:'2027-04-25T23:59',datumText:'Nach der Meisterschaft 2027',ort:'Lohne',titel:'15:57 Uhr. Schon wieder.',
+      text:[
+        'Ich habe vorhin nachgesehen, ob Nils mir im Januar wirklich um genau dieselbe Uhrzeit geschrieben hat. Hat er.',
+        'Um neun kam die Nachricht, dass ich die nationale A-Lizenz bestanden habe. Um 15:57 Uhr hat mir Nils mitgeteilt, dass der Vorstand den Lehrgang für die internationale C-Lizenz genehmigt hat. Diesmal war ich ein bisschen schneller als im Januar. Ich hatte die Karteikarten schon um halb drei gekauft.',
+        'Nele hat die Packung aus der Einkaufstüte gezogen, einmal umgedreht und wieder reingelegt.',
+        '„Die waren im Angebot“, habe ich gesagt.',
+        '„Ich hab überhaupt nichts gesagt.“',
+        '„Ich weiß.“',
+        'Sie hat mich geküsst und dann gefragt, ob sie eine haben kann.',
+        'Wir saßen am Küchentisch. Ich hatte den ganzen Stapel vom letzten Lehrgang vor mir und wollte ihr die erste Karte vom Januar zeigen. Vorne stand in meiner schönsten Schrift „Was möchtest du bis zum Sommer besser können?“',
+        'Nele hat sie umgedreht.',
+        'Auf der Rückseite standen inzwischen elf Namen, sechs davon in so kleiner Schrift, dass ich selber ein bisschen Mühe hatte. Sie hat mich gefragt, ob ich ihr eine von den Antworten vorlesen kann.',
+        '„Lieber nicht. Ich weiß nicht, ob die Jungs das möchten.“',
+        '„Deine reicht mir.“',
+        'Mein Name stand da gar nicht drauf.',
+        'Ich habe ziemlich lange überlegt. Dann habe ich ihr erzählt, dass ich in letzter Zeit beim Training manchmal schon Luft hole, um quer über den Platz zu brüllen, wo einer hinspielen soll. Und während ich noch einatme, spielt der einen Ball, auf den ich im Leben nicht gekommen wäre.',
+        '„Und was möchtest du jetzt besser können?“',
+        '„Ein bisschen länger einatmen.“',
+        'Sie hat es auf die neue Karte geschrieben. Ich wollte sie mir nehmen, aber sie war noch nicht fertig.',
+        '„Donnerstagabend gehört trotzdem mir.“',
+        '„Abgemacht.“',
+        'Auf dem Heimweg vom Einkaufen hatte ich mir schon überlegt, wie ich ihr erklären würde, warum ich gleich wieder anfangen will. Dass ich irgendwann jeden Morgen auf einem Trainingsplatz stehen möchte. Wie viel mir das bedeuten würde, doch noch im Profifußball zu arbeiten.',
+        'Als ich ihr das gesagt habe, hat sie mich gefragt, ob ich eigentlich weiß, was sie bis zum Sommer besser können möchte.',
+        'Ich hatte keine Ahnung.',
+        '„Leute fotografieren, die wissen, dass ich sie fotografiere. Sobald mich einer anguckt, sage ich immer, er soll einfach so weitermachen wie vorher.“',
+        '„Und was machst du, wenn er das nicht kann?“',
+        '„Bisher? Meistens warte ich, bis er wieder wegguckt.“',
+        'Die neue Karte liegt jetzt vor mir. Auf der Rückseite steht in ihrer Schrift „Donnerstag, 19 Uhr. Porträt von Elias.“',
+        'Darunter hat sie noch etwas ergänzt.',
+        '„Du darfst mich anschauen.“'
+      ]
+    },
     {
       datum:'2027-04-25',datumText:'25. April 2027, abends',ort:'Lohne',titel:'Auf der anderen Seite der Linie',
       text:[
@@ -780,6 +814,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027',sortDatum:'2027-04-25T23:59',datumText:'Nach der Meisterschaft 2027',kategorie:'Elias’ Notizen',
+      titel:'15:57 Uhr. Schon wieder.',
+      text:'Elias hat die nationale A-Lizenz bestanden und lernt schon für die internationale C-Lizenz. Nele braucht für ihren eigenen Plan genau eine seiner neuen Karteikarten.',
+      link:'notizen.html#notiz-2027-fruehjahr'
+    },
     {
       datum:'2027-04-25',datumText:'25. April 2027',kategorie:'Elias’ Notizen',
       titel:'Auf der anderen Seite der Linie',
