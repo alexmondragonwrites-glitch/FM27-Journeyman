@@ -27,7 +27,7 @@
     if(!nav)return;
     const aktivSeite={'rueckblick-2026-27.html':'saison.html','wintertelefonate.html':'karriere.html','wintertransfers.html':'karriere.html','toennies-abschied.html':'karriere.html'}[seite]||seite;
     nav.setAttribute('aria-label','Hauptnavigation');
-    nav.innerHTML=[['index.html','Start'],['saison.html','Saison'],['spielberichte.html','Spielberichte'],['notizen.html','Notizen'],['karriere.html','Karriere'],['trainer.html','Trainer'],['privatleben.html','Privatleben']]
+    nav.innerHTML=[['index.html','Start'],['saison.html','Saison'],['dossier.html','Mannschaft'],['spielberichte.html','Spielberichte'],['notizen.html','Notizen'],['karriere.html','Karriere'],['trainer.html','Trainer'],['privatleben.html','Privatleben']]
       .map(([href,name])=>`<a href="${href}"${href===aktivSeite?' class="active"':''}${href===seite?' aria-current="page"':''}>${name}</a>`).join('');
     const aktiv=$('.active',nav);
     if(aktiv)nav.scrollLeft=aktiv.offsetLeft-nav.offsetLeft-60;
@@ -161,6 +161,8 @@
     const alle=spiele.length?`<section>${kopf(a.verlauf?'Alle Spiele':'Letzte Spiele','Ergebnisse')}${raster(['Datum','Gegner','Ergebnis',...(a.verlauf?['Platz']:[])],[...spiele].reverse().map(s=>[esc(tagMonat(s.datum,true)),gegner(s),ergebnis(s,bericht(s)),...(a.verlauf?[esc(s.platz?s.platz+'.':'–')]:[])]),'spielplan')}</section>`:'';
     const kader=a.kader?.length?`<section>${kopf('Kader','Erste Mannschaft')}${tabelle(['Name','Position','Alter','Spiele','Tore','Vorlagen'],a.kader,{fett:0,klasse:'kader'})}</section>`:'';
     el.innerHTML=`<div class="saison-raster">${liga}<div class="saison-spalte">${tore}${vorlagen}</div></div><div class="saison-raster">${alle}<div class="saison-spalte">${naechste}${kader}</div></div>`;
+    // Namen im Kader führen zum Dossier, wenn es eines gibt
+    el.querySelectorAll('.kader tbody tr td:first-child b').forEach(b=>{const zu=window.FM_DOSSIER?.(b.textContent);if(zu)b.innerHTML=`<a href="${zu}">${esc(b.textContent)}</a>`;});
   }
 
   // Bestätigte Chronikeinträge können dem letzten Monitor-Export voraus sein.
