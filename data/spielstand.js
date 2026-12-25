@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "30. Mai 2027",
+ "stand": "13. Juni 2027",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
@@ -674,14 +674,6 @@ window.FM_SPIELSTAND={
     1
    ],
    [
-    "Illia Vdovychenko",
-    "LV",
-    21,
-    0,
-    0,
-    0
-   ],
-   [
     "Louis Thöle",
     "LV",
     20,
@@ -714,6 +706,14 @@ window.FM_SPIELSTAND={
     3
    ],
    [
+    "Johannes Kerlen",
+    "IV, DM",
+    21,
+    0,
+    0,
+    0
+   ],
+   [
     "Jonas Eilers",
     "IV",
     21,
@@ -730,14 +730,6 @@ window.FM_SPIELSTAND={
     0
    ],
    [
-    "Drew Baiera",
-    "RV",
-    20,
-    0,
-    0,
-    0
-   ],
-   [
     "Malte Wengerowski",
     "RV",
     26,
@@ -746,12 +738,36 @@ window.FM_SPIELSTAND={
     3
    ],
    [
+    "David Pabón",
+    "DM, ZM",
+    24,
+    0,
+    0,
+    0
+   ],
+   [
     "Jakub Westendorf",
     "DM",
     33,
     32,
     0,
     5
+   ],
+   [
+    "Jelco Schamp",
+    "DM, ZM",
+    25,
+    0,
+    0,
+    0
+   ],
+   [
+    "Mathéo Parmentier",
+    "DM",
+    24,
+    0,
+    0,
+    0
    ],
    [
     "Nico Thoben",
@@ -810,6 +826,14 @@ window.FM_SPIELSTAND={
     1
    ],
    [
+    "Diego Hübner",
+    "ZM",
+    18,
+    0,
+    0,
+    0
+   ],
+   [
     "Ilias Splinter",
     "ZM",
     22,
@@ -821,6 +845,22 @@ window.FM_SPIELSTAND={
     "David Siebert",
     "RM",
     26,
+    0,
+    0,
+    0
+   ],
+   [
+    "Ayukayoh Mengot",
+    "LA",
+    23,
+    0,
+    0,
+    0
+   ],
+   [
+    "Baek Seung-Heon",
+    "LA",
+    22,
     0,
     0,
     0

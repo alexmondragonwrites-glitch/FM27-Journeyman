@@ -15,7 +15,7 @@ window.FM_KARRIERE={
   },
 
   /* Der Export vom 28. Januar enthält noch beide Probespieler. Beide haben keinen Vertrag erhalten und bleiben aus der Kaderanzeige herausgefiltert. Simone Cannizzaro ist seit dem 26. März zum Probetraining da. */
-  probetraining:['Serhat Yüksel','Ignacio Cuffaro','Simone Cannizzaro','Illia Vdovychenko','Serkan Temin','David Siebert','Andrew Johnson'],
+  probetraining:['Serhat Yüksel','Ignacio Cuffaro','Simone Cannizzaro','Illia Vdovychenko','Serkan Temin','David Siebert','Andrew Johnson','Ayukayoh Mengot','David Pabón','Johannes Kerlen','Diego Hübner','Mathéo Parmentier','Jelco Schamp','Baek Seung-Heon'],
 
   /* Eine Zeile je Verein. Ohne "bis" läuft die Station, dann gelten ihre Farben auf der ganzen Seite. */
   stationen:[
@@ -587,6 +587,19 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-06-16',erschienen:'Juni 2027',blatt:'Lohner Sportbote',
+      titel:'Thorsten Tönnies beendet seine Karriere',
+      unterzeile:'Der Lohner Kapitän hört Ende Juni nach der Meistersaison auf',
+      text:[
+        'LOHNE. Thorsten Tönnies, Kapitän von TuS Blau-Weiß Lohne, hat das Ende seiner Laufbahn angekündigt. Am Dienstag, 29. Juni, will der 36-Jährige offiziell aufhören. Er möchte Schluss machen, bevor es sportlich abwärtsgeht.',
+        'Tönnies verabschiedet sich als Meister der Oberliga Niedersachsen. Als einziger Lohner kam er in allen 30 Ligaspielen zum Einsatz, 19-mal stand er in der Startelf. Er erzielte zwei Tore und bereitete sieben vor, zwei weitere Vorlagen gab er im Niedersachsenpokal. Der Linksfuß spielte meist auf der rechten Seite und half auch als Linksverteidiger aus.',
+        'Am 7. Februar stand er in Meppen sogar im Tor. Tönnies hatte in der 79. Minute das 2:0 geschossen, wenig später verletzte sich Marko Dedović am Handgelenk. Gewechselt hatte Lohne da schon fünfmal, also ging der Kapitän ins Tor. Er blieb bis zum Abpfiff ohne Gegentor.',
+        'Sein zweites Ligator erzielte er im April beim 4:2 in Egestorf, wo er in der Nachspielzeit auch noch den letzten Treffer von Lucas Reis vorbereitete. Zum letzten Mal in der Liga spielte Tönnies am 16. Mai in Heeslingen. Er kam in der 65. Minute, Lohne gewann 2:0.',
+        'In der neuen Saison spielt Blau-Weiß in der Regionalliga. Wer die Mannschaft dann als Kapitän aufs Feld führt, ist noch offen.'
+      ],
+      daten:'Tönnies in der Saison 2026/27: 30 Ligaspiele, 1474 Minuten, zwei Tore, sieben Vorlagen, Notenschnitt 6,92. Drei Spiele im Niedersachsenpokal, zwei Vorlagen.'
+    },
+    {
       datum:'2027-05-16',erschienen:'Montag, 17. Mai 2027',blatt:'Lohner Sportbote',
       titel:'Der Meister verabschiedet sich mit einem Sieg',
       unterzeile:'Blau-Weiß gewinnt 2:0 in Heeslingen und beendet die Saison mit 73 Punkten',
@@ -968,6 +981,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-06',datumText:'Juni 2027',kategorie:'Verein',sortDatum:'2027-06-16',
+      titel:'Kapitän Tönnies hört auf',
+      text:'Thorsten Tönnies beendet mit 36 Jahren am 29. Juni seine Karriere. In der Meistersaison war er in jedem Ligaspiel dabei, in Meppen stand er am Ende sogar im Tor.',
+      link:'spielberichte.html#presse-2027-06-16'
+    },
     {
       datum:'2027-05',datumText:'Ende Mai 2027',kategorie:'Verein',sortDatum:'2027-05-30',
       titel:'Lohne und Wilhelmshaven steigen auf',
