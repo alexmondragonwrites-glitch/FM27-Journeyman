@@ -15,7 +15,7 @@ window.FM_KARRIERE={
   },
 
   /* Der Export vom 28. Januar enthält noch beide Probespieler. Beide haben keinen Vertrag erhalten und bleiben aus der Kaderanzeige herausgefiltert. Simone Cannizzaro ist seit dem 26. März zum Probetraining da. */
-  probetraining:['Serhat Yüksel','Ignacio Cuffaro','Simone Cannizzaro'],
+  probetraining:['Serhat Yüksel','Ignacio Cuffaro','Simone Cannizzaro','Illia Vdovychenko'],
 
   /* Eine Zeile je Verein. Ohne "bis" läuft die Station, dann gelten ihre Farben auf der ganzen Seite. */
   stationen:[
@@ -509,6 +509,19 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-05-16',erschienen:'Montag, 17. Mai 2027',blatt:'Lohner Sportbote',
+      titel:'Der Meister verabschiedet sich mit einem Sieg',
+      unterzeile:'Blau-Weiß gewinnt 2:0 in Heeslingen und beendet die Saison mit 73 Punkten',
+      text:[
+        'HEESLINGEN. TuS Blau-Weiß Lohne hat auch das letzte Spiel der Saison gewonnen. Der Meister setzte sich am Sonntag im Waldstadion mit 2:0 bei Heeslingen durch. Jakob Völkerding traf in der 13. Minute, Jonas Eilers in der 71. nach Vorlage von Christian Düker.',
+        'Leicht war es nicht. Heeslingen hatte vor allem in der ersten Halbzeit mehr vom Spiel und traf einmal das Aluminium. Zehn Schüsse kamen auf das Lohner Tor, Daniel Flick hielt sie alle. Der 16-Jährige blieb damit auch in seinem zweiten Pflichtspiel ohne Gegentor. Eilers kam zur Pause für Nicolas Fenski, erzielte sein erstes Saisontor und wurde zum Spieler des Spiels gewählt. Kai Westerhoff verletzte sich und wurde in der 51. Minute durch Leonard Bredol ersetzt.',
+        'Lohne schließt die Oberliga mit 73 Punkten ab, zehn mehr als Wilhelmshaven und Hildesheim. 23 der 30 Spiele wurden gewonnen, vier endeten unentschieden, drei gingen verloren. Mit 64 Toren hat Lohne die meisten der Liga erzielt. In 16 Spielen blieb die Mannschaft ohne Gegentor.',
+        'Elias van der Meer hatte im August nach vier Spieltagen übernommen, Lohne stand damals bei neun Punkten. Unter ihm folgten 20 Siege, vier Unentschieden und zwei Niederlagen. Verloren hat die Mannschaft in dieser Zeit nur zu Hause, gegen Wilhelmshaven und Hemmingen. Auswärts gewann sie zehn von 13 Ligaspielen, die übrigen drei endeten unentschieden. Im Niedersachsenpokal war im Oktober beim VfL Oldenburg Schluss.',
+        'Völkerding kommt auf 29 Ligatore, obwohl er zwei Monate verletzt fehlte. Dahinter folgen Westerhoff und Bredol mit je sechs Treffern und Ilias Splinter mit fünf. Splinter kam erst im Winter und machte elf Ligaspiele. Westerhoff und Kapitän Thorsten Tönnies bereiteten je sieben Tore vor. Der 36-jährige Tönnies wurde als einziger Lohner in allen 30 Ligaspielen eingesetzt.'
+      ],
+      daten:'Tore: 0:1 Völkerding (13.), 0:2 Eilers (71., Vorlage Düker). Schüsse: Heeslingen 15 (10 aufs Tor), Lohne 14 (7). xG: 0,63 zu 0,58. Ballbesitz: Heeslingen 51 Prozent, Lohne 49 Prozent. Gelb: Schallschmidt (12.) für Heeslingen, Wengerowski (42.), Bodnar (77.) für Lohne. Saison: 30 Spiele, 23 Siege, 4 Unentschieden, 3 Niederlagen, 64:21 Tore, 73 Punkte.'
+    },
+    {
       datum:'2027-05-09',erschienen:'Montag, 10. Mai 2027',blatt:'Lohner Sportbote',
       titel:'Völkerding trifft wieder, Flick hält die Null',
       unterzeile:'Der Meister gewinnt 5:0 bei Drochtersen II, im Tor steht ein 16-Jähriger',
@@ -877,6 +890,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-05-16',datumText:'16. Mai 2027',kategorie:'Spiel',
+      titel:'2:0 in Heeslingen, Lohne beendet die Saison mit 73 Punkten',
+      text:'Völkerding schießt sein 29. Ligator, Eilers trifft zum ersten Mal in dieser Saison. Daniel Flick hält alle zehn Schüsse auf sein Tor. Auswärts bleibt Lohne unter Elias in der Liga ungeschlagen.',
+      link:'spielberichte.html#presse-2027-05-16'
+    },
     {
       datum:'2027-05-09',datumText:'9. Mai 2027',kategorie:'Elias’ Notizen',
       titel:'Die zwei sind für mich',

@@ -192,8 +192,11 @@
     const bericht=s=>berichte.has(iso(s.datum))?`spielberichte.html#presse-${iso(s.datum)}`:null;
     const rivale=platz&&a.tabelle.find(z=>z[0]===(platz[0]===1?2:1));
     const abstand=rivale?Math.abs(platz[7]-rivale[7]):null;
+    const vorbei=platz&&a.tabelle.every(z=>z[2]===2*(a.tabelle.length-1));          // Hin- und Rückrunde gespielt
+    const abstandText=rivale?`${abstand?punkte(abstand)+(platz[0]===1?' vor':' hinter'):'punktgleich mit'} ${rivale[1]}`:'';
     const heldText=!aktuell?'Elias sucht einen Posten als Cheftrainer, zuerst in Europa, auch im Amateurfußball.'
-      :[platz&&(platz[0]===1?`${aktuell.verein} führt nach ${menge(platz[2],'Ligaspiel','Ligaspielen')} die Tabelle an, ${abstand?punkte(abstand)+' vor':'punktgleich mit'} ${rivale[1]}.`
+      :[platz&&(vorbei?`${aktuell.verein} beendet die Saison mit ${platz[7]} Punkten auf Platz ${platz[0]}, ${abstandText}.`
+        :platz[0]===1?`${aktuell.verein} führt nach ${menge(platz[2],'Ligaspiel','Ligaspielen')} die Tabelle an, ${abstand?punkte(abstand)+' vor':'punktgleich mit'} ${rivale[1]}.`
         :`${aktuell.verein} steht nach ${menge(platz[2],'Ligaspiel','Ligaspielen')} auf Platz ${platz[0]}, ${abstand?punkte(abstand)+' hinter':'punktgleich mit'} ${rivale[1]}.`),
         `Elias ist ${aktuell.von?`seit dem ${aktuell.von} `:''}Cheftrainer. Mit 20 musste er das Fußballspielen aufgeben.`].filter(Boolean).join(' ');
     const werte={
