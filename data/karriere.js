@@ -587,6 +587,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-06-20',erschienen:'Sonntag, 20. Juni 2027',blatt:'Lohner Sportbote',
+      titel:'Blau-Weiß Lohne wird Profiverein',
+      unterzeile:'Der Vorstand um Präsident Michael Lehmann stellt den Aufsteiger auf Vollzeitbetrieb um',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne geht als Profiverein in die Regionalliga Nord. Das hat der Vorstand um Präsident Michael Lehmann nach dem Aufstieg entschieden. Spieler und Mitarbeiter sollen in nächster Zeit Vollzeitverträge erhalten.',
+        'Bisher arbeitete der Verein im Halbprofibetrieb. In der Meistersaison hatte ein großer Teil der Mannschaft Teilzeitverträge, einige Spieler liefen als Amateure auf.',
+        'Auch das Team um Elias van der Meer kann wachsen. Der Vorstand hat die Zahl der Mitarbeiter erhöht, die der Trainer einstellen darf.',
+        'Lohne hatte die Oberliga Niedersachsen mit 73 Punkten gewonnen. Für die erste Saison in der Regionalliga ist der Klassenerhalt das Ziel.'
+      ],
+      daten:'Lohne in der Saison 2026/27: Meister der Oberliga Niedersachsen, 73 Punkte, 64:21 Tore, 23 Siege, vier Unentschieden, drei Niederlagen.'
+    },
+    {
       datum:'2027-06-16',erschienen:'Juni 2027',blatt:'Lohner Sportbote',
       titel:'Thorsten Tönnies beendet seine Karriere',
       unterzeile:'Der Lohner Kapitän hört Ende Juni nach der Meistersaison auf',
@@ -981,6 +993,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-06-20',datumText:'20. Juni 2027',kategorie:'Verein',sortDatum:'2027-06-20',
+      titel:'Lohne wird Profiverein',
+      text:'Nach dem Aufstieg in die Regionalliga Nord stellt der Vorstand den Verein auf Profibetrieb um. Spieler und Mitarbeiter sollen Vollzeitverträge bekommen, und Elias darf mehr Personal einstellen.',
+      link:'spielberichte.html#presse-2027-06-20'
+    },
     {
       datum:'2027-06',datumText:'Juni 2027',kategorie:'Verein',sortDatum:'2027-06-16',
       titel:'Kapitän Tönnies hört auf',
