@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "1. Juli 2027",
+ "stand": "3. Juli 2027",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
@@ -198,14 +198,6 @@ window.FM_SPIELSTAND={
     0
    ],
    [
-    "Johannes Kerlen",
-    "IV, DM",
-    21,
-    0,
-    0,
-    0
-   ],
-   [
     "Jonas Eilers",
     "IV",
     21,
@@ -278,14 +270,6 @@ window.FM_SPIELSTAND={
     0
    ],
    [
-    "Mathéo Parmentier",
-    "DM",
-    24,
-    0,
-    0,
-    0
-   ],
-   [
     "Nico Thoben",
     "DM",
     27,
@@ -326,17 +310,17 @@ window.FM_SPIELSTAND={
     0
    ],
    [
-    "Diego Hübner",
+    "Ilias Splinter",
     "ZM",
-    18,
+    22,
     0,
     0,
     0
    ],
    [
-    "Ilias Splinter",
-    "ZM",
-    22,
+    "Liridon Krasniq",
+    "RM",
+    26,
     0,
     0,
     0
@@ -382,6 +366,14 @@ window.FM_SPIELSTAND={
     0
    ],
    [
+    "Anas Boukara",
+    "RA",
+    22,
+    0,
+    0,
+    0
+   ],
+   [
     "Boran-Firat Coskun",
     "RA",
     19,
@@ -390,9 +382,49 @@ window.FM_SPIELSTAND={
     0
    ],
    [
+    "Julien-Noah Kracht",
+    "RA",
+    23,
+    0,
+    0,
+    0
+   ],
+   [
+    "Maximilian Seemüller",
+    "RA, ST",
+    23,
+    0,
+    0,
+    0
+   ],
+   [
+    "Oğuzcan Büyükarslan",
+    "RA",
+    23,
+    0,
+    0,
+    0
+   ],
+   [
+    "Pascal Moll",
+    "RA",
+    26,
+    0,
+    0,
+    0
+   ],
+   [
     "Jakob Völkerding",
     "ST",
     19,
+    0,
+    0,
+    0
+   ],
+   [
+    "Simone Cannizzaro",
+    "ST",
+    18,
     0,
     0,
     0

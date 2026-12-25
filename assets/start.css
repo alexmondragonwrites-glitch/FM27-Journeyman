@@ -1,0 +1,63 @@
+/* Startseite im Sommer (assets/start.js) */
+.st-buehne{--mx:0;--s:0;position:relative;isolation:isolate;height:min(calc(100svh - 88px),960px);min-height:600px;overflow:hidden;background:#070f1c;color:#fff}
+.st-grund{position:absolute;inset:-4%;z-index:-3;background:url(bilder/spieler/flutlicht.webp) 50% 30%/cover;transform:translate(calc(var(--mx)*-18px),calc(var(--s)*60px))}
+.st-buehne h1{position:absolute;inset:0;z-index:-2;margin:0;display:flex;flex-direction:column;align-items:center;padding-top:clamp(24px,5svh,60px);line-height:1;letter-spacing:0;transform:translate(calc(var(--mx)*-34px),calc(var(--s)*120px))}
+.st-zahl{font-size:min(calc(162vw/var(--n)),40svh);font-weight:900;letter-spacing:-.065em;line-height:1;white-space:nowrap;padding:0 .08em .2em 0;color:transparent;background:linear-gradient(177deg,#fff 34%,#d3e4ff 52%,#7eaef6 58%,#c4dbff 80%,#eef5ff);background-clip:text;-webkit-background-clip:text;filter:drop-shadow(0 18px 40px rgba(3,10,24,.55))}
+.st-bis{font-size:clamp(1.5rem,3.2vw,3rem);font-weight:650;letter-spacing:-.025em;color:#dfeaff;margin-top:-.9em;padding-right:4em}
+.st-reihe{position:absolute;z-index:-1;left:50%;bottom:0;display:flex;justify-content:center;width:97vw;transform:translate(calc(-50% + var(--mx)*26px),calc(var(--s)*20px))}
+.st-reihe a{flex:0 0 17.2%;margin:0 -2.45%;display:block;transition:transform .35s cubic-bezier(.2,.7,.2,1);transform-origin:50% 100%;filter:drop-shadow(0 0 26px rgba(10,24,52,.7))}
+.st-reihe a:nth-child(even){z-index:-1;transform:translateY(-7%)}
+.st-reihe img{display:block;width:100%;height:auto}
+.st-reihe a:is(:hover,:focus-visible){transform:translateY(-4%) scale(1.05);z-index:1}
+.st-buehne::after{content:"";position:absolute;inset:auto 0 0;height:34%;background:linear-gradient(0deg,#070f1c 12%,rgba(7,15,28,.74) 48%,transparent);z-index:-1;pointer-events:none}
+.st-vorn{position:absolute;inset:auto 0 0;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding:0 clamp(20px,4vw,72px) clamp(22px,4vh,44px);pointer-events:none}
+.st-vorn p{margin:0;font-size:1.05rem;font-weight:600;line-height:1.35}.st-vorn p:last-child{text-align:right}
+.st-vorn b{display:block;font-size:clamp(1.5rem,3vw,2.7rem);letter-spacing:-.035em;line-height:1.1;margin-top:4px}
+.st-vorn small{display:block;font-size:.88rem;font-weight:500;color:#b7cae4;margin-top:4px}
+
+.sommer .st-plan h2,.sommer .st-wechsel h2{font-size:clamp(2rem,4.2vw,3.5rem);line-height:1.04;letter-spacing:-.04em;margin:0 0 26px}
+.st-plan{background:radial-gradient(70% 100% at 74% 40%,#12356f,transparent 70%),#070f1c;color:#fff}
+.st-plan .section-wrap{padding:clamp(56px,7vw,96px) 0}
+.st-plan ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:34px 0}
+.st-plan li{border-top:3px solid rgba(255,255,255,.28)}
+.st-plan li.gespielt{border-color:#8dbcff}
+.st-plan li.start{border-color:#fff}
+.st-plan li>*{display:flex;flex-direction:column;align-items:flex-start;height:100%;padding:18px 18px 4px 0;color:inherit}
+.st-plan time{display:flex;align-items:baseline;gap:7px;font-weight:650}
+.st-plan time b{font-size:clamp(3rem,5vw,4.4rem);line-height:1;font-weight:900;letter-spacing:-.06em;color:transparent;background:linear-gradient(176deg,#fff 34%,#d3e4ff 53%,#7eaef6 58%,#eef5ff 86%);background-clip:text;-webkit-background-clip:text;padding-right:.05em}
+.st-plan .was{color:#a9bfdc;font-size:.95rem;margin-top:10px}.st-plan .start .was{color:#fff;font-weight:700}
+.st-plan h3{margin:2px 0 4px;font-size:1.3rem;letter-spacing:-.02em;line-height:1.2}
+.st-plan p{margin:0;color:#c9d8ec;font-size:.98rem}
+.st-plan strong{font-size:1.7rem;font-weight:850;letter-spacing:-.03em;margin-top:8px}
+.st-plan em{font-style:normal;text-decoration:underline;text-underline-offset:4px;margin-top:4px}
+
+.st-wechsel{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);padding:clamp(60px,8vw,110px) 0}
+.st-wechsel p{font-size:1.1rem;line-height:1.6;max-width:58ch;margin:0 0 26px}
+.st-wechsel ul{list-style:none;margin:0 0 26px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0 34px}
+.st-weg ul{grid-template-columns:1fr}
+.st-wechsel li{border-top:1px solid #c3ccd8}.st-wechsel li>*{display:grid;gap:2px;padding:14px 0}
+.st-wechsel li b{font-size:1.25rem;letter-spacing:-.02em;line-height:1.25}.st-wechsel li span{color:var(--muted);line-height:1.4}
+.st-wechsel a:hover b{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+
+.sommer .quick-stats[hidden]{display:none}
+.sommer .club-hero h2{font-size:clamp(2.4rem,5vw,4.4rem);line-height:1;letter-spacing:-.045em;margin:0 0 16px}
+.sommer .club-hero~.section-wrap.dicht{padding-top:var(--space-section)}
+
+@media(max-width:900px){
+  /* zwei Reihen wie auf einem Mannschaftsfoto, die hintere höher */
+  .st-buehne{height:min(calc(100svh - 154px),860px)}
+  .st-zahl{font-size:min(calc(180vw/var(--n)),30svh)}
+  .st-reihe{flex-wrap:wrap;bottom:9%;width:min(97vw,72svh)}
+  .st-reihe a{flex-basis:33%;margin:0 -4.8%}
+  .st-reihe a:nth-child(-n+4){margin-bottom:-18%;z-index:-2}.st-reihe a:nth-child(n+5){z-index:0}
+  .st-reihe a:nth-child(even){transform:none}
+  .st-buehne::after{height:38%}
+}
+@media(max-width:900px){.st-wechsel{grid-template-columns:1fr}.st-plan ol{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:650px){
+  .st-buehne{min-height:540px;height:min(calc(100svh - 154px),610px)}.st-bis{padding-right:5.4em;margin-top:-.55em}
+  .st-reihe{bottom:17%;width:104vw}.st-buehne::after{height:42%}
+  .st-vorn{flex-direction:column;align-items:flex-start;gap:8px}.st-vorn p:last-child{text-align:left;font-size:.95rem}
+  .st-plan ol{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){.st-reihe a{transition:none}}

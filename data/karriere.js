@@ -14,8 +14,28 @@ window.FM_KARRIERE={
     tendenzen:['Spielt offensiven Fußball','Entwickelt Nachwuchsspieler','Holt das Optimum aus Standardsituationen heraus','Geborener Führungsspieler','Allseits bekannter Erfolgstyp']
   },
 
+  // Startseite im Sommer: Countdown, Zu- und Abgänge (assets/start.js). Gilt nur für die genannte Saison.
+  sommer:{
+    saison:'2027/28',ab:'01.06.2027',startort:'Oldenburg',
+    text:'Seit dem 1. Juli gelten ihre Verträge. Sieben haben bis 2029 unterschrieben, Simone Cannizzaro kommt als Amateur.',
+    zugaenge:[
+      {name:'Andrew Johnson'},
+      {name:'Drew Baiera',hinweis:'zuletzt Louisville City'},
+      {name:'Dennis Lütke-Frie'},
+      {name:'Jonah Wagner',hinweis:'vom SV Westfalia Rhynern'},
+      {name:'Mikail Baytar',hinweis:'vom SC Herford'},
+      {name:'Baek Seung-Heon'},
+      {name:'Boran-Firat Coskun',hinweis:'von Werder Bremen'},
+      {name:'Simone Cannizzaro',hinweis:'von Bayer 04 Leverkusen'}
+    ],
+    abgaenge:[
+      {name:'Thorsten Tönnies',hinweis:'Karriereende nach 443 Ligaspielen'},
+      {name:'Louis Thöle',hinweis:'zu Blau-Weiß Bornreihe'},
+      {name:'Samuel dos Santos',hinweis:'Leihe vom SC Verl beendet'}
+    ]
+  },
   /* Spieler im Probetraining stehen im Spielstand im Kader und werden hier aus der Kaderanzeige herausgefiltert. Wer fest unterschreibt, muss aus der Liste. */
-  probetraining:['Serhat Yüksel','Ignacio Cuffaro','Illia Vdovychenko','Serkan Temin','David Siebert','Ayukayoh Mengot','David Pabón','Johannes Kerlen','Diego Hübner','Mathéo Parmentier','Jelco Schamp'],
+  probetraining:['Serhat Yüksel','Ignacio Cuffaro','Illia Vdovychenko','Serkan Temin','David Siebert','Ayukayoh Mengot','David Pabón','Johannes Kerlen','Diego Hübner','Mathéo Parmentier','Jelco Schamp','Anas Boukara','Julien-Noah Kracht','Liridon Krasniq','Pascal Moll','Maximilian Seemüller'],
 
   /* Eine Zeile je Verein. Ohne "bis" läuft die Station, dann gelten ihre Farben auf der ganzen Seite. */
   stationen:[
