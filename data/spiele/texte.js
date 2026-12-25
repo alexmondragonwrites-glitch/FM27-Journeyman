@@ -1,0 +1,236 @@
+/* Eigene Überschriften und Sätze zu einzelnen Spielen, von Hand gepflegt. Schlüssel der Texte ist die Minute wie im Spiel ('6.', '90.+3', 'Pause', 'Anstoß').
+   Wechsel und Umstellungen stehen unter der Minute des ersten Eintrags, mit W dahinter, wenn in derselben Minute vorher ein Tor fiel ('67.W'), mit V, wenn es danach fällt.
+   held nennt den eingewechselten Spieler, den die Kamera zeigt.
+   Nur Belegtes aus Spielbericht, Notizen und Spielstand. */
+window.FM_SPIELTEXTE={
+  '2026-08-15':{
+    kopf:'Elias’ erstes Spiel',
+    unterzeile:'Der Vertrag ist gerade unterschrieben. Sein erstes Spiel als Cheftrainer führt Elias im Niedersachsenpokal nach Lehndorf.',
+    texte:{'30.':'Das erste Tor unter dem neuen Trainer schießt Kai Westerhoff.','43.':'Westerhoff trifft zum zweiten Mal.','67.':'Diesmal legt Westerhoff auf, und Völkerding trifft.'},
+    titel:{'Pause':'Zwei Wechsel mit der Führung','75.':'Möker für den Torschützen'},
+    schluss:{titel:'Eine Runde weiter',text:'Elias gewinnt sein erstes Spiel als Cheftrainer. Am 23. August geht es in der Liga nach Bersenbrück.'}
+  },
+  '2026-08-23':{
+    kopf:'Der erste Ligapunkt',
+    unterzeile:'Bersenbrück und Lohne sind Tabellennachbarn. Für Elias ist es das erste Ligaspiel mit Blau-Weiß.',
+    texte:{'Pause':'Vor der Pause hat Bersenbrück mehr vom Ball. Mit den Wechseln kommt Lohne öfter zum Abschluss.'},
+    titel:{'Pause':'Westerhoff kommt ins Spiel'},held:{'Pause':'Kai Westerhoff'},
+    schluss:{titel:'Ein Punkt in Bersenbrück',text:'Viermal trifft Bersenbrück Pfosten oder Latte. Beide Mannschaften haben zehn Punkte aus fünf Spielen, Lohne ist Vierter.'}
+  },
+  '2026-08-30':{
+    kopf:'Fünf Tore zum Heimdebüt',
+    unterzeile:'Elias steht zum ersten Mal im Heinz-Dettmer-Stadion an der Seitenlinie. Zu Gast ist die Reserve des SV Meppen.',
+    texte:{'28.':'Das zweite Tor des 18-Jährigen.','45.':'Noch vor der Pause ist der alte Abstand wieder da.','Pause':'Bodnar und Westendorf sind verwarnt und bleiben in der Kabine.','51.':'Beide sind erst zur Pause gekommen, Thöle bereitet Thobens Tor vor.','62.':'Auch Klich trifft als Einwechselspieler.','73.':'Kameric ist 16 Jahre alt.'},
+    titel:{'73.':'Kameric bekommt Einsatzzeit','3.':'Etwas ruhiger','Pause':'Zwei Neue nach der Pause','54.':'Klich kommt für Westerhoff'},
+    schluss:{titel:'Der erste Ligasieg mit Elias',text:'Lohne klettert auf Platz zwei. Vor Blau-Weiß liegt nur noch Rehden, mit drei Punkten Vorsprung.'}
+  },
+  '2026-09-13':{
+    kopf:'Aus 1:2 mach 5:2',
+    unterzeile:'Hildesheim ist in der Liga noch ungeschlagen. 489 Zuschauer sehen bei Wind und Nieselregen sieben Tore.',
+    texte:{'9.':'Die Vorlage kommt vom eigenen Torwart. Völkerding trifft per Volley.','11.':'Hildesheim antwortet nach zwei Minuten mit einem Kopfball.','20.':'Gudra schießt flach ein, Hildesheim führt.','56.':'Der Ball springt vom Innenpfosten ins Netz.','83.':'Bredol trifft aus dem Fünfmeterraum.','88.':'Völkerding hat das erste und das letzte Lohner Tor geschossen.'},
+    titel:{'84.':'Kameric für den Torschützen','21.':'Zwei Neue zur Halbzeit','60.':'Klich und Eilers kommen','76.':'Elias sichert die Führung'},
+    schluss:{titel:'Vier Tore nach der Pause',text:'Für Hildesheim ist es die erste Niederlage der Ligasaison. Lohne hat mit 18 Toren den besten Angriff der Liga und bleibt Zweiter.'}
+  },
+  '2026-09-20':{
+    kopf:'Völkerding trifft und trifft',
+    unterzeile:'Sonnenschein im Heinz-Dettmer-Stadion. Spelle-Venhaus kommt als Tabellenvierter nach Lohne.',
+    texte:{'6.':'Die Gäste erwischen den besseren Start.','10.':'Vier Minuten nach dem Rückstand steht es wieder unentschieden.','52.':'Sein zweites Tor an diesem Tag und das elfte in dieser Saison.','68.':'Klich ist zwölf Minuten vorher eingewechselt worden.','73.':'Auch Westendorf kam von der Bank.'},
+    titel:{'3.':'Etwas mutiger','51.':'Westendorf kommt für Westerhoff','54.':'Viermal frische Kräfte'},held:{'54.':'Julian Klich'},
+    schluss:{titel:'Der dritte Ligasieg in Folge',text:'Mit 19 Punkten aus acht Spielen ist Lohne Zweiter. Schon am Mittwoch geht es im Pokal nach Verden.'}
+  },
+  '2026-09-23':{
+    kopf:'Elfmeterschießen in Verden',
+    unterzeile:'Mittwochabend im Niedersachsenpokal, drei Tage nach dem Sieg gegen Spelle-Venhaus. Im Tor steht Jakob Sieve.',
+    texte:{'Anstoß':'Für Sieve ist es das erste Pflichtspiel der Saison. Kameric und Klich stehen zum ersten Mal in dieser Saison in der Startelf.','19.':'Vor der Pause retten zweimal Pfosten oder Latte. Danach spielt vor allem Lohne nach vorn.'},
+    titel:{'19.':'Elias sucht den Weg zum Tor'},held:{'19.':'Leonard Bredol'},
+    schluss:{titel:'Lohne gewinnt das Elfmeterschießen',text:'Jakub Westendorf tritt als erster Lohner an und trifft. Jakob Sieve wird zum Spieler des Spiels gewählt.'}
+  },
+  '2026-09-27':{
+    kopf:'Zwei Tore im Jadestadion',
+    unterzeile:'Der Zweite spielt beim Dritten. Am Ende stehen 28 Lohner Schüsse auf dem Zettel.',
+    texte:{'8.':'Westerhoff legt auf, Lohne führt früh.','52.':'Bodnar hat drei Minuten vorher Gelb gesehen.','70.':'Völkerdings 13. Pflichtspieltor in dieser Saison. Klich ist erst seit fünf Minuten auf dem Platz.'},
+    titel:{'52.':'Drei Wechsel in der zweiten Halbzeit','81.':'Ruhe für die Schlussphase'},held:{'52.':'Julian Klich'},
+    schluss:{titel:'Sieg beim Dritten',text:'Kai Westerhoff wird Spieler des Spiels. Lohne hat 22 Punkte aus neun Spielen.'}
+  },
+  '2026-10-04':{
+    kopf:'Tabellenführer',
+    unterzeile:'Elf Tage nach dem Pokalabend kommt Verden nach Lohne. 902 Zuschauer sind bei Nieselregen dabei.',
+    texte:{'9.':'Bredol köpft aus kurzer Distanz ein.','20.':'Tönnies muss früh raus. Nach dem Spiel wird er als verletzt gemeldet.','45.+1':'Völkerding nutzt einen Fehler von Nils Bremer und trifft per Volley.','81.':'Neun Minuten vor Schluss wird es noch einmal eng.'},
+    titel:{'20.':'Klich ersetzt Tönnies','49.':'Vier Wechsel nach der Pause'},held:{'49.':'Nico Thoben'},
+    schluss:{titel:'Lohne steht auf Platz eins',text:'Es ist der fünfte Ligasieg in Folge. Nach zehn Spielen hat Lohne 25 Punkte.'}
+  },
+  '2026-10-18':{
+    kopf:'Ein Punkt in Lüneburg',
+    unterzeile:'Der Tabellenführer spielt bei böigem Wind auf den Sülzwiesen beim LSK Hansa.',
+    texte:{'3.':'Völkerdings 15. Pflichtspieltor in dieser Saison.','52.':'Hansa kommt besser aus der Kabine. Für Meyer ist es das sechste Ligator.'},
+    titel:{'Pause':'Elias nimmt Tempo heraus','52.W':'Vier Wechsel für den Sieg'},held:{'52.W':'Thorsten Tönnies'},
+    schluss:{titel:'Rehden zieht vorbei',text:'Nach fünf Ligasiegen spielt Lohne wieder unentschieden. Mit 26 Punkten steht Blau-Weiß auf Platz zwei.'}
+  },
+  '2026-10-25':{
+    kopf:'Sechstes Heimspiel, sechster Sieg',
+    unterzeile:'Lohne hat in dieser Ligasaison alle Heimspiele gewonnen. Jetzt kommt Germania Egestorf.',
+    texte:{'44.':'Bis zur Pause schießt Lohne 16-mal. Einer davon ist drin, kurz vor dem Halbzeitpfiff.','Pause':'Kai Westerhoff geht nach 57 Minuten. Er wird Spieler des Spiels.','58.':'Völkerding verwandelt und steht bei 16 Pflichtspieltoren.'},
+    titel:{'2.':'Zwei frühe Änderungen','Pause':'Vier Wechsel bis zur 57. Minute','77.':'Fenski kommt für Eilers'},held:{'Pause':'Ajlen Kameric'},
+    schluss:{titel:'Einen Punkt hinter Rehden',text:'Egestorf bringt im ganzen Spiel zwei Schüsse auf das Tor. Lohne hat nach zwölf Spielen 29 Punkte.'}
+  },
+  '2026-10-28':{
+    kopf:'Sieben Tore und das Pokal-Aus',
+    unterzeile:'Mittwochabend in Oldenburg, starker Wind. Unter Elias ist Lohne seit zehn Pflichtspielen ungeschlagen.',
+    texte:{'18.':'Der 17-jährige Kameric legt auf.','43.':'Lohne führt zum ersten Mal.','45.+1':'Die Führung hält bis in die Nachspielzeit.','55.':'Lohne liegt zum zweiten Mal vorn, wieder kommt die Vorlage von Tönnies.','64.':'Oldenburg gleicht auch diese Führung aus.','88.':'Zwei Minuten vor dem Ende der regulären Spielzeit fällt die Entscheidung.','88.W':'In der Nachspielzeit schickt Elias die Mannschaft noch einmal nach vorn.'},
+    titel:{'8.':'Etwas mutiger','23.':'Zurück zu Ausgewogen','44.':'Vorsichtig bis zur Pause','45.+1W':'Thöle kommt für Bodnar','55.W':'Drei frische Spieler','70.':'Neziri für das Mittelfeld','88.W':'Alles nach vorn'},
+    schluss:{titel:'Die erste Niederlage unter Elias',text:'Zweimal hat Lohne geführt, die nächste Runde erreicht der VfL Oldenburg. Vier Tage später geht es in der Liga in Hemmingen weiter.'}
+  },
+  '2026-11-01':{
+    kopf:'Ein Elfmeter bringt Platz eins',
+    unterzeile:'Vier Tage nach dem Pokal-Aus spielt Lohne in Hemmingen.',
+    texte:{'Pause':'Für Malte Wengerowski ist nach einer Stunde Schluss, er hat sich verletzt. Christian Düker übernimmt seinen Platz.','71.':'Lange steht es 0:0. Dann verwandelt Völkerding, es ist sein 19. Pflichtspieltor.'},
+    titel:{'Pause':'Düker hilft hinten rechts aus','76.':'Thöle für die letzten Minuten'},held:{'Pause':'Christian Düker'},
+    schluss:{titel:'Wieder Tabellenführer',text:'Rehden verliert zur gleichen Zeit 1:4 in Hildesheim. Lohne hat 32 Punkte, Rehden 30.'}
+  },
+  '2026-11-08':{
+    kopf:'Völkerding trifft früh und spät',
+    unterzeile:'Marko Dedović ist angeschlagen. Gegen die Reserve von Drochtersen/Assel steht Jakob Sieve im Tor.',
+    texte:{'Anstoß':'Für Sieve ist es das erste Ligaspiel der Saison.','10.':'Westerhoff legt auf, Völkerding trifft.','20.':'Zwischen den beiden Toren liegen über 80 Minuten. Lohne bleibt die bessere Mannschaft.','90.+4':'In der Nachspielzeit macht Völkerding alles klar. Es ist sein 18. Ligator.'},
+    titel:{'20.':'Langes Warten auf das zweite Tor'},held:{'20.':'Luke Bodnar'},
+    schluss:{titel:'Lohne bleibt vorn',text:'Auch Rehden und Hildesheim gewinnen. Lohne führt mit 35 Punkten, zwei vor Rehden.'}
+  },
+  '2026-11-15':{
+    kopf:'Vier Punkte Vorsprung',
+    unterzeile:'Dedović und Wengerowski sind zurück in der Startelf. Zu Gast ist der Heeslinger SC.',
+    texte:{'35.':'Völkerding legt diesmal auf. Für Bredol ist es das sechste Ligator.','Pause':'Wengerowski macht zur Pause Platz für Eilers.','65.':'Westerhoff bereitet vor, er wird Spieler des Spiels.'},
+    titel:{'20.':'Mehr Breite im Angriff','Pause':'Eilers kommt zur Halbzeit','65.W':'Frische Kräfte nach dem 2:0'},
+    schluss:{titel:'Der Vorsprung wächst',text:'Rehden spielt 0:0 in Bersenbrück. Lohne hat 38 Punkte, Rehden 34.'}
+  },
+  '2026-11-22':{
+    kopf:'Ein frühes Tor reicht',
+    unterzeile:'Lohne spielt bei der Reserve von Eintracht Braunschweig, auf dem B-Platz des Eintracht-Stadions.',
+    texte:{'5.':'Das Tor des Tages. Völkerding legt auf, Westerhoff trifft zum vierten Mal in der Liga.','5.W':'Viermal ändert Elias vor der Pause etwas. Die Führung hält.'},
+    titel:{'5.W':'85 Minuten Führung'},held:{'5.W':'Jakub Westendorf'},
+    schluss:{titel:'Fünf Punkte Vorsprung',text:'Braunschweig bringt einen einzigen Schuss auf das Tor. Es ist das fünfte Ligaspiel in Folge ohne Gegentor.'}
+  },
+  '2026-11-29':{
+    kopf:'Zwei Tore vor der Pause',
+    unterzeile:'Vorwärts Nordhorn kommt in das windige Heinz-Dettmer-Stadion. Eine Woche später wartet das Spitzenspiel gegen Rehden.',
+    texte:{'25.':'Die Vorlage kommt von Innenverteidiger Düker.','43.':'Klich steht von Beginn an auf dem Platz und bereitet Völkerdings 21. Ligator vor.','58.':'Das erste Gegentor in der Liga seit dem 18. Oktober.','58.W':'Nordhorn trifft zweimal Aluminium. Lohne bringt den Vorsprung über die Zeit.'},
+    titel:{'11.':'Elias probiert am Tempo','35.':'Wieder etwas langsamer','53.':'Zwei Wechsel mit der Führung im Rücken','58.W':'Lohne hält dagegen'},held:{'58.W':'Thorsten Tönnies'},
+    schluss:{titel:'Der sechste Ligasieg in Folge',text:'Vor dem Spitzenspiel hat Lohne 44 Punkte, Hildesheim 39 und Rehden 36.'}
+  },
+  '2026-12-06':{
+    kopf:'Das Spitzenspiel',
+    unterzeile:'Lohne empfängt Rehden. Alle neun Heimspiele der Ligasaison hat Blau-Weiß bisher gewonnen.',
+    texte:{'Anstoß':'Das Hinspiel im August hat Rehden 2:0 gewonnen. Damals war Elias noch nicht in Lohne.','52.':'Zweimal wechselt Elias doppelt. Die einzige Großchance des Nachmittags hat Rehden.'},
+    titel:{'52.':'Vier Neue für das erste Tor'},held:{'52.':'Julian Klich'},
+    schluss:{titel:'Null zu null',text:'Christian Düker wird Spieler des Spiels. Hildesheim gewinnt und rückt bis auf drei Punkte heran.'}
+  },
+  '2026-12-13':{
+    kopf:'Drei Tore in sechzehn Minuten',
+    unterzeile:'Das letzte Ligaspiel des Jahres führt Lohne zum Tabellenletzten nach Vorsfelde.',
+    texte:{'6.':'Zwei Minuten nach dem ersten Tor trifft Völkerding noch einmal.','16.':'Nach einer Viertelstunde steht es 3:0.','71.':'Bodnar ist seit zehn Minuten auf dem Platz und legt auf. Völkerdings drittes Tor an diesem Tag, sein 24. in der Liga.'},
+    titel:{'39.':'Lohne wechselt durch','71.W':'Feierabend für den Torjäger'},held:{'39.':'Luke Bodnar'},
+    schluss:{titel:'Tabellenführer zur Winterpause',text:'Lohne führt mit 48 Punkten vor Hildesheim mit 45. In der Liga geht es am 31. Januar weiter.'}
+  },
+  '2027-01-09':{
+    kopf:'Ein Test gegen Zwickau',
+    unterzeile:'Testspiel im neuen Jahr. Pedro Fonseca gehört seit diesem Tag zur Mannschaft und beginnt gleich.',
+    texte:{'Anstoß':'Auch Lucas Reis steht in der Startelf. Er ist Anfang Januar aus Portugal gekommen.','19.':'Zwickau hat mehr vom Ball und geht in Führung.','Pause':'Tomás Hidalgo ist im Probetraining und bekommt Einsatzzeit.'},
+    titel:{'Pause':'Sechs Wechsel im Testspiel'},held:{'Pause':'Tomás Hidalgo'},
+    schluss:{titel:'Zwickau gewinnt den Test',text:'Lohne kommt auf acht Schüsse, Zwickau auf 17. Bis zum nächsten Ligaspiel sind es noch drei Wochen.'}
+  },
+  '2027-01-23':{
+    kopf:'Splinter stellt sich vor',
+    unterzeile:'Acht Tage später geht es in der Liga weiter. Ilias Splinter ist im Probetraining und steht in der Startelf.',
+    texte:{'74.':'Der Probespieler trifft zum 1:0.','90.+3':'Splinter legt auch das zweite Tor auf.'},
+    titel:{'13.':'Lohne probiert durch','75.':'Kleine Änderungen zum Schluss'},held:{'13.':'Pedro Fonseca'},
+    schluss:{titel:'Ein Tor und eine Vorlage',text:'Vier Tage später unterschreibt Ilias Splinter in Lohne bis 2029.'}
+  },
+  '2027-01-31':{
+    kopf:'Fonseca kommt und trifft zweimal',
+    unterzeile:'Das erste Ligaspiel nach der Winterpause. Bersenbrück ist zu Gast, der Wind geht böig.',
+    texte:{'Anstoß':'Lucas Reis und Ilias Splinter geben ihr Ligadebüt.','8.':'Lohne liegt früh zurück.','Pause':'Pedro Fonseca kommt in der 59. Minute für Torjäger Völkerding. Es ist sein erstes Ligaspiel für Blau-Weiß.','80.':'Fonseca ist seit 21 Minuten auf dem Platz.','82.':'Zwei Minuten später trifft er noch einmal.'},
+    titel:{'15.':'Etwas weniger Tempo','Pause':'Fonseca für Völkerding','81.':'Führung sichern'},held:{'Pause':'Pedro Fonseca'},
+    schluss:{titel:'Das Spiel gedreht',text:'Pedro Fonseca wird Spieler des Spiels. Hildesheim spielt unentschieden, Lohne führt jetzt mit fünf Punkten.'}
+  },
+  '2027-02-07':{
+    kopf:'Tönnies trifft und geht ins Tor',
+    unterzeile:'Lohne spielt auf dem B-Platz der Hänsch-Arena bei der Reserve des SV Meppen.',
+    texte:{'13.':'Der 35-jährige Tönnies kommt zur Pause.','46.':'Gleich nach Wiederbeginn trifft Völkerding zum 25. Mal in der Liga.','79.':'Für Tönnies ist es das erste Ligator der Saison.','82.':'Dedović hat sich beim Fangen eines Balles das Handgelenk gebrochen. Lohne hat schon fünfmal gewechselt und spielt zu zehnt weiter. Tönnies geht ins Tor.'},
+    titel:{'13.':'Tönnies kommt zur Halbzeit','46.W':'Drei Wechsel mit der Führung','82.':'Dedović muss raus'},held:{'82.':'Thorsten Tönnies'},
+    schluss:{titel:'Zu null mit Tönnies im Tor',text:'Hildesheim verliert in Braunschweig. Vor dem direkten Duell hat Lohne acht Punkte Vorsprung.'}
+  },
+  '2027-02-14':{
+    kopf:'Der Erste gegen den Zweiten',
+    unterzeile:'Valentinstag in Lohne. Hildesheim kommt mit acht Punkten Rückstand zum Spitzenspiel.',
+    texte:{'Anstoß':'Jakob Sieve vertritt den verletzten Marko Dedović.','40.':'Westerhoff ist nach seiner Gelbsperre zurück und legt auf. Es ist Völkerdings 26. Ligator.','40.W':'Eilers kommt für den verwarnten Fenski und wird Spieler des Spiels.'},
+    titel:{'9.':'Elias passt an','40.W':'Eine Halbzeit lang 1:0'},held:{'40.W':'Jonas Eilers'},
+    schluss:{titel:'Elf Punkte Vorsprung',text:'Sieve bleibt auch in seinem zweiten Ligaspiel der Saison ohne Gegentor. Lohne hat jetzt 57 Punkte.'}
+  },
+  '2027-02-21':{
+    kopf:'Splinter trifft im Schnee',
+    unterzeile:'Der Platz in Spelle ist verschneit. Lohne hat zuletzt vier Ligaspiele in Folge gewonnen.',
+    texte:{'34.':'Das Tor des Tages, zwanzig Minuten nach seiner Gelben Karte. Für Splinter ist es das erste Ligator im Lohner Trikot.','34.W':'Spelle wird nach der Pause stärker. Fünf Schüsse kommen auf das Lohner Tor, Jakob Sieve hält alle.'},
+    titel:{'8.':'Dreimal nachjustiert','34.W':'Sieve hält die Führung fest'},held:{'34.W':'Jonas Eilers'},
+    schluss:{titel:'Zwölf Punkte Vorsprung',text:'Jakob Sieve wird Spieler des Spiels. In drei Ligaspielen hat er noch kein Gegentor bekommen.'}
+  },
+  '2027-02-28':{
+    kopf:'Die erste Liganiederlage',
+    unterzeile:'Wilhelmshaven kommt als Tabellenzweiter. Lohne muss ohne den verletzten Jakob Völkerding auskommen.',
+    texte:{'Anstoß':'Im Sturm beginnt Lucas Reis.','32.':'Wilhelmshaven ist vor der Pause die gefährlichere Mannschaft.','32.W':'Nach der Pause kommt Lohne öfter nach vorn. Sieben der zehn Schüsse gibt Blau-Weiß aus der Distanz ab.'},
+    titel:{'2.':'Ein vorsichtigerer Beginn','32.W':'Fünf Wechsel für den Ausgleich'},held:{'32.W':'Julian Klich'},
+    schluss:{titel:'Nach 19 Ligaspielen verloren',text:'Es ist die erste Liganiederlage für Elias. Lohne bleibt mit neun Punkten Vorsprung Tabellenführer.'}
+  },
+  '2027-03-14':{
+    kopf:'Ausgleich in der Nachspielzeit',
+    unterzeile:'Lohne spielt im Stadion am Berliner Ring in Verden, bei windigem Wetter.',
+    texte:{'34.':'Ilias Splinter hat sich verletzt.','43.':'Fonseca bringt Lohne kurz vor der Pause in Führung.','71.':'Hoins ist erst in der 58. Minute gekommen und legt auf.','87.':'Drei Minuten vor Schluss führt Lohne wieder.','90.+6':'Der Einwechselspieler Hoins trifft jetzt selbst.'},
+    titel:{'34.':'Bredol kommt für Splinter','43.W':'Drei Wechsel nach der Pause','72.':'Lohne will das zweite Tor','87.W':'Tempo heraus'},
+    schluss:{titel:'Zweimal geführt',text:'Lohne schießt 21-mal, Verden siebenmal. Der Vorsprung auf Hildesheim beträgt acht Punkte.'}
+  },
+  '2027-03-28':{
+    kopf:'Bodnar trifft am Fan-Tag',
+    unterzeile:'Heimspiel gegen den LSK Hansa. Fünf Spieltage stehen noch aus.',
+    texte:{'2.':'Das Tor des Tages. Für den Linksverteidiger ist es das erste Ligator der Saison.','42.':'Vor allem rund um die Pause kommt Hansa zu guten Gelegenheiten. Zwei Großchancen bleiben ungenutzt.'},
+    titel:{'42.':'Lohne verteidigt die Führung'},held:{'42.':'Kai Westerhoff'},
+    schluss:{titel:'Noch fünf Punkte bis zum Titel',text:'Marko Dedović hält alle fünf Schüsse auf sein Tor. Lohne hat 64 Punkte, acht mehr als Hildesheim.'}
+  },
+  '2027-04-11':{
+    kopf:'Noch ein Sieg bis zum Titel',
+    unterzeile:'Lohne spielt in der Joyetech Arena bei Germania Egestorf.',
+    texte:{'12.':'Lohne liegt früh zurück.','15.':'Drei Minuten später gleicht Splinter aus.','29.':'Der Innenverteidiger bringt Lohne in Führung.','70.':'Tönnies kam von der Bank, Fonseca legt zum zweiten Mal auf.','74.':'Takyis zweiter Treffer.','90.+6':'Das erste Ligator von Lucas Reis im Lohner Trikot.'},
+    titel:{'14.':'Mehr Tempo nach dem Rückstand','29.V':'Elias nimmt etwas zurück','29.W':'Drei Wechsel in der zweiten Halbzeit','90.+1':'Thöle für die Nachspielzeit'},held:{'29.W':'Thorsten Tönnies'},
+    schluss:{titel:'Vier Tore in Egestorf',text:'Lohne steht bei 67 Punkten. Mit einem Heimsieg gegen Hemmingen wäre die Meisterschaft sicher.'}
+  },
+  '2027-05-09':{
+    kopf:'Völkerding ist zurück',
+    unterzeile:'Der Meister spielt bei Drochtersen II. Im Lohner Tor steht der 16-jährige Daniel Flick.',
+    texte:{'Anstoß':'Für Flick ist es das erste Pflichtspiel. Völkerding steht zum ersten Mal seit dem 21. Februar in der Startelf.','10.':'Völkerding legt für Thoben auf.','28.':'Fonseca hat sich verletzt.','42.':'Das erste Tor nach der langen Verletzung.','45.+1':'Noch vor der Pause trifft er ein zweites Mal.','89.':'Westerhoff setzt den Schlusspunkt.'},
+    titel:{'28.':'Reis kommt für Fonseca','63.':'Zwei Wechsel nach einer Stunde'},
+    schluss:{titel:'Der höchste Sieg der Saison',text:'Daniel Flick hält alle drei Schüsse auf sein Tor. Völkerding dankt Elias nach dem Spiel für den Rückhalt während der Verletzung.'}
+  },
+  '2027-05-16':{
+    kopf:'Der Abschied aus der Oberliga',
+    unterzeile:'Letzter Spieltag. Der Meister ist im Waldstadion in Heeslingen zu Gast.',
+    texte:{'13.':'Völkerdings 29. Ligator in dieser Saison.','19.':'Westerhoff verletzt sich und wird in der 51. Minute ersetzt. Eilers ist seit der Pause dabei.','71.':'Der eingewechselte Innenverteidiger trifft zum ersten Mal in dieser Saison.'},
+    titel:{'19.':'Vier Wechsel im letzten Spiel','90.+1':'Der letzte Wechsel der Saison'},held:{'19.':'Jonas Eilers'},
+    schluss:{titel:'73 Punkte',text:'Daniel Flick hält alle zehn Schüsse auf sein Tor. Lohne beendet die Saison mit zehn Punkten Vorsprung und ist unter Elias auswärts in der Liga ungeschlagen.'}
+  },
+  '2027-06-27':{
+    kopf:'Ein Test im Sommer',
+    unterzeile:'Lohne ist in die Regionalliga Nord aufgestiegen. Zum Testspiel kommt Brakel.',
+    texte:{'10.':'Zwei Tore in zehn Minuten.','45.':'Kurz vor der Pause fällt das dritte Tor.','Pause':'Zur Halbzeit kommen fünf neue Spieler.','68.':'Klich trifft, diesmal bereitet Völkerding vor.'},
+    titel:{'Pause':'Fünf Wechsel zur Halbzeit'},
+    schluss:{titel:'Vier Tore gegen Brakel',text:'Jakob Völkerding schießt zwei Tore und legt eines auf. Brakel bleibt ohne Großchance.'}
+  },
+  '2027-04-25':{
+    kopf:'Der Meistertag',
+    unterzeile:'Letztes Heimspiel, Platzregen, 1059 Zuschauer. Mit einem Sieg ist Lohne Meister.',
+    texte:{
+      'Anstoß':'Lohne geht mit acht Punkten Vorsprung ins Spiel. Hemmingen steht auf Platz acht. Jakob Völkerding sitzt nach zwei Monaten Verletzung wieder auf der Bank.',
+      '28.':'Splinters zweites Tor an diesem Nachmittag. Bis zur Pause bleibt es beim 2:0.',
+      '56.':'Eine Minute nach der Umstellung trifft Merk per Kopf.',
+      '76.':'Merk bereitet nach dem 2:2 auch das dritte Hemminger Tor vor.',
+      '89.':'Der Torjäger ist zurück. Sein letztes Spiel liegt zwei Monate zurück.'
+    },
+    titel:{'52.':'Bodnar muss vom Platz','64.':'Eilers für die Abwehr','67.W':'Elias stellt zurück','89.':'Völkerding ist wieder da'},
+    schluss:{titel:'Lohne ist Meister',text:'Hildesheim und Rehden gewinnen ebenfalls nicht. Zwei Spieltage vor Schluss ist Lohne mit 67 Punkten nicht mehr einzuholen. Es ist der erste Titel für Elias als Trainer.',froh:true,konfetti:true}
+  }
+};

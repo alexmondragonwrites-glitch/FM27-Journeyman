@@ -10,6 +10,7 @@ Online: https://alexmondragonwrites-glitch.github.io/FM27-Journeyman/ (GitHub Pa
 | `saison.html` | laufende Saison: Verlauf, Tabelle, Torjäger, Vorlagen, alle Spiele, Spielplan, Kader |
 | `spielberichte.html` | Spielberichte der Lokalpresse, der neueste offen |
 | `notizen.html` | Elias’ Notizen, die neueste offen |
+| `spiel.html` | jedes Spiel unter Elias als 3D-Szene, verlinkt aus den Spielberichten, `spiel.html?tag=2027-04-25`. Daten je Partie in `data/spiele/`, von `monitor/spielseite.py` geschrieben; eigene Überschriften und Sätze in `data/spiele/texte.js`. Quelle der Szene in `buehne/`, gebaut mit `node bauen.mjs` nach `assets/spiel.js` |
 | `trainer.html` | Trainerdossier im Wortlaut |
 | `karriere.html` | Stationen, Chronik, Titel, Träume, Bewerbungen, Lizenzen |
 | `data/karriere.js` | **hier wird gepflegt**, was sich im Lauf der Karriere ändert |

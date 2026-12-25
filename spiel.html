@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ein Spiel von Elias van der Meer in 3D: Aufstellungen, Tore, Umstellungen und Noten">
+<title>Das Spiel | Elias van der Meer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23a53132' d='M3 0h29l-3 32H0z'/%3E%3Cpath fill='%23fff' d='M9 8h14v4h-9v2h8v4h-8v2h9v4H8z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/player-deep.css">
+<link rel="stylesheet" href="assets/news.css">
+<link rel="stylesheet" href="assets/layout-consistency.css">
+<link rel="stylesheet" href="assets/journeyman.css">
+<link rel="stylesheet" href="assets/spiel.css">
+</head>
+<body class="sp">
+<div class="utility-bar"><span>ELIAS VAN DER MEER · SPIEL</span><span>FOOTBALL MANAGER 27 · STAND <b data-wert="stand">Sommer 2026</b></span></div>
+<header class="site-header"><a class="club-brand" href="index.html"><span class="club-crest">EvdM</span><span><strong>ELIAS VAN DER MEER</strong><small>TRAINERKARRIERE</small></span></a><nav class="main-nav"></nav></header>
+<main>
+<div id="sp-buehne">
+<div class="sp-fest"><canvas id="sp-bild" aria-hidden="true"></canvas><div class="sp-schleier"></div><div id="sp-namen" aria-hidden="true"></div><nav id="sp-zeit" class="weg" aria-label="Spielverlauf"></nav></div>
+<div id="sp-karten"></div>
+</div>
+<div id="sp-titel"></div>
+<section class="section-wrap" id="sp-zahlen-teil"><h2>Das Spiel in Zahlen</h2><div id="sp-zahlen"></div></section>
+<section class="sp-dunkel"><div class="section-wrap"><h2>Wie Lohne gespielt hat</h2><p>Die Grundausrichtung vom Anpfiff bis zum Abpfiff, dazu die Tore beider Mannschaften.</p><div id="sp-phasen"></div></div></section>
+<section class="section-wrap"><h2>Die Noten</h2><div id="sp-noten"></div></section>
+<section class="section-wrap dicht" id="sp-texte-teil"><h2>Zum Nachlesen</h2><div id="sp-texte"></div></section>
+<section class="section-wrap dicht"><h2>Alle Spiele unter Elias</h2><div id="sp-spiele" tabindex="0" role="group" aria-label="Alle Spiele"></div></section>
+<p class="section-wrap sp-hinweis">Minuten, Torschützen, Vorlagen, Wechsel, Grundausrichtung und Noten stammen aus dem Spielstand. Laufwege, Schusswinkel, Stadion und die Farben des Gegners sind für die 3D-Szene gestaltet.<span id="sp-hinweis-zahl"></span></p>
+</main>
+<footer><strong>ELIAS VAN DER MEER</strong><span>Karriere im Football Manager 27. Elias ist eine erfundene Figur, Ergebnisse und Spielerdaten stammen aus dem Spiel. Aufbau nach dem <a href="https://alexmondragonwrites-glitch.github.io/FM-Wiki/">Finn Harps FM Wiki</a></span></footer>
+<script src="data/karriere.js"></script>
+<script src="data/spielstand.js"></script>
+<script src="assets/app.js"></script>
+<script src="data/spiele/liste.js"></script>
+<script src="data/spiele/texte.js"></script>
+<script>
+(()=>{
+  const wunsch=new URLSearchParams(location.search).get('tag'),alle=(window.FM_SPIELE||[]).map(s=>s[0]),tag=alle.includes(wunsch)?wunsch:'2027-04-25';
+  const lade=(src,dann)=>{const s=document.createElement('script');s.src=src;s.onload=dann||null;document.body.append(s);};
+  lade(`data/spiele/${tag}.js`,()=>lade('assets/spiel.js'));
+})();
+</script>
+</body>
+</html>
