@@ -204,7 +204,7 @@
         :aktuell?{lageTitel:'Im Amt',lage:`seit ${aktuell.von}`,lageKlein:''}
         :{lageTitel:'Suche',lage:'Europa zuerst',lageKlein:'Bewerbungen weltweit'}),
       heldKicker:aktuell?[aktuell.liga,a?.saison].filter(Boolean).join(' · '):'Zwischen zwei Vereinen',
-      heldTitel:!aktuell?'Auf Vereinssuche':platz?(platz[0]===1?'Tabellenführer':`Platz ${platz[0]}`):'Im Amt',
+      heldTitel:!aktuell?'Auf Vereinssuche':platz?(platz[0]===1?((k.titel||[]).some(t=>t.verein===aktuell.verein&&t.saison===k.aktuell?.saison&&/^Meister/.test(t.name))?'Meister':'Tabellenführer'):`Platz ${platz[0]}`):'Im Amt',
       heldText,
       saison:a?.saison??'',
       punkte:platz?platz[7]:'–',

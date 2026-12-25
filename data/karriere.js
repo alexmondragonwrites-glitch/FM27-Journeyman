@@ -33,7 +33,9 @@ window.FM_KARRIERE={
     {datum:'August 2026',verein:'Crosshaven',land:'Irland',liga:'Munster Senior League First Division',ergebnis:'Angebot, nicht angenommen'}
   ],
 
-  titel:[],
+  titel:[
+    {saison:'2026/27',name:'Meister der Oberliga Niedersachsen',verein:'TuS Blau-Weiß Lohne'}
+  ],
 
   lizenzen:[
     {name:'Nationale C-Lizenz',erworben:'vor dem Spielstart',hinweis:'Den Lehrgang zur nationalen B-Lizenz hat Lohnes Vorstand am 1. September 2026 genehmigt.'},
@@ -402,6 +404,19 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-04-25',erschienen:'Sonntag, 25. April 2027',blatt:'Lohner Sportbote · Sonderausgabe',
+      titel:'Lohne ist Meister',
+      unterzeile:'Blau-Weiß verliert im Platzregen 2:3 gegen Hemmingen und steht zwei Spieltage vor Schluss als Titelträger fest',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne ist Meister der Oberliga Niedersachsen. Die Mannschaft von Elias van der Meer unterlag am Sonntag im Heinz-Dettmer-Stadion Hemmingen mit 2:3. Weil auch Hildesheim und Rehden nicht gewannen, ist Lohne mit 67 Punkten zwei Spieltage vor Schluss nicht mehr einzuholen. 1059 Zuschauer waren zum letzten Heimspiel der Saison gekommen.',
+        'Im Platzregen begann der Nachmittag gut für Lohne. Ilias Splinter traf in der 6. Minute nach Vorlage von Pedro Fonseca und in der 28. nach Vorlage von Kapitän Thorsten Tönnies. In der 52. Minute sah Luke Bodnar die Rote Karte. Julian Merk verkürzte vier Minuten später per Kopf, Maurizio Serena glich in der 67. Minute aus, und Maximilian Kaiser schoss in der 76. das 3:2 für Hemmingen.',
+        'Kurz vor Schluss kam Jakob Völkerding für Fonseca auf den Platz. Der 19-Jährige hatte seit seinem Muskelbündelriss Ende Februar gefehlt. Mit 26 Ligatoren ist er der erfolgreichste Lohner Schütze dieser Saison. Leonard Bredol kommt auf sechs Treffer, Kai Westerhoff auf fünf Tore und sieben Vorlagen.',
+        'Elias van der Meer hat Lohne im August übernommen. Seitdem gewann die Mannschaft 18 von 24 Ligaspielen, vier endeten unentschieden, zwei gingen verloren. In 13 dieser Spiele blieb sie ohne Gegentor. Zu den höchsten Siegen gehören das 5:2 in Hildesheim und das 4:0 in Vorsfelde. Seit dem 1:0 im Hinspiel in Hemmingen am 1. November steht Lohne an der Tabellenspitze.',
+        'Für den 24-jährigen Trainer aus Rotterdam ist es der erste Titel. Am 9. Mai spielt der Meister bei Drochtersen II, am 16. Mai endet die Saison in Heeslingen. In Drochtersen fehlen Bodnar nach der Roten Karte sowie Christian Düker und Rilind Neziri, die am Sonntag jeweils ihre fünfte Gelbe Karte sahen.'
+      ],
+      daten:'Tore: 1:0 Splinter (6., Vorlage Fonseca), 2:0 Splinter (28., Vorlage Tönnies), 2:1 Merk (56., Vorlage Aslan), 2:2 Serena (67., Vorlage Merk), 2:3 Kaiser (76., Vorlage Merk). Rot: Bodnar (52.). Schüsse: Lohne 15 (9 aufs Tor), Hemmingen 13 (5). xG: 1,15 zu 2,66. Ballbesitz: Lohne 62 Prozent, Hemmingen 38 Prozent. Gelb: Düker (19.), Neziri (42.), Fonseca (71.) für Lohne, Leidemann (14.), El-Haj (17.), Youbi (57.), Kambamba (69.) für Hemmingen. Zuschauer: 1059.'
+    },
+    {
       datum:'2027-04-11',erschienen:'Montag, 12. April 2027',blatt:'Lohner Sportbote',
       titel:'Vier Tore in Egestorf, Lohne fehlt noch ein Sieg',
       unterzeile:'Blau-Weiß gewinnt 4:2 bei Germania Egestorf und kann gegen Hemmingen Meister werden',
@@ -732,6 +747,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-04-25',datumText:'25. April 2027',kategorie:'Titel',
+      titel:'Meister der Oberliga Niedersachsen',
+      text:'Lohne verliert das letzte Heimspiel nach zwei Toren von Ilias Splinter und einer Roten Karte für Luke Bodnar mit 2:3 gegen Hemmingen. Hildesheim und Rehden gewinnen ebenfalls nicht, damit ist Lohne zwei Spieltage vor Schluss Meister. Für Elias ist es der erste Titel als Trainer. Jakob Völkerding steht nach seiner Verletzung wieder auf dem Platz.',
+      link:'spielberichte.html#presse-2027-04-25'
+    },
     {
       "datum": "2027-04-14",
       "datumText": "14. April 2027",

@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "14. April 2027",
+ "stand": "25. April 2027",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
@@ -8,12 +8,12 @@ window.FM_SPIELSTAND={
    "liga": "Niedersachsenliga",
    "von": "15. August 2026",
    "bis": null,
-   "spiele": 26,
+   "spiele": 27,
    "siege": 19,
    "remis": 5,
-   "niederlagen": 2,
-   "tore": 53,
-   "gegentore": 18,
+   "niederlagen": 3,
+   "tore": 55,
+   "gegentore": 21,
    "abschied": null
   }
  ],
@@ -23,6 +23,14 @@ window.FM_SPIELSTAND={
   "liga": "Niedersachsenliga",
   "saison": "2026/27",
   "ergebnisse": [
+   {
+    "datum": "25.04.2027",
+    "wettbewerb": "Niedersachsenliga",
+    "heim": true,
+    "gegner": "Hemmingen",
+    "ergebnis": "2:3",
+    "ausgang": "N"
+   },
    {
     "datum": "11.04.2027",
     "wettbewerb": "Niedersachsenliga",
@@ -94,25 +102,9 @@ window.FM_SPIELSTAND={
     "gegner": "Garbsen",
     "ergebnis": "2:0",
     "ausgang": "S"
-   },
-   {
-    "datum": "09.01.2027",
-    "wettbewerb": "Testspiel",
-    "heim": true,
-    "gegner": "FSV Zwickau",
-    "ergebnis": "0:2",
-    "ausgang": "N"
    }
   ],
   "naechste": [
-   {
-    "datum": "25.04.2027",
-    "wettbewerb": "Niedersachsenliga",
-    "heim": true,
-    "gegner": "Hemmingen",
-    "ergebnis": null,
-    "ausgang": null
-   },
    {
     "datum": "09.05.2027",
     "wettbewerb": "Niedersachsenliga",
@@ -460,182 +452,193 @@ window.FM_SPIELSTAND={
     "spieltag": 27,
     "platz": 1,
     "vorher": false
+   },
+   {
+    "datum": "25.04.2027",
+    "wettbewerb": "Niedersachsenliga",
+    "heim": true,
+    "gegner": "Hemmingen",
+    "ergebnis": "2:3",
+    "ausgang": "N",
+    "spieltag": 28,
+    "platz": 1,
+    "vorher": false
    }
   ],
   "tabelle": [
    [
     1,
     "Lohne",
-    27,
+    28,
     21,
     4,
-    2,
-    "55:18",
+    3,
+    "57:21",
     67,
     true
    ],
    [
     2,
     "VfV 06 Hildesheim",
-    27,
+    28,
     18,
-    5,
+    6,
     4,
     "52:22",
-    59,
+    60,
     false
    ],
    [
     3,
     "Rehden",
-    27,
+    28,
     16,
-    10,
+    11,
     1,
     "40:11",
-    58,
+    59,
     false
    ],
    [
     4,
     "Wilhelmshaven",
-    27,
+    28,
     16,
-    8,
+    9,
     3,
-    "47:14",
-    56,
+    "48:15",
+    57,
     false
    ],
    [
     5,
     "Braunschweig II",
-    27,
-    14,
+    28,
+    15,
     5,
     8,
-    "43:22",
-    47,
+    "44:22",
+    50,
     false
    ],
    [
     6,
     "Spelle-Venhaus",
-    27,
+    28,
     10,
-    8,
     9,
-    "37:39",
-    38,
+    9,
+    "38:40",
+    39,
     false
    ],
    [
     7,
     "Verden",
-    27,
+    28,
     9,
-    7,
+    8,
     11,
     "46:38",
-    34,
+    35,
     false
    ],
    [
     8,
     "Hemmingen",
-    27,
-    9,
+    28,
+    10,
     5,
     13,
-    "27:34",
-    32,
+    "30:36",
+    35,
     false
    ],
    [
     9,
     "LSK Hansa",
-    27,
+    28,
     9,
-    5,
+    6,
     13,
-    "25:42",
-    32,
+    "26:43",
+    33,
     false
    ],
    [
     10,
+    "Bersenbrück",
+    28,
+    7,
+    10,
+    11,
+    "32:31",
+    31,
+    false
+   ],
+   [
+    11,
     "Heeslingen",
-    27,
+    28,
     8,
-    6,
+    7,
     13,
     "26:37",
-    30,
-    false
-   ],
-   [
-    11,
-    "Bersenbrück",
-    27,
-    6,
-    10,
-    11,
-    "31:31",
-    28,
+    31,
     false
    ],
    [
     12,
     "SV Meppen II",
-    27,
-    6,
-    10,
-    11,
-    "27:35",
     28,
+    6,
+    11,
+    11,
+    "28:36",
+    29,
     false
    ],
    [
     13,
-    "Germania Egestorf",
-    27,
+    "Vorwärts Nordhorn",
+    28,
+    7,
     6,
-    8,
-    13,
-    "28:43",
-    26,
+    15,
+    "26:52",
+    27,
     false
    ],
    [
     14,
-    "Vorwärts Nordhorn",
-    27,
-    7,
-    5,
-    15,
-    "26:52",
+    "Germania Egestorf",
+    28,
+    6,
+    8,
+    14,
+    "28:44",
     26,
     false
    ],
    [
     15,
     "Drochtersen II",
-    27,
+    28,
     6,
-    5,
+    6,
     16,
     "24:48",
-    23,
+    24,
     false
    ],
    [
     16,
     "Vorsfelde",
-    27,
+    28,
     1,
     7,
-    19,
-    "18:66",
+    20,
+    "18:67",
     10,
     false
    ]
@@ -653,7 +656,7 @@ window.FM_SPIELSTAND={
     "Marko Dedović",
     "TW",
     29,
-    25,
+    26,
     0,
     1
    ],
@@ -661,7 +664,7 @@ window.FM_SPIELSTAND={
     "Louis Thöle",
     "LV",
     20,
-    22,
+    23,
     0,
     1
    ],
@@ -669,15 +672,15 @@ window.FM_SPIELSTAND={
     "Luke Bodnar",
     "LV",
     26,
-    24,
+    25,
     1,
     1
    ],
    [
     "Christian Düker",
     "IV, RV",
+    32,
     31,
-    30,
     0,
     2
    ],
@@ -685,7 +688,7 @@ window.FM_SPIELSTAND={
     "Jonas Eilers",
     "IV",
     21,
-    29,
+    30,
     0,
     0
    ],
@@ -693,7 +696,7 @@ window.FM_SPIELSTAND={
     "Nicolas Fenski",
     "IV",
     24,
-    28,
+    29,
     1,
     0
    ],
@@ -701,7 +704,7 @@ window.FM_SPIELSTAND={
     "Malte Wengerowski",
     "RV",
     26,
-    28,
+    29,
     1,
     3
    ],
@@ -709,7 +712,7 @@ window.FM_SPIELSTAND={
     "Jakub Westendorf",
     "DM",
     33,
-    29,
+    30,
     0,
     4
    ],
@@ -717,7 +720,7 @@ window.FM_SPIELSTAND={
     "Nico Thoben",
     "DM",
     27,
-    25,
+    26,
     1,
     3
    ],
@@ -725,7 +728,7 @@ window.FM_SPIELSTAND={
     "Rilind Neziri",
     "DM",
     32,
-    28,
+    29,
     3,
     2
    ],
@@ -749,9 +752,9 @@ window.FM_SPIELSTAND={
     "Thorsten Tönnies",
     "LM",
     36,
-    30,
+    31,
     2,
-    7
+    8
    ],
    [
     "Ajlen Kameric",
@@ -765,8 +768,8 @@ window.FM_SPIELSTAND={
     "Ilias Splinter",
     "ZM",
     21,
-    8,
-    2,
+    9,
+    4,
     0
    ],
    [
@@ -781,7 +784,7 @@ window.FM_SPIELSTAND={
     "Lucas Reis",
     "LA",
     27,
-    8,
+    9,
     1,
     3
    ],
@@ -789,9 +792,9 @@ window.FM_SPIELSTAND={
     "Pedro Fonseca",
     "LA, RA",
     29,
-    8,
+    9,
     3,
-    3
+    4
    ],
    [
     "Samuel dos Santos",
@@ -805,17 +808,9 @@ window.FM_SPIELSTAND={
     "Jakob Völkerding",
     "ST",
     19,
-    26,
+    27,
     29,
     3
-   ],
-   [
-    "Simone Cannizzaro",
-    "ST",
-    18,
-    0,
-    0,
-    0
    ]
   ]
  }
