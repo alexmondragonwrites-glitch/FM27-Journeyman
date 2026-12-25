@@ -828,6 +828,11 @@ window.FM_KARRIERE={
   chronik:[
     {
       datum:'2027-05-06',datumText:'6. Mai 2027',kategorie:'Verein',
+      titel:'Jürgen Westendorf verlängert um ein Jahr',
+      text:'Der 64-jährige Co-Trainer bleibt beim Meister und geht mit Elias in die neue Saison. Schon im ersten Sommer in Lohne hat Elias ihn oft um Rat gefragt.'
+    },
+    {
+      datum:'2027-05-06',datumText:'6. Mai 2027',kategorie:'Verein',
       titel:'Lohne stellt den Nachwuchsjahrgang 2027 vor',
       text:'Alle 16 Jugendspieler haben jetzt Verträge. Als größte Talente gelten Asey Redie und Torhüter Daniel Flick, beide 16. Flick gehört schon zum Kader der ersten Mannschaft.',
       link:'spielberichte.html#presse-2027-05-06'
