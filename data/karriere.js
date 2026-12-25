@@ -471,6 +471,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-05-06',erschienen:'Donnerstag, 6. Mai 2027',blatt:'Lohner Sportbote',
+      titel:'Der Meister stellt seinen Nachwuchs vor',
+      unterzeile:'Alle 16 Jugendspieler von Blau-Weiß Lohne haben Verträge, Asey Redie und Daniel Flick gelten als größte Talente',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne hat am Donnerstag seinen Nachwuchsjahrgang 2027 offiziell vorgestellt. Zu ihm gehören 16 Spieler, alle sind 15 oder 16 Jahre alt. Der Verein hat sie sämtlich unter Vertrag genommen.',
+        'Am meisten traut das Trainerteam Asey Redie und Daniel Flick zu. Redie ist 16 und spielt im offensiven Mittelfeld, sein Vertrag läuft bis Januar 2028. Torhüter Flick, ebenfalls 16, ist bis 2029 gebunden und gehört seit Anfang Mai schon zum Kader der ersten Mannschaft.',
+        'Sieben weitere Spieler zählt der Verein zu seinen Top-Talenten. Ofek Mizrachi und Jamie Niehoff kommen aus der Abwehr, Jan-Ove Kovis, Cathal Byrne und Thomas Kohl spielen im Mittelfeld und auf den Flügeln, Shanoy Green und Michel Filter können auch im Sturm auflaufen. Niehoff ist mit 1,97 Metern der größte Spieler des Jahrgangs, Mizrachi mit 1,57 Metern der kleinste.',
+        'Eine eigene Jugendmannschaft hat Blau-Weiß erst seit diesem Frühjahr. Die Erste tritt am Sonntag bei Drochtersen II an, es ist das vorletzte Spiel der Meistersaison.'
+      ],
+      daten:'Tor: Daniel Flick, Sıraç Özkara. Abwehr: Ofek Mizrachi, Jamie Niehoff, Hubertus Niehoff, Iddrisu Quarshie. Mittelfeld und Flügel: Asey Redie, Jan-Ove Kovis, Cathal Byrne, Thomas Kohl, İbrahim Duman, Ted Huxsohl, Akbar Zapel. Sturm: Shanoy Green, Michel Filter, Besar Ramani. Verträge bis 30. Juni 2029, bei Redie bis 19. Januar 2028.'
+    },
+    {
       datum:'2027-04-25',erschienen:'Sonntag, 25. April 2027',blatt:'Lohner Sportbote · Sonderausgabe',
       titel:'Lohne ist Meister',
       unterzeile:'Blau-Weiß verliert im Platzregen 2:3 gegen Hemmingen und steht zwei Spieltage vor Schluss als Titelträger fest',
@@ -814,6 +826,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-05-06',datumText:'6. Mai 2027',kategorie:'Verein',
+      titel:'Lohne stellt den Nachwuchsjahrgang 2027 vor',
+      text:'Alle 16 Jugendspieler haben jetzt Verträge. Als größte Talente gelten Asey Redie und Torhüter Daniel Flick, beide 16. Flick gehört schon zum Kader der ersten Mannschaft.',
+      link:'spielberichte.html#presse-2027-05-06'
+    },
     {
       datum:'2027-05-01',datumText:'1. Mai 2027',kategorie:'Trainer',
       titel:'Elias besteht die nationale A-Lizenz',
