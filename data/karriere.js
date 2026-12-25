@@ -52,6 +52,100 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      "datum": "2027-06-20",
+      "datumText": "20. Juni 2027, abends",
+      "titel": "Eine Treppe über dir",
+      "ort": "Lohne",
+      "text": [
+        "Es sind vierzehn Stufen von meiner Wohnung bis zu Neles Tür. Ich habe sie heute gezählt, weil ich mir für jede Stufe ein Wort zurechtlegen wollte.",
+        "„Ich kann jetzt hier in Lohne genau das machen, wofür ich eigentlich wegwollte.“",
+        "Dreizehn. Auf der letzten habe ich geklingelt.",
+        "„Wir werden Profis.“",
+        "Das war dann der ganze Satz.",
+        "Nele hatte einen dieser kleinen Gummibälle in der Hand, mit denen sie Staub aus der Kamera pustet. Sie hat mir damit einmal ins Gesicht gepustet.",
+        "„Noch mal.“",
+        "„Blau-Weiß Lohne wird ein Profiverein. Michael hat es mir heute gesagt. Wir können mehr Leute für den Trainerstab holen. Spieler und Mitarbeiter sollen nach und nach Vollzeitverträge bekommen.“",
+        "„Das heißt, du kannst jetzt morgens mit den Jungs auf den Platz?“",
+        "„Wenn wir das mit den Verträgen hinbekommen, ja.“",
+        "„Hier?“",
+        "„Hier.“",
+        "„Eine Treppe über mir?“",
+        "„Auf dem Platz wäre mir lieber.“",
+        "Sie hat mich am Hemd in die Wohnung gezogen.",
+        "Eine Stunde später saßen wir immer noch auf dem Teppich zwischen ihren Fotos. Ich hatte ihr inzwischen einen kompletten Mittwoch erklärt. Vormittags Training, nach dem Essen mit zwei, drei Spielern ihre Szenen vom Wochenende anschauen. Und wenn sich dabei etwas ergibt, gehen wir noch mal raus. Einfach so. Die Schuhe stehen ja noch da.",
+        "„Und wenn einer seinen Beruf lieber behalten möchte?“",
+        "Ich hatte heute schon mit Nils darüber gesprochen, wen wir uns leisten können. Auf dem Teppich ist mir zum ersten Mal der Gedanke gekommen, dass sich vielleicht einer von den Jungs uns nicht leisten kann. Seine Stelle aufgeben für einen Vertrag, der womöglich nur ein Jahr läuft.",
+        "Ich habe mir vorgenommen, bei den Gesprächen erst mal zu fragen, wie ihr Mittwoch im Moment aussieht.",
+        "Als ich gehen wollte, hat Nele gefragt, was ich vorhin auf der Treppe vor mich hin gemurmelt habe. Ich habe ihr den langen Satz gesagt.",
+        "„Den hättest du ruhig nehmen können.“",
+        "„Ich war mir bei wegwollte nicht sicher.“",
+        "„Wegen der Grammatik?“",
+        "„Nein.“",
+        "Sie ist die vierzehn Stufen mit hochgekommen."
+      ]
+    },
+    {
+      "datum": "2027-06-17",
+      "datumText": "17. Juni 2027",
+      "titel": "Die rechte Seite",
+      "ort": "Lohne",
+      "text": [
+        "Thomas hat mir den Zettel zurückgeschoben. Ich sollte bitte noch einmal lesen, was ich da für die rechte Seite aufgeschrieben hatte.",
+        "Linksfuß. Kann außen bleiben und nach innen ziehen. Letzter Pass. Hilft zur Not links hinten aus. Erfahrung. Im besten Fall ablösefrei.",
+        "„Torwart hast du vergessen.“",
+        "Ich habe den Zettel umgedreht.",
+        "Am 29. Juni hört Thorsten auf. Ich kann gut verstehen, dass er selber bestimmen möchte, wann Schluss ist. Ich hätte nur gern noch ein Jahr Zeit gehabt, um mich an den Gedanken zu gewöhnen.",
+        "Ich habe mir nachmittags das Spiel in Meppen angesehen. Erst sein Tor, dann die Sache mit den Handschuhen. Danach bin ich ein ganzes Stück zurückgegangen. Kurz vor der zweiten Halbzeit steht er da an der Linie und redet mit einem von unseren Jungs. Ich weiß noch, dass ich damals dachte, jetzt gibt er dem auch noch die letzten Anweisungen mit.",
+        "Ich habe Thorsten angerufen, weil ich wissen wollte, worum es ging.",
+        "„Keine Ahnung, Elias. Zeig mal.“",
+        "Ich habe ihm die Stelle geschickt.",
+        "„Ach so. Der wollte wissen, wo er mit seiner Freundin essen gehen kann. Die hatte Geburtstag.“",
+        "Er hat mir den Namen von dem Restaurant auch noch geschickt.",
+        "Für Thomas habe ich jetzt zwei Zeilen. Wir brauchen rechts jemanden, der an seinem Mann vorbeikommt. Und der beim zweiten Mal auch dann noch den Weg nach hinten macht, wenn er vorne den Ball wieder nicht kriegt.",
+        "Den Namen vom Restaurant habe ich gespeichert."
+      ]
+    },
+    {
+      "datum": "2027-06-13",
+      "datumText": "13. Juni 2027",
+      "titel": "Die acht Sekunden davor",
+      "ort": "Lohne",
+      "text": [
+        "Thomas und ich haben heute früh eine halbe Stunde lang über einen Rückpass gesprochen.",
+        "Wir hatten die Aufnahmen angehalten, kurz bevor der Ball beim Innenverteidiger ankommt. Ich fand, der Sechser hätte sich drehen können. Thomas meinte, wenn er sich dreht, verlieren wir den Ball zwanzig Meter vor dem eigenen Tor.",
+        "„Spul mal acht Sekunden zurück.“",
+        "Da war zu sehen, wie der zweite Stürmer ihm im Rücken folgt. Unser Sechser schaut einmal über die linke Schulter. Dann geht er dem Ball zwei Schritte entgegen und spielt ihn sofort zurück. Der Stürmer läuft mit. Hinter ihm kann sich jetzt der Achter den Ball abholen.",
+        "Ich hatte auf meinem Blatt „spielt zu viel zurück“ stehen.",
+        "Auf der Liste für das Probetraining stehen inzwischen elf neue Namen. Allein für die Mitte habe ich mir heute David Pabón, Jelco Schamp, Mathéo Parmentier und Serkan Temin vorgenommen. Johannes Kerlen steht zweimal auf meinem Zettel, einmal bei den Innenverteidigern und einmal davor.",
+        "Im Winter habe ich mich bei meinen Anrufen noch damit behelfen können, zu sagen, dass wir manchmal kaum genug Leute für zwei Mannschaften im Training haben. Diesmal fragen mich die Spieler, wo genau ich sie sehe. Einer hat mich gefragt, wem er denn den Platz wegnehmen soll.",
+        "Ich war kurz davor, ihm einen Namen zu sagen.",
+        "Jetzt habe ich für die nächste Einheit zwei kleine Felder aufgemalt. Auf dem einen spielen wir uns unter Druck hinten raus. Auf dem anderen müssen wir nach einem Ballverlust das Zentrum zumachen. Nach zehn Minuten tauschen wir. Ich will wissen, wer sich wieder anbietet, wenn ihm gerade vor allen anderen der Ball versprungen ist.",
+        "Und ich möchte noch mal sehen, was Nico Thoben bei derselben Übung macht. Bei Nico hätte ich den Rückpass vermutlich einfach durchlaufen lassen.",
+        "Das ärgert mich an der Sache am meisten."
+      ]
+    },
+    {
+      "datum": "2027-05-27",
+      "datumText": "27. Mai 2027",
+      "titel": "Das zweite Fahrrad",
+      "ort": "Rotterdam",
+      "text": [
+        "Der Sattel musste drei Zentimeter höher. Das wollte Mama schon im Februar wissen. Jetzt hat sie sich neben die Garage gestellt und so lange zugesehen, bis Nele ihr versichert hat, dass sie mit beiden Füßen wieder auf die Erde kommt.",
+        "Wir wollten ans Wasser. Auf dem Weg habe ich bei einem Fußballplatz angehalten, weil ich da früher oft gespielt habe. Bei dem zweiten war es Zufall. Beim dritten hat Nele gefragt, ob der Hafen eigentlich noch in Betrieb ist.",
+        "Ich hatte um elf einen alten Mitspieler von Sparta anrufen wollen. Er kennt ein paar Jungs, deren Verträge im Sommer auslaufen. Wir hatten schon zweimal aneinander vorbeitelefoniert. Um fünf nach elf saß ich mit Nele auf einer Bank und hatte ihn endlich dran.",
+        "„Was suchst du denn?“",
+        "„Einen, der auch dann noch den Ball haben will, wenn ihn zwei im Rücken anlaufen.“",
+        "„So wie du?“",
+        "„Einen, der ihn dann auch wieder abgibt.“",
+        "Er musste so lachen, dass ich kurz wieder siebzehn war.",
+        "Als ich aufgelegt habe, war Nele weg. Die Fahrräder standen noch da. Ein Stück weiter unten am Kai hat sie einen älteren Mann fotografiert. Er sah direkt in die Kamera. Ich bin sitzen geblieben.",
+        "Im Frühjahr hat sie mir erzählt, wie schwer ihr das fällt. Eine fremde Person ansprechen, ihr sagen, wie sie sich hinstellen soll, und dann aushalten, dass die einen die ganze Zeit ansieht.",
+        "Der Mann hat sich auf dem kleinen Bildschirm sein Bild zeigen lassen. Danach hat er seine Ķappe abgesetzt und sich noch mal hingestellt.",
+        "Auf dem Rückweg ist Nele vorausgefahren. Sie kannte inzwischen eine Abkürzung.",
+        "Wir sind an keinem einzigen Fußballplatz vorbeigekommen."
+      ]
+    },
+    {
       "datum": "2027-05-regionalliga",
       "datumText": "Nach dem Saisonrückblick im Mai 2027",
       "titel": "Der erste Dienstag",
@@ -993,6 +1087,38 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      "datum": "2027-06-20",
+      "datumText": "20. Juni 2027",
+      "titel": "Eine Treppe über dir",
+      "kategorie": "Elias’ Notizen",
+      "text": "Elias kann in Lohne Profis trainieren. Auf dem Weg zu Nele überlegt er, wie er es ihr sagen soll. Sie hat eine Frage, mit der er nicht gerechnet hat.",
+      "link": "notizen.html#notiz-2027-06-20"
+    },
+    {
+      "datum": "2027-06-17",
+      "datumText": "17. Juni 2027",
+      "titel": "Die rechte Seite",
+      "kategorie": "Elias’ Notizen",
+      "text": "Thorsten Tönnies hört auf. Beim Versuch, seinen Nachfolger zu beschreiben, landet Elias ausgerechnet bei einer Szene ohne Ball.",
+      "link": "notizen.html#notiz-2027-06-17"
+    },
+    {
+      "datum": "2027-06-13",
+      "datumText": "13. Juni 2027",
+      "titel": "Die acht Sekunden davor",
+      "kategorie": "Elias’ Notizen",
+      "text": "Elf Namen aus dem Probetraining. Mit Chefscout Thomas Kost schaut Elias besonders genau hin, wenn sich im Mittelfeld einer anspielen lässt.",
+      "link": "notizen.html#notiz-2027-06-13"
+    },
+    {
+      "datum": "2027-05-27",
+      "datumText": "27. Mai 2027",
+      "titel": "Das zweite Fahrrad",
+      "kategorie": "Elias’ Notizen",
+      "text": "Nele probiert das Fahrrad aus, das schon im Februar für sie bereitstand. Elias hat für den Weg zum Wasser einen kleinen Umweg eingeplant.",
+      "link": "notizen.html#notiz-2027-05-27"
+    },
     {
       datum:'2027-06-20',datumText:'20. Juni 2027',kategorie:'Verein',sortDatum:'2027-06-20',
       titel:'Lohne wird Profiverein',
