@@ -11,12 +11,16 @@
 <link rel="stylesheet" href="assets/news.css">
 <link rel="stylesheet" href="assets/layout-consistency.css">
 <link rel="stylesheet" href="assets/journeyman.css">
+<link rel="stylesheet" href="assets/karte.css">
 </head>
 <body>
 <div class="utility-bar"><span>ELIAS VAN DER MEER · KARRIERE</span><span>FOOTBALL MANAGER 27 · STAND <b data-wert="stand">Sommer 2026</b></span></div>
 <header class="site-header"><a class="club-brand" href="index.html"><span class="club-crest">EvdM</span><span><strong>ELIAS VAN DER MEER</strong><small>TRAINERKARRIERE</small></span></a><nav class="main-nav"></nav></header>
 <main>
-<section class="page-hero"><div><p class="kicker">Journeyman</p><h1>Stationen einer Karriere</h1><p>Vereine, Bewerbungen, Lizenzen und Titel, in der Reihenfolge, in der sie dazukommen.</p></div><div class="page-hero-badge"><span>AKTUELLER VEREIN</span><strong data-wert="verein">Vereinslos</strong><small data-wert="vereinKlein"></small></div></section>
+<section class="weltkarte" id="weltkarte" data-sicht="europa">
+<div class="wk-bild"><div class="wk-fern"></div></div>
+<div class="wk-text"><h1>Stationen einer Karriere</h1><div class="wk-wahl" role="group" aria-label="Kartenausschnitt"><button type="button" data-wahl="europa" aria-pressed="true">Europa</button><button type="button" data-wahl="nordwest" aria-pressed="false">Auswärtsfahrten</button></div><div class="wk-tafel" aria-live="polite"></div></div>
+</section>
 <section class="quick-stats"><article><span>Stationen</span><strong data-wert="stationen">0</strong></article><article><span>Länder</span><strong data-wert="laender">0</strong></article><article><span>Spiele</span><strong data-wert="spiele">0</strong></article><article><span>Titel</span><strong data-wert="titel">0</strong></article></section>
 <section class="section-wrap"><div class="section-head"><div><p class="kicker dark">Vereine</p><h2>Stationen</h2></div></div><div id="stationen"></div></section>
 <section class="section-wrap dicht"><div class="section-head"><div><p class="kicker dark">Verlauf</p><h2 id="chronik-titel">Chronik</h2></div></div><div id="chronik" class="zeitstrahl"></div></section>
@@ -29,5 +33,8 @@
 <script src="data/karriere.js"></script>
 <script src="data/spielstand.js"></script>
 <script src="assets/app.js"></script>
+<script src="data/spiele/liste.js"></script>
+<script src="data/orte.js"></script>
+<script src="assets/karte.js"></script>
 </body>
 </html>

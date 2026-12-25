@@ -42,7 +42,7 @@
       ['Laufende Saison','Spielplan, Tabelle und Kader','saison.html','Spielplan Tabelle Kader Regionalliga nächste Spiele'],
       ['Mannschaft','Alle Dossiers','dossier.html','Kader Spieler Aufstellung'],
       ['Trainerdossier','Elias van der Meer','trainer.html','Elias Trainer Taktik Spielidee Attribute Lebenslauf'],
-      ['Karriere','Stationen, Bewerbungen und Lizenzen','karriere.html','Vertrag Gehalt Lizenz Bewerbung Träume Titel'],
+      ['Karriere','Stationen, Bewerbungen und Lizenzen','karriere.html','Vertrag Gehalt Lizenz Bewerbung Träume Titel Karte Europakarte Auswärtsfahrten Kilometer'],
       ['Privatleben','Wohnung und Budget','privatleben.html','Wohnung Miete Budget Ersparnisse Nele'],
       ['Die Wintertransfers','Telefonate im Winter','wintertelefonate.html','Fonseca Reis Splinter Transfer'],
       ['Drei Anrufe im Winter, sechs Tore im Frühling','Artikel','wintertransfers.html','Fonseca Reis Splinter Transfer'],

@@ -1,0 +1,73 @@
+/* Karte auf der Karriereseite (assets/karte.js) */
+.weltkarte{position:relative;overflow:hidden;background:#061226;color:#fff;--gold:#ffd88a;--rot:#ff9a73}
+.wk-bild{position:relative;height:min(56.25vw,940px);overflow:hidden}
+.wk-ebene{position:absolute;left:0;top:50%;width:100%;aspect-ratio:16/9;margin-top:-28.125vw;transition:opacity .55s,transform .8s cubic-bezier(.3,.7,.2,1),visibility .8s}
+.wk-ebene.europa{transform-origin:var(--lx) var(--ly)}
+.wk-ebene.nordwest{transform-origin:44% 50%}
+[data-sicht=nordwest] .europa{opacity:0;visibility:hidden;transform:scale(5)}
+[data-sicht=europa] .nordwest{opacity:0;visibility:hidden;transform:scale(.25)}
+.wk-ebene img,.wk-ebene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.wk-ebene path{fill:none;stroke:#fff;stroke-width:2.5;vector-effect:non-scaling-stroke;stroke-linecap:round;filter:drop-shadow(0 3px 3px rgba(2,8,20,.75))}
+.europa path{stroke:var(--gold);stroke-width:4}
+.nordwest path{stroke:rgba(255,255,255,.62);stroke-width:2}
+.nordwest path.niederlage{stroke:var(--rot)}
+[data-sicht=europa] .europa path,[data-sicht=nordwest] .nordwest path{stroke-dasharray:1;animation:wk-weg .9s calc(.35s + var(--i)*.05s) cubic-bezier(.3,.6,.3,1) backwards}
+@keyframes wk-weg{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+
+.wk-punkt{position:absolute;padding:0;border:0;background:none;color:#fff;font:700 1rem/1.15 inherit;font-family:inherit;cursor:pointer}
+.wk-ebene .wk-punkt{width:0;height:0}
+.wk-ebene .wk-punkt::before{content:"";position:absolute;inset:-15px}
+.wk-punkt i{position:absolute;left:-7px;top:-7px;width:14px;height:14px;box-sizing:border-box;border-radius:50%;background:#fff;box-shadow:0 2px 7px rgba(2,8,20,.8);transition:transform .2s}
+.wk-punkt.angebot i,.wk-punkt.remis i{background:#0b2a5c;border:3px solid #fff}
+.wk-punkt.niederlage i{background:var(--rot);border-radius:2px;transform:rotate(45deg)}
+.wk-punkt.jetzt i{left:-10px;top:-10px;width:20px;height:20px;background:var(--gold);box-shadow:0 0 0 6px rgba(255,216,138,.35),0 2px 9px rgba(2,8,20,.8)}
+.wk-punkt span{position:absolute;padding:3px 0;white-space:nowrap;text-shadow:0 0 4px #061226,0 1px 3px #061226,0 0 12px #061226}
+.wk-punkt.jetzt span{font-size:1.3rem;letter-spacing:-.02em}
+.wk-punkt.angebot span{font-weight:500}
+.wk-punkt.eng:not(:hover,:focus-visible,[aria-pressed=true]) span{opacity:0}
+.wk-punkt.eng span{z-index:2;padding:3px 7px;background:#061226}
+[data-lage=rechts] span{left:13px;top:0;transform:translateY(-50%)}
+[data-lage=links] span{right:13px;top:0;transform:translateY(-50%)}
+[data-lage=unten] span{left:0;top:12px;transform:translateX(-50%)}
+[data-lage=oben] span{left:0;bottom:12px;transform:translateX(-50%)}
+.wk-punkt:is(:hover,:focus-visible) span,.wk-punkt[aria-pressed=true] span{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.wk-punkt:focus-visible{outline:0}.wk-punkt:focus-visible i{outline:3px solid var(--gold);outline-offset:4px}
+.wk-fern{position:absolute;z-index:1;left:clamp(18px,4vw,72px);bottom:64px;transition:opacity .4s,visibility .4s}
+[data-sicht=nordwest] .wk-fern{opacity:0;visibility:hidden}
+.wk-fern .wk-punkt{position:static;display:flex;align-items:center;gap:12px;min-height:44px;text-align:left}
+.wk-fern svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.wk-fern span{position:static}.wk-fern small{display:block;color:#c4d5ec;font-size:.92rem}
+.wk-fern .wk-punkt:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+
+.wk-text{position:absolute;left:clamp(18px,4vw,72px);top:clamp(24px,3.6vw,56px);width:min(27vw,400px)}
+.wk-text h1{margin:0 0 20px;font-size:clamp(2.3rem,4.3vw,4.4rem);line-height:.93;letter-spacing:-.055em;text-wrap:balance}
+.wk-wahl{display:flex;flex-wrap:wrap;gap:0 22px;margin-bottom:20px}
+.wk-wahl button{min-height:44px;padding:0;border:0;border-bottom:3px solid transparent;background:none;color:#c4d5ec;font:inherit;font-size:1.05rem;font-weight:750;cursor:pointer}
+.wk-wahl button[aria-pressed=true]{color:#fff;border-color:var(--gold)}
+.wk-wahl button:hover{color:#fff}.wk-wahl button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wk-tafel h2{margin:0;font-size:1.5rem;line-height:1.12;letter-spacing:-.03em;color:#fff}
+.wk-tafel p{margin:9px 0 0;color:#dbe6f4;line-height:1.5}
+.wk-tafel .wk-zeit{margin-top:4px;color:var(--gold)}
+.wk-tafel strong{color:#fff}
+.wk-tafel a{display:inline-block;margin-right:16px;padding:4px 0;color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.wk-legende{display:flex;flex-wrap:wrap;gap:6px 18px;list-style:none;margin:14px 0 0;padding:0;color:#dbe6f4}
+.wk-legende li{display:flex;align-items:center;gap:8px}
+.wk-legende li::before{content:"";width:12px;height:12px;box-sizing:border-box;border-radius:50%;background:#fff}
+.wk-legende .remis::before{background:#0b2a5c;border:3px solid #fff}
+.wk-legende .niederlage::before{background:var(--rot);border-radius:2px;transform:rotate(45deg) scale(.85)}
+
+@media(max-width:1000px){
+  .weltkarte{display:flex;flex-direction:column}
+  .wk-text{display:contents}
+  .wk-text h1{order:0;margin:26px 18px 10px;font-size:clamp(2.5rem,10vw,4rem)}
+  .wk-wahl{order:1;margin:0 18px 12px}
+  .wk-bild{order:2;height:auto;aspect-ratio:6/5}
+  .wk-ebene{top:0;margin:0;width:148.2%}
+  .wk-ebene.europa{left:-20%}.wk-ebene.nordwest{left:-37%}
+  .wk-tafel{order:3;margin:20px 18px 26px;min-height:200px}
+  .wk-fern{left:14px;bottom:8px}
+  .nordwest .wk-punkt{font-size:.9rem}
+  .weltkarte+.quick-stats{margin-top:0}
+}
+@media(max-width:600px){.nordwest .wk-punkt{font-size:.82rem}.nordwest .wk-punkt.jetzt span{font-size:1.05rem}.wk-ebene .wk-punkt::before{inset:-13px}}
+@media(prefers-reduced-motion:reduce){.wk-ebene,.wk-fern{transition:none}.wk-ebene path{animation:none!important}}
