@@ -63,6 +63,12 @@ window.FM_KARRIERE={
     {name:'Nationale A-Lizenz',erworben:'1. Mai 2027',hinweis:'Seit Anfang Mai 2027 lernt Elias mit Zustimmung des Vorstands für die internationale C-Lizenz.'}
   ],
 
+  // Trophäenschrank (trophaeen.html). fach = Bild in assets/bilder/vitrine, gerechnet mit buehne/vitrine.py. Die leeren Fächer kommen aus traeume.
+  vitrine:[
+    {fach:'ball',alt:'Ein blau-weißer Ball auf einem schwarzen Sockel',titel:'Drei Tore in Vorsfelde',text:'Jakob Völkerding, 13. Dezember 2026',link:'spiel.html?tag=2026-12-13'},
+    {fach:'schale',alt:'Die silberne Meisterschale mit der Aufschrift Lohne 2026/27',titel:'Meister der Oberliga Niedersachsen',text:'2026/27, mit 73 Punkten und zehn Punkten Vorsprung',link:'rueckblick-2026-27.html'},
+    {fach:'lizenz',alt:'Gerahmte Urkunde der nationalen A-Lizenz',titel:'Nationale A-Lizenz',text:'Elias van der Meer, 1. Mai 2027',link:'karriere.html#lizenzen'}
+  ],
   traeume:[
     {text:'Mit seiner eigenen Spielidee die Champions League gewinnen.',status:'offen'},
     {text:'Ein Talent entdecken und auf dem Weg zum Weltfußballer begleiten.',status:'offen'},
