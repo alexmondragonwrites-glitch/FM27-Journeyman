@@ -471,6 +471,19 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-05-09',erschienen:'Montag, 10. Mai 2027',blatt:'Lohner Sportbote',
+      titel:'Völkerding trifft wieder, Flick hält die Null',
+      unterzeile:'Der Meister gewinnt 5:0 bei Drochtersen II, im Tor steht ein 16-Jähriger',
+      text:[
+        'DROCHTERSEN. TuS Blau-Weiß Lohne hat am Sonntag bei Drochtersen II mit 5:0 gewonnen. Es ist der höchste Sieg der Saison. Jakob Völkerding stand zum ersten Mal seit dem 21. Februar in der Startelf, erzielte zwei Tore und bereitete ein weiteres vor. Er wurde zum Spieler des Spiels gewählt.',
+        'Im Kehdinger Stadion führte Lohne schnell. Ilias Splinter traf in der 6. Minute nach Vorarbeit von Pedro Fonseca, vier Minuten später legte Völkerding für Nico Thoben auf. Fonseca verletzte sich und wurde in der 28. Minute durch Lucas Reis ersetzt. Kurz vor der Pause folgten Völkerdings Treffer: In der 42. Minute gab Thorsten Tönnies die Vorlage, in der Nachspielzeit Reis. Nach dem Wechsel kam Drochtersen besser ins Spiel, das letzte Tor schoss aber Kai Westerhoff in der 89. Minute.',
+        'Im Lohner Tor stand Daniel Flick. Der 16-Jährige aus der neuen Jugendmannschaft gehört seit Anfang Mai zum Kader der Ersten und machte sein erstes Pflichtspiel. Drei Schüsse kamen auf sein Tor, er hielt sie alle.',
+        'Völkerding war mehr als zwei Monate wegen eines Muskelbündelrisses in der Bauchmuskulatur ausgefallen. Nach dem Spiel lobte er Trainer Elias van der Meer dafür, dass er ihm in dieser Zeit beigestanden habe. Er hoffe, das Vertrauen mit weiteren guten Auftritten zurückzahlen zu können. In der Liga steht er nun bei 28 Toren.',
+        'Lohne hat 70 Punkte, dahinter liegen Wilhelmshaven, Hildesheim und Rehden mit je 60. Am kommenden Sonntag endet die Saison mit dem Spiel in Heeslingen. Auswärts hat die Mannschaft unter van der Meer in der Liga noch nicht verloren.'
+      ],
+      daten:'Tore: 0:1 Splinter (6., Vorlage Fonseca), 0:2 Thoben (10., Vorlage Völkerding), 0:3 Völkerding (42., Vorlage Tönnies), 0:4 Völkerding (45.+1, Vorlage Reis), 0:5 Westerhoff (89., Vorlage Westendorf). Schüsse: Drochtersen II 12 (3 aufs Tor), Lohne 26 (19). xG: 0,96 zu 3,09. Ballbesitz: Drochtersen II 55 Prozent, Lohne 45 Prozent. Gelb: Sattler (81.) für Drochtersen II, Splinter (45.+4), Wengerowski (69.) für Lohne.'
+    },
+    {
       datum:'2027-05-06',erschienen:'Donnerstag, 6. Mai 2027',blatt:'Lohner Sportbote',
       titel:'Der Meister stellt seinen Nachwuchs vor',
       unterzeile:'Alle 16 Jugendspieler von Blau-Weiß Lohne haben Verträge, Asey Redie und Daniel Flick gelten als größte Talente',
@@ -826,6 +839,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-05-09',datumText:'9. Mai 2027',kategorie:'Spiel',
+      titel:'5:0 bei Drochtersen II, Völkerding ist zurück',
+      text:'Völkerding beginnt zum ersten Mal seit Februar, trifft zweimal und dankt Elias danach für den Rückhalt während der Verletzung. Im Tor bleibt Daniel Flick (16) in seinem ersten Pflichtspiel ohne Gegentor.',
+      link:'spielberichte.html#presse-2027-05-09'
+    },
     {
       datum:'2027-05-06',datumText:'6. Mai 2027',kategorie:'Verein',
       titel:'Jürgen Westendorf verlängert um ein Jahr',
