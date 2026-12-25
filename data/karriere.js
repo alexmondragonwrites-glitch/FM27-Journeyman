@@ -1502,13 +1502,13 @@ window.FM_KARRIERE={
       datum:'2027-01-27',datumText:'27. Januar 2027',kategorie:'Verein',
       titel:'Mit Ilias Splinter ist der Kader komplett',
       text:'Ilias Splinter (21) unterschreibt nach seinem Probetraining bis 2029. Der Mittelfeldspieler wurde bei AZ Alkmaar ausgebildet und kommt ohne Ablöse. Vier Tage vorher hat er im Testspiel gegen Garbsen das 1:0 geschossen, am Ende stand es 2:0. Schon seit dem 9. Januar gehört der brasilianische Außenstürmer Pedro Fonseca (29) zur Mannschaft. Kai Westerhoff und Christian Düker haben bis 2029 verlängert. Tomás Hidalgo spielt jetzt beim Eimsbütteler TV.',
-      link:'saison.html'
+      link:'saison.html?saison=2026-27'
     },
     {
       datum:'2027-01-04',datumText:'4. Januar 2027',kategorie:'Verein',
       titel:'Lucas Reis kommt, Hidalgo trainiert zur Probe',
       text:'Lucas Reis (27) kommt vom portugiesischen Klub CD Santa Clara und unterschreibt bis 2029. Der Brasilianer spielt auf beiden Flügeln und im Sturm. Tomás Hidalgo (22) ist im Probetraining. Lohne hat dem vereinslosen Argentinier einen Vertrag angeboten.',
-      link:'saison.html'
+      link:'saison.html?saison=2026-27'
     },
     {
       datum:'2027-01-03',datumText:'3. Januar 2027',kategorie:'Vertrag',
@@ -1534,13 +1534,13 @@ window.FM_KARRIERE={
       datum:'2027-01-01',datumText:'1. Januar 2027',kategorie:'Verein',
       titel:'Dos Santos kommt, Wobbe geht',
       text:'Lohne leiht Samuel dos Santos bis zum 30. Juni vom SC Verl aus. Der 18-Jährige spielt links vorne und kann auch in den Sturm rücken. Leo Wobbe, ebenfalls 18, wechselt zum TuS Erndtebrück. Unter Elias wurde er in zwei Ligaspielen eingewechselt.',
-      link:'saison.html'
+      link:'saison.html?saison=2026-27'
     },
     {
       datum:'2026-12-30',datumText:'30. Dezember 2026',kategorie:'Verein',
       titel:'Völkerding verlängert bis 2029',
       text:'Zwischen Weihnachten und Neujahr unterschreiben vier Spieler neue Verträge. Jakob Völkerding, Leonard Bredol und Nico Thoben bleiben bis 2029, Jakub Westendorf bis 2028.',
-      link:'saison.html'
+      link:'saison.html?saison=2026-27'
     },
     {
       "datum": "2026-12-13",
@@ -1688,13 +1688,13 @@ window.FM_KARRIERE={
       datum:'2026-08-15',datumText:'15. August 2026',kategorie:'Spiel',
       titel:'3:0 in Lehndorf: Elias gewinnt sein erstes Spiel',
       text:'Kai Westerhoff trifft in der 30. und 43. Minute, Jakob Völkerding legt in der 67. nach. Lohne steht in der nächsten Runde des Niedersachsenpokals. Am 23. August geht es in der Liga nach Bersenbrück.',
-      link:'saison.html'
+      link:'saison.html?saison=2026-27'
     },
     {
       datum:'2026-08-15',datumText:'15. August 2026',kategorie:'Verein',
       titel:'Elias unterschreibt bei TuS Blau-Weiß Lohne',
       text:'Sein erster Vertrag als Cheftrainer läuft bis zum 30. Juni 2027 und bringt ihm 650 € pro Woche. Lohne steht nach vier Spielen auf Platz 4 der Niedersachsenliga. Das erste Spiel mit Elias ist die Pokalpartie beim Lehndorfer TSV.',
-      link:'saison.html'
+      link:'saison.html?saison=2026-27'
     },
     {
       datum:'2026-06',datumText:'Sommer 2026',kategorie:'Trainer',

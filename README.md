@@ -7,7 +7,7 @@ Online: https://alexmondragonwrites-glitch.github.io/FM27-Journeyman/ (GitHub Pa
 | Datei | Inhalt |
 |---|---|
 | `index.html` | Start: Tabellenlage, letztes und nächstes Spiel, Weg durch die Tabelle, drei neueste Chronikeinträge |
-| `saison.html` | laufende Saison: Verlauf, Tabelle, Torjäger, Vorlagen, alle Spiele, Spielplan, Kader |
+| `saison.html` | Saison nach Auswahl (`?saison=2026-27` für abgeschlossene): Verlauf, Tabelle, Torjäger, Vorlagen, alle Spiele, Spielplan, Kader |
 | `spielberichte.html` | Spielberichte der Lokalpresse, der neueste offen |
 | `notizen.html` | Elias’ Notizen, die neueste offen |
 | `spiel.html` | jedes Spiel unter Elias als 3D-Szene, verlinkt aus den Spielberichten, `spiel.html?tag=2027-04-25`. Daten je Partie in `data/spiele/`, von `monitor/spielseite.py` geschrieben; eigene Überschriften und Sätze in `data/spiele/texte.js`. Quelle der Szene in `buehne/`, gebaut mit `node bauen.mjs` nach `assets/spiel.js` |
@@ -17,6 +17,7 @@ Online: https://alexmondragonwrites-glitch.github.io/FM27-Journeyman/ (GitHub Pa
 | `data/karriere.js` | **hier wird gepflegt**, was sich im Lauf der Karriere ändert |
 | `lore/elias-van-der-meer.md` | Dossier des Spielers im Wortlaut, verbindlich |
 | `data/spielstand.js` | schreibt der Monitor aus dem Spielstand, nicht von Hand ändern |
+| `data/saisons.js` | abgeschlossene Saisons, archiviert der Monitor beim Saisonwechsel |
 | `monitor/` | liest neben dem Spiel jeden neuen Spielstand, Start mit `monitor/START.bat` (Anleitung: `monitor/README.md`) |
 | `taktik/` | Taktikblätter je Verein, aus den Attributen des Kaders abgeleitet |
 | `BRIEFING.md` | Briefing des Monitors, freigegeben am 19.12.2026 |

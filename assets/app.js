@@ -147,6 +147,36 @@
     return felder.slice(0,4).map(([name,wert,zusatz])=>`<article><span>${name}</span><strong>${wert}</strong>${zusatz?`<small>${zusatz}</small>`:''}</article>`).join('');
   }
 
+  /* Alle Saisons für die Auswahl, die neueste zuerst. Abgeschlossene archiviert der Monitor in data/saisons.js. */
+  const kennung=a=>a.id||a.saison.replace('/','-');
+  const ARCHIV=window.FM_SAISONS||[];
+  const gewaehlt=seite==='saison.html'?ARCHIV.find(s=>s.id===new URLSearchParams(location.search).get('saison')):null;
+  function saisonwahl(laufend,titel){
+    const el=document.getElementById('saisonwahl');
+    if(!el)return;
+    const alle=[...(laufend?[laufend]:[]),...[...ARCHIV].reverse()];
+    el.hidden=alle.length<2;
+    const an=gewaehlt||alle[0];
+    el.innerHTML=alle.map(s=>{
+      const platz=s.tabelle?.find(z=>z[8])?.[0],spielt=(s.verlauf||[]).length;
+      const meister=(titel||[]).some(t=>t.saison===s.saison&&t.verein===s.verein&&/^Meister/.test(t.name));
+      const lage=meister?'Meister':platz?`Platz ${platz}`:spielt?'läuft':'beginnt bald';
+      return `<a href="saison.html${s===laufend?'':`?saison=${esc(kennung(s))}`}"${s===an?' aria-current="page"':''}><strong>${esc(s.saison)}</strong><span>${esc(s.liga)}, ${lage}</span></a>`;
+    }).join('');
+    document.querySelectorAll('[data-saison]').forEach(e=>{e.hidden=e.dataset.saison!==an?.saison;});
+  }
+  /* Vor dem ersten Pflichtspiel gibt es weder Tabelle noch Bilanz. Dann stehen oben Ligastart, Testspiele und Kader. */
+  function vorDerSaison(a,vorige){
+    const start=(a.naechste||[]).find(s=>s.wettbewerb===a.liga),tests=(a.ergebnisse||[]).filter(s=>s.wettbewerb==='Testspiel'&&(!vorige||iso(s.datum)>iso(vorige.verlauf.at(-1).datum)));
+    const platz=vorige?.tabelle?.find(z=>z[8]);
+    return [
+      start&&['Ligastart',tagMonat(start.datum),`${start.heim?'gegen':'bei'} ${start.gegner}`],
+      tests[0]&&['Letztes Testspiel',tests[0].ergebnis,`gegen ${tests[0].gegner}, ${tagMonat(tests[0].datum)}`],
+      a.kader&&['Kader',menge(a.kader.length,'Spieler','Spieler'),''],
+      platz&&['Vorige Saison',`Platz ${platz[0]}`,`${vorige.liga}, ${punkte(platz[7])}`]
+    ].filter(Boolean).map(([n,w,z])=>`<article><span>${esc(n)}</span><strong>${esc(w)}</strong><small>${esc(z)}</small></article>`).join('');
+  }
+
   function saison(a,spiele,bericht){
     const el=document.getElementById('saison');
     if(!el)return;
@@ -159,8 +189,11 @@
     const vorlagen=a.kader?.some(z=>z[5])?`<section>${kopf('Vorlagen','Direkt vor dem Tor')}${rangliste(a.kader.map(z=>[z[0],zusatz(z),z[5]]))}</section>`:'';
     const naechste=a.naechste?.length?`<section>${kopf('Nächste Spiele','Spielplan')}${raster(['Datum','Gegner','Platz'],a.naechste.map(s=>[esc(tagMonat(s.datum,true)),gegner(s),esc(s.wettbewerb===a.liga&&platzVon(s.gegner)||'–')]),'spielplan')}</section>`:'';
     const alle=spiele.length?`<section>${kopf(a.verlauf?'Alle Spiele':'Letzte Spiele','Ergebnisse')}${raster(['Datum','Gegner','Ergebnis',...(a.verlauf?['Platz']:[])],[...spiele].reverse().map(s=>[esc(tagMonat(s.datum,true)),gegner(s),ergebnis(s,bericht(s)),...(a.verlauf?[esc(s.platz?s.platz+'.':'–')]:[])]),'spielplan')}</section>`:'';
-    const kader=a.kader?.length?`<section>${kopf('Kader','Erste Mannschaft')}${tabelle(['Name','Position','Alter','Spiele','Tore','Vorlagen'],a.kader,{fett:0,klasse:'kader'})}</section>`:'';
-    el.innerHTML=`<div class="saison-raster">${liga}<div class="saison-spalte">${tore}${vorlagen}</div></div><div class="saison-raster">${alle}<div class="saison-spalte">${naechste}${kader}</div></div>`;
+    const vorher=a.verlauf&&!a.verlauf.length&&!a.tabelle,spalten=['Name','Position','Alter','Spiele','Tore','Vorlagen'];
+    const kader=a.kader?.length?`<section>${kopf('Kader',gewaehlt?'Alle mit Einsatz in einem Pflichtspiel':'Erste Mannschaft')}${tabelle(vorher?spalten.slice(0,3):spalten,a.kader,{fett:0,klasse:'kader'})}</section>`:'';
+    const neueste=[...spiele].reverse();
+    const tests=vorher&&neueste.some(s=>s.wettbewerb==='Testspiel')?`<section>${kopf('Testspiele','Ergebnisse')}${raster(['Datum','Gegner','Ergebnis'],neueste.filter(s=>s.wettbewerb==='Testspiel').map(s=>[esc(tagMonat(s.datum,true)),gegner(s),ergebnis(s,bericht(s))]),'spielplan')}</section>`:'';
+    el.innerHTML=vorher?`<div class="saison-raster">${kader}<div class="saison-spalte">${naechste.replace('<th scope="col">Platz</th>','').replace(/<td>–<\/td>/g,'')}${tests}</div></div>`:`<div class="saison-raster">${liga}<div class="saison-spalte">${tore}${vorlagen}</div></div><div class="saison-raster">${alle}<div class="saison-spalte">${naechste}${kader}</div></div>`;
     // Namen im Kader führen zum Dossier, wenn es eines gibt
     el.querySelectorAll('.kader tbody tr td:first-child b').forEach(b=>{const zu=window.FM_DOSSIER?.(b.textContent);if(zu)b.innerHTML=`<a href="${zu}">${esc(b.textContent)}</a>`;});
   }
@@ -184,13 +217,14 @@
     return Number(sm[3])-Number(gm[3])-(standIso.slice(5)<gebIso.slice(5)?1:0);
   }
   function zeichnen(karriere,spielstand){
-    const k=verbinde(karriere,spielstand);
+    const k=verbinde(karriere,spielstand),laufend=k.aktuell;
+    if(gewaehlt)k.aktuell=gewaehlt;
     const stationen=(k.stationen||[]).map(s=>{
       if(!s.vertrag)return s;
       const {woche,waehrung}=s.vertrag;
       return {...s,gehalt:woche.toLocaleString("de-DE",{style:"currency",currency:waehrung,minimumFractionDigits:0})+" pro Woche"};
     });
-    const aktuell=stationen.filter(s=>!s.bis).at(-1);
+    const aktuell=gewaehlt?{...stationen.findLast(s=>s.verein===gewaehlt.verein),liga:gewaehlt.liga,verein:gewaehlt.verein}:stationen.filter(s=>!s.bis).at(-1);
     const summe=feld=>stationen.reduce((n,s)=>n+(Number(s[feld])||0),0);
 
     const farben=aktuell?.farben;
@@ -200,7 +234,9 @@
     }
 
     const a=k.aktuell,platz=aktuell&&a?.tabelle?.find(z=>z[8]);
-    const spiele=a?.verlauf??[...(a?.ergebnisse||[])].reverse();
+    const vorSaison=!gewaehlt&&a?.verlauf&&!a.verlauf.length&&!a.tabelle,vorige=ARCHIV.at(-1);
+    const seitVoriger=s=>!vorige||iso(s.datum)>iso(vorige.verlauf.at(-1).datum);
+    const spiele=vorSaison&&seite==='saison.html'?(a.ergebnisse||[]).filter(seitVoriger).reverse():a?.verlauf??[...(a?.ergebnisse||[])].reverse();
     const berichte=new Set((k.presse||[]).map(p=>p.datum));
     const bericht=s=>berichte.has(iso(s.datum))?`spielberichte.html#presse-${iso(s.datum)}`:null;
     const rivale=platz&&a.tabelle.find(z=>z[0]===(platz[0]===1?2:1));
@@ -293,7 +329,16 @@
       }).join('')+'</div>';
     }).join('')+'<p class="notiz-name">Elias</p>'+(n.fotos?.length?'<p class="notiz-kopf">Neles Fotostrecke · KI-generierte Szenen zur fiktiven Geschichte</p>':'');
     setze('notizen',[...(k.notizen||[])].sort(neuZuerst).map((n,i)=>`<details class="notiz" id="notiz-${esc(n.datum)}"${i?'':' open'}><summary><span class="notiz-kopf">${esc(n.ort)}, <time>${esc(n.datumText)}</time></span><h2>${esc(n.titel)}</h2><span class="anriss">${esc(n.text[0])}</span></summary>${notizText(n)}</details>`).join(''));
-    setze('presse',[...(k.presse||[])].sort((a,b)=>b.datum.localeCompare(a.datum)).map((p,i)=>{const s=spiele.find(x=>iso(x.datum)===p.datum);return `<details class="zeitung" id="presse-${esc(p.datum)}"${i?'':' open'}><summary><span class="kopf"><strong>${esc(p.blatt)}</strong><time>${esc(p.erschienen)}</time></span><h2>${esc(p.titel)}</h2><span class="unterzeile">${esc(p.unterzeile)}</span>${s?`<span class="partie">${marke(s.ausgang)}<span>${esc(s.ergebnis)} gegen ${esc(s.gegner)} · ${ort(s)}</span></span>`:''}</summary><div class="spalten">${p.text.map(t=>`<p>${esc(t)}</p>`).join('')}</div><p class="spieldaten">${esc(p.daten)}</p>${(window.FM_SPIELE||[]).some(x=>x[0]===p.datum)?`<p class="zum-spiel"><a href="spiel.html?tag=${esc(p.datum)}">Das Spiel in 3D ansehen</a></p>`:''}</details>`;}).join(''));
+    setze('presse',[...(k.presse||[])].sort((a,b)=>b.datum.localeCompare(a.datum)).map((p,i)=>{const s=[...spiele,...ARCHIV.flatMap(x=>x.verlauf)].find(x=>iso(x.datum)===p.datum);return `<details class="zeitung" id="presse-${esc(p.datum)}"${i?'':' open'}><summary><span class="kopf"><strong>${esc(p.blatt)}</strong><time>${esc(p.erschienen)}</time></span><h2>${esc(p.titel)}</h2><span class="unterzeile">${esc(p.unterzeile)}</span>${s?`<span class="partie">${marke(s.ausgang)}<span>${esc(s.ergebnis)} gegen ${esc(s.gegner)} · ${ort(s)}</span></span>`:''}</summary><div class="spalten">${p.text.map(t=>`<p>${esc(t)}</p>`).join('')}</div><p class="spieldaten">${esc(p.daten)}</p>${(window.FM_SPIELE||[]).some(x=>x[0]===p.datum)?`<p class="zum-spiel"><a href="spiel.html?tag=${esc(p.datum)}">Das Spiel in 3D ansehen</a></p>`:''}</details>`;}).join(''));
+    saisonwahl(laufend,k.titel);
+    if(seite==='saison.html'){
+      document.title=`${gewaehlt?`Saison ${gewaehlt.saison}`:'Saison'} | Elias van der Meer`;
+      if(vorSaison){
+        setze('saisonzahlen',vorDerSaison(a,vorige));
+        const start=(a.naechste||[]).find(s=>s.wettbewerb===a.liga);
+        document.getElementById('saisontext').textContent=start?`Am ${tagMonat(start.datum)} geht es los. Bis dahin stehen hier Testspiele, Spielplan und Kader.`:'Bis zum ersten Pflichtspiel stehen hier Testspiele und Kader.';
+      }
+    }
     saison(a,spiele,bericht);
     window.FM_PRIVAT_RENDER?.({...k,stand:standAnzeige(k)}, {esc, tabelle});
   }

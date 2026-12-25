@@ -65,7 +65,7 @@ window.FM_SPIELER_TEXTE={
       Körper:'Mit 1,94 Metern ist er der größte Torwart im Kader und springt dazu hoch.'
     },
     momente:[
-      ['2027-04-04','Vertrag bis 2029','Lohne hat jetzt eine Jugendmannschaft, und ihr Torwart unterschreibt.','saison.html'],
+      ['2027-04-04','Vertrag bis 2029','Lohne hat jetzt eine Jugendmannschaft, und ihr Torwart unterschreibt.','saison.html?saison=2026-27'],
       ['2027-05-09','Das erste Spiel','5:0 in Drochtersen. Man hört ihn über den ganzen Platz.','notizen.html#notiz-2027-05-09'],
       ['2027-05-16','Zehn aufs Tor','Heeslingen schießt, Flick hält. Das Foto von der Statistik geht ohne Text an seine Mutter.','notizen.html#notiz-2027-05-16']
     ],
@@ -129,7 +129,7 @@ window.FM_SPIELER_TEXTE={
     },
     momente:[
       ['2026-12-06','Überzeugt in der Mitte','Er ordnet die Abwehr und wird zum Spieler des Spiels gewählt.','spielberichte.html#presse-2026-12-06'],
-      ['2027-01-27','Verlängerung bis 2029','Gemeinsam mit Kai Westerhoff bleibt er in Lohne.','saison.html'],
+      ['2027-01-27','Verlängerung bis 2029','Gemeinsam mit Kai Westerhoff bleibt er in Lohne.','saison.html?saison=2026-27'],
       ['2027-02-07','Vorlage in Meppen','Gleich nach der Pause legt er Völkerding das 1:0 auf.','spiel.html?tag=2027-02-07'],
       ['2027-07-02','Die Tasche vor dem Heizungsraum','Boran-Firat Coskun ist neu und sucht den Weg. Düker nimmt ihn mit.','notizen.html#notiz-2027-07-02']
     ]
@@ -235,7 +235,7 @@ window.FM_SPIELER_TEXTE={
     momente:[
       ['2026-09-20','Vorlage von der Bank','Gegen Spelle kommt er herein und bereitet ein Tor vor. Es wird seine beste Note der Saison.','spiel.html?tag=2026-09-20'],
       ['2026-09-23','Erster Schütze','Elfmeterschießen in Verden. Westendorf fängt an und trifft.','spiel.html?tag=2026-09-23'],
-      ['2026-12-30','Vertrag bis 2028','Mit Völkerding, Bredol und Thoben verlängert er zwischen den Jahren.','saison.html']
+      ['2026-12-30','Vertrag bis 2028','Mit Völkerding, Bredol und Thoben verlängert er zwischen den Jahren.','saison.html?saison=2026-27']
     ]
   },
   'rilind-neziri':{
@@ -383,7 +383,7 @@ window.FM_SPIELER_TEXTE={
     momente:[
       ['2026-08-15','Die ersten Tore unter Elias','Zweimal trifft er in Lehndorf selbst, einmal legt er auf. Note 9,6.','spiel.html?tag=2026-08-15'],
       ['2026-10-25','Führung gegen Egestorf','Kurz vor der Pause macht er das 1:0 und wird Spieler des Spiels.','spielberichte.html#presse-2026-10-25'],
-      ['2027-01-27','Verlängert bis 2029','Der Spieler mit den meisten Vereinsjahren bleibt.','saison.html'],
+      ['2027-01-27','Verlängert bis 2029','Der Spieler mit den meisten Vereinsjahren bleibt.','saison.html?saison=2026-27'],
       ['2027-05-09','Das 5:0 in Drochtersen','In der 89. Minute setzt er den Schlusspunkt.','spiel.html?tag=2027-05-09']
     ]
   },
@@ -427,7 +427,7 @@ window.FM_SPIELER_TEXTE={
     momente:[
       ['2026-09-20','Die gehen auf mich','Beim Bäcker fragt ein älterer Herr Elias, ob Jakob heute wieder zwei macht. Er macht zwei.','notizen.html#notiz-2026-09-20'],
       ['2026-12-13','Dreimal in Vorsfelde','Tore in der 4., 6. und 71. Minute, Note 9,6. In der Liga bekam in dieser Saison kein Lohner eine bessere.','spiel.html?tag=2026-12-13'],
-      ['2026-12-30','Unterschrift bis 2029','Der alte Vertrag lief nur bis zum Sommer. Zwischen Weihnachten und Neujahr verlängert er.','saison.html'],
+      ['2026-12-30','Unterschrift bis 2029','Der alte Vertrag lief nur bis zum Sommer. Zwischen Weihnachten und Neujahr verlängert er.','saison.html?saison=2026-27'],
       ['2027-02-27','Muskelbündelriss','Eine Drehung im Training, einen Tag vor Wilhelmshaven. Er soll sieben Wochen bis drei Monate fehlen.','spielberichte.html#presse-2027-02-27'],
       ['2027-04-25','Schuhe voll Wasser','Eine Minute vor Schluss kommt er gegen Hemmingen aufs Feld. Kurz darauf ist Lohne Meister.','notizen.html#notiz-2027-04-25'],
       ['2027-05-09','Zurück in der Startelf','Zwei Tore und eine Vorlage beim 5:0 in Drochtersen, alles vor der Pause.','spiel.html?tag=2027-05-09'],
@@ -451,7 +451,7 @@ window.FM_SPIELER_TEXTE={
       Körper:'Schnell auf den ersten Metern. Kräftiger muss er noch werden, an Ausdauer hat er seit dem Frühjahr gewonnen.'
     },
     momente:[
-      ['2027-04-14','Er kommt im Sommer','Nach dem Probetraining steht fest, dass er zum 1. Juli wechselt.','saison.html'],
+      ['2027-04-14','Er kommt im Sommer','Nach dem Probetraining steht fest, dass er zum 1. Juli wechselt.','saison.html?saison=2026-27'],
       ['2027-07-01','Acht Neue','Sein Vertrag gilt. Lohne stellt die Zugänge für die Regionalliga vor.','spielberichte.html#presse-2027-07-01'],
       ['2027-07-02','Auf der Fensterbank','Acht Verträge passen nicht auf einen Tisch. Seiner liegt am Fenster.','notizen.html#notiz-2027-07-02']
     ]
@@ -651,7 +651,7 @@ window.FM_SPIELER_TEXTE={
       Körper:'Schnell und beweglich, seine größte Stärke auf dem Platz.'
     },
     momente:[
-      ['2027-01-01','Leihe vom SC Verl','Er kommt, Leo Wobbe geht.','saison.html'],
+      ['2027-01-01','Leihe vom SC Verl','Er kommt, Leo Wobbe geht.','saison.html?saison=2026-27'],
       ['2027-02-14','Eingewechselt gegen Hildesheim','Lohne gewinnt gegen den Zweiten.','spiel.html?tag=2027-02-14'],
       ['2027-02-21','Schnee in Spelle','Auch beim 1:0 ist er dabei.','spiel.html?tag=2027-02-21']
     ]
@@ -674,7 +674,7 @@ window.FM_SPIELER_TEXTE={
     },
     momente:[
       ['2026-12-13','Zum letzten Mal für Lohne','In Vorsfelde kommt er für den dreifachen Torschützen Völkerding.','spiel.html?tag=2026-12-13'],
-      ['2027-01-01','Wechsel nach Erndtebrück','Dos Santos kommt, Wobbe geht.','saison.html']
+      ['2027-01-01','Wechsel nach Erndtebrück','Dos Santos kommt, Wobbe geht.','saison.html?saison=2026-27']
     ]
   }
 };
