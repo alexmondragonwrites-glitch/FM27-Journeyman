@@ -79,6 +79,27 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+  "datum": "2027-07-17",
+  "datumText": "17. Juli 2027, auf der Rückfahrt",
+  "ort": "Zwischen Oldenburg und Lohne",
+  "titel": "Die ersten drei Punkte",
+  "text": [
+    "Thomas hat im Bus den Laptop aufgeklappt. Ich habe ihn gebeten, ihn noch fünf Minuten zuzulassen.",
+    "Wir haben in Oldenburg 1:0 gewonnen. Malte hat in der elften Minute für Jakob aufgelegt. Danach waren noch neunundsiebzig Minuten zu spielen. Die kamen mir heute länger vor als sonst.",
+    "Fünf von den Neuen standen in der Startelf. Andrew hat mir gut gefallen. Oğuzcan und Seung-Heon brauchen noch Zeit. Kai ist in der zweiten Halbzeit reingekommen und hat gleich dreimal abgeschlossen. Marko hat hinten alles gehalten, was aufs Tor kam.",
+    "In den letzten Wochen habe ich ziemlich oft auf Vertragsentwürfe und Gehaltszahlen geschaut. Heute konnte ich endlich sehen, was aus all diesen Entscheidungen auf dem Platz geworden ist.",
+    "Neun Spieler habe ich diesen Sommer mitverpflichtet. Das Tor haben zwei geschossen und vorbereitet, die schon vor einem Jahr hier waren.",
+    "Ich musste an den Jungen beim Bäcker denken. Ich hoffe, er hat das Spiel gesehen.",
+    "Thomas hat irgendwann gefragt, ob er den Laptop jetzt aufmachen darf. Ich habe gelacht. Oldenburg hatte vierzehn Abschlüsse, neun davon aus der Distanz. Wir hatten die besseren Chancen. Trotzdem hätte einer von ihren Schüssen gereicht, und wir würden jetzt über ganz andere Dinge reden.",
+    "Ich habe Nele geschrieben, dass wir gewonnen haben. Jakob natürlich.",
+    "Sie hat gefragt, wie es mir geht. Ich habe eine Weile gebraucht, bis ich geantwortet habe. Nicht weil ich es nicht wusste, sondern weil ich ihr diesmal nicht nur vom Fußball erzählen wollte.",
+    "„Ich glaube, ich war die letzten Wochen nervöser, als ich mir eingestehen wollte.“",
+    "Sie hat geschrieben, ich soll die Rückfahrt genießen. Das versuche ich gerade.",
+    "Wir brauchen noch viele Punkte. Und über meinen Vertrag weiß ich heute nicht wesentlich mehr als gestern. Aber zum ersten Mal seit Wochen habe ich das Gefühl, dass ich nicht sofort die nächste Entscheidung treffen muss.",
+    "Ich habe Nele gefragt, ob sie heute Abend schon etwas vorhat."
+  ]
+},
+    {
   "datum": "2027-07-10",
   "datumText": "10. Juli 2027, morgens",
   "ort": "Lohne",
