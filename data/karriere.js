@@ -51,6 +51,39 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      datum:'2027-04-25',datumText:'25. April 2027, abends',ort:'Lohne',titel:'Auf der anderen Seite der Linie',
+      text:[
+        'Papas gutes Jackett hängt über einem Stuhl in meiner Küche. Aus der einen Tasche habe ich vorhin ein halbes Päckchen Taschentücher geholt. Aus der anderen noch eins, glaube ich.',
+        'Ich wollte das unbedingt aufschreiben, bevor ich ins Bett gehe. Wie das war in den ersten zehn Sekunden.',
+        'Ich weiß es schon nicht mehr.',
+        'Ich weiß noch, dass ich Jürgen erklären wollte, was wir nach der Roten Karte hätten ändern müssen. Er hat mich an beiden Oberarmen gepackt und mir aus ungefähr fünf Zentimetern Entfernung gesagt, dass wir Meister sind. Ich habe ihn gefragt, wie Hildesheim gespielt hat. Er hat mich geschüttelt und es einfach noch mal gesagt.',
+        'Dann habe ich Jakob gesucht.',
+        'Als ich ihn gefunden habe, stand er ein Stück außerhalb von dem ganzen Haufen und hat sich die Schuhe ausgezogen. Ich dachte sofort, ihm tut wieder was weh.',
+        '„Was ist los?“',
+        '„Die sind voll Wasser, Trainer.“',
+        'Er hat einen umgedreht und wir haben beide zugesehen, wie das Wasser rauslief.',
+        '„Vier fehlen mir noch.“',
+        '„Was denn?“',
+        '„Tore. Für die dreißig.“',
+        '„Dann wirst du dich in den letzten beiden Spielen ein bisschen beeilen müssen.“',
+        'Er hat mich mit einem Schuh in jeder Hand in den Arm genommen. Daher kommt übrigens der Dreck hinten auf dem hellblauen Hemd. Mama hat zweimal gefragt.',
+        'Nele hat das Foto von Papa bekommen, das sie machen wollte. Sie hat mir vorhin die ganze Serie gezeigt. Auf den ersten Bildern schaut er immer noch zur Bank. Auf dem nächsten hat Mama ihn am Ärmel. Dann zeigt sie mit dem Finger ungefähr in meine Richtung.',
+        'Und auf dem letzten hält er zwei Finger im Mund.',
+        'Papa kann so pfeifen, dass ich ihn früher bei Sparta quer über drei Plätze gehört habe. Zweimal kurz. Das hieß, ich sollte mich jetzt wirklich umziehen gehen, weil er schon eine ganze Weile im Auto saß.',
+        'Ich habe ihn heute im Stadion gehört. Und ich weiß wieder, was ich gemacht habe. Ich habe, ohne mich umzudrehen, eine Hand hochgehalten und ihm fünf Finger gezeigt.',
+        'Noch fünf Minuten.',
+        'Mit vierundzwanzig.',
+        'Später saßen wir zu viert bei mir in der Küche. Papa in einem von meinen Pullovern, Mama neben Nele über der Kamera. Irgendwann wollte Mama wissen, wie man damit ein Foto macht. Nele hat angefangen, ihr die Knöpfe zu erklären.',
+        '„Welcher davon ist für das Foto?“',
+        'Nele hat ihn ihr gezeigt.',
+        '„Gut. Dann setz dich jetzt mal zu meinem Sohn.“',
+        'Auf dem Bild habe ich die Augen zu. Nele küsst mich auf die Wange und unten links ist ziemlich viel von Mamas Daumen.',
+        'Als wir eben allein waren, hat Nele mich gefragt, welches von den Bildern sie mir morgen groß ausdrucken soll.',
+        '„Das von deiner Mutter also“, hat sie gesagt. „Den Daumen kann ich wegschneiden.“',
+        'Ich habe sie gebeten, ihn dranzulassen.'
+      ]
+    },
+    {
       "datum": "2027-04-14",
       "datumText": "14. April 2027",
       "ort": "Lohne",
@@ -747,6 +780,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-04-25',datumText:'25. April 2027',kategorie:'Elias’ Notizen',
+      titel:'Auf der anderen Seite der Linie',
+      text:'Am Meisterabend hängt Papas Jackett zum Trocknen in Elias’ Küche. Nele zeigt ihm die Bilder vom Abpfiff. Für sein Lieblingsfoto hat jemand anderes auf den Auslöser gedrückt.',
+      link:'notizen.html#notiz-2027-04-25'
+    },
     {
       datum:'2027-04-25',datumText:'25. April 2027',kategorie:'Titel',
       titel:'Meister der Oberliga Niedersachsen',
