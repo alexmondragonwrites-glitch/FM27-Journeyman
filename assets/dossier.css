@@ -119,7 +119,7 @@
 .do-tore .zuspieler+h3{margin-top:26px}
 .saeule i .auf{box-sizing:border-box;width:13px;height:13px;background:none;border:3px solid #1658c4;box-shadow:none}
 .saeule i .null{width:auto;height:auto;background:none;box-shadow:none;font-size:1.3rem;font-weight:900;line-height:1;color:#1658c4}
-.saisons{display:flex;gap:10px;margin:0 0 18px}.saisons a{padding:8px 16px;border:1px solid #a9b6c7;border-radius:999px;font-weight:650}.saisons [aria-current]{background:var(--nacht);color:#fff;border-color:var(--nacht)}
+.saisons{display:flex;flex-wrap:wrap;gap:10px;padding-top:clamp(28px,4vw,44px)}.saisons a{padding:9px 18px;border:1px solid #a9b6c7;border-radius:999px;font-weight:650}.saisons [aria-current]{background:var(--nacht);color:#fff;border-color:var(--nacht)}
 .band.flach{height:230px}
 .gruppen.vier{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
 .gruppen .neu.ab{color:#56657a}

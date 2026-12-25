@@ -1,5 +1,7 @@
 /* Von Hand geschrieben: Texte der Spieler-Dossiers. Belege: Spielberichte, Elias’ Notizen, Spielstand.
-   Schlüssel = Kurzname der Datei in data/spieler/. Die Reihenfolge gilt auch für die Mannschaftsübersicht und das Blättern. */
+   Schlüssel = Kurzname der Datei in data/spieler/. Die Reihenfolge gilt auch für die Mannschaftsübersicht und das Blättern.
+   Ein Text gehört zur Saison in jahr, ohne Angabe 2026/27. Die laufende Saison schreibt assets/dossier.js aus dem Spielstand.
+   Eigenes zu weiteren Saisons kommt dazu: saisons:{'2027':{kopf,text,momente,zitat}}. */
 window.FM_SPIELER_TEXTE={
   'marko-dedovic':{
     vorname:'Marko',nachname:'Dedović',rolle:'Torhüter',reihe:'Tor',
@@ -93,6 +95,7 @@ window.FM_SPIELER_TEXTE={
     ]
   },
   'drew-baiera':{
+    jahr:'2027',
     vorname:'Drew',nachname:'Baiera',rolle:'Rechtsverteidiger',reihe:'Abwehr',
     zeile:'Kommt aus Louisville, arbeitet für zwei und wollte zuerst wissen, wo man sonntags frühstückt.',
     zahl:[16,'Teamwork'],
@@ -176,6 +179,7 @@ window.FM_SPIELER_TEXTE={
     ]
   },
   'andrew-johnson':{
+    jahr:'2027',
     vorname:'Andrew',nachname:'Johnson',rolle:'Innenverteidiger',reihe:'Abwehr',
     zeile:'Neu für die Mitte der Abwehr, stark in der Luft und im Zweikampf.',
     zahl:[13,'Kopfball'],
@@ -326,6 +330,7 @@ window.FM_SPIELER_TEXTE={
     zitat:{text:['„Auf ihn freue ich mich.“'],quelle:'Elias’ Notiz aus dem September 2026',link:'notizen.html#notiz-2026-09'}
   },
   'dennis-luetke-frie':{
+    jahr:'2027',
     vorname:'Dennis',nachname:'Lütke-Frie',rolle:'Defensives Mittelfeld',reihe:'Mittelfeld',
     zeile:'Neu im Zentrum: ehrgeizig, kopfballstark und mit einer guten ersten Berührung.',
     zahl:[18,'Zielstrebigkeit'],
@@ -346,6 +351,7 @@ window.FM_SPIELER_TEXTE={
     ]
   },
   'jonah-wagner':{
+    jahr:'2027',
     vorname:'Jonah',nachname:'Wagner',rolle:'Zentrales Mittelfeld',reihe:'Mittelfeld',
     zeile:'Neu im Zentrum, mit dem besten Blick für die Mitspieler im ganzen Kader.',
     zahl:[13,'Übersicht'],
@@ -433,9 +439,15 @@ window.FM_SPIELER_TEXTE={
       ['2027-05-09','Zurück in der Startelf','Zwei Tore und eine Vorlage beim 5:0 in Drochtersen, alles vor der Pause.','spiel.html?tag=2027-05-09'],
       ['2027-05-30','Dreimal nach vorn','Spieler der Fans, Talent der Saison, Tor der Saison. Beim dritten Aufruf wartet er erst mal ab.','notizen.html#notiz-2027-05-preisverleihung','Mai 2027']
     ],
-    zitat:{text:['„Fehlt dir noch was, Völki?“','„Ein Tor.“'],quelle:'Elias’ Notiz von der Preisverleihung',link:'notizen.html#notiz-2027-05-preisverleihung'}
+    zitat:{text:['„Fehlt dir noch was, Völki?“','„Ein Tor.“'],quelle:'Elias’ Notiz von der Preisverleihung',link:'notizen.html#notiz-2027-05-preisverleihung'},
+    saisons:{'2027':{
+      kopf:'Die Frage beim Bäcker',
+      text:['Am Morgen des letzten Tests will ein Junge im Lohne-Trikot von Elias wissen, ob Jakob auch in der Regionalliga noch die Tore schießt. Jakob hat das bestimmt vor, sagt Elias. Eine Woche später steht es in Oldenburg nach elf Minuten 1:0, und Jakob hat getroffen.'],
+      momente:[['2027-07-10','Beim Bäcker','Ein Junge fragt nach Jakobs Toren. Versprechen will Elias ihm nichts.','notizen.html#notiz-2027-07-10']]
+    }}
   },
   'simone-cannizzaro':{
+    jahr:'2027',
     vorname:'Simone',nachname:'Cannizzaro',rolle:'Mittelstürmer',reihe:'Angriff',
     zeile:'Achtzehn Jahre alt, aus Leverkusen, mit dem besten Abschluss im Kader.',
     zahl:[18,'Jahre alt'],
@@ -525,6 +537,7 @@ window.FM_SPIELER_TEXTE={
     ]
   },
   'mikail-baytar':{
+    jahr:'2027',
     vorname:'Mikail',nachname:'Baytar',rolle:'Linksaußen',reihe:'Angriff',
     zeile:'1,94 Meter auf dem Flügel, mit den besten Flanken im Kader.',
     zahl:[194,'Zentimeter'],
@@ -546,6 +559,7 @@ window.FM_SPIELER_TEXTE={
     zitat:{text:['„Bei Mikail musste ich auf die Bank steigen.“'],quelle:'Nele über die Fotos der Neuen',link:'notizen.html#notiz-2027-07-02'}
   },
   'oguzcan-bueyuekarslan':{
+    jahr:'2027',
     vorname:'Oğuzcan',nachname:'Büyükarslan',rolle:'Rechtsaußen',reihe:'Angriff',
     zeile:'Der Linksfuß für die rechte Seite. Drei andere Vereine bekamen eine Absage.',
     zahl:[14,'Beweglichkeit'],
@@ -566,6 +580,7 @@ window.FM_SPIELER_TEXTE={
     ]
   },
   'baek-seung-heon':{
+    jahr:'2027',
     vorname:'Seung-Heon',nachname:'Baek',rolle:'Linksaußen',reihe:'Angriff',
     zeile:'Läuft klüger in die Räume als jeder andere im Kader. Im ersten Test legte er gleich ein Tor auf.',
     zahl:[14,'Ohne Ball'],
@@ -587,6 +602,7 @@ window.FM_SPIELER_TEXTE={
     ]
   },
   'boran-firat-coskun':{
+    jahr:'2027',
     vorname:'Boran-Firat',nachname:'Coskun',rolle:'Rechtsaußen',reihe:'Angriff',
     zeile:'Neun Tore für Werders Dritte. In Lohne soll er rechts außen für Ideen sorgen.',
     zahl:[9,'Tore für Werder Bremen III'],
