@@ -41,5 +41,6 @@ window.FM_PRESSEFOTOS={
  "2027-07-23": "13. Minute: Jakob Völkerding trifft zum 1:0.",
  "2027-07-31": "41. Minute: Jakob Völkerding trifft zum 0:1.",
  "2027-08-07": "76. Minute: Oğuzcan Büyükarslan trifft zum 2:0.",
- "2027-08-21": "79. Minute: Ilias Splinter trifft zum 0:2."
+ "2027-08-21": "79. Minute: Ilias Splinter trifft zum 0:2.",
+ "2027-08-28": "60. Minute: Jakob Völkerding trifft zum 1:0."
 };

@@ -288,5 +288,12 @@ window.FM_SPIELTEXTE={
     texte:{'37.':'Neziri legt auf, Büyükarslan trifft im zweiten Ligaspiel nacheinander.','69.':'Bodnar kommt für Baytar, der seit der 15. Minute Gelb hat. Sechs Minuten später löst Wagner Neziri ab.','79.':'Splinter erhöht. Es ist sein erstes Tor in der Regionalliga.','86.':'Fonseca, Bredol und Westendorf kommen für die letzten Minuten.'},
     titel:{'69.':'Bodnar kommt für Baytar','86.':'Drei Wechsel auf einmal'},held:{'69.':'Luke Bodnar','86.':'Pedro Fonseca'},
     schluss:{titel:'Platz zwei',text:'Phönix trifft zweimal Aluminium, Dedović bleibt ohne Gegentor. Am Samstag kommt Tabellenführer Drochtersen nach Lohne.'}
+  },
+  '2027-08-28':{
+    kopf:'Der Erste kommt nach Lohne',
+    unterzeile:'Drochtersen führt die Tabelle an, Lohne liegt einen Punkt dahinter. Elias beginnt mit derselben Elf wie bei Phönix Lübeck.',
+    texte:{'Pause':'Baytar und Baek haben beide Gelb. Bodnar und Bredol übernehmen die linke Seite.','55.':'Wagner kommt für Neziri. Fünf Minuten später liegt das 1:0 im Netz.','60.':'Wagner legt auf, Völkerding trifft.','62.':'Noch einmal Wagner, noch einmal Völkerding. Es ist sein siebtes Ligator der Saison.','68.':'Fonseca löst Büyükarslan ab.','83.':'Lütke-Frie kommt für Splinter.'},
+    titel:{'Pause':'Elias wechselt die linke Seite'},
+    schluss:{titel:'Tabellenführer',text:'Drochtersen verliert zum ersten Mal in dieser Saison. Lohne steht nach sechs Spielen mit 15 Punkten ganz oben.'}
   }
 };

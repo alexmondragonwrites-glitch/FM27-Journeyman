@@ -5,8 +5,8 @@ window.FM_KARRIERE={
 
   /* Trainerprofil, abgelesen im Spiel. Bei neuen Werten "stand" mitziehen. */
   profil:{
-    stand:'Lizenz und Ansehen aus der Lehrgangsmeldung vom 1. Mai 2027. Übrige Angaben aus dem Trainereditor vor dem Spielstart.',
-    angaben:{Geburtsdatum:'04.05.2002',Trainerlizenz:'Nationale A-Lizenz',Nationen:'Niederlande und Brasilien',Geburtsort:'Rotterdam',Lieblingsverein:'Sparta Rotterdam',Ansehen:'Regional',Sprachen:'Niederländisch, Portugiesisch und Englisch'},
+    stand:'Lizenz und Ansehen aus der Lehrgangsmeldung vom 29. August 2027. Übrige Angaben aus dem Trainereditor vor dem Spielstart.',
+    angaben:{Geburtsdatum:'04.05.2002',Trainerlizenz:'Internationale C-Lizenz',Nationen:'Niederlande und Brasilien',Geburtsort:'Rotterdam',Lieblingsverein:'Sparta Rotterdam',Ansehen:'Regional',Sprachen:'Niederländisch, Portugiesisch und Englisch'},
     attribute:{
       Coaching:{Offensive:'Ungeeignet',Defensive:'Ungeeignet',Fitness:'Ungeeignet','Torhüter':'Ungeeignet',Taktik:'Ungeeignet',Techniken:'Ungeeignet',Ballbesitz:'Ungeeignet',Standardsituationen:'Ungeeignet',Nachwuchsarbeit:'Mäßig'},
       Mental:{'Anpassungsfähigkeit':'Mäßig','Autorität':'Ungeeignet',Zielstrebigkeit:'Ungeeignet','Führungsqualitäten':'Mäßig','Motivationsfähigkeit':'Mäßig'}
@@ -61,7 +61,8 @@ window.FM_KARRIERE={
   lizenzen:[
     {name:'Nationale C-Lizenz',erworben:'vor dem Spielstart',hinweis:'Den Lehrgang zur nationalen B-Lizenz hat Lohnes Vorstand am 1. September 2026 genehmigt.'},
     {name:'Nationale B-Lizenz',erworben:'1. Januar 2027',hinweis:'Den Lehrgang zur nationalen A-Lizenz hat Elias am 2. Januar 2027 mit Zustimmung des Vorstands begonnen.'},
-    {name:'Nationale A-Lizenz',erworben:'1. Mai 2027',hinweis:'Seit Anfang Mai 2027 lernt Elias mit Zustimmung des Vorstands für die internationale C-Lizenz.'}
+    {name:'Nationale A-Lizenz',erworben:'1. Mai 2027',hinweis:'Anfang Mai 2027 begann Elias mit Zustimmung des Vorstands den Lehrgang zur internationalen C-Lizenz.'},
+    {name:'Internationale C-Lizenz',erworben:'29. August 2027',hinweis:'Kurz darauf hat der Vorstand den Lehrgang zur internationalen B-Lizenz genehmigt.'}
   ],
 
   // Trophäenschrank (trophaeen.html). fach = Bild in assets/bilder/vitrine, gerechnet mit buehne/vitrine.py. Die leeren Fächer kommen aus traeume.
@@ -888,6 +889,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-08-28',erschienen:'Montag, 30. August 2027',blatt:'Lohner Sportbote',
+      titel:'Völkerding schießt Lohne an die Spitze',
+      unterzeile:'Der Aufsteiger gewinnt das Spitzenspiel gegen Drochtersen 2:0, Jonah Wagner bereitet beide Tore vor',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne ist Tabellenführer der Regionalliga Nord. Der Aufsteiger gewann am Samstag im Heinz-Dettmer-Stadion 2:0 gegen den bisherigen Ersten Drochtersen, der zum ersten Mal in dieser Saison verlor. Jakob Völkerding traf in der 60. und 62. Minute.',
+        'Vor der Pause hatte Drochtersen die besseren Chancen. Trainer Elias van der Meer wechselte zur zweiten Halbzeit doppelt: Luke Bodnar und Leonard Bredol kamen für Mikail Baytar und Baek Seung-Heon, die beide Gelb gesehen hatten. In der 55. Minute folgte Jonah Wagner für Rilind Neziri. Fünf Minuten später legte Wagner das 1:0 auf, kurz darauf auch das 2:0. Es waren seine ersten Ligavorlagen für Lohne.',
+        'Völkerding hat nun sieben Tore in sechs Ligaspielen erzielt und wurde zum Spieler des Spiels gewählt. Drochtersen kam auf 13 Schüsse, drei davon gingen auf das Tor. Marko Dedović hielt sie alle und blieb zum vierten Mal in dieser Ligasaison ohne Gegentor.',
+        'Lohne hat 15 Punkte aus sechs Spielen. St. Pauli II, Emden und Drochtersen folgen mit je 13. Meppen hat zwölf Punkte und ein Spiel weniger. Van der Meer schloss am Sonntag außerdem den Lehrgang zur internationalen C-Lizenz ab. Für Blau-Weiß geht es am Samstag, dem 4. September, um 14 Uhr bei Holstein Kiel II weiter.'
+      ],
+      daten:'Tore: 1:0 Völkerding (60., Vorlage Wagner), 2:0 Völkerding (62., Vorlage Wagner). Schüsse: Lohne 12 (7 aufs Tor), Drochtersen 13 (3). xG: 1,54 zu 0,94. Großchancen: 2 zu 0. Ballbesitz: Lohne 58 Prozent, Drochtersen 42 Prozent. Ecken: 10 zu 5. Gelb: Baek (18.), Baytar (36.) für Lohne, Giwah (74.) für Drochtersen.'
+    },
+    {
       datum:'2027-08-21',erschienen:'Montag, 23. August 2027',blatt:'Lohner Sportbote',
       titel:'Lohne ist Zweiter, jetzt kommt der Erste',
       unterzeile:'Büyükarslan und Splinter treffen beim 2:0 bei Phönix Lübeck, das zweimal Aluminium trifft',
@@ -1402,6 +1415,18 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-08-29',datumText:'29. August 2027',kategorie:'Trainer',
+      titel:'Elias besteht die internationale C-Lizenz',
+      text:'Einen Tag nach dem Sprung an die Tabellenspitze bestätigt Sportdirektor Nils Schlüter den Abschluss des Lehrgangs, den Elias im Mai begonnen hat. Kurz darauf genehmigt der Vorstand auch den nächsten, jetzt lernt Elias für die internationale B-Lizenz.',
+      link:'karriere.html#lizenzen'
+    },
+    {
+      datum:'2027-08-28',datumText:'28. August 2027',kategorie:'Spiel',
+      titel:'Lohne ist Tabellenführer',
+      text:'Jakob Völkerding trifft beim 2:0 gegen Drochtersen innerhalb von zwei Minuten doppelt. Beide Tore bereitet der eingewechselte Jonah Wagner vor.',
+      link:'spielberichte.html#presse-2027-08-28'
+    },
     {
       datum:'2027-08-21',datumText:'21. August 2027',kategorie:'Spiel',
       titel:'Lohne ist Zweiter',
