@@ -274,5 +274,12 @@ window.FM_SPIELTEXTE={
     texte:{'41.':'Splinter legt auf, Völkerding trifft. Es ist sein viertes Tor im dritten Ligaspiel.','55.':'Westerhoff und Wagner kommen für Baek und Lütke-Frie, zwölf Minuten später Bredol für Baytar.','84.':'Çakallıoğlu bereitet vor, von Diczelski gleicht aus. Beide wurden eingewechselt.','84.W':'Baiera ersetzt Wengerowski. Coskun kommt für Büyükarslan zu seinem ersten Ligaeinsatz für Lohne.','90.+1':'Medaiyese ist seit fünf Minuten auf dem Platz und legt für Frenzel auf.','90.+2':'Elias stellt auf Kontrolliert. Es bleiben nur noch wenige Minuten.'},
     titel:{'55.':'Westerhoff kommt ins Spiel','84.W':'Coskuns erster Ligaeinsatz','90.+2':'Elias stellt noch einmal um'},held:{'55.':'Kai Westerhoff','84.W':'Boran-Firat Coskun'},
     schluss:{titel:'Verloren in der Nachspielzeit',text:'Bis zur 84. Minute führt Lohne, am Ende gewinnt Hamburg 2:1. Splinter wird Spieler des Spiels. Am Samstag kommt Lübeck nach Lohne.'}
+  },
+  '2027-08-07':{
+    kopf:'Samstagnachmittag in Lohne',
+    unterzeile:'Eine Woche nach der Niederlage in Hamburg kommt Lübeck, das noch auf den ersten Sieg wartet. Dedović steht wieder im Tor, Fonseca beginnt auf der rechten Seite.',
+    texte:{'20.':'Elias stellt von Kontrolliert auf Ausgewogen um.','44.':'Fonseca legt auf, Völkerding trifft. Es ist sein fünftes Tor im vierten Ligaspiel.','56.':'Büyükarslan und Wagner kommen für Fonseca und Lütke-Frie, in der 70. Minute Wengerowski und Bredol für Baiera und Baek.','76.':'Wengerowski ist seit sechs Minuten auf dem Platz und bereitet vor. Büyükarslan schießt sein erstes Ligator für Lohne.','83.':'Eilers ersetzt Düker, der vier Minuten vorher Gelb gesehen hat.'},
+    titel:{'20.':'Elias stellt um','56.':'Büyükarslan kommt ins Spiel','83.':'Eilers für die Schlussphase'},held:{'56.':'Oğuzcan Büyükarslan','83.':'Jonas Eilers'},
+    schluss:{titel:'Zwei Torschützen, drei Punkte',text:'Dedović bleibt ohne Gegentor, Fonseca wird Spieler des Spiels. Lohne ist Fünfter. In zwei Wochen geht es in der Liga zu Phönix Lübeck.'}
   }
 };

@@ -834,6 +834,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-08-07',erschienen:'Montag, 9. August 2027',blatt:'Lohner Sportbote',
+      titel:'Büyükarslan trifft, Lohne gewinnt wieder',
+      unterzeile:'2:0 gegen Lübeck: Völkerding legt vor der Pause vor, der eingewechselte Rechtsaußen erhöht',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne hat eine Woche nach der Niederlage in Hamburg wieder gewonnen. Der Aufsteiger schlug Lübeck am Samstag im Heinz-Dettmer-Stadion 2:0. Jakob Völkerding traf in der 44. Minute, Oğuzcan Büyükarslan in der 76.',
+        'Bis kurz vor der Pause hatte Lübeck die besseren Gelegenheiten. Dann bereitete Pedro Fonseca das 1:0 vor. Für Völkerding war es das fünfte Tor im vierten Ligaspiel. In der zweiten Halbzeit spielte Lohne sich die größeren Chancen heraus, eine davon hatte der eingewechselte Jonah Wagner.',
+        'In der 56. Minute machte Fonseca auf der rechten Seite Platz für Büyükarslan. Zwanzig Minuten später traf der Sommerzugang nach Vorlage von Malte Wengerowski, der erst sechs Minuten auf dem Platz stand. Es ist Büyükarslans erstes Ligator für Lohne. Die fünf Lohner Ligatore davor hatte alle Völkerding erzielt.',
+        'Marko Dedović kehrte ins Tor zurück und blieb zum zweiten Mal in dieser Ligasaison ohne Gegentor. Zum Spieler des Spiels wurde Fonseca gewählt. Lohne ist mit neun Punkten aus vier Spielen Fünfter, einen Punkt hinter Tabellenführer Drochtersen. Weiter geht es in der Liga am Samstag, dem 21. August, um 14 Uhr bei Phönix Lübeck.'
+      ],
+      daten:'Tore: 1:0 Völkerding (44., Vorlage Fonseca), 2:0 Büyükarslan (76., Vorlage Wengerowski). Schüsse: Lohne 17 (10 aufs Tor), Lübeck 14 (6). xG: 1,92 zu 1,28. Ballbesitz: je 50 Prozent. Ecken: 11 zu 7. Gelb: Johnson (26.), Düker (79.), Baytar (85.) für Lohne, Eilerts (48.), Marino (83.) für Lübeck.'
+    },
+    {
       datum:'2027-07-31',erschienen:'Montag, 2. August 2027',blatt:'Lohner Sportbote',
       titel:'Lohne verliert in der Nachspielzeit',
       unterzeile:'Blau-Weiß führt beim Hamburger SV II bis zur 84. Minute und unterliegt noch 1:2',
@@ -1324,6 +1336,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-08-07',datumText:'7. August 2027',kategorie:'Spiel',
+      titel:'Büyükarslans erstes Ligator',
+      text:'Lohne gewinnt 2:0 gegen Lübeck. Jakob Völkerding trifft vor der Pause, Oğuzcan Büyükarslan zwanzig Minuten nach seiner Einwechslung.',
+      link:'spielberichte.html#presse-2027-08-07'
+    },
     {
       datum:'2027-07-31',datumText:'31. Juli 2027',kategorie:'Spiel',
       titel:'Erste Niederlage in der Regionalliga',
