@@ -79,6 +79,60 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      "datum": "2027-08-07",
+      "datumText": "7. August 2027, abends",
+      "ort": "Lohne",
+      "titel": "Der Platz neben mir",
+      "text": [
+        "Als Oğuzcan das zweite Tor geschossen hat, habe ich mich zu Pedro umgedreht. Ich wollte sehen, ob er sich freut. Da stand er schon vor mir und ich hatte seinen Ellenbogen am Kinn.",
+        "Pedro hatte kurz vor der Pause Jakobs 1:0 vorbereitet. In der 56. habe ich ihn runtergenommen. Er hat sich neben mich gesetzt und gefragt, ob ich ihm sagen kann, was er falsch gemacht hat.",
+        "„Ich will Oğuzcan zwanzig, dreißig Minuten auf rechts sehen.“",
+        "„Ja, aber was habe ich falsch gemacht?“",
+        "Manchmal vergesse ich, wie sich das anfühlt. Bei Sparta konnte mir ein Trainer zehnmal erzählen, was er mit dem anderen vorhatte. Ich wollte wissen, warum ich draußen war.",
+        "Ich habe ihm gesagt, dass ich ihn gut fand. Nachher haben sie ihn zum Spieler des Spiels gewählt. Das hätte ich in der 56. natürlich gerne schon gewusst.",
+        "Beim Abendessen hat Nele mit dem Daumen über die Stelle an meinem Kinn gestrichen. Ich habe ihr die Geschichte erzählt. Später hat sie gefragt, ob ich heute anders antworten würde, wenn der Verein noch mal wegen meines Vertrags anruft.",
+        "„Ich würde immer noch sagen, dass es mir zu früh ist.“",
+        "„Und die Sache mit dem Klassenerhalt?“",
+        "Ich habe überlegt. Vor ein paar Wochen wusste ich wirklich nicht, ob wir das können. Heute haben wir neun Punkte aus vier Spielen. Und ich sitze hier und überlege, wie ich zwei gute Rechtsaußen in dieselbe Elf kriege.",
+        "„Ich glaube langsam, wir können das.“",
+        "„Das hast du im Juni noch anders gesagt.“",
+        "„Ja.“",
+        "Sie hat mir den letzten Rest Wein eingeschenkt. „Den Teil wollte ich hören.“"
+      ]
+    },
+    {
+      "datum": "2027-07-31",
+      "datumText": "31. Juli 2027, auf der Rückfahrt",
+      "ort": "Zwischen Hamburg und Lohne",
+      "titel": "Was ich Kai gesagt habe",
+      "text": [
+        "Ich habe Kai in der Kabine gesagt, er soll sich wegen der Chance keinen Kopf machen. Seit wir im Bus sitzen, habe ich sie mir viermal angesehen.",
+        "Beim vierten Mal hat Jürgen von der anderen Seite des Gangs gefragt, ob er diesmal drin war.",
+        "Ich habe den Laptop rübergeschoben. Wir haben uns die letzten Minuten noch mal zusammen angesehen. Bis zur 84. führen wir durch Jakobs Tor. Dann kriegen wir zwei. Den Ausgleich schießt einer, der nach der Pause reingekommen ist. Beide Vorlagen kommen von Einwechselspielern.",
+        "Jürgen wollte wissen, was ich nach dem Ausgleich von den Jungs wollte.",
+        "Ich wusste sofort, was ich ihm antworten wollte. Dann habe ich versucht, mich daran zu erinnern, was ich tatsächlich reingerufen habe. Ich kriege es nicht mehr zusammen.",
+        "Kai hat mir eben einen Kaffee mitgebracht. Er hat gefragt, ob ich ihm die Szene morgen schicken kann.",
+        "Kai habe ich eben gefragt, ob er vorne bei uns einen Kaffee möchte. Er hat mir einen mitgebracht.",
+        "„Aber bitte nur einmal, Trainer.“"
+      ]
+    },
+    {
+      "datum": "2027-07-23",
+      "datumText": "23. Juli 2027, kurz vor Mitternacht",
+      "ort": "Lohne",
+      "titel": "Schick mir die Tabelle",
+      "text": [
+        "Mein Vater wollte, dass ich ihm die Tabelle schicke. Ich habe ihm erklärt, dass wir Freitagabend haben und die anderen noch spielen.",
+        "„Ja, Elias. Deswegen hätte ich sie gerne heute.“",
+        "Jetzt hat er sie. Lohne ganz oben.",
+        "Vor sechs Tagen habe ich auf der Rückfahrt aus Oldenburg hier reingeschrieben, dass Seung-Heon noch Zeit braucht. Heute hat er dreizehn Minuten gebraucht. Den ersten legt er Jakob auf, den zweiten Ilias.",
+        "Ich habe Jakob hinterher gefragt, welchen von den beiden Pässen er lieber noch mal bekommen würde. Er hat sich die Schuhe ausgezogen und eine ganze Weile überlegt.",
+        "„Den von Seung-Heon. Dann kann Ilias mir den anderen immer noch geben.“",
+        "Zu Hause habe ich das Bild von der Tabelle noch mal aufgemacht. Wenn ich mit zwei Fingern die erste Zeile großziehe, sieht man unten die fehlenden Spiele nicht mehr.",
+        "Ich weiß jetzt, welches Bild mein Vater in der Familiengruppe verschickt hat."
+      ]
+    },
+    {
   "datum": "2027-07-17",
   "datumText": "17. Juli 2027, auf der Rückfahrt",
   "ort": "Zwischen Oldenburg und Lohne",
@@ -1337,16 +1391,40 @@ window.FM_KARRIERE={
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
     {
+      "datum": "2027-08-07",
+      "datumText": "7. August 2027",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Der Platz neben mir",
+      "text": "Beim 2:0 gegen Lübeck schaut Elias nach Büyükarslans Treffer zuerst zur Bank. Abends kommt Nele auf den Vertrag zurück.",
+      "link": "notizen.html#notiz-2027-08-07"
+    },
+    {
       datum:'2027-08-07',datumText:'7. August 2027',kategorie:'Spiel',
       titel:'Büyükarslans erstes Ligator',
       text:'Lohne gewinnt 2:0 gegen Lübeck. Jakob Völkerding trifft vor der Pause, Oğuzcan Büyükarslan zwanzig Minuten nach seiner Einwechslung.',
       link:'spielberichte.html#presse-2027-08-07'
     },
     {
+      "datum": "2027-07-31",
+      "datumText": "31. Juli 2027",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Was ich Kai gesagt habe",
+      "text": "Nach dem 1:2 beim HSV II geht Elias ein Satz aus der Kabine nach.",
+      "link": "notizen.html#notiz-2027-07-31"
+    },
+    {
       datum:'2027-07-31',datumText:'31. Juli 2027',kategorie:'Spiel',
       titel:'Erste Niederlage in der Regionalliga',
       text:'Lohne führt beim Hamburger SV II nach einem Tor von Jakob Völkerding bis zur 84. Minute und verliert in der Nachspielzeit 1:2.',
       link:'spielberichte.html#presse-2027-07-31'
+    },
+    {
+      "datum": "2027-07-23",
+      "datumText": "23. Juli 2027",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Schick mir die Tabelle",
+      "text": "Nach dem 2:1 gegen Norderstedt bekommt Elias eine Bitte aus Rotterdam.",
+      "link": "notizen.html#notiz-2027-07-23"
     },
     {
       datum:'2027-07-23',datumText:'23. Juli 2027',kategorie:'Spiel',
