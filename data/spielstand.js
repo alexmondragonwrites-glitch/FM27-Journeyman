@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "23. Juli 2027",
+ "stand": "31. Juli 2027",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
@@ -166,13 +166,24 @@ window.FM_SPIELSTAND={
     "ergebnis": "2:1",
     "ausgang": "S",
     "spieltag": 2,
-    "platz": 1,
+    "platz": 2,
     "vorher": false
    }
   ],
   "tabelle": [
    [
     1,
+    "Emden",
+    2,
+    2,
+    0,
+    0,
+    "3:1",
+    6,
+    false
+   ],
+   [
+    2,
     "Lohne",
     2,
     2,
@@ -183,74 +194,74 @@ window.FM_SPIELSTAND={
     true
    ],
    [
+    3,
+    "Werder Bremen II",
     2,
-    "Kiel II",
-    1,
-    1,
-    0,
-    0,
-    "3:0",
-    3,
-    false
-   ],
-   [
-    3,
-    "Drochtersen",
-    1,
-    1,
+    2,
     0,
     0,
     "3:1",
-    3,
+    6,
     false
    ],
    [
     4,
     "Phönix Lübeck",
+    2,
     1,
     1,
     0,
-    0,
-    "2:0",
-    3,
+    "4:2",
+    4,
     false
    ],
    [
     5,
-    "Emden",
+    "Drochtersen",
+    2,
     1,
     1,
     0,
-    0,
-    "2:1",
-    3,
+    "3:1",
+    4,
     false
    ],
    [
     6,
     "St Pauli II",
+    2,
     1,
     1,
     0,
-    0,
-    "2:1",
-    3,
+    "4:3",
+    4,
     false
    ],
    [
     7,
-    "Hamburger SV II",
-    1,
+    "Kiel II",
+    2,
     1,
     0,
-    0,
-    "2:1",
+    1,
+    "4:2",
     3,
     false
    ],
    [
     8,
-    "Werder Bremen II",
+    "Todesfelde",
+    2,
+    1,
+    0,
+    1,
+    "3:2",
+    3,
+    false
+   ],
+   [
+    9,
+    "SV Meppen",
     1,
     1,
     0,
@@ -260,14 +271,113 @@ window.FM_SPIELSTAND={
     false
    ],
    [
-    9,
+    10,
     "Jeddeloh",
-    1,
+    2,
     1,
     0,
-    0,
-    "1:0",
+    1,
+    "2:2",
     3,
+    false
+   ],
+   [
+    11,
+    "Hamburger SV II",
+    2,
+    1,
+    0,
+    1,
+    "2:2",
+    3,
+    false
+   ],
+   [
+    12,
+    "Schöningen",
+    2,
+    1,
+    0,
+    1,
+    "3:4",
+    3,
+    false
+   ],
+   [
+    13,
+    "VfB Oldenburg",
+    2,
+    0,
+    1,
+    1,
+    "1:2",
+    1,
+    false
+   ],
+   [
+    14,
+    "Hannover 96 II",
+    2,
+    0,
+    1,
+    1,
+    "1:2",
+    1,
+    false
+   ],
+   [
+    15,
+    "Weiche",
+    2,
+    0,
+    1,
+    1,
+    "0:2",
+    1,
+    false
+   ],
+   [
+    16,
+    "Wilhelmshaven",
+    1,
+    0,
+    0,
+    1,
+    "0:1",
+    0,
+    false
+   ],
+   [
+    17,
+    "Norderstedt",
+    2,
+    0,
+    0,
+    2,
+    "2:4",
+    0,
+    false
+   ],
+   [
+    18,
+    "Lübeck",
+    2,
+    0,
+    0,
+    2,
+    "1:4",
+    0,
+    false
+   ],
+   [
+    19,
+    "HSC Hannover",
+    2,
+    0,
+    0,
+    2,
+    "0:4",
+    0,
     false
    ]
   ],
@@ -459,7 +569,7 @@ window.FM_SPIELSTAND={
    [
     "Mikail Baytar",
     "LA",
-    21,
+    22,
     2,
     0,
     0
@@ -473,33 +583,9 @@ window.FM_SPIELSTAND={
     0
    ],
    [
-    "Anas Boukara",
-    "RA",
-    22,
-    0,
-    0,
-    0
-   ],
-   [
     "Boran-Firat Coskun",
     "RA",
     19,
-    0,
-    0,
-    0
-   ],
-   [
-    "Julien-Noah Kracht",
-    "RA",
-    23,
-    0,
-    0,
-    0
-   ],
-   [
-    "Maximilian Seemüller",
-    "RA, ST",
-    23,
     0,
     0,
     0
@@ -509,14 +595,6 @@ window.FM_SPIELSTAND={
     "RA",
     23,
     2,
-    0,
-    0
-   ],
-   [
-    "Pascal Moll",
-    "RA",
-    26,
-    0,
     0,
     0
    ],

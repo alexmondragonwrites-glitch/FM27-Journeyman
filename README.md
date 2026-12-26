@@ -6,7 +6,7 @@ Online: https://alexmondragonwrites-glitch.github.io/FM27-Journeyman/ (GitHub Pa
 
 | Datei | Inhalt |
 |---|---|
-| `index.html` | Start: Tabellenlage, letztes und nächstes Spiel, Weg durch die Tabelle, drei neueste Chronikeinträge |
+| `index.html` | Start: letztes Spiel mit Pressebild, nächstes Spiel und Bilanz, neuester Bericht, bester Torschütze, neueste Notiz, Weg der Karriere (`assets/startseite.js`, `assets/startseite.css`); im Sommer Countdown aus `assets/start.js` |
 | `saison.html` | Saison nach Auswahl (`?saison=2026-27` für abgeschlossene): Verlauf, Tabelle, Torjäger, Vorlagen, alle Spiele, Spielplan, Kader |
 | `spielberichte.html` | Spielberichte der Lokalpresse, der neueste offen |
 | `notizen.html` | Elias’ Notizen, die neueste offen |
@@ -59,7 +59,7 @@ Der Monitor liefert Stand, bestätigte Stationen mit Bilanz, Titel und die laufe
 stationen: [{verein: 'TuS Blau-Weiß Lohne', farben: {haupt: '…', dunkel: '…', tief: '…', hell: '…', licht: '…'}}]
 ```
 
-Titel, Einleitung und Felder der Startseite entstehen aus dem Spielstand, auch ohne Verein. Der Weg durch die Tabelle braucht `aktuell.verlauf` in `data/spielstand.js`, das der Monitor seit dem 22.12.2026 schreibt. Fehlt es, blendet die Seite die Kurve aus. Die Einleitung auf `trainer.html` und die Chronik ändern sich nicht von selbst, bei einem Wechsel von Hand anpassen.
+Die Startseite entsteht ganz aus Spielstand, Berichten und Notizen, auch ohne Verein. Fehlt zum letzten Spiel das Pressebild oder der Bericht, zeigt sie Flutlicht und lässt den Knopf weg. Der Weg durch die Tabelle auf `saison.html` braucht `aktuell.verlauf` in `data/spielstand.js`, das der Monitor seit dem 22.12.2026 schreibt. Fehlt es, blendet die Seite die Kurve aus. Die Einleitung auf `trainer.html` und die Chronik ändern sich nicht von selbst, bei einem Wechsel von Hand anpassen.
 
 Auf die Seite kommen nur Dossier, Angaben des Spielers und belegte Daten aus dem Spiel.
 
