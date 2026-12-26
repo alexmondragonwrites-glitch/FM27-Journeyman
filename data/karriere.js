@@ -80,6 +80,58 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      "datum": "2027-08-29",
+      "datumText": "29. August 2027, abends",
+      "ort": "Lohne",
+      "titel": "Sechs Stunden und achtundfünfzig Minuten",
+      "text": [
+        "Nele hat mich gebeten, die beiden Nachrichten von Nils noch mal aufzumachen. Sie wollte die Uhrzeiten wissen.",
+        "Um neun kam die Bestätigung, dass ich die internationale C-Lizenz bestanden habe. Um 15.58 Uhr hat Nils geschrieben, dass der Vorstand mir den Lehrgang für die internationale B genehmigt hat.",
+        "„Sechs Stunden und achtundfünfzig Minuten“, hat sie gesagt. „Und wie war dein Urlaub?“",
+        "Ich habe so gelacht, dass ich mir Kaffee über die Hose geschüttet habe.",
+        "Später habe ich ihr erzählt, wie viele von den Jungs mit unserem Training fürs taktische Defensivspiel unzufrieden sind. Es hat mich mehr getroffen, als ich vor Jürgen zugeben wollte. Ich hatte die Liste zweimal gelesen. Beim zweiten Mal habe ich nach den Namen gesucht, die fehlen.",
+        "„Und was sagen sie, wenn du sie fragst, was ihnen fehlt?“",
+        "Da musste ich ihr sagen, dass ich bisher nur mit Jürgen darüber gesprochen habe.",
+        "Für morgen habe ich mir aufgeschrieben, dass ich nach dem Training mit Christian und Jonas zusammensitze. Die beiden spielen hinten und werden mir schon sagen können, wo wir uns die Zeit sparen und wofür wir sie besser nutzen könnten.",
+        "Nele hat inzwischen den Tisch gedeckt. Auf meinem Teller lag ein kleiner Zettel.",
+        "„Herzlichen Glückwunsch zur C, Elias. Ich bin stolz auf dich.“",
+        "Den habe ich vorne in den Ordner für die B geheftet."
+      ]
+    },
+    {
+      "datum": "2027-08-28",
+      "datumText": "28. August 2027, nach dem Spiel",
+      "ort": "Heinz-Dettmer-Stadion, Lohne",
+      "titel": "Diesmal die ganze Tabelle",
+      "text": [
+        "Mein Vater hat heute die ganze Tabelle bekommen. Alle Mannschaften, alle Spalten. Ich habe sie ihm von mir aus geschickt.",
+        "Zur Halbzeit hätte ich gerne gewusst, was er zu dem Spiel sagt. Drochtersen hatte die besseren Chancen. Seung-Heon und Mikail hatten beide Gelb. Ich habe Luke und Leonard reingebracht und Jürgen gefragt, wie lange wir Rilind nach seiner Verletzung heute geben wollen.",
+        "In der 55. kam Jonah für ihn. In der 60. legt er Jakob einen auf. Ich drehe mich zur Bank, weil ich wissen will, wer von den Jungs da so laut „Endlich!“ brüllt. Zwei Minuten später macht Jakob das zweite. Wieder Jonah.",
+        "Als ich nach dem Spiel in die Kabine kam, saßen die beiden nebeneinander. Jakob hielt zwei Finger hoch.",
+        "„Ich weiß, Völki. Sieben in sechs Spielen.“",
+        "„Zwei Vorlagen, Trainer. Der hier.“",
+        "Jonah hatte noch die Schienbeinschoner an. Ich habe mich kurz zu ihnen gesetzt.",
+        "Marko hat jetzt in vier von sechs Spielen die Null gehalten. Vor einer Woche in Lübeck hatten wir zweimal Glück mit dem Aluminium. Heute haben wir dem Ersten der Regionalliga in der zweiten Hälfte das Spiel aus der Hand genommen.",
+        "Papa hat gerade geantwortet.",
+        "„Ich weiß. Ich hab sie schon.“"
+      ]
+    },
+    {
+      "datum": "2027-08-21",
+      "datumText": "21. August 2027, auf der Rückfahrt",
+      "ort": "Zwischen Lübeck und Lohne",
+      "titel": "Das Geräusch",
+      "text": [
+        "Das Geräusch hört man auf unserer Aufnahme kaum. Ich habe im Bus extra die Kopfhörer aufgesetzt. Auf dem Platz war es beide Male so laut, dass ich zusammengezuckt bin.",
+        "Ich habe Marko gefragt, ob er beim zweiten Mal wusste, dass der Ball ans Aluminium geht.",
+        "„Elias, ich hatte von uns beiden die schlechtere Aussicht.“",
+        "Er hat mir dann auf dem Bildschirm gezeigt, ab wann er den Ball überhaupt sehen konnte. Ich bin ein paar Sekunden zurückgegangen und habe versucht, aus seiner Höhe zwischen den Jungs durchzugucken. Das würde ich gern mal mit einer Kamera hinter seinem Tor aufnehmen.",
+        "Vorne hat Rilind gleich im ersten Spiel zurück das 1:0 vorbereitet. Oğuzcan trifft jetzt auch, wenn er von Anfang an spielt. Und als Ilias in der 79. das zweite macht, fällt mir auf, dass ich heute noch kein einziges Mal gedacht habe, Jakob müsste uns hier einen reinmachen.",
+        "Elf von unseren vierzehn Schüssen kamen aus der Distanz. Wenn ich am Montag nur die Abschlüsse zusammenschneide, sind wir mit der Besprechung schnell fertig. Ich will den Jungs zeigen, wann sie sich für den Schuss entschieden haben. Vielleicht sehen sie da einen Pass, den ich von draußen übersehen habe.",
+        "Wir sind Zweiter. Nächsten Samstag kommt der Erste zu uns. Ich habe eben nachgeschaut, wie viele Karten ich für meine Eltern noch kriegen kann."
+      ]
+    },
+    {
       "datum": "2027-08-07",
       "datumText": "7. August 2027, abends",
       "ort": "Lohne",
@@ -1416,16 +1468,40 @@ window.FM_KARRIERE={
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
     {
+      "datum": "2027-08-29",
+      "datumText": "29. August 2027",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Sechs Stunden und achtundfünfzig Minuten",
+      "text": "Nele rechnet nach, wie lange Elias zwischen zwei Lehrgängen frei hatte.",
+      "link": "notizen.html#notiz-2027-08-29"
+    },
+    {
       datum:'2027-08-29',datumText:'29. August 2027',kategorie:'Trainer',
       titel:'Elias besteht die internationale C-Lizenz',
       text:'Einen Tag nach dem Sprung an die Tabellenspitze bestätigt Sportdirektor Nils Schlüter den Abschluss des Lehrgangs, den Elias im Mai begonnen hat. Kurz darauf genehmigt der Vorstand auch den nächsten, jetzt lernt Elias für die internationale B-Lizenz.',
       link:'karriere.html#lizenzen'
     },
     {
+      "datum": "2027-08-28",
+      "datumText": "28. August 2027",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Diesmal die ganze Tabelle",
+      "text": "Sieben Minuten nach seiner Einwechslung hat Jonah Wagner zweimal für Jakob aufgelegt. Elias meldet sich in Rotterdam.",
+      "link": "notizen.html#notiz-2027-08-28"
+    },
+    {
       datum:'2027-08-28',datumText:'28. August 2027',kategorie:'Spiel',
       titel:'Lohne ist Tabellenführer',
       text:'Jakob Völkerding trifft beim 2:0 gegen Drochtersen innerhalb von zwei Minuten doppelt. Beide Tore bereitet der eingewechselte Jonah Wagner vor.',
       link:'spielberichte.html#presse-2027-08-28'
+    },
+    {
+      "datum": "2027-08-21",
+      "datumText": "21. August 2027",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Das Geräusch",
+      "text": "Nach dem 2:0 bei Phönix Lübeck will Elias von Marko wissen, was er bei den beiden Aluminiumtreffern gesehen hat.",
+      "link": "notizen.html#notiz-2027-08-21"
     },
     {
       datum:'2027-08-21',datumText:'21. August 2027',kategorie:'Spiel',
