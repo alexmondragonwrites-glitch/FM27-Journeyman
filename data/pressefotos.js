@@ -38,5 +38,6 @@ window.FM_PRESSEFOTOS={
  "2027-07-01": "Die acht Zugänge im Lohner Trikot.",
  "2027-07-09": "Unterschrieben bis 2030: Oğuzcan Büyükarslan.",
  "2027-07-17": "11. Minute: Jakob Völkerding trifft zum 0:1.",
- "2027-07-23": "13. Minute: Jakob Völkerding trifft zum 1:0."
+ "2027-07-23": "13. Minute: Jakob Völkerding trifft zum 1:0.",
+ "2027-07-31": "41. Minute: Jakob Völkerding trifft zum 0:1."
 };

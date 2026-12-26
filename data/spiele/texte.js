@@ -267,5 +267,12 @@ window.FM_SPIELTEXTE={
     texte:{'13.V':'Kurz vor dem ersten Tor stellt Elias von Kontrolliert auf Ausgewogen um.','13.':'Baek legt auf, Völkerding trifft.','31.':'Diesmal kommt die Vorlage von Splinter. Es ist Völkerdings drittes Tor im zweiten Ligaspiel.','Pause':'Wengerowski hat Gelb gesehen und bleibt draußen. Für Baiera ist es das erste Ligaspiel in Lohne. In der 52. Minute kommen auch Fonseca und Lütke-Frie.','60.':'Krüger verkürzt nach Vorlage von Ghubasaryan.','67.':'Thoben löst Neziri auf der Sechs ab, Baytar kommt für die letzten Minuten.'},
     titel:{'13.V':'Elias stellt um','Pause':'Baiera kommt zur Pause','67.':'Frische Beine für den Schluss'},held:{'Pause':'Drew Baiera','67.':'Nico Thoben'},
     schluss:{titel:'Zwei Spiele, sechs Punkte',text:'Völkerding trifft doppelt, und Lohne steht vorerst an der Spitze. In acht Tagen geht es zum Hamburger SV II.'}
+  },
+  '2027-07-31':{
+    kopf:'Samstagnachmittag in Eimsbüttel',
+    unterzeile:'Lohne fährt mit sechs Punkten zum Hamburger SV II. Thoben beginnt auf der Sechs für den verletzten Neziri, Flick steht im Tor.',
+    texte:{'41.':'Splinter legt auf, Völkerding trifft. Es ist sein viertes Tor im dritten Ligaspiel.','55.':'Westerhoff und Wagner kommen für Baek und Lütke-Frie, zwölf Minuten später Bredol für Baytar.','84.':'Çakallıoğlu bereitet vor, von Diczelski gleicht aus. Beide wurden eingewechselt.','84.W':'Baiera ersetzt Wengerowski. Coskun kommt für Büyükarslan zu seinem ersten Ligaeinsatz für Lohne.','90.+1':'Medaiyese ist seit fünf Minuten auf dem Platz und legt für Frenzel auf.','90.+2':'Elias stellt auf Kontrolliert. Es bleiben nur noch wenige Minuten.'},
+    titel:{'55.':'Westerhoff kommt ins Spiel','84.W':'Coskuns erster Ligaeinsatz','90.+2':'Elias stellt noch einmal um'},held:{'55.':'Kai Westerhoff','84.W':'Boran-Firat Coskun'},
+    schluss:{titel:'Verloren in der Nachspielzeit',text:'Bis zur 84. Minute führt Lohne, am Ende gewinnt Hamburg 2:1. Splinter wird Spieler des Spiels. Am Samstag kommt Lübeck nach Lohne.'}
   }
 };

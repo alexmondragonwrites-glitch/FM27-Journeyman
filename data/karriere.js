@@ -834,6 +834,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-07-31',erschienen:'Montag, 2. August 2027',blatt:'Lohner Sportbote',
+      titel:'Lohne verliert in der Nachspielzeit',
+      unterzeile:'Blau-Weiß führt beim Hamburger SV II bis zur 84. Minute und unterliegt noch 1:2',
+      text:[
+        'HAMBURG. TuS Blau-Weiß Lohne hat das erste Spiel in dieser Regionalligasaison verloren. Beim Hamburger SV II führte der Aufsteiger am Samstag bis zur 84. Minute, am Ende stand es 1:2. Jakob Völkerding hatte Lohne in der 41. Minute nach Vorlage von Ilias Splinter in Führung gebracht. Es war sein viertes Tor im dritten Ligaspiel, alle vier Lohner Treffer der Saison gehen auf sein Konto.',
+        'Die Hamburger hatten im Sportpark Eimsbüttel mehr Ballbesitz und mehr Abschlüsse. Lohne hielt die Führung lange und kam in der Schlussphase durch den eingewechselten Kai Westerhoff noch zu einer großen Chance. Dann glich Jannes von Diczelski aus, die Vorlage gab Berk Çakallıoğlu. In der ersten Minute der Nachspielzeit bereitete Olamide Medaiyese das 2:1 durch Joonas Frenzel vor. Von Diczelski, Çakallıoğlu und Medaiyese waren erst nach der Pause gekommen.',
+        'Trainer Elias van der Meer musste auf der Sechs umbauen. Rilind Neziri hatte sich in der Woche vor dem Spiel verletzt, für ihn begann Nico Thoben. Im Tor stand zum ersten Mal in dieser Ligasaison Daniel Flick. Boran-Firat Coskun kam in der 84. Minute zu seinem ersten Ligaeinsatz für Lohne. Zum Spieler des Spiels wurde trotz der Niederlage Splinter gewählt.',
+        'Lohne ist mit sechs Punkten aus drei Spielen Achter, punkt- und torgleich mit den siebtplatzierten Hamburgern. An der Spitze steht Werder Bremen II mit neun Punkten. Am Samstag, dem 7. August, kommt um 14 Uhr Lübeck nach Lohne.'
+      ],
+      daten:'Tore: 0:1 Völkerding (41., Vorlage Splinter), 1:1 von Diczelski (84., Vorlage Çakallıoğlu), 2:1 Frenzel (90.+1, Vorlage Medaiyese). Schüsse: Hamburg 15 (8 aufs Tor), Lohne 11 (5). xG: 2,02 zu 1,68. Ballbesitz: Hamburg 56 Prozent, Lohne 44 Prozent. Ecken: 7 zu 6. Gelb: Bissi-Mouelle (37.), Migalić (45.), Agyekum (73.) für Hamburg, Lütke-Frie (26.) für Lohne.'
+    },
+    {
       datum:'2027-07-23',erschienen:'Samstag, 24. Juli 2027',blatt:'Lohner Sportbote',
       titel:'Völkerding trifft zweimal, Lohne steht oben',
       unterzeile:'Blau-Weiß gewinnt das erste Heimspiel der Regionalligasaison 2:1 gegen Norderstedt',
@@ -1312,6 +1324,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-07-31',datumText:'31. Juli 2027',kategorie:'Spiel',
+      titel:'Erste Niederlage in der Regionalliga',
+      text:'Lohne führt beim Hamburger SV II nach einem Tor von Jakob Völkerding bis zur 84. Minute und verliert in der Nachspielzeit 1:2.',
+      link:'spielberichte.html#presse-2027-07-31'
+    },
     {
       datum:'2027-07-23',datumText:'23. Juli 2027',kategorie:'Spiel',
       titel:'Zweites Spiel, zweiter Sieg',
