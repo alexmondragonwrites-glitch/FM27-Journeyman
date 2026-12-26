@@ -25,10 +25,25 @@
   function navigation(){
     const nav=$('.main-nav');
     if(!nav)return;
-    const aktivSeite={'wohnung.html':'privatleben.html','stadt.html':'karriere.html','rueckblick-2026-27.html':'saison.html','wintertelefonate.html':'karriere.html','wintertransfers.html':'karriere.html','toennies-abschied.html':'karriere.html','trophaeen.html':'karriere.html'}[seite]||seite;
+    /* Fünf Punkte, zwei davon mit einer zweiten Zeile. Zur Startseite führt das Logo. */
+    const menue=[['saison.html','Saison'],['dossier.html','Mannschaft'],
+      ['spielberichte.html','Berichte',[['spielberichte.html','Spielberichte'],['notizen.html','Notizen']]],
+      ['karriere.html','Karriere'],
+      ['trainer.html','Elias',[['trainer.html','Trainer'],['privatleben.html','Privatleben']]]];
+    const aktivSeite={'spiel.html':'spielberichte.html','wohnung.html':'privatleben.html','stadt.html':'karriere.html','rueckblick-2026-27.html':'saison.html','wintertelefonate.html':'karriere.html','wintertransfers.html':'karriere.html','toennies-abschied.html':'karriere.html','trophaeen.html':'karriere.html'}[seite]||seite;
+    const punkt=(href,name,aktiv)=>`<a href="${href}"${aktiv?` class="active" aria-current="${href===seite?'page':'true'}"`:''}>${name}</a>`;
+    const gruppe=menue.find(([href,,unter])=>href===aktivSeite||unter?.some(u=>u[0]===aktivSeite));
     nav.setAttribute('aria-label','Hauptnavigation');
-    nav.innerHTML=[['index.html','Start'],['saison.html','Saison'],['dossier.html','Mannschaft'],['spielberichte.html','Spielberichte'],['notizen.html','Notizen'],['karriere.html','Karriere'],['trainer.html','Trainer'],['privatleben.html','Privatleben']]
-      .map(([href,name])=>`<a href="${href}"${href===aktivSeite?' class="active"':''}${href===seite?' aria-current="page"':''}>${name}</a>`).join('');
+    nav.innerHTML=menue.map(m=>punkt(m[0],m[1],m===gruppe)).join('');
+    /* Die zweite Zeile steht nur auf den Seiten, die in ihr vorkommen */
+    if(gruppe?.[2]?.some(u=>u[0]===seite)){
+      const unter=document.createElement('nav');
+      unter.className='unter-nav';unter.setAttribute('aria-label',gruppe[1]);
+      unter.innerHTML=gruppe[2].map(u=>punkt(u[0],u[1],u[0]===seite)).join('');
+      nav.closest('header').after(unter);
+    }
+    const logo=$('.club-brand');
+    if(logo)logo.title='Zur Startseite';
     const suche=document.createElement('button');
     suche.type='button';suche.className='such-knopf';suche.title='Suche (Taste /)';
     suche.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>Suche';
@@ -47,8 +62,6 @@
       const tippt=e.target.closest?.('input,textarea,select,[contenteditable]');
       if((e.key==='/'&&!tippt&&!e.ctrlKey&&!e.altKey&&!e.metaKey)||(e.key.toLowerCase()==='k'&&(e.ctrlKey||e.metaKey))){e.preventDefault();oeffne();}
     });
-    const aktiv=$('.active',nav);
-    if(aktiv)nav.scrollLeft=aktiv.offsetLeft-nav.offsetLeft-60;
   }
 
   /* Ergänzt karriere.js um das, was der Monitor aus dem Spielstand gelesen hat. Eigene Einträge haben Vorrang. */
