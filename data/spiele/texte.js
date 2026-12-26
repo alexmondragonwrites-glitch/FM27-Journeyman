@@ -281,5 +281,12 @@ window.FM_SPIELTEXTE={
     texte:{'20.':'Elias stellt von Kontrolliert auf Ausgewogen um.','44.':'Fonseca legt auf, Völkerding trifft. Es ist sein fünftes Tor im vierten Ligaspiel.','56.':'Büyükarslan und Wagner kommen für Fonseca und Lütke-Frie, in der 70. Minute Wengerowski und Bredol für Baiera und Baek.','76.':'Wengerowski ist seit sechs Minuten auf dem Platz und bereitet vor. Büyükarslan schießt sein erstes Ligator für Lohne.','83.':'Eilers ersetzt Düker, der vier Minuten vorher Gelb gesehen hat.'},
     titel:{'20.':'Elias stellt um','56.':'Büyükarslan kommt ins Spiel','83.':'Eilers für die Schlussphase'},held:{'56.':'Oğuzcan Büyükarslan','83.':'Jonas Eilers'},
     schluss:{titel:'Zwei Torschützen, drei Punkte',text:'Dedović bleibt ohne Gegentor, Fonseca wird Spieler des Spiels. Lohne ist Fünfter. In zwei Wochen geht es in der Liga zu Phönix Lübeck.'}
+  },
+  '2027-08-21':{
+    kopf:'Samstagnachmittag in Lübeck',
+    unterzeile:'Lohne ist Fünfter, Phönix Achter. Neziri steht nach seiner Verletzung wieder in der Startelf, Büyükarslan beginnt auf der rechten Seite.',
+    texte:{'37.':'Neziri legt auf, Büyükarslan trifft im zweiten Ligaspiel nacheinander.','69.':'Bodnar kommt für Baytar, der seit der 15. Minute Gelb hat. Sechs Minuten später löst Wagner Neziri ab.','79.':'Splinter erhöht. Es ist sein erstes Tor in der Regionalliga.','86.':'Fonseca, Bredol und Westendorf kommen für die letzten Minuten.'},
+    titel:{'69.':'Bodnar kommt für Baytar','86.':'Drei Wechsel auf einmal'},held:{'69.':'Luke Bodnar','86.':'Pedro Fonseca'},
+    schluss:{titel:'Platz zwei',text:'Phönix trifft zweimal Aluminium, Dedović bleibt ohne Gegentor. Am Samstag kommt Tabellenführer Drochtersen nach Lohne.'}
   }
 };

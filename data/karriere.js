@@ -888,6 +888,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-08-21',erschienen:'Montag, 23. August 2027',blatt:'Lohner Sportbote',
+      titel:'Lohne ist Zweiter, jetzt kommt der Erste',
+      unterzeile:'Büyükarslan und Splinter treffen beim 2:0 bei Phönix Lübeck, das zweimal Aluminium trifft',
+      text:[
+        'LÜBECK. TuS Blau-Weiß Lohne hat auch das zweite Spiel gegen eine Lübecker Mannschaft 2:0 gewonnen. Zwei Wochen nach dem Heimsieg gegen Lübeck traf der Aufsteiger am Samstag bei Phönix durch Oğuzcan Büyükarslan in der 37. und Ilias Splinter in der 79. Minute.',
+        'Es war enger, als das Ergebnis aussieht. Lohne hatte mehr Ballbesitz und mehr Abschlüsse, elf der vierzehn Schüsse kamen aber aus der Distanz. Phönix hatte die besseren Chancen und traf zweimal Aluminium. Marko Dedović blieb zum dritten Mal in dieser Ligasaison ohne Gegentor.',
+        'Rilind Neziri stand nach seiner Verletzung wieder in der Startelf und spielte im linken Mittelfeld vor Nico Thoben. Er bereitete das 1:0 vor. Büyükarslan begann diesmal auf der rechten Seite und traf im zweiten Ligaspiel nacheinander. Für Splinter war es das erste Ligator der Saison. Nach Jakob Völkerding und Büyükarslan ist er der dritte Lohner Torschütze in der Regionalliga.',
+        'Mit zwölf Punkten aus fünf Spielen ist Lohne Zweiter. Davor steht nur noch Drochtersen mit 13 Punkten, und genau dieser Gegner kommt am Samstag, dem 28. August, um 14 Uhr nach Lohne.'
+      ],
+      daten:'Tore: 0:1 Büyükarslan (37., Vorlage Neziri), 0:2 Splinter (79.). Schüsse: Phönix 12 (5 aufs Tor), Lohne 14 (7). xG: 1,64 zu 0,56. Aluminium: 2 zu 0. Ballbesitz: Phönix 46 Prozent, Lohne 54 Prozent. Ecken: 3 zu 6. Gelb: Haritonov (17.) für Phönix, Baytar (15.), Wengerowski (23.), Düker (89.) für Lohne.'
+    },
+    {
       datum:'2027-08-07',erschienen:'Montag, 9. August 2027',blatt:'Lohner Sportbote',
       titel:'Büyükarslan trifft, Lohne gewinnt wieder',
       unterzeile:'2:0 gegen Lübeck: Völkerding legt vor der Pause vor, der eingewechselte Rechtsaußen erhöht',
@@ -1390,6 +1402,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-08-21',datumText:'21. August 2027',kategorie:'Spiel',
+      titel:'Lohne ist Zweiter',
+      text:'Oğuzcan Büyükarslan und Ilias Splinter treffen beim 2:0 bei Phönix Lübeck. Eine Woche später kommt Tabellenführer Drochtersen nach Lohne.',
+      link:'spielberichte.html#presse-2027-08-21'
+    },
     {
       "datum": "2027-08-07",
       "datumText": "7. August 2027",
