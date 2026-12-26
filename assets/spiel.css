@@ -38,7 +38,7 @@
 .sp-elf h3 small{font-weight:500;color:#b9cbe0;margin-left:4px}
 .sp-elf ol{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:.84rem;line-height:1.3}
 .sp-elf li{display:grid;grid-template-columns:1fr}
-.sp-elf li span{display:block;font-size:.7rem;color:#a9bbcf}
+.sp-elf li span{display:block;font-size:.8125rem;color:#a9bbcf}
 .sp-elf li b{font-weight:600}
 .sp-kapitel.elf .sp-karte{width:min(430px,100%)}
 @media(max-height:900px) and (min-width:761px){.sp-elf ol{gap:2px;font-size:.8rem}.sp-kapitel.elf{padding-top:78px}.sp-kapitel.elf .sp-karte{padding:20px 24px}}
@@ -129,7 +129,7 @@
   .sp-stand{justify-content:center;font-size:.88rem}.sp-stand b{font-size:1.2rem}
   #sp-namen span{font-size:.7rem;padding:2px 6px}#sp-namen .haupt,#sp-namen .rot{font-size:.88rem}
   .sp-elf{gap:14px}.sp-elf ol{font-size:.78rem;gap:3px}
-  .sp-elf li{display:flex;gap:6px}.sp-elf li span{width:46px;flex:none}
+  .sp-elf li{display:flex;gap:4px}.sp-elf li span{width:50px;flex:none;font-size:.75rem}
   .sp-paarung{flex-direction:column;gap:0;font-size:clamp(2.7rem,14vw,5rem)}
 }
 @media(max-width:760px){

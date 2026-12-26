@@ -229,9 +229,12 @@ a.fieber-spiel:hover .fieber-stand{text-decoration:underline;text-underline-offs
 .saisonwahl a[aria-current]{border-color:#fff;color:#fff}
 .saisonwahl strong{display:block;font-size:1.7rem;line-height:1.15;letter-spacing:-.035em}
 #saison section{min-width:0}
-#saison .saison-raster{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:44px;margin-bottom:52px}
+#saison .saison-raster{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:44px;margin-bottom:0}
 #saison .saison-spalte{gap:44px}
-#saison .saison-raster:last-child{margin-bottom:0}
+#saison>*+section{margin-top:52px}
+.spiele-paar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:start}
+.spiele-paar .career-table{table-layout:fixed}
+.spiele-paar th:first-child{width:5rem}.spiele-paar th:nth-child(3){width:7rem}.spiele-paar th:nth-child(4){width:4.4rem}
 .section-head.klein{margin-bottom:16px}
 .section-head.klein h2{margin:0;font-size:1.75rem;letter-spacing:-.03em;line-height:1.1}
 #saison .career-table td{padding:9px 10px}
@@ -248,11 +251,18 @@ a.fieber-spiel:hover .fieber-stand{text-decoration:underline;text-underline-offs
 .balken-bahn{display:flex;align-items:center;gap:9px}
 .balken-bahn i{height:14px;width:calc((100% - 2.6em)*var(--anteil));min-width:4px;border-radius:0 4px 4px 0;background:var(--blue)}
 .balken-bahn strong{font-size:1.05rem;line-height:1}
-@media(max-width:1000px){#saison .saison-raster{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:1001px){#saison .kader th{width:12%}#saison .kader th:first-child{width:32%}#saison .kader th:nth-child(2){width:20%}}
+@media(max-width:1000px){
+  #saison .saison-raster,.spiele-paar{grid-template-columns:minmax(0,1fr)}
+  .spiele-paar{gap:0}
+  /* Die zweite Hälfte schließt an, ihr Tabellenkopf bleibt nur für Vorlesegeräte */
+  #saison .spiele-paar>*+* .career-table th{height:0;padding-block:0;border:0;font-size:0;line-height:0}
+}
 @media(max-width:560px){
   #saison .liga :is(th,td):is(:nth-child(4),:nth-child(5),:nth-child(6)){display:none}
   #saison .kader :is(th,td):nth-child(3){display:none}
   #saison .career-table :is(th,td){padding:9px 7px}
+  .spiele-paar th:first-child{width:4.1rem}.spiele-paar th:nth-child(3){width:5.6rem}.spiele-paar th:nth-child(4){width:3.6rem}
   .balken li{grid-template-columns:minmax(0,9.5em) minmax(0,1fr)}
   .balken{padding:16px}
   .fieber{grid-template-columns:36px minmax(0,1fr);padding:16px 12px 12px 6px}
@@ -305,3 +315,10 @@ a.fieber-spiel:hover .fieber-stand{text-decoration:underline;text-underline-offs
 @media(max-width:900px){.such-knopf{position:absolute;top:10px;right:clamp(18px,4vw,72px);margin:0}}
 @media(min-width:901px){.such-knopf{margin-left:12px}}
 @media(max-width:350px){.such-knopf{justify-content:flex-end;width:44px;font-size:0}.club-brand{gap:8px}.club-brand strong{letter-spacing:.04em}}
+
+/* Kleinste Schrift auf allen Seiten: 13 px. Großbuchstaben dafür enger gesetzt, damit die Beschriftungen nicht breiter werden als nötig */
+.utility-bar,.club-brand small,.kicker,.button,.page-hero-badge span,.hero-score span,.quick-stats span,.profile-facts span,.metric-grid span,.identity-grid span,.profile-record-strip span,.fact-list dt,.portrait figcaption span,.focus-card span,.story-cards span,.trait-pill,.source-chip,.status-badge,.story-label,.backlink,.spielfigur figcaption,.szene-wahl button,.marke,.zeit-art,.fieber-achse,.fieber-achse .fieber-titel,.fieber .beginn-text,.fieber-monat,.doc-nav a,.honour-year h3,.career-story p:before,.career-table th,.data-table th,.season-table th,footer strong,footer span{font-size:.8125rem}
+.kicker{letter-spacing:.1em}
+.utility-bar,.club-brand small,.page-hero-badge span,.hero-score span,.quick-stats span,.profile-facts span,.metric-grid span,.identity-grid span,.fact-list dt,.portrait figcaption span,.story-cards span,.story-label,.status-badge,.career-table th,.data-table th,.season-table th{letter-spacing:.045em}
+/* Am Handy Tabellenköpfe in normaler Schreibweise, sonst werden die Spalten breiter als der Schirm */
+@media(max-width:560px){.career-table th,.data-table th,.season-table th{text-transform:none;letter-spacing:0}#saison .kader :is(th,td){padding-inline:5px}}

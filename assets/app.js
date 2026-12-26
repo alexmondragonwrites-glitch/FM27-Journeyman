@@ -219,12 +219,20 @@
     const tore=a.kader?.some(z=>z[4])?`<section>${kopf('Torjäger','Tore in Pflichtspielen')}${rangliste(a.kader.map(z=>[z[0],zusatz(z),z[4]]))}</section>`:'';
     const vorlagen=a.kader?.some(z=>z[5])?`<section>${kopf('Vorlagen','Direkt vor dem Tor')}${rangliste(a.kader.map(z=>[z[0],zusatz(z),z[5]]))}</section>`:'';
     const naechste=a.naechste?.length?`<section>${kopf('Nächste Spiele','Spielplan')}${raster(['Datum','Gegner','Platz'],a.naechste.map(s=>[esc(tagMonat(s.datum,true)),gegner(s),esc(s.wettbewerb===a.liga&&platzVon(s.gegner)||'–')]),'spielplan')}</section>`:'';
-    const alle=spiele.length?`<section>${kopf(a.verlauf?'Alle Spiele':'Letzte Spiele','Ergebnisse')}${raster(['Datum','Gegner','Ergebnis',...(a.verlauf?['Platz']:[])],[...spiele].reverse().map(s=>[esc(tagMonat(s.datum,true)),gegner(s),ergebnis(s,bericht(s)),...(a.verlauf?[esc(s.platz?s.platz+'.':'–')]:[])]),'spielplan')}</section>`:'';
+    /* Lange Spiellisten stehen am Rechner in zwei Hälften nebeneinander, am Handy untereinander */
+    const haelften=(koepfe,zeilen)=>{
+      if(zeilen.length<=8)return raster(koepfe,zeilen,'spielplan');
+      const halb=Math.ceil(zeilen.length/2);
+      return `<div class="spiele-paar">${raster(koepfe,zeilen.slice(0,halb),'spielplan')}${raster(koepfe,zeilen.slice(halb),'spielplan')}</div>`;
+    };
+    const alle=spiele.length?`<section>${kopf(a.verlauf?'Alle Spiele':'Letzte Spiele','Ergebnisse')}${haelften(['Datum','Gegner','Ergebnis',...(a.verlauf?['Platz']:[])],[...spiele].reverse().map(s=>[esc(tagMonat(s.datum,true)),gegner(s),ergebnis(s,bericht(s)),...(a.verlauf?[esc(s.platz?s.platz+'.':'–')]:[])]))}</section>`:'';
     const vorher=a.verlauf&&!a.verlauf.length&&!a.tabelle,spalten=['Name','Position','Alter','Spiele','Tore','Vorlagen'];
     const kader=a.kader?.length?`<section>${kopf('Kader',gewaehlt?'Alle mit Einsatz in einem Pflichtspiel':'Erste Mannschaft')}${tabelle(vorher?spalten.slice(0,3):spalten,a.kader,{fett:0,klasse:'kader'})}</section>`:'';
     const neueste=[...spiele].reverse();
     const tests=vorher&&neueste.some(s=>s.wettbewerb==='Testspiel')?`<section>${kopf('Testspiele','Ergebnisse')}${raster(['Datum','Gegner','Ergebnis'],neueste.filter(s=>s.wettbewerb==='Testspiel').map(s=>[esc(tagMonat(s.datum,true)),gegner(s),ergebnis(s,bericht(s))]),'spielplan')}</section>`:'';
-    el.innerHTML=vorher?`<div class="saison-raster">${kader}<div class="saison-spalte">${naechste.replace('<th scope="col">Platz</th>','').replace(/<td>–<\/td>/g,'')}${tests}</div></div>`:`<div class="saison-raster">${liga}<div class="saison-spalte">${tore}${vorlagen}</div></div><div class="saison-raster">${alle}<div class="saison-spalte">${naechste}${kader}</div></div>`;
+    const spalte=(...teile)=>`<div class="saison-spalte">${teile.join('')}</div>`;
+    const oben=vorher?naechste.replace('<th scope="col">Platz</th>','').replace(/<td>–<\/td>/g,'')+tests:liga?liga+spalte(tore,vorlagen,naechste):spalte(tore,vorlagen)+spalte(naechste);
+    el.innerHTML=`<div class="saison-raster">${oben}</div>${vorher?'':alle}${kader}`;
     // Namen im Kader führen zum Dossier, wenn es eines gibt
     el.querySelectorAll('.kader tbody tr td:first-child b').forEach(b=>{const zu=window.FM_DOSSIER?.(b.textContent);if(zu)b.innerHTML=`<a href="${zu}">${esc(b.textContent)}</a>`;});
   }

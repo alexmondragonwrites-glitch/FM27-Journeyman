@@ -44,7 +44,7 @@
 /* Gemeinsame Teile der Grafiken */
 .rb svg{display:block;max-width:100%;overflow:visible;font-family:inherit}
 .rb svg text{fill:var(--text)}
-.rb svg .achse{fill:var(--leise);font-size:12.5px;font-variant-numeric:tabular-nums}
+.rb svg .achse{fill:var(--leise);font-size:13px;font-variant-numeric:tabular-nums}
 .rb svg .notiz{fill:var(--leise);font-size:13px;font-weight:700}
 .rb svg .gitter{stroke:var(--gitter);stroke-width:1}
 .rb svg .fang{fill:transparent;stroke:none}
