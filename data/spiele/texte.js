@@ -308,5 +308,11 @@ window.FM_SPIELTEXTE={
     unterzeile:'Lohne ist Erster, Meppen Sechster mit einem Spiel weniger. Elias beginnt mit Baiera, Bodnar und Westerhoff.',
     texte:{'11.':'Elias stellt auf Kontrolliert um.','20.':'Zurück auf Ausgewogen.','27.':'Splinter legt auf, Westerhoff trifft zum ersten Mal in dieser Ligasaison.','38.':'Brechmann bereitet vor, Güler gleicht aus.','43.':'Meppen macht Druck. Elias stellt auf Vorsichtig um.','52.':'Neziri und Baytar kommen für Thoben und Bodnar.','59.':'Düker sieht seine fünfte Gelbe Karte in dieser Ligasaison.','62.':'Eilers ersetzt Düker, Lütke-Frie kommt für Wagner.','82.':'Fonseca löst Büyükarslan ab.','89.':'Pledl legt auf, Akono trifft zum 1:2.'},
     schluss:{titel:'Meppen gewinnt spät',text:'Dedović hat 13 Schüsse gehalten. Lohne ist mit 18 Punkten Zweiter, einen Punkt hinter Emden.'}
+  },
+  '2027-09-18':{
+    kopf:'Flick steht im Tor',
+    unterzeile:'Dedović war unter der Woche angeschlagen, Düker ist gesperrt. Daniel Flick und Nicolas Fenski rücken beim Tabellenletzten in die Elf.',
+    texte:{'5.':'Elias stellt früh auf Kontrolliert um.','13.':'Büyükarslan legt auf, Wagner trifft.','37.':'Elias geht zurück auf Ausgewogen.','55.':'Neziri kommt für Thoben, der seit der 17. Minute Gelb hat.','64.':'Lütke-Frie und Fonseca kommen für Wagner und Büyükarslan.','67.':'Baar lenkt den Ball ins eigene Tor.','77.':'Eilers und Cannizzaro kommen für Fenski und Völkerding.'},
+    schluss:{titel:'Zu null in Hannover',text:'Flick hält alle vier Schüsse, die auf sein Tor kommen. Lohne hat 21 Punkte, einen weniger als Emden.'}
   }
 };

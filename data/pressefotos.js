@@ -44,5 +44,6 @@ window.FM_PRESSEFOTOS={
  "2027-08-21": "79. Minute: Ilias Splinter trifft zum 0:2.",
  "2027-08-28": "60. Minute: Jakob Völkerding trifft zum 1:0.",
  "2027-09-04": "21. Minute: Jonah Wagner trifft zum 0:1.",
- "2027-09-11": "27. Minute: Kai Westerhoff trifft zum 1:0."
+ "2027-09-11": "27. Minute: Kai Westerhoff trifft zum 1:0.",
+ "2027-09-18": "13. Minute: Jonah Wagner trifft zum 0:1."
 };

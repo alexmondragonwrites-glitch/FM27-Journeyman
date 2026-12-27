@@ -941,6 +941,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-09-18',erschienen:'Montag, 20. September 2027',blatt:'Lohner Sportbote',
+      titel:'Wagner trifft wieder, Flick hält die Null',
+      unterzeile:'Lohne gewinnt 2:0 beim HSC Hannover und bleibt Tabellenführer Emden auf den Fersen',
+      text:[
+        'HANNOVER. TuS Blau-Weiß Lohne hat eine Woche nach der Niederlage gegen Meppen wieder gewonnen. In der VW-Podbi-Arena setzte sich der Aufsteiger am Samstag 2:0 beim HSC Hannover durch. Jonah Wagner traf in der 13. Minute nach Vorlage von Oğuzcan Büyükarslan. In der 67. Minute lenkte Leander Baar den Ball ins eigene Tor.',
+        'Im Lohner Tor stand Daniel Flick, Marko Dedović war unter der Woche angeschlagen. Der 16-Jährige wehrte alle vier Schüsse ab, die auf sein Tor kamen. In seinem vierten Ligaspiel für die erste Mannschaft blieb er zum dritten Mal ohne Gegentor.',
+        'Lohne hatte mehr vom Spiel und kam auf 15 Schüsse, Hannover auf sechs. Kurz vor der Pause vergab Jakob Völkerding einen Elfmeter. Wagner, der zum Spieler des Spiels gewählt wurde, war in den vergangenen vier Ligaspielen an vier Toren direkt beteiligt. In der Innenverteidigung vertrat Nicolas Fenski den gesperrten Christian Düker.',
+        'Emden führt die Tabelle mit 22 Punkten an, Lohne folgt mit 21. Dahinter stehen Werder Bremen II und Drochtersen mit je 19. Der HSC Hannover bleibt Letzter und wartet weiter auf den ersten Sieg. Am Samstag, dem 25. September, empfängt Blau-Weiß um 14 Uhr Schöningen.'
+      ],
+      daten:'Tore: 0:1 Wagner (13., Vorlage Büyükarslan), 0:2 Baar (67., Eigentor). Besonderes: Völkerding (Lohne) vergibt Elfmeter (44.). Schüsse: HSC Hannover 6 (4 aufs Tor), Lohne 15 (6). xG: 0,58 zu 1,67. Großchancen: 1 zu 1. Ballbesitz: HSC Hannover 48 Prozent, Lohne 52 Prozent. Ecken: 5 zu 6. Gelb: Röhrbein (37.) für Hannover, Johnson (9.), Thoben (17.) für Lohne.'
+    },
+    {
       datum:'2027-09-11',erschienen:'Montag, 13. September 2027',blatt:'Lohner Sportbote',
       titel:'Dedović hält lange stand, Meppen jubelt spät',
       unterzeile:'Lohne verliert 1:2 gegen den SV Meppen und gibt die Tabellenführung an Emden ab',
@@ -1491,6 +1503,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-09-18',datumText:'18. September 2027',kategorie:'Spiel',
+      titel:'Flick vertritt Dedović und hält zu null',
+      text:'Lohne gewinnt 2:0 beim HSC Hannover. Jonah Wagner trifft, dazu kommt ein Eigentor. Der 16-jährige Daniel Flick bleibt in seinem vierten Ligaspiel zum dritten Mal ohne Gegentor.',
+      link:'spielberichte.html#presse-2027-09-18'
+    },
     {
       datum:'2027-09-11',datumText:'11. September 2027',kategorie:'Spiel',
       titel:'Meppen trifft in der 89. Minute',
