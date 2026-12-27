@@ -80,6 +80,27 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      "datum": "2027-09-20",
+      "datumText": "20. September 2027, abends",
+      "ort": "Lohne",
+      "titel": "Bis zum 19. November",
+      "text": [
+        "Drew hat mir heute nach dem Training geholfen, die Hütchen einzusammeln. Das macht er sonst nicht, also habe ich gewartet.",
+        "„Zwei Spiele von Anfang an, Coach.“",
+        "Er hat es ganz freundlich gesagt. Wir haben neun gespielt.",
+        "Gegen Meppen hat er neunzig Minuten gemacht, weil Malte angeschlagen war. In Hannover war Malte wieder da und Drew saß auf der Bank. Für mich war das klar. Ihm habe ich es erst heute erklärt.",
+        "Im August wollte Pedro nach seiner Auswechslung wissen, was er falsch gemacht hat. Drew wollte wissen, was er noch machen soll. Er arbeitet im Training für zwei. Malte spielt gut. Und rechts hinten brauche ich einen.",
+        "Ich habe ihm versprochen, dass er mehr spielt. Er hat gefragt, bis wann. Jetzt steht der 19. November in meinem Kalender und in seinem auch.",
+        "„Weiß Malte das schon?“, hat Jürgen beim Abschließen gefragt.",
+        "„Morgen.“",
+        "Danach habe ich mir von Thomas die Einsatzminuten geben lassen. Drew hat 211. Leonard hat 130 und kam jedes Mal von der Bank. Letzte Saison hat er sechs Ligatore für uns geschossen. Nach dem Spiel in Hannover war er ziemlich still.",
+        "Bei Lucas steht eine Null. Im April wollte er auf der Rückfahrt aus Egestorf auf meinem Laptop noch mal sein erstes Tor für uns sehen.",
+        "Letztes Jahr ist mit so etwas keiner zu mir gekommen. Ich habe mir darauf sogar ein bisschen was eingebildet.",
+        "Nele hat vorhin gefragt, wer am Samstag gegen Schöningen spielt. Ich habe ihr meinen Zettel rübergeschoben. Sie hat kurz gezählt.",
+        "„Das sind dreizehn.“"
+      ]
+    },
+    {
       "datum": "2027-08-29",
       "datumText": "29. August 2027, abends",
       "ort": "Lohne",
@@ -1503,6 +1524,14 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      "datum": "2027-09-20",
+      "datumText": "20. September 2027",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Bis zum 19. November",
+      "text": "Drew Baiera möchte öfter spielen. Elias verspricht es ihm und schaut danach, wer noch wartet.",
+      "link": "notizen.html#notiz-2027-09-20"
+    },
     {
       datum:'2027-09-18',datumText:'18. September 2027',kategorie:'Spiel',
       titel:'Flick vertritt Dedović und hält zu null',
