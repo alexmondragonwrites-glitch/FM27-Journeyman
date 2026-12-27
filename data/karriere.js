@@ -941,6 +941,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-09-04',erschienen:'Montag, 6. September 2027',blatt:'Lohner Sportbote',
+      titel:'Wagner trifft, Lohne bleibt oben',
+      unterzeile:'Der Tabellenführer gewinnt 1:0 bei Holstein Kiel II und lässt dabei kaum Chancen zu',
+      text:[
+        'KIEL. TuS Blau-Weiß Lohne hat die Tabellenführung in der Regionalliga Nord verteidigt. Der Aufsteiger gewann am Samstag im Citti-Fußball-Park 1:0 bei Holstein Kiel II. Jonah Wagner erzielte in der 21. Minute nach Vorarbeit von Nico Thoben das einzige Tor. Es war sein erstes für Lohne.',
+        'Eine Woche nach seinen beiden Vorlagen gegen Drochtersen stand Wagner in der Startelf. Seine Mannschaft kam auf 21 Schüsse, Kiel II auf zehn. Zur Pause ersetzte Jonas Eilers den gelbverwarnten Christian Düker in der Innenverteidigung, kurz danach kamen Rilind Neziri und Leonard Bredol. In der 62. Minute stellte Trainer Elias van der Meer auf eine vorsichtigere Ausrichtung um.',
+        'Kiel II schlug 29 Flanken, eine davon kam an. Marko Dedović blieb in seinem sechsten Ligaspiel dieser Saison zum fünften Mal ohne Gegentor. Andrew Johnson war hinter Wagner, dem Spieler des Spiels, der zweitbeste Lohner auf dem Platz.',
+        'Lohne hat 18 Punkte aus sieben Spielen. Emden und Drochtersen folgen mit je 16. Am Samstag, dem 11. September, kommt der SV Meppen nach Lohne. Meppen ist mit zwölf Punkten Sechster und hat ein Spiel weniger. Anstoß ist um 14 Uhr.'
+      ],
+      daten:'Tor: 0:1 Wagner (21., Vorlage Thoben). Schüsse: Kiel II 10 (3 aufs Tor), Lohne 21 (7). xG: 0,30 zu 1,63. Großchancen: 0 zu 1. Ballbesitz: je 50 Prozent. Ecken: 5 zu 6. Gelb: Wagner (16.), Düker (45.+2), Thoben (49.), Neziri (90.+5), alle Lohne.'
+    },
+    {
       datum:'2027-08-28',erschienen:'Montag, 30. August 2027',blatt:'Lohner Sportbote',
       titel:'Völkerding schießt Lohne an die Spitze',
       unterzeile:'Der Aufsteiger gewinnt das Spitzenspiel gegen Drochtersen 2:0, Jonah Wagner bereitet beide Tore vor',
@@ -1467,6 +1479,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-09-04',datumText:'4. September 2027',kategorie:'Spiel',
+      titel:'Wagners erstes Tor für Lohne',
+      text:'Jonah Wagner trifft beim 1:0 in Kiel nach Vorlage von Nico Thoben. Lohne bleibt Tabellenführer, Marko Dedović bleibt zum fünften Mal in dieser Ligasaison ohne Gegentor.',
+      link:'spielberichte.html#presse-2027-09-04'
+    },
     {
       "datum": "2027-08-29",
       "datumText": "29. August 2027",

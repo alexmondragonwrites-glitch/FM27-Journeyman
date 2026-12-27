@@ -295,5 +295,12 @@ window.FM_SPIELTEXTE={
     texte:{'Pause':'Baytar und Baek haben beide Gelb. Bodnar und Bredol übernehmen die linke Seite.','55.':'Wagner kommt für Neziri. Fünf Minuten später liegt das 1:0 im Netz.','60.':'Wagner legt auf, Völkerding trifft.','62.':'Noch einmal Wagner, noch einmal Völkerding. Es ist sein siebtes Ligator der Saison.','68.':'Fonseca löst Büyükarslan ab.','83.':'Lütke-Frie kommt für Splinter.'},
     titel:{'Pause':'Elias wechselt die linke Seite'},
     schluss:{titel:'Tabellenführer',text:'Drochtersen verliert zum ersten Mal in dieser Saison. Lohne steht nach sechs Spielen mit 15 Punkten ganz oben.'}
+  },
+  '2027-09-04':{
+    kopf:'Als Erster nach Kiel',
+    unterzeile:'Lohne reist als Tabellenführer zu Holstein Kiel II. Jonah Wagner steht nach seinen zwei Vorlagen gegen Drochtersen in der Startelf.',
+    texte:{'21.':'Thoben legt auf, Wagner trifft. Es ist sein erstes Tor für Lohne.','Pause':'Düker hat Gelb gesehen. Eilers übernimmt in der Innenverteidigung.','52.':'Neziri kommt für Thoben, der gerade Gelb gesehen hat, und Bredol für Baek.','62.':'Elias stellt auf Vorsichtig um.','65.':'Fonseca löst Büyükarslan ab.','83.':'Cannizzaro kommt für Völkerding.'},
+    titel:{'Pause':'Eilers kommt'},
+    schluss:{titel:'Drei Punkte aus Kiel',text:'Lohne bleibt mit 18 Punkten Tabellenführer. Am Samstag kommt Meppen.'}
   }
 };
