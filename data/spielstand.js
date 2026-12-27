@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "18. September 2027",
+ "stand": "25. September 2027",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
@@ -8,11 +8,11 @@ window.FM_SPIELSTAND={
    "liga": "Regionalliga Nord",
    "von": "15. August 2026",
    "bis": null,
-   "spiele": 38,
-   "siege": 28,
+   "spiele": 39,
+   "siege": 29,
    "remis": 5,
    "niederlagen": 5,
-   "tore": 76,
+   "tore": 78,
    "gegentore": 26,
    "abschied": null
   }
@@ -23,6 +23,14 @@ window.FM_SPIELSTAND={
   "liga": "Regionalliga Nord",
   "saison": "2027/28",
   "ergebnisse": [
+   {
+    "datum": "25.09.2027",
+    "wettbewerb": "Regionalliga Nord",
+    "heim": true,
+    "gegner": "Schöningen",
+    "ergebnis": "2:0",
+    "ausgang": "S"
+   },
    {
     "datum": "18.09.2027",
     "wettbewerb": "Regionalliga Nord",
@@ -94,25 +102,9 @@ window.FM_SPIELSTAND={
     "gegner": "VfB Oldenburg",
     "ergebnis": "1:0",
     "ausgang": "S"
-   },
-   {
-    "datum": "10.07.2027",
-    "wettbewerb": "Testspiel",
-    "heim": false,
-    "gegner": "Velbert 02",
-    "ergebnis": "1:1",
-    "ausgang": "U"
    }
   ],
   "naechste": [
-   {
-    "datum": "25.09.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": true,
-    "gegner": "Schöningen",
-    "ergebnis": null,
-    "ausgang": null
-   },
    {
     "datum": "02.10.2027",
     "wettbewerb": "Regionalliga Nord",
@@ -142,6 +134,14 @@ window.FM_SPIELSTAND={
     "wettbewerb": "Regionalliga Nord",
     "heim": true,
     "gegner": "Emden",
+    "ergebnis": null,
+    "ausgang": null
+   },
+   {
+    "datum": "06.11.2027",
+    "wettbewerb": "Regionalliga Nord",
+    "heim": false,
+    "gegner": "Hannover 96 II",
     "ergebnis": null,
     "ausgang": null
    }
@@ -245,72 +245,83 @@ window.FM_SPIELSTAND={
     "spieltag": 9,
     "platz": 2,
     "vorher": false
+   },
+   {
+    "datum": "25.09.2027",
+    "wettbewerb": "Regionalliga Nord",
+    "heim": true,
+    "gegner": "Schöningen",
+    "ergebnis": "2:0",
+    "ausgang": "S",
+    "spieltag": 10,
+    "platz": 2,
+    "vorher": false
    }
   ],
   "tabelle": [
    [
     1,
     "Emden",
-    9,
-    7,
+    10,
+    8,
     1,
     1,
-    "14:4",
-    22,
+    "16:4",
+    25,
     false
    ],
    [
     2,
     "Lohne",
-    9,
-    7,
+    10,
+    8,
     0,
     2,
-    "14:5",
-    21,
+    "16:5",
+    24,
     true
    ],
    [
     3,
     "Werder Bremen II",
-    9,
-    5,
+    10,
+    6,
     4,
     0,
-    "14:5",
-    19,
+    "17:7",
+    22,
     false
    ],
    [
     4,
     "Drochtersen",
-    9,
-    6,
+    10,
+    7,
     1,
     2,
-    "16:9",
-    19,
+    "17:9",
+    22,
     false
    ],
    [
     5,
     "St Pauli II",
-    8,
+    9,
     5,
-    2,
+    3,
     1,
     "19:9",
-    17,
+    18,
     false
    ],
    [
     6,
     "Phönix Lübeck",
-    9,
+    10,
     5,
     2,
-    2,
-    "15:12",
+    3,
+    "16:14",
     17,
     false
    ],
@@ -327,95 +338,95 @@ window.FM_SPIELSTAND={
    ],
    [
     8,
-    "SV Meppen",
-    8,
-    5,
-    0,
+    "Hannover 96 II",
+    10,
+    4,
     3,
-    "12:11",
+    3,
+    "13:9",
     15,
     false
    ],
    [
     9,
-    "Todesfelde",
+    "SV Meppen",
     9,
+    5,
+    0,
     4,
-    1,
-    4,
-    "12:10",
-    13,
+    "14:14",
+    15,
     false
    ],
    [
     10,
-    "Hannover 96 II",
-    9,
-    3,
-    3,
-    3,
-    "12:9",
-    12,
+    "Todesfelde",
+    10,
+    4,
+    2,
+    4,
+    "12:10",
+    14,
     false
    ],
    [
     11,
     "VfB Oldenburg",
-    8,
-    3,
+    9,
+    4,
     2,
     3,
-    "8:9",
-    11,
+    "10:10",
+    14,
     false
    ],
    [
     12,
-    "Schöningen",
-    8,
+    "Lübeck",
+    10,
     2,
-    2,
-    4,
-    "6:10",
-    8,
+    3,
+    5,
+    "7:12",
+    9,
     false
    ],
    [
     13,
-    "Lübeck",
+    "Wilhelmshaven",
     9,
     2,
-    2,
-    5,
-    "5:10",
-    8,
+    3,
+    4,
+    "13:19",
+    9,
     false
    ],
    [
     14,
-    "Wilhelmshaven",
-    8,
+    "Kiel II",
+    10,
     2,
     2,
-    4,
-    "10:16",
+    6,
+    "11:15",
     8,
     false
    ],
    [
     15,
-    "Jeddeloh",
-    8,
+    "Schöningen",
+    9,
     2,
-    1,
+    2,
     5,
-    "8:11",
-    7,
+    "6:12",
+    8,
     false
    ],
    [
     16,
-    "Kiel II",
+    "Jeddeloh",
     9,
     2,
     1,
@@ -427,33 +438,33 @@ window.FM_SPIELSTAND={
    [
     17,
     "Weiche",
-    8,
+    9,
     0,
     4,
-    4,
-    "2:13",
+    5,
+    "2:15",
     4,
     false
    ],
    [
     18,
     "Norderstedt",
-    8,
+    9,
     0,
-    1,
+    2,
     7,
-    "9:21",
-    1,
+    "11:23",
+    2,
     false
    ],
    [
     19,
     "HSC Hannover",
-    8,
+    9,
     0,
     1,
-    7,
-    "2:15",
+    8,
+    "2:16",
     1,
     false
    ]
@@ -479,7 +490,7 @@ window.FM_SPIELSTAND={
     "Marko Dedović",
     "TW",
     30,
-    7,
+    8,
     0,
     0
    ],
@@ -487,7 +498,7 @@ window.FM_SPIELSTAND={
     "Luke Bodnar",
     "LV",
     27,
-    4,
+    5,
     0,
     0
    ],
@@ -495,7 +506,7 @@ window.FM_SPIELSTAND={
     "Andrew Johnson",
     "IV",
     23,
-    9,
+    10,
     0,
     0
    ],
@@ -503,7 +514,7 @@ window.FM_SPIELSTAND={
     "Christian Düker",
     "IV, RV",
     32,
-    8,
+    9,
     0,
     0
    ],
@@ -527,15 +538,15 @@ window.FM_SPIELSTAND={
     "Drew Baiera",
     "RV",
     20,
-    4,
+    5,
     0,
-    0
+    1
    ],
    [
     "Malte Wengerowski",
     "RV",
     26,
-    8,
+    9,
     0,
     2
    ],
@@ -543,7 +554,7 @@ window.FM_SPIELSTAND={
     "Dennis Lütke-Frie",
     "DM, ZM",
     24,
-    7,
+    8,
     0,
     0
    ],
@@ -559,7 +570,7 @@ window.FM_SPIELSTAND={
     "Jonah Wagner",
     "DM, ZM",
     23,
-    9,
+    10,
     2,
     2
    ],
@@ -567,7 +578,7 @@ window.FM_SPIELSTAND={
     "Nico Thoben",
     "DM",
     28,
-    9,
+    10,
     0,
     1
    ],
@@ -591,9 +602,9 @@ window.FM_SPIELSTAND={
     "Leonard Bredol",
     "LM",
     27,
-    5,
+    6,
     0,
-    0
+    1
    ],
    [
     "Ajlen Kameric",
@@ -607,7 +618,7 @@ window.FM_SPIELSTAND={
     "Ilias Splinter",
     "ZM",
     22,
-    9,
+    10,
     1,
     3
    ],
@@ -615,8 +626,8 @@ window.FM_SPIELSTAND={
     "Baek Seung-Heon",
     "LA",
     22,
-    8,
-    0,
+    9,
+    1,
     1
    ],
    [
@@ -639,7 +650,7 @@ window.FM_SPIELSTAND={
     "Mikail Baytar",
     "LA",
     22,
-    9,
+    10,
     0,
     0
    ],
@@ -647,14 +658,14 @@ window.FM_SPIELSTAND={
     "Pedro Fonseca",
     "LA, RA",
     30,
-    8,
+    9,
     0,
     1
    ],
    [
     "Boran-Firat Coskun",
     "RA",
-    19,
+    20,
     1,
     0,
     0
@@ -663,15 +674,15 @@ window.FM_SPIELSTAND={
     "Oğuzcan Büyükarslan",
     "RA",
     23,
-    9,
-    2,
+    10,
+    3,
     1
    ],
    [
     "Jakob Völkerding",
     "ST",
     19,
-    9,
+    10,
     7,
     0
    ],

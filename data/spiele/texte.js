@@ -314,5 +314,11 @@ window.FM_SPIELTEXTE={
     unterzeile:'Dedović war unter der Woche angeschlagen, Düker ist gesperrt. Daniel Flick und Nicolas Fenski rücken beim Tabellenletzten in die Elf.',
     texte:{'5.':'Elias stellt früh auf Kontrolliert um.','13.':'Büyükarslan legt auf, Wagner trifft.','37.':'Elias geht zurück auf Ausgewogen.','55.':'Neziri kommt für Thoben, der seit der 17. Minute Gelb hat.','64.':'Lütke-Frie und Fonseca kommen für Wagner und Büyükarslan.','67.':'Baar lenkt den Ball ins eigene Tor.','77.':'Eilers und Cannizzaro kommen für Fenski und Völkerding.'},
     schluss:{titel:'Zu null in Hannover',text:'Flick hält alle vier Schüsse, die auf sein Tor kommen. Lohne hat 21 Punkte, einen weniger als Emden.'}
+  },
+  '2027-09-25':{
+    kopf:'Bredol darf von Anfang an ran',
+    unterzeile:'Leonard Bredol steht zum ersten Mal in dieser Ligasaison in der Startelf, Drew Baiera beginnt rechts hinten. Dedović und Düker sind zurück.',
+    texte:{'5.':'Elias stellt früh auf Kontrolliert um.','14.':'Baiera hat Gelb, jetzt auch Splinter. Elias geht zurück auf Ausgewogen.','23.':'Wieder Kontrolliert.','30.':'Baiera legt auf, Büyükarslan trifft.','30.W':'Mit der Führung stellt Elias auf Ausgewogen.','39.':'Hofrath sieht Rot. In Überzahl geht es mit Kontrolliert weiter.','48.':'Baek kommt für Splinter, Bredol rückt vom Flügel ins Mittelfeld.','60.':'Bodnar ersetzt Baytar.','71.':'Wengerowski, Lütke-Frie und Fonseca kommen für Baiera, Wagner und Büyükarslan. Damit sind alle fünf Wechsel verbraucht.','74.':'Zurück auf Ausgewogen.','76.':'Bredol legt auf, Baek erzielt sein erstes Ligator für Lohne.'},
+    schluss:{titel:'Acht Siege aus zehn Spielen',text:'Völkerding hat sich leicht verletzt und bis zum Schluss durchgespielt. Lohne hat 24 Punkte, Emden 25.'}
   }
 };

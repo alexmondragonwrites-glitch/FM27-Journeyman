@@ -962,6 +962,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-09-25',erschienen:'Montag, 27. September 2027',blatt:'Lohner Sportbote',
+      titel:'Bredol legt auf, Völkerding beißt sich durch',
+      unterzeile:'Lohne gewinnt 2:0 gegen Schöningen, der Torjäger verletzt sich leicht',
+      text:[
+        'LOHNE. Leonard Bredol stand am Samstag zum ersten Mal in dieser Ligasaison in der Startelf von TuS Blau-Weiß Lohne und wurde nach 90 Minuten zum Spieler des Spiels gewählt. Der Aufsteiger gewann im Heinz-Dettmer-Stadion 2:0 gegen Schöningen. In der 30. Minute traf Oğuzcan Büyükarslan nach Vorlage von Drew Baiera, der ebenfalls neu in die Elf gekommen war. In der 76. Minute legte Bredol für Baek Seung-Heon auf.',
+        'Ab der 39. Minute spielten die Gäste zu zehnt, Marcel Hofrath hatte die Rote Karte gesehen. Lohne kam auf 19 Schüsse, Schöningen auf fünf. Marko Dedović kehrte ins Tor zurück und blieb zum sechsten Mal in dieser Ligasaison ohne Gegentor. Baek war kurz nach der Pause für den gelbverwarnten Ilias Splinter gekommen und erzielte sein erstes Ligator für Lohne.',
+        'Sorgen bereitet Jakob Völkerding. Der Stürmer verletzte sich während der Partie leicht und stand trotzdem bis zum Abpfiff auf dem Platz. Trainer Elias van der Meer hatte nach 71 Minuten schon fünfmal gewechselt. Mit sieben Treffern ist der 19-Jährige weiter der beste Lohner Torschütze, in den vergangenen vier Ligaspielen ging er leer aus. Ob er am nächsten Samstag dabei ist, steht noch offen.',
+        'Lohne hat acht von zehn Ligaspielen gewonnen und steht mit 24 Punkten auf Platz zwei. Emden siegte ebenfalls und führt mit 25 Punkten. Werder Bremen II und Drochtersen folgen mit je 22. Am 2. Oktober spielt Blau-Weiß um 14 Uhr bei Weiche in Flensburg. Der Gegner hat in neun Spielen zwei Tore geschossen und wartet auf den ersten Sieg.'
+      ],
+      daten:'Tore: 1:0 Büyükarslan (30., Vorlage Baiera), 2:0 Baek (76., Vorlage Bredol). Schüsse: Lohne 19 (11 aufs Tor), Schöningen 5 (2). xG: 1,62 zu 0,26. Großchancen: 1 zu 0. Ballbesitz: Lohne 63 Prozent, Schöningen 37 Prozent. Ecken: 9 zu 2. Gelb: Baiera (8.), Splinter (14.), Bredol (67.) für Lohne, Brandt (27.), Bahls (71.) für Schöningen. Rot: Hofrath (39.).'
+    },
+    {
       datum:'2027-09-18',erschienen:'Montag, 20. September 2027',blatt:'Lohner Sportbote',
       titel:'Wagner trifft wieder, Flick hält die Null',
       unterzeile:'Lohne gewinnt 2:0 beim HSC Hannover und bleibt Tabellenführer Emden auf den Fersen',
@@ -1524,6 +1536,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-09-25',datumText:'25. September 2027',kategorie:'Spiel',
+      titel:'Bredol legt auf, Völkerding beißt sich durch',
+      text:'Lohne gewinnt 2:0 gegen Schöningen. Oğuzcan Büyükarslan trifft nach Vorlage von Drew Baiera, Baek Seung-Heon nach Vorlage von Leonard Bredol. Jakob Völkerding verletzt sich leicht und spielt bis zum Schluss.',
+      link:'spielberichte.html#presse-2027-09-25'
+    },
     {
       "datum": "2027-09-20",
       "datumText": "20. September 2027",
