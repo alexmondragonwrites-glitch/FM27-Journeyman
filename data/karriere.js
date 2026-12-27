@@ -941,6 +941,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-09-11',erschienen:'Montag, 13. September 2027',blatt:'Lohner Sportbote',
+      titel:'Dedović hält lange stand, Meppen jubelt spät',
+      unterzeile:'Lohne verliert 1:2 gegen den SV Meppen und gibt die Tabellenführung an Emden ab',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne hat in der Regionalliga Nord die erste Heimniederlage der Saison kassiert. Im Heinz-Dettmer-Stadion gewann der SV Meppen am Samstag 2:1. Den Siegtreffer erzielte Cyrill Akono in der 89. Minute nach Vorlage von Marco Pledl.',
+        'Lohne ging in der 27. Minute in Führung. Kai Westerhoff traf nach Vorarbeit von Ilias Splinter zu seinem ersten Ligator in dieser Saison. Elf Minuten später glich Serhat-Semih Güler für Meppen aus, vorbereitet von Kevin Brechmann.',
+        'Meppen war über weite Strecken die bessere Mannschaft und kam auf 21 Schüsse, 15 davon gingen auf das Tor. Marko Dedović wehrte 13 ab und wurde trotz der Niederlage zum Spieler des Spiels gewählt. Lohne kam auf neun Schüsse. Christian Düker sah seine fünfte Gelbe Karte und fehlt im nächsten Spiel gesperrt.',
+        'Emden hat nach dem 2:0 gegen den HSC Hannover 19 Punkte und ist neuer Tabellenführer. Lohne folgt mit 18 Punkten vor St. Pauli II mit 17. Am Samstag, dem 18. September, spielt Blau-Weiß um 14 Uhr beim HSC Hannover. Der Tabellenletzte wartet noch auf den ersten Sieg.'
+      ],
+      daten:'Tore: 1:0 Westerhoff (27., Vorlage Splinter), 1:1 Güler (38., Vorlage Brechmann), 1:2 Akono (89., Vorlage Pledl). Schüsse: Lohne 9 (5 aufs Tor), Meppen 21 (15). xG: 0,61 zu 1,81. Großchancen: 0 zu 1. Ballbesitz: je 50 Prozent. Ecken: 5 zu 7. Gelb: Düker (59.) für Lohne.'
+    },
+    {
       datum:'2027-09-04',erschienen:'Montag, 6. September 2027',blatt:'Lohner Sportbote',
       titel:'Wagner trifft, Lohne bleibt oben',
       unterzeile:'Der Tabellenführer gewinnt 1:0 bei Holstein Kiel II und lässt dabei kaum Chancen zu',
@@ -1479,6 +1491,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-09-11',datumText:'11. September 2027',kategorie:'Spiel',
+      titel:'Meppen trifft in der 89. Minute',
+      text:'Kai Westerhoff bringt Lohne in Führung, am Ende gewinnt Meppen 2:1. Marko Dedović hält 13 Schüsse. Lohne ist nun Zweiter, einen Punkt hinter Emden.',
+      link:'spielberichte.html#presse-2027-09-11'
+    },
     {
       datum:'2027-09-04',datumText:'4. September 2027',kategorie:'Spiel',
       titel:'Wagners erstes Tor für Lohne',

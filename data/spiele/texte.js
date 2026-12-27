@@ -302,5 +302,11 @@ window.FM_SPIELTEXTE={
     texte:{'21.':'Thoben legt auf, Wagner trifft. Es ist sein erstes Tor für Lohne.','Pause':'Düker hat Gelb gesehen. Eilers übernimmt in der Innenverteidigung.','52.':'Neziri kommt für Thoben, der gerade Gelb gesehen hat, und Bredol für Baek.','62.':'Elias stellt auf Vorsichtig um.','65.':'Fonseca löst Büyükarslan ab.','83.':'Cannizzaro kommt für Völkerding.'},
     titel:{'Pause':'Eilers kommt'},
     schluss:{titel:'Drei Punkte aus Kiel',text:'Lohne bleibt mit 18 Punkten Tabellenführer. Am Samstag kommt Meppen.'}
+  },
+  '2027-09-11':{
+    kopf:'Meppen kommt zum Tabellenführer',
+    unterzeile:'Lohne ist Erster, Meppen Sechster mit einem Spiel weniger. Elias beginnt mit Baiera, Bodnar und Westerhoff.',
+    texte:{'11.':'Elias stellt auf Kontrolliert um.','20.':'Zurück auf Ausgewogen.','27.':'Splinter legt auf, Westerhoff trifft zum ersten Mal in dieser Ligasaison.','38.':'Brechmann bereitet vor, Güler gleicht aus.','43.':'Meppen macht Druck. Elias stellt auf Vorsichtig um.','52.':'Neziri und Baytar kommen für Thoben und Bodnar.','59.':'Düker sieht seine fünfte Gelbe Karte in dieser Ligasaison.','62.':'Eilers ersetzt Düker, Lütke-Frie kommt für Wagner.','82.':'Fonseca löst Büyükarslan ab.','89.':'Pledl legt auf, Akono trifft zum 1:2.'},
+    schluss:{titel:'Meppen gewinnt spät',text:'Dedović hat 13 Schüsse gehalten. Lohne ist mit 18 Punkten Zweiter, einen Punkt hinter Emden.'}
   }
 };
