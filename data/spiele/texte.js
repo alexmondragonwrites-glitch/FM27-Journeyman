@@ -320,5 +320,12 @@ window.FM_SPIELTEXTE={
     unterzeile:'Leonard Bredol steht zum ersten Mal in dieser Ligasaison in der Startelf, Drew Baiera beginnt rechts hinten. Dedović und Düker sind zurück.',
     texte:{'5.':'Elias stellt früh auf Kontrolliert um.','14.':'Baiera hat Gelb, jetzt auch Splinter. Elias geht zurück auf Ausgewogen.','23.':'Wieder Kontrolliert.','30.':'Baiera legt auf, Büyükarslan trifft.','30.W':'Mit der Führung stellt Elias auf Ausgewogen.','39.':'Hofrath sieht Rot. In Überzahl geht es mit Kontrolliert weiter.','48.':'Baek kommt für Splinter, Bredol rückt vom Flügel ins Mittelfeld.','60.':'Bodnar ersetzt Baytar.','71.':'Wengerowski, Lütke-Frie und Fonseca kommen für Baiera, Wagner und Büyükarslan. Damit sind alle fünf Wechsel verbraucht.','74.':'Zurück auf Ausgewogen.','76.':'Bredol legt auf, Baek erzielt sein erstes Ligator für Lohne.'},
     schluss:{titel:'Acht Siege aus zehn Spielen',text:'Völkerding hat sich leicht verletzt und bis zum Schluss durchgespielt. Lohne hat 24 Punkte, Emden 25.'}
+  },
+  '2027-10-02':{
+    kopf:'Cannizzaro beginnt im Sturm',
+    unterzeile:'Jakob Völkerding hat sich gegen Schöningen verletzt und sitzt zuerst auf der Bank. Auch Bodnar und Lütke-Frie rücken in die Elf.',
+    texte:{'3.':'Elias stellt früh auf Ausgewogen um.','36.':'Lohne presst nicht mehr so hoch und setzt nach Ballgewinnen auf Konter.','Pause':'Völkerding kommt für Cannizzaro.','49.':'Wagner und Baek ersetzen Lütke-Frie und Bredol.','58.':'Baytar kommt für Bodnar.','71.':'Elias lässt schneller spielen.','74.':'Fonseca kommt für Büyükarslan. Damit sind alle fünf Wechsel verbraucht.','82.':'Für die Schlussphase stellt Elias auf Kontrolliert.'},
+    titel:{'Pause':'Völkerding kommt'},
+    schluss:{titel:'Ein Punkt in Flensburg',text:'Es ist das erste Unentschieden der Ligasaison. Lohne hat 25 Punkte, Emden 26.'}
   }
 };

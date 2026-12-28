@@ -962,6 +962,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-10-02',erschienen:'Montag, 4. Oktober 2027',blatt:'Lohner Sportbote',
+      titel:'Zwanzig Flanken, kein Tor',
+      unterzeile:'Lohne spielt 0:0 bei Weiche und fällt auf Platz drei zurück',
+      text:[
+        'FLENSBURG. TuS Blau-Weiß Lohne ist am Samstag bei Weiche nicht über ein 0:0 hinausgekommen. Es war das erste Unentschieden des Aufsteigers in dieser Ligasaison. Die Gastgeber warten nach zehn Spielen weiter auf ihren ersten Sieg und haben jetzt fünfmal unentschieden gespielt.',
+        'Im Manfred-Werner-Stadion kam Weiche auf 13 Schüsse, Lohne auf neun. Eine Großchance gab es auf beiden Seiten nicht. Von den 20 Lohner Flanken fand keine einen Mitspieler. Marko Dedović hielt fünf Schüsse und blieb zum siebten Mal in dieser Ligasaison ohne Gegentor. Zum Spieler des Spiels wurde Weiches Innenverteidiger Tanyel Eckstein gewählt.',
+        'Trainer Elias van der Meer hatte mit Luke Bodnar, Dennis Lütke-Frie und Simone Cannizzaro drei neue Leute in die Startelf genommen. Jakob Völkerding, der sich eine Woche zuvor gegen Schöningen verletzt hatte, kam zur Pause für Cannizzaro. Kurz darauf folgten Jonah Wagner und Baek Seung-Heon. In den letzten Minuten rückte Lohne weiter vor, ein Treffer fiel nicht mehr.',
+        'Weil Werder Bremen II und Drochtersen gewannen, stehen nun drei Mannschaften bei 25 Punkten. Lohne ist nach Tordifferenz Dritter, Emden führt mit 26. Am Samstag, dem 9. Oktober, kommt um 14 Uhr der Tabellenfünfte St. Pauli II nach Lohne.'
+      ],
+      daten:'Tore: keine. Schüsse: Weiche 13 (5 aufs Tor), Lohne 9 (4). xG: 0,86 zu 0,68. Großchancen: 0 zu 0. Ballbesitz: Weiche 52 Prozent, Lohne 48 Prozent. Ecken: 5 zu 5. Gelb: Bock (4.), Čmajčanin (9.), Korup (53.), Ali (65.) für Weiche.'
+    },
+    {
       datum:'2027-09-25',erschienen:'Montag, 27. September 2027',blatt:'Lohner Sportbote',
       titel:'Bredol legt auf, Völkerding beißt sich durch',
       unterzeile:'Lohne gewinnt 2:0 gegen Schöningen, der Torjäger verletzt sich leicht',
@@ -1536,6 +1548,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-10-02',datumText:'2. Oktober 2027',kategorie:'Spiel',
+      titel:'Torlos in Flensburg',
+      text:'Lohne spielt 0:0 bei Weiche, das erste Unentschieden der Ligasaison. Marko Dedović bleibt zum siebten Mal ohne Gegentor. Lohne ist mit 25 Punkten Dritter, einen Punkt hinter Emden.',
+      link:'spielberichte.html#presse-2027-10-02'
+    },
     {
       datum:'2027-09-25',datumText:'25. September 2027',kategorie:'Spiel',
       titel:'Bredol legt auf, Völkerding beißt sich durch',
