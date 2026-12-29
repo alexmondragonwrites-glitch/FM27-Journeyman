@@ -80,6 +80,37 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      "datum": "2027-10-02",
+      "datumText": "2. Oktober 2027, auf der Rückfahrt",
+      "ort": "Zwischen Flensburg und Lohne",
+      "titel": "Wo soll ich denn hinlaufen?",
+      "text": [
+        "Simone hat im Bus zwei Finger auf die Rückenlehne vor uns gelegt. Das waren die beiden Innenverteidiger von Weiche. Mit dem Daumen war er selber dazwischen. Dann hat der Mann vor uns seinen Sitz nach hinten geklappt.",
+        "Wir haben beide ziemlich lange gelacht. Dabei hatte ich ihn eigentlich um Entschuldigung bitten wollen.",
+        "Ich habe ihn heute von Anfang an gebracht und zur Pause Jakob für ihn eingewechselt. Beim Rausgehen habe ich ihm gesagt, er müsse früher in den Strafraum laufen.",
+        "„Wo soll ich denn hinlaufen?“",
+        "Ich hatte das in der Kabine für eine freche Antwort gehalten. Im Bus hat er mir die Szene gezeigt. Er läuft an den ersten Pfosten, der Ball kommt nicht. Er löst sich wieder, schaut nach draußen, da holt unser Mann gerade zum Flanken aus. Auf dem Standbild sieht Simone aus, als hätte er sich den ganzen Nachmittag nicht bewegt.",
+        "Zwanzig Flanken haben wir heute geschlagen. Keine einzige ist bei einem von uns angekommen. Nach der Pause hatte ich mit Jakob da vorne genau dasselbe Problem.",
+        "Ich habe Simone gefragt, ob er die Szene am Montag den anderen zeigen mag. Er will, dass ich ein paar Sekunden früher anfange als eben.",
+        "„Da siehst du mich nämlich schon das erste Mal loslaufen.“"
+      ]
+    },
+    {
+      "datum": "2027-09-25",
+      "datumText": "25. September 2027, abends",
+      "ort": "Lohne",
+      "titel": "Dreizehn Namen",
+      "text": [
+        "Nele hat mir heute ein Foto von meiner eigenen Handschrift geschickt. Der Zettel von Montag mit den dreizehn Namen. Um Drew und Leonard hatte sie mit einem Kugelschreiber jeweils einen kleinen Kreis gemalt.",
+        "„Die beiden hab ich inzwischen erkannt. Wer ist der zwischen Nico und Jakob?“",
+        "Ich musste das Bild größer ziehen. Keine Ahnung.",
+        "Drew hat Oğuzcan das erste Tor aufgelegt, Leonard das zweite für Seung-Heon. Zehn Spieltage hat es gedauert, bis ich Leonard von Anfang an gebracht habe. Heute war er der Beste auf dem Platz.",
+        "Ich habe ihn hinterher gefragt, wann er Seung-Heon gesehen hat. Er hat es mir erklärt, und wir waren schon fast an der Kabine, als er noch sagte, dass er den Pass im Training jeden Donnerstag spielt.",
+        "Das stimmt. Meistens trägt er dabei ein Leibchen und spielt gegen die Elf, die am Samstag anfangen soll.",
+        "Ich habe Nele eben zurückgeschrieben. Das ist Nico. Der, den sie für Nico gehalten hat, ist Mikail. Ich sollte wirklich mal wieder in Druckbuchstaben schreiben."
+      ]
+    },
+    {
       "datum": "2027-09-20",
       "datumText": "20. September 2027, abends",
       "ort": "Lohne",
@@ -98,6 +129,51 @@ window.FM_KARRIERE={
         "Letztes Jahr ist mit so etwas keiner zu mir gekommen. Ich habe mir darauf sogar ein bisschen was eingebildet.",
         "Nele hat vorhin gefragt, wer am Samstag gegen Schöningen spielt. Ich habe ihr meinen Zettel rübergeschoben. Sie hat kurz gezählt.",
         "„Das sind dreizehn.“"
+      ]
+    },
+    {
+      "datum": "2027-09-18",
+      "datumText": "18. September 2027, nach dem Spiel",
+      "ort": "Hannover",
+      "titel": "Vier von vier",
+      "text": [
+        "Daniel hat nach dem Spiel gefragt, ob Marko schon geschrieben hat. Ich habe gesagt, er soll auf sein Handy schauen.",
+        "„Meins ist leer.“",
+        "Also saßen wir in Hannover auf einer Bank und haben auf meinem Handy gewartet, bis Marko aus drei kleinen Punkten endlich einen Satz gemacht hatte.",
+        "Vier Schüsse aufs Tor, vier gehalten. Daniel ist sechzehn. In drei von seinen vier Ligaspielen für uns hat er kein Tor bekommen. Ich hatte mir vor dem Spiel extra vorgenommen, ihm beim Warmmachen ein bisschen Sicherheit zu geben. Nach fünf Minuten hat Samuel mich weggeschickt, weil ich ihm im Weg stand.",
+        "Marko wollte wissen, ob Daniel am Ende noch seine Handschuhe aus dem oberen Fach geholt hat.",
+        "„Die hab ich doch längst“, hat Daniel gesagt. Dann kam eine Sprachnachricht. Er hat sich mein Handy ans Ohr gehalten und sich beim Zuhören langsam nach vorne gebeugt, die Ellbogen auf den Knien.",
+        "Auf dem Rückweg ist mir eingefallen, dass ich gar nicht weiß, was Marko ihm gesagt hat. Ich weiß nur, dass Daniel die Nachricht zweimal angehört hat."
+      ]
+    },
+    {
+      "datum": "2027-09-11",
+      "datumText": "11. September 2027, spätabends",
+      "ort": "Lohne",
+      "titel": "Die erste Parade",
+      "text": [
+        "Ich wollte eben das 1:2 noch einmal sehen. Beim Zurückspulen bin ich an Markos erster Parade hängen geblieben.",
+        "Ich weiß noch, dass ich da geklatscht habe. Bei der zweiten auch. Irgendwann habe ich nur noch gewartet, bis er wieder auf den Beinen war.",
+        "Fünfzehn Bälle hat Meppen auf unser Tor gebracht. Dreizehn hat Marko gehalten. Und als Akono in der 89. trifft, ist mein erster Gedanke tatsächlich, dass Marko an den vielleicht auch noch drankommt.",
+        "Das schreibe ich ungern hier rein.",
+        "Kai hat heute sein erstes Regionalligator für uns geschossen. Wie er nach dem Pass von Ilias abgedreht ist, mit diesem breiten Grinsen. Ich hatte mich so darauf gefreut, mich später mit ihm darüber zu unterhalten.",
+        "Es ist fast Mitternacht. Ich habe mit ihm heute nur über den Rückweg nach Ballverlust gesprochen.",
+        "Ich habe mir sein Tor gerade noch mal angesehen und ihm den Ausschnitt geschickt. Die paar Sekunden nach dem Tor habe ich drangelassen."
+      ]
+    },
+    {
+      "datum": "2027-09-04",
+      "datumText": "4. September 2027, auf der Rückfahrt",
+      "ort": "Zwischen Kiel und Lohne",
+      "titel": "Eine von neunundzwanzig",
+      "text": [
+        "Am Montag habe ich Christian und Jonas gefragt, was sie an unserem Defensivtraining stört. Jonas hat sich einen zweiten Ball geholt.",
+        "Er hat mir den ersten in die Arme gedrückt und den zweiten nach draußen zu Christian gerollt. Ich stand mit meinem Ball da, Christian holte schon zum Flanken aus und Jonas rief mir zu, ich soll jetzt mal schnell gucken, wo mein Stürmer ist.",
+        "Ich hatte keine Ahnung, wo mein Stürmer war.",
+        "Wenn wir eine Flanke geklärt haben, pfeife ich oft ab. Dann erkläre ich etwas, alle laufen zurück und wir fangen von vorne an. Jonas wollte, dass wir die zweite Flanke gleich hinterherschlagen, wenn noch jeder irgendwo steht.",
+        "Heute musste er zur Pause in Kiel für Christian rein. Ich habe ihm beim Rausgehen gesagt, dass er sich die Übung selber ausgesucht hat.",
+        "Kiel hat neunundzwanzigmal geflankt. Eine kam an. Ich wäre gern so eitel, das auf unseren Donnerstag zu schieben.",
+        "Jonah hat nach Nicos Vorlage sein erstes Tor für uns gemacht. Auf dem Weg zum Bus hat er mich gefragt, ob ich die Szene auf dem Handy habe. Ich hatte tatsächlich nur die eine Flanke gespeichert."
       ]
     },
     {
@@ -1549,10 +1625,26 @@ window.FM_KARRIERE={
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
     {
+      "datum": "2027-10-02",
+      "datumText": "2. Oktober 2027",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Wo soll ich denn hinlaufen?",
+      "text": "Nach dem 0:0 bei Weiche lässt sich Elias von Simone einen Laufweg zeigen.",
+      "link": "notizen.html#notiz-2027-10-02"
+    },
+    {
       datum:'2027-10-02',datumText:'2. Oktober 2027',kategorie:'Spiel',
       titel:'Torlos in Flensburg',
       text:'Lohne spielt 0:0 bei Weiche, das erste Unentschieden der Ligasaison. Marko Dedović bleibt zum siebten Mal ohne Gegentor. Lohne ist mit 25 Punkten Dritter, einen Punkt hinter Emden.',
       link:'spielberichte.html#presse-2027-10-02'
+    },
+    {
+      "datum": "2027-09-25",
+      "datumText": "25. September 2027",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Dreizehn Namen",
+      "text": "Drew und Leonard bereiten beim 2:0 gegen Schöningen beide Tore vor. Nele hat den Zettel vom Montag aufgehoben.",
+      "link": "notizen.html#notiz-2027-09-25"
     },
     {
       datum:'2027-09-25',datumText:'25. September 2027',kategorie:'Spiel',
@@ -1569,16 +1661,40 @@ window.FM_KARRIERE={
       "link": "notizen.html#notiz-2027-09-20"
     },
     {
+      "datum": "2027-09-18",
+      "datumText": "18. September 2027",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Vier von vier",
+      "text": "Daniel Flick hält in Hannover mit 16 Jahren zum dritten Mal in vier Ligaspielen die Null.",
+      "link": "notizen.html#notiz-2027-09-18"
+    },
+    {
       datum:'2027-09-18',datumText:'18. September 2027',kategorie:'Spiel',
       titel:'Flick vertritt Dedović und hält zu null',
       text:'Lohne gewinnt 2:0 beim HSC Hannover. Jonah Wagner trifft, dazu kommt ein Eigentor. Der 16-jährige Daniel Flick bleibt in seinem vierten Ligaspiel zum dritten Mal ohne Gegentor.',
       link:'spielberichte.html#presse-2027-09-18'
     },
     {
+      "datum": "2027-09-11",
+      "datumText": "11. September 2027",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Die erste Parade",
+      "text": "Nach dem 1:2 gegen Meppen beschäftigt Elias die erste von Markos dreizehn Paraden.",
+      "link": "notizen.html#notiz-2027-09-11"
+    },
+    {
       datum:'2027-09-11',datumText:'11. September 2027',kategorie:'Spiel',
       titel:'Meppen trifft in der 89. Minute',
       text:'Kai Westerhoff bringt Lohne in Führung, am Ende gewinnt Meppen 2:1. Marko Dedović hält 13 Schüsse. Lohne ist nun Zweiter, einen Punkt hinter Emden.',
       link:'spielberichte.html#presse-2027-09-11'
+    },
+    {
+      "datum": "2027-09-04",
+      "datumText": "4. September 2027",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Eine von neunundzwanzig",
+      "text": "In Kiel erkennt Elias wieder, worüber er nach dem Training mit Christian und Jonas gesprochen hat.",
+      "link": "notizen.html#notiz-2027-09-04"
     },
     {
       datum:'2027-09-04',datumText:'4. September 2027',kategorie:'Spiel',
