@@ -1038,6 +1038,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-10-09',erschienen:'Montag, 11. Oktober 2027',blatt:'Lohner Sportbote',
+      titel:'Büyükarslan trifft früh, Lohne zieht an Emden vorbei',
+      unterzeile:'Der Aufsteiger gewinnt 2:1 gegen St. Pauli II, obwohl die Gäste die besseren Chancen haben',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne hat am Samstag im Heinz-Dettmer-Stadion 2:1 gegen St. Pauli II gewonnen. Oğuzcan Büyükarslan brachte den Aufsteiger in der 10. Minute in Führung, Ilias Splinter hatte aufgelegt. In der 62. Minute lenkte Fynn Braun den Ball ins eigene Tor. Der Anschlusstreffer von Younan Faghir Afghani fiel erst in der dritten Minute der Nachspielzeit.',
+        'Das Ergebnis schmeichelt den Gastgebern etwas. St. Pauli II kam auf 20 Schüsse, Lohne auf 15, und auch die einzige Großchance der Partie hatten die Gäste. Aufs Tor brachten sie nur vier Bälle, Lohne zehn. Abdul Alassani, der den späten Treffer vorbereitete, wurde zum Spieler des Spiels gewählt.',
+        'Trainer Elias van der Meer hatte Jonah Wagner und Mikail Baytar zurück in die Startelf geholt, und auch Jakob Völkerding stand nach seiner Verletzung wieder von Beginn an auf dem Platz. Nach 56 Minuten kam Jonas Eilers für Drew Baiera in die Innenverteidigung, Christian Düker rückte dafür nach rechts.',
+        'Weil Emden zu Hause 0:1 gegen Todesfelde verlor, ist Lohne an den Ostfriesen vorbeigezogen. Werder Bremen II, Drochtersen und Blau-Weiß haben je 28 Punkte, Lohne ist Dritter. Emden folgt mit 26. Am Samstag, dem 16. Oktober, spielt Lohne um 14 Uhr in Todesfelde. Eine Woche später kommt Emden zum direkten Duell.'
+      ],
+      daten:'Tore: 1:0 Büyükarslan (10., Vorlage Splinter), 2:0 Braun (62., Eigentor), 2:1 Faghir Afghani (90.+3, Vorlage Alassani). Schüsse: Lohne 15 (10 aufs Tor), St. Pauli II 20 (4). xG: 0,75 zu 2,12. Großchancen: 0 zu 1. Ballbesitz: Lohne 52 Prozent, St. Pauli II 48 Prozent. Ecken: 7 zu 7. Gelb: Johnson (78.) für Lohne, Eboh (1.), Ngambia Dzonga (20.) für St. Pauli II.'
+    },
+    {
       datum:'2027-10-02',erschienen:'Montag, 4. Oktober 2027',blatt:'Lohner Sportbote',
       titel:'Zwanzig Flanken, kein Tor',
       unterzeile:'Lohne spielt 0:0 bei Weiche und fällt auf Platz drei zurück',
@@ -1624,6 +1636,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-10-09',datumText:'9. Oktober 2027',kategorie:'Spiel',
+      titel:'An Emden vorbei',
+      text:'Lohne gewinnt 2:1 gegen St. Pauli II. Oğuzcan Büyükarslan trifft, dazu kommt ein Eigentor. Weil Emden verliert, ist Lohne mit 28 Punkten Dritter, punktgleich mit Werder Bremen II und Drochtersen.',
+      link:'spielberichte.html#presse-2027-10-09'
+    },
     {
       "datum": "2027-10-02",
       "datumText": "2. Oktober 2027",

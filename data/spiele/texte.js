@@ -327,5 +327,11 @@ window.FM_SPIELTEXTE={
     texte:{'3.':'Elias stellt früh auf Ausgewogen um.','36.':'Lohne presst nicht mehr so hoch und setzt nach Ballgewinnen auf Konter.','Pause':'Völkerding kommt für Cannizzaro.','49.':'Wagner und Baek ersetzen Lütke-Frie und Bredol.','58.':'Baytar kommt für Bodnar.','71.':'Elias lässt schneller spielen.','74.':'Fonseca kommt für Büyükarslan. Damit sind alle fünf Wechsel verbraucht.','82.':'Für die Schlussphase stellt Elias auf Kontrolliert.'},
     titel:{'Pause':'Völkerding kommt'},
     schluss:{titel:'Ein Punkt in Flensburg',text:'Es ist das erste Unentschieden der Ligasaison. Lohne hat 25 Punkte, Emden 26.'}
+  },
+  '2027-10-09':{
+    kopf:'Völkerding ist zurück in der Startelf',
+    unterzeile:'Der Fünfte St. Pauli II kommt nach Lohne. Auch Wagner und Baytar stehen wieder von Beginn an auf dem Platz.',
+    texte:{'10.':'Splinter legt auf, Büyükarslan trifft.','Pause':'Mit der Führung stellt Elias auf Ausgewogen um.','56.':'Eilers und Neziri kommen für Baiera und Thoben. Düker rückt nach rechts hinten.','62.':'Braun lenkt den Ball ins eigene Tor.','67.':'Baek und Lütke-Frie kommen für Bredol und Wagner.','82.':'Westendorf ersetzt Splinter.','90.+3':'Alassani legt auf, Faghir Afghani trifft noch zum 2:1.'},
+    schluss:{titel:'Neunter Sieg im zwölften Spiel',text:'Emden verliert gegen Todesfelde. Lohne zieht mit 28 Punkten vorbei und reist am nächsten Samstag selbst nach Todesfelde.'}
   }
 };

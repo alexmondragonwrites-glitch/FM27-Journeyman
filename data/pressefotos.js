@@ -47,5 +47,6 @@ window.FM_PRESSEFOTOS={
  "2027-09-11": "27. Minute: Kai Westerhoff trifft zum 1:0.",
  "2027-09-18": "13. Minute: Jonah Wagner trifft zum 0:1.",
  "2027-09-25": "76. Minute: Baek Seung-Heon trifft zum 2:0.",
- "2027-10-02": "Abpfiff in Flensburg: Weiche und Lohne trennen sich 0:0."
+ "2027-10-02": "Abpfiff in Flensburg: Weiche und Lohne trennen sich 0:0.",
+ "2027-10-09": "10. Minute: Oğuzcan Büyükarslan trifft zum 1:0."
 };
