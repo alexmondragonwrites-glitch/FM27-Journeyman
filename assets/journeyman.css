@@ -113,7 +113,7 @@ a.news-card{cursor:pointer}
 .notiz p{max-width:68ch;margin:0 0 1em;font-size:1.04rem;line-height:1.65}
 .notiz .notiz-kopf{margin:0;color:var(--muted);font-size:.9rem}
 .notiz .notiz-name{margin:0;font-weight:800;color:var(--blue2)}
-@media(max-width:700px){.notiz{padding:20px 20px 18px;scroll-margin-top:148px}}
+@media(max-width:700px){.notiz{padding:20px 20px 18px;scroll-margin-top:148px}.notiz h2{hyphens:auto;overflow-wrap:anywhere}}
 
 .presse-hinweis{margin:14px 0 0;color:var(--muted);font-size:.85rem}
 

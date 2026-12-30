@@ -49,5 +49,6 @@ window.FM_PRESSEFOTOS={
  "2027-09-25": "76. Minute: Baek Seung-Heon trifft zum 2:0.",
  "2027-10-02": "Abpfiff in Flensburg: Weiche und Lohne trennen sich 0:0.",
  "2027-10-09": "10. Minute: Oğuzcan Büyükarslan trifft zum 1:0.",
- "2027-10-16": "68. Minute: Leonard Bredol trifft zum 0:2."
+ "2027-10-16": "68. Minute: Leonard Bredol trifft zum 0:2.",
+ "2027-10-23": "3. Minute: Leonard Bredol trifft zum 1:0."
 };

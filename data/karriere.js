@@ -1059,6 +1059,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-10-23',erschienen:'Montag, 25. Oktober 2027',blatt:'Lohner Sportbote',
+      titel:'Lohne ist Erster und verliert Baytar',
+      unterzeile:'Beim 1:1 gegen Emden trifft Leonard Bredol früh, der Linksverteidiger fällt zwei bis drei Monate aus',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne steht nach dem 14. Spieltag an der Spitze der Regionalliga Nord. Beim 1:1 gegen Kickers Emden reichte am Samstag ein Punkt, weil Werder Bremen II verlor. Drochtersen hat ebenfalls 32 Punkte, Lohne die um ein Tor bessere Differenz.',
+        'Der Preis war hoch. Mikail Baytar wurde bei einem Foul schwer am Oberschenkel verletzt und musste in der 33. Minute vom Platz. Der Linksverteidiger hat einen Muskelbündelriss erlitten und soll von einem Spezialisten behandelt werden. Erwartet wird eine Pause von zwei bis drei Monaten. Baytar hatte bis dahin in jedem Ligaspiel dieser Saison auf dem Platz gestanden. Für ihn kam Luke Bodnar.',
+        'Lohne hatte nach drei Minuten geführt. Jakob Völkerding legte auf, Leonard Bredol schoss sein viertes Ligator innerhalb einer Woche. Die Gastgeber hatten die besseren Chancen, zwei davon sehr große, und trafen einmal Aluminium. Emden schoss meist aus der Distanz und glich in der 60. Minute durch Nick Stepantsev aus. Marko Dedović hielt sieben Schüsse.',
+        'Emden bleibt mit 27 Punkten Vierter und hat ein Spiel weniger ausgetragen. Lohne spielt am Samstag, dem 6. November, um 14 Uhr bei Hannover 96 II. Eine Woche später kommt Werder Bremen II ins Heinz-Dettmer-Stadion.'
+      ],
+      daten:'Tore: 1:0 Bredol (3., Vorlage Völkerding), 1:1 Stepantsev (60.). Schüsse: Lohne 15 (4 aufs Tor), Emden 14 (8). xG: 1,53 zu 0,61. Großchancen: 2 zu 0. Ballbesitz: Lohne 59 Prozent, Emden 41 Prozent. Ecken: 3 zu 9. Gelb: Johnson (36.), Baiera (76.) für Lohne, Plechaty (77.) für Emden.'
+    },
+    {
       datum:'2027-10-16',erschienen:'Montag, 18. Oktober 2027',blatt:'Lohner Sportbote',
       titel:'Dreimal Bredol',
       unterzeile:'Lohne gewinnt 3:0 in Todesfelde und ist punktgleich mit Tabellenführer Werder Bremen II',
@@ -1669,6 +1681,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-10-23',datumText:'23. Oktober 2027',kategorie:'Spiel',
+      titel:'Tabellenführer ohne Baytar',
+      text:'Lohne spielt 1:1 gegen Emden und ist mit 32 Punkten Erster. Leonard Bredol trifft nach drei Minuten. Mikail Baytar erleidet nach einem Foul einen Muskelbündelriss im Oberschenkel und fällt voraussichtlich zwei bis drei Monate aus.',
+      link:'spielberichte.html#presse-2027-10-23'
+    },
     {
       "datum": "2027-10-20",
       "datumText": "20. Oktober 2027",

@@ -340,5 +340,12 @@ window.FM_SPIELTEXTE={
     texte:{'7.':'Elias stellt früh auf Kontrolliert um.','37.':'Elias geht zurück auf Ausgewogen.','42.':'Völkerding legt auf, Bredol trifft zum ersten Mal in dieser Ligasaison.','Pause':'Baytar hat Gelb gesehen. Bodnar übernimmt links hinten.','48.':'Mit der Führung nimmt Elias Tempo heraus.','56.':'Fonseca und Neziri kommen für Büyükarslan und Thoben.','68.':'Fonseca legt auf, Bredol trifft wieder.','68.W':'Lütke-Frie kommt für Wagner.','83.':'Eilers ersetzt Düker.','87.':'Noch einmal Fonseca, noch einmal Bredol.'},
     titel:{'Pause':'Bodnar kommt'},
     schluss:{titel:'Bredol trifft dreimal',text:'Lohne hat 31 Punkte, genauso viele wie Tabellenführer Werder Bremen II. Am Samstag kommt Emden.'}
+  },
+  '2027-10-23':{
+    kopf:'Der Vierte kommt nach Lohne',
+    unterzeile:'Emden hat in zwölf Spielen erst fünf Gegentore bekommen. Wengerowski beginnt für Baiera, sonst bleibt die Elf aus Todesfelde zusammen.',
+    texte:{'3.':'Völkerding legt auf, Bredol trifft. Es ist sein viertes Tor in zwei Ligaspielen.','33.':'Baytar wird bei einem Foul schwer am Oberschenkel verletzt. Bodnar übernimmt.','59.':'Baiera und Coskun kommen für Wengerowski und Büyükarslan.','60.':'Stepantsev gleicht für Emden aus.','71.':'Elias zieht das Tempo wieder an.','73.':'Er stellt auf Kontrolliert um.','78.':'Baek und Lütke-Frie kommen. Wagner rückt auf die Sechs.','80.':'Elias will keine Fernschüsse mehr.'},
+    titel:{'33.':'Baytar muss vom Platz'},
+    schluss:{titel:'Lohne ist Erster',text:'32 Punkte, ein Tor besser als Drochtersen. Mikail Baytar fehlt zwei bis drei Monate.'}
   }
 };
