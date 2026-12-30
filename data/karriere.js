@@ -80,6 +80,27 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      "datum": "2027-10-20",
+      "datumText": "20. Oktober 2027, morgens",
+      "ort": "Lohne",
+      "titel": "Fünftausendfünfhundertfünfzig",
+      "text": [
+        "„Ulm also“, hat Nele heute Morgen gesagt und mir ihr Handy über die Butterdose gereicht.",
+        "Ich habe den Artikel zweimal gelesen. Beim ersten Mal wollte ich wissen, wie sie auf Ulm kommen. Beim zweiten Mal habe ich nur noch den Teil gelesen, in dem unser Vorstand sagt, dass er mich gerne behalten würde.",
+        "„Und?“, hat Nele gefragt.",
+        "„Ich hab mit niemandem in Ulm gesprochen. Die haben sich auch nicht bei mir gemeldet. Das ist ein Gerücht.“",
+        "„Ich meinte, ob du mir mein Handy wiedergibst.“",
+        "Ich habe ihr noch schnell den Absatz mit dem Vorstand vorgelesen. Sie kannte ihn schon.",
+        "Später habe ich nachgesehen, wie viele Leute in das Donaustadion passen. 17.400. Darunter stand, dass sie 5.550 Dauerkarten verkauft haben. Ich habe versucht, mir vorzustellen, wie das ist, wenn so viele Menschen schon im Juli beschließen, bis Mai bei jedem Heimspiel dabei zu sein.",
+        "Dann habe ich mir ausgerechnet, was ich mit einem Transferbudget von 541.000 Euro machen würde. Nach ungefähr zehn Minuten hatte ich in Gedanken schon einen Linksverteidiger gekauft.",
+        "Das habe ich Nele dann doch lieber erzählt, bevor es morgen in der Zeitung steht.",
+        "„Und was kostet der?“",
+        "„Nichts. Sein Vertrag läuft im Sommer aus.“",
+        "Jetzt liegt mein Zettel für Emden vor mir. Oben links steht Leonard, dreimal unterstrichen. Vor vier Wochen wusste ich kaum, wie ich ihn in die Elf kriegen sollte. Am Samstag hat er in Todesfelde alle drei Tore geschossen.",
+        "Ich würde wirklich gern einmal so viel Geld ausgeben dürfen. Ich würde auch gern wissen, ob ich Leonard dann noch die Zeit gegeben hätte."
+      ]
+    },
+    {
       "datum": "2027-10-02",
       "datumText": "2. Oktober 2027, auf der Rückfahrt",
       "ort": "Zwischen Flensburg und Lohne",
@@ -1648,6 +1669,14 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      "datum": "2027-10-20",
+      "datumText": "20. Oktober 2027",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Fünftausendfünfhundertfünfzig",
+      "text": "Ein Gerücht bringt Elias mit dem SSV Ulm in Verbindung. Beim Frühstück mit Nele bleibt er an der Reaktion des Lohner Vorstands hängen.",
+      "link": "notizen.html#notiz-2027-10-20"
+    },
     {
       datum:'2027-10-16',datumText:'16. Oktober 2027',kategorie:'Spiel',
       titel:'Dreimal Bredol',
