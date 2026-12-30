@@ -1038,6 +1038,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-10-16',erschienen:'Montag, 18. Oktober 2027',blatt:'Lohner Sportbote',
+      titel:'Dreimal Bredol',
+      unterzeile:'Lohne gewinnt 3:0 in Todesfelde und ist punktgleich mit Tabellenführer Werder Bremen II',
+      text:[
+        'TODESFELDE. Leonard Bredol hat TuS Blau-Weiß Lohne am Samstag zum Auswärtssieg geschossen. Der Linksaußen erzielte beim 3:0 in Todesfelde alle drei Treffer. In der 42. Minute traf er nach Vorlage von Jakob Völkerding, in der 68. und 87. Minute legte jeweils Pedro Fonseca auf. Es waren Bredols erste Tore in dieser Ligasaison, vor vier Wochen hatte er noch auf seinen ersten Startelfeinsatz gewartet.',
+        'Das Spiel war enger, als das Ergebnis klingt. Todesfelde schoss zwölfmal, Lohne elfmal, und eine Großchance hatte keine der beiden Mannschaften. Zweimal rettete Aluminium für die Gäste. Marko Dedović hielt fünf Schüsse und blieb zum achten Mal in dieser Ligasaison ohne Gegentor.',
+        'Fonseca war in der 56. Minute für Oğuzcan Büyükarslan gekommen, zusammen mit Rilind Neziri, der Nico Thoben ablöste. Schon zur Pause hatte Luke Bodnar den gelbverwarnten Mikail Baytar ersetzt. Für Todesfelde endete eine Serie von fünf Ligaspielen ohne Niederlage.',
+        'Lohne ist mit 31 Punkten Zweiter. Werder Bremen II hat bei gleicher Tordifferenz mehr Treffer erzielt und führt, Drochtersen folgt mit 29. Am Samstag, dem 23. Oktober, kommt um 14 Uhr Emden ins Heinz-Dettmer-Stadion. Die Ostfriesen sind mit 26 Punkten Vierter und haben ein Spiel weniger ausgetragen.'
+      ],
+      daten:'Tore: 0:1 Bredol (42., Vorlage Völkerding), 0:2 Bredol (68., Vorlage Fonseca), 0:3 Bredol (87., Vorlage Fonseca). Schüsse: Todesfelde 12 (5 aufs Tor), Lohne 11 (4). xG: 0,54 zu 0,62. Großchancen: 0 zu 0. Ballbesitz: Todesfelde 44 Prozent, Lohne 56 Prozent. Ecken: 8 zu 7. Gelb: Soares (7.), Erfmann (11.), Prabakaran (37.), Jablonksi (52.) für Todesfelde, Baytar (27.) für Lohne.'
+    },
+    {
       datum:'2027-10-09',erschienen:'Montag, 11. Oktober 2027',blatt:'Lohner Sportbote',
       titel:'Büyükarslan trifft früh, Lohne zieht an Emden vorbei',
       unterzeile:'Der Aufsteiger gewinnt 2:1 gegen St. Pauli II, obwohl die Gäste die besseren Chancen haben',
@@ -1636,6 +1648,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-10-16',datumText:'16. Oktober 2027',kategorie:'Spiel',
+      titel:'Dreimal Bredol',
+      text:'Lohne gewinnt 3:0 in Todesfelde. Leonard Bredol schießt alle drei Tore, zwei davon nach Vorlage von Pedro Fonseca. Lohne ist mit 31 Punkten Zweiter, punktgleich mit Werder Bremen II.',
+      link:'spielberichte.html#presse-2027-10-16'
+    },
     {
       datum:'2027-10-09',datumText:'9. Oktober 2027',kategorie:'Spiel',
       titel:'An Emden vorbei',

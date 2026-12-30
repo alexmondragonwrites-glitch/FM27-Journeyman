@@ -333,5 +333,12 @@ window.FM_SPIELTEXTE={
     unterzeile:'Der Fünfte St. Pauli II kommt nach Lohne. Auch Wagner und Baytar stehen wieder von Beginn an auf dem Platz.',
     texte:{'10.':'Splinter legt auf, Büyükarslan trifft.','Pause':'Mit der Führung stellt Elias auf Ausgewogen um.','56.':'Eilers und Neziri kommen für Baiera und Thoben. Düker rückt nach rechts hinten.','62.':'Braun lenkt den Ball ins eigene Tor.','67.':'Baek und Lütke-Frie kommen für Bredol und Wagner.','82.':'Westendorf ersetzt Splinter.','90.+3':'Alassani legt auf, Faghir Afghani trifft noch zum 2:1.'},
     schluss:{titel:'Neunter Sieg im zwölften Spiel',text:'Emden verliert gegen Todesfelde. Lohne zieht mit 28 Punkten vorbei und reist am nächsten Samstag selbst nach Todesfelde.'}
+  },
+  '2027-10-16':{
+    kopf:'Dieselbe Elf wie gegen St. Pauli II',
+    unterzeile:'Elias ändert nichts. Todesfelde hat seit fünf Ligaspielen nicht verloren und zuletzt in Emden gewonnen.',
+    texte:{'7.':'Elias stellt früh auf Kontrolliert um.','37.':'Elias geht zurück auf Ausgewogen.','42.':'Völkerding legt auf, Bredol trifft zum ersten Mal in dieser Ligasaison.','Pause':'Baytar hat Gelb gesehen. Bodnar übernimmt links hinten.','48.':'Mit der Führung nimmt Elias Tempo heraus.','56.':'Fonseca und Neziri kommen für Büyükarslan und Thoben.','68.':'Fonseca legt auf, Bredol trifft wieder.','68.W':'Lütke-Frie kommt für Wagner.','83.':'Eilers ersetzt Düker.','87.':'Noch einmal Fonseca, noch einmal Bredol.'},
+    titel:{'Pause':'Bodnar kommt'},
+    schluss:{titel:'Bredol trifft dreimal',text:'Lohne hat 31 Punkte, genauso viele wie Tabellenführer Werder Bremen II. Am Samstag kommt Emden.'}
   }
 };
