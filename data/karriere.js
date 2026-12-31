@@ -90,6 +90,38 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      "datum": "2027-12-04",
+      "datumText": "4. Dezember 2027, abends",
+      "ort": "Rostock, Hotel am Stadthafen",
+      "titel": "Ich geh mal eben runter",
+      "text": [
+        "„Ich geh mal eben runter zu mir“, hat Nele vorhin gesagt.",
+        "Sie hatte schon den Laptop unterm Arm. Dann hat sie sich umgesehen und sich wieder aufs Bett gesetzt.",
+        "In Lohne wusste ich, was das heißt. Sie wollte in Ruhe Bilder bearbeiten. Irgendwann kam von unten eine Nachricht mit zwei Fotos, auf denen ich beim besten Willen keinen Unterschied erkennen konnte. Wenn ich lange genug gewartet habe, kam noch eine hinterher. „Guck mal auf die Hände.“",
+        "Ich hab ihr angeboten, unten in der Lobby zu fragen, ob sie da irgendwo arbeiten kann.",
+        "„Elias, ich hätte gern mal eine Stunde das Zimmer für mich.“",
+        "„Ach so.“",
+        "Ich hab meine Schuhe wieder angezogen. Die waren vorne noch nass.",
+        "Heute Nachmittag habe ich zum ersten Mal im Ostseestadion an der Seitenlinie gestanden. 25.232 Zuschauer. Papa hat mir nachher geschrieben, er hätte mich im Fernsehen ganz gut erkennen können. Ich sei der Einzige gewesen, der sich bei dem Regen dauernd die Haare aus der Stirn streicht.",
+        "Als Dani den Ball in der 77. Minute an den Innenpfosten geschlenzt hat, bin ich ein paar Schritte in Richtung Eckfahne gelaufen. Wie weit, weiß ich erst, wenn ich mir morgen das Spiel noch mal ansehe. Ich hoffe, Papa hat das auch gesehen.",
+        "In der Lobby hab ich ihn angerufen.",
+        "Wir waren mit Heidenheim ziemlich schnell fertig. Er wollte wissen, wie es Nele in Rostock gefällt. Ich hab ihm erzählt, dass sie am Hafen dieses Segelschiff mit den vielen Lichtern fotografiert hat.",
+        "„Ja, das Foto hat sie uns auch geschickt.“",
+        "Viel mehr wusste ich gar nicht. Dabei könnte ich ihm für jeden Abend der letzten Woche sagen, was wir gegessen haben.",
+        "Als ich wieder hochkam, saß Nele im Schneidersitz auf dem Bett. Neben ihr lag der zugeklappte Laptop.",
+        "„Und, bist du fertig geworden?“",
+        "„Ich hab mit meiner Schwester telefoniert und danach eine halbe Stunde hier gelegen.“",
+        "Ich wollte schon fragen, warum sie mich dafür rausgeschickt hat. Dann ist mir eingefallen, wie gern ich morgens in Lohne mit meinem Kaffee am Küchenfenster gestanden habe. Manchmal war der längst kalt, bevor ich überhaupt einen Schluck getrunken hatte.",
+        "Wir sind noch eine Runde am Wasser lang. Nele kennt hier schon einen Bäcker, bei dem man durch eine Scheibe in die Backstube gucken kann. Auf dem Rückweg hat sie mir gezeigt, wo ich morgens abbiegen muss.",
+        "„Wie früh machen die denn auf?“",
+        "„Um sieben. Warum?“",
+        "„Ich geh morgen Brötchen holen.“",
+        "„Gut. Dann kannst du dir ja ein bisschen Zeit lassen.“",
+        "Gerade hat sie mir zwei Fotos geschickt. Sie liegt dreißig Zentimeter neben mir.",
+        "Beim linken hält der alte Mann seiner Frau die Kapuze fest."
+      ]
+    },
+    {
       "datum": "2027-11-25",
       "datumText": "25. November 2027, abends",
       "ort": "Lohne, am Küchentisch",
@@ -1806,6 +1838,14 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      "datum": "2027-12-04",
+      "datumText": "4. Dezember 2027",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Ich geh mal eben runter",
+      "text": "Nach dem ersten Heimsieg sitzt Elias mit nassen Schuhen in der Hotellobby. Papa möchte wissen, wie es Nele in Rostock gefällt.",
+      "link": "notizen.html#notiz-2027-12-04"
+    },
     {
       datum:'2027-12-04',datumText:'4. Dezember 2027',kategorie:'Spiel',
       titel:'2:1 gegen Heidenheim: Sieg nach Rückstand',
