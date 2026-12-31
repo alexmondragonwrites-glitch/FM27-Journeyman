@@ -1284,6 +1284,19 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2028-01-30',erschienen:'Montag, 31. Januar 2028',blatt:'Rostocker Hafenblatt',
+      titel:'Otto an allen drei Toren beteiligt',
+      unterzeile:'Hansa gewinnt 3:1 bei Arminia Bielefeld, es ist der dritte Auswärtssieg nacheinander',
+      text:[
+        'BIELEFELD. Hansa Rostock hat am Sonntag beim Tabellensechsten Arminia Bielefeld 3:1 gewonnen. David Otto schoss ein Tor und bereitete die beiden anderen vor. Er wurde zum Spieler des Spiels gewählt.',
+        'Elias van der Meer stellte gegenüber dem 0:0 gegen Köln dreimal um. Florian Carstens, Benno Dietze und Mathis Lambourde rückten in die Startelf. Seine Mannschaft begann vorsichtig und wurde nach einer Viertelstunde offensiver. In der 19. Minute legte Otto auf Dietze ab, der zum 1:0 traf. Elf Minuten später schoss Otto nach Vorlage von Jonas Dirkner selbst das 2:0. Es war sein achtes Pflichtspieltor in dieser Saison.',
+        'Zur Pause kamen Ahmet Gürleyen für den verwarnten Lukas Wallner und Jakob Völkerding für Lambourde. Otto spielte jetzt auf dem rechten Flügel. Bielefeld hatte nach dem Wechsel mehr vom Spiel und schlug insgesamt 32 Flanken, sechs davon kamen an.',
+        'Das 3:0 machte ein Einwechselspieler: Luca Bazzoli war seit zwölf Minuten auf dem Platz, als er in der 76. Minute nach Ottos zweiter Vorlage traf. In der 90. Minute verkürzte Lucas Hermes für die Arminia.',
+        'Rostock brachte zehn seiner 14 Schüsse aufs Tor. Mit 27 Punkten ist die Mannschaft jetzt Elfter. Dresden und Cottbus haben auf den Plätzen 16 und 17 jeweils 16 Punkte. Am Samstag um 13 Uhr spielt Hansa beim Tabellenvierten Darmstadt 98.'
+      ],
+      daten:'Tore: 0:1 Dietze (19., Vorlage Otto), 0:2 Otto (30., Vorlage Dirkner), 0:3 Bazzoli (76., Vorlage Otto), 1:3 Hermes (90.). Schüsse: Bielefeld 9 (5 aufs Tor), Rostock 14 (10). xG: 1,17 zu 1,22. Großchancen: 1 zu 2. Ballbesitz: Bielefeld 52 Prozent, Rostock 48 Prozent. Ecken: 7 zu 4. Gelb: Momuluh (37.), Kunze (58.), Jensen (81.), Felix (87.) für Bielefeld, Abu Taha (6.), Dirkner (27.), Wallner (44.) für Rostock.'
+    },
+    {
       datum:'2028-01-22',erschienen:'Montag, 24. Januar 2028',blatt:'Rostocker Hafenblatt',
       titel:'Elf Ecken, sechzehn Schüsse, ein Punkt',
       unterzeile:'Hansa bestimmt das Spiel gegen den 1. FC Köln und kommt über ein 0:0 nicht hinaus',
@@ -2064,6 +2077,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2028-01-30',datumText:'30. Januar 2028',kategorie:'Spiel',
+      titel:'3:1 in Bielefeld, David Otto an allen Toren beteiligt',
+      text:'Otto trifft einmal und legt für Benno Dietze und Luca Bazzoli auf. Hansa gewinnt zum dritten Mal nacheinander auswärts und ist Elfter.',
+      link:'spielberichte.html#presse-2028-01-30'
+    },
     {
       datum:'2028-01-22',datumText:'22. Januar 2028',kategorie:'Spiel',
       titel:'0:0 gegen Köln im ersten Heimspiel des Jahres',

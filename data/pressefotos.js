@@ -62,5 +62,6 @@ window.FM_PRESSEFOTOS={
  "2028-01-01": "Neu im Hansa-Trikot: Jakob Völkerding.",
  "2028-01-15": "90.+1 Minute: Jakob Völkerding trifft zum 0:3.",
  "2028-01-18": "76. Minute: Dani Pérez trifft vom Elfmeterpunkt zum 1:2.",
- "2028-01-22": "Bester Rostocker gegen Köln: Ahmet Gürleyen."
+ "2028-01-22": "Bester Rostocker gegen Köln: Ahmet Gürleyen.",
+ "2028-01-30": "30. Minute: David Otto trifft zum 0:2."
 };

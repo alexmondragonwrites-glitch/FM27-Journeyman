@@ -196,6 +196,27 @@ window.FM_KURVE={
     {datum:'2028-01-24',titel:'Ein Blech bleibt da',beitraege:[
       {id:'ae1',konto:'hafenblatt',zeit:'2028-01-24T07:00',herzen:418,text:'Elf Ecken, sechzehn Schüsse, ein Punkt. Der Bericht zum 0:0 gegen Köln.',link:['spielberichte.html#presse-2028-01-22','Zur Ausgabe']},
       {id:'ae2',konto:'heike',zeit:'2028-01-24T09:12',herzen:1930,text:'Wiebkes Kuchenblech steht noch bei mir. Sie sagt, das ist Absicht, dann muss sie wiederkommen.'}
+    ]},
+    {datum:'2028-01-29',titel:'Lohne spielt schon samstags',beitraege:[
+      {id:'af1',konto:'wiebke',zeit:'2028-01-29T15:58',herzen:640,text:'1:2 in Lübeck. Gut, dann muss morgen eben Rostock ran.'}
+    ]},
+    {datum:'2028-01-30',titel:'Bielefeld gibt es doch',beitraege:[
+      {id:'ag1',konto:'ole',zeit:'2028-01-30T11:37',herzen:1980,text:'Bin in Bielefeld angekommen. Es gibt einen Bahnhof, eine Bratwurst und ein Stadion. Ich melde das weiter.'},
+      {id:'ag2',konto:'hansa',zeit:'2028-01-30T12:30',herzen:890,text:'So starten wir in Bielefeld: Unbehaun – Coelho, Carstens, Wallner, Abu Taha – Dirkner, Dietze, Pérez – Lambourde, Otto, Kelati. Anstoß ist um 13:30 Uhr.'},
+      {id:'ag3',konto:'hansa',zeit:'2028-01-30T13:49',herzen:5460,minute:'19.',stand:'0:1',text:'Benno Dietze! David Otto legt auf, und wir führen.'},
+      {id:'ag4',konto:'hansa',zeit:'2028-01-30T14:00',herzen:7720,minute:'30.',stand:'0:2',bild:['assets/bilder/presse/2028-01-30.webp','Nachgestellte Szene: David Otto trifft zum 0:2'],text:'Jetzt macht er es selbst! Jonas Dirkner auf David Otto, 2:0.'},
+      {id:'ag5',konto:'kuddel',antwort:'ag4',zeit:'2028-01-30T14:03',herzen:3150,text:'2:0 nach einer halben Stunde. Ich bin ganz ruhig. Meine Frau hat mir nur vorsichtshalber die Fernbedienung weggenommen.'},
+      {id:'ag6',konto:'hansa',zeit:'2028-01-30T15:06',herzen:8240,minute:'76.',stand:'0:3',text:'Luca Bazzoli, seit zwölf Minuten im Spiel, macht das dritte. Wieder kommt der Pass von David Otto.'},
+      {id:'ag7',konto:'heike',antwort:'ag6',zeit:'2028-01-30T15:08',herzen:2470,text:'Bazzoli! Ich hab es immer gesagt. Ich hab dem Hafenblatt sogar geschrieben, dass über ihn mal ein Artikel gehört.'},
+      {id:'ag8',konto:'hansa',zeit:'2028-01-30T15:20',herzen:210,minute:'90.',stand:'1:3',text:'Lucas Hermes verkürzt für Bielefeld.'},
+      {id:'ag9',konto:'hansa',zeit:'2028-01-30T15:25',herzen:9480,text:'Auswärtssieg! 3:1 bei Arminia Bielefeld, der dritte nacheinander in der Fremde. Wir sind Elfter.'},
+      {id:'ag10',konto:'kuddel',zeit:'2028-01-30T15:33',herzen:4110,best:true,text:'Zu Hause 0:0 und auswärts drei Dinger. Vielleicht sollten wir das Ostseestadion einfach mal woanders hinstellen.'},
+      {id:'ag11',konto:'mattes',zeit:'2028-01-30T15:41',herzen:2860,best:true,text:'Frieda will wissen, ob Otto jetzt auch ein Schild bekommt. Über dem Bett wird es langsam eng.'},
+      {id:'ag12',konto:'zahlenmatrose',zeit:'2028-01-30T16:20',herzen:1590,text:'Zehn von 14 Schüssen aufs Tor, ich hab zweimal nachgezählt. 17 Punkte aus acht Spielen, elf Punkte vor Platz 16. Otto: acht Tore. Die Spalte Völkerding bleibt heute leer und bekommt Gesellschaft.'}
+    ]},
+    {datum:'2028-01-31',titel:'Montag im Büro',beitraege:[
+      {id:'ah1',konto:'hafenblatt',zeit:'2028-01-31T07:00',herzen:587,text:'Otto an allen drei Toren beteiligt. Der Bericht zum 3:1 in Bielefeld.',link:['spielberichte.html#presse-2028-01-30','Zur Ausgabe']},
+      {id:'ah2',konto:'ole',zeit:'2028-01-31T07:48',herzen:1720,text:'Wieder im Büro. Kollege fragt, wo ich gestern war. Ich sag Bielefeld. Er glaubt mir nicht.'}
     ]}
   ]
 };

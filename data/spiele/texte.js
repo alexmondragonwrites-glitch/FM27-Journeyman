@@ -413,5 +413,11 @@ window.FM_SPIELTEXTE={
     unterzeile:'Gürleyen, Bazzoli und Dajaku rücken in die Startelf. Köln verteidigt mit fünf Mann.',
     texte:{'Pause':'Völkerding kommt für Dajaku und spielt zum ersten Mal im Ostseestadion. Otto rückt auf den rechten Flügel.','59.':'Dietze und Bohnert kommen für Dirkner und Coelho.','61.':'Gürleyen sieht Gelb.','62.':'Guttau kommt für Otto.','76.':'Elias stellt auf Kontrolliert um und spielt damit offensiver.','77.':'Pérez sieht Gelb.','79.':'Kopacz kommt für Bazzoli.','86.':'Sebulonsen sieht Gelb.','89.':'Wallner sieht Gelb.','90.':'Skhiri und Bohnert sehen in der Nachspielzeit Gelb.'},
     schluss:{titel:'Ein Punkt gegen Köln',text:'Rostock hat 24 Punkte und ist vorerst Dreizehnter. Am 30. Januar geht es nach Bielefeld.'}
+  },
+  '2028-01-30':{
+    kopf:'Beim Tabellensechsten',
+    unterzeile:'Carstens, Dietze und Lambourde rücken in die Startelf. Otto beginnt in der Spitze.',
+    texte:{'1.':'Elias lässt seine Mannschaft vorsichtig beginnen.','6.':'Abu Taha sieht Gelb.','16.':'Elias stellt auf Ausgewogen um.','19.':'Otto legt auf, Dietze trifft.','20.':'Mit der Führung spielt Hansa wieder vorsichtiger.','27.':'Dirkner sieht Gelb.','30.':'Dirkner legt auf, Otto erhöht auf 2:0.','37.':'Momuluh sieht Gelb.','44.':'Wallner sieht Gelb.','Pause':'Gürleyen kommt für Wallner, Völkerding für Lambourde. Otto rückt auf den rechten Flügel.','58.':'Kunze sieht Gelb.','64.':'Bazzoli und Bohnert kommen für Dirkner und Abu Taha.','76.':'Otto bereitet auch das dritte Tor vor. Bazzoli trifft zwölf Minuten nach seiner Einwechslung.','81.':'Jensen sieht Gelb. Guttau kommt für Kelati.','87.':'Felix sieht Gelb.','90.':'Hermes verkürzt für Bielefeld.'},
+    schluss:{titel:'Der dritte Auswärtssieg nacheinander',text:'Rostock hat 27 Punkte und ist Elfter. Am Samstag geht es nach Darmstadt.'}
   }
 };
