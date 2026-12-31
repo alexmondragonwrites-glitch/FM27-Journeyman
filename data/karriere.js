@@ -81,6 +81,38 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      "datum": "2027-11-25",
+      "datumText": "25. November 2027, abends",
+      "ort": "Lohne, am Küchentisch",
+      "titel": "Ab sofort",
+      "text": [
+        "Ich hatte mir überlegt, wie ich Nele von Rostock erzähle. Dann habe ich sie gebeten, auf dem Tisch ein bisschen Platz für die Pfanne zu machen.",
+        "Als ich aus der Küche kam, hatte sie die Blätter schon in der Hand. Oben auf der ersten Seite das Wappen von Hansa.",
+        "„Darf ich?“",
+        "Ich habe genickt und die Pfanne wieder mit in die Küche genommen. Den Untersetzer hatte ich vergessen.",
+        "„Was heißt denn ab sofort?“",
+        "Ich hatte damit gerechnet, dass sie mich nach den fünftausend Euro fragt. Ich hatte sogar ausgerechnet, was nach einem Abstieg noch übrig bleibt.",
+        "„Dass sie mich jetzt haben wollen.“",
+        "„Ich dachte, wir hätten bis Juni.“",
+        "Sie hat die Seiten an der Tischkante gerade geklopft. Dann hat sie noch mal von vorne angefangen zu lesen. Ich habe mich ihr gegenüber hingesetzt.",
+        "„Hast du schon unterschrieben?“",
+        "„Nein.“",
+        "„Willst du?“",
+        "„Ja.“",
+        "Das war das erste Mal heute, dass ich jemandem auf diese Frage eine so kurze Antwort gegeben habe.",
+        "„Ich freu mich für dich, Elias. Wirklich. Aber kannst du mir mal eben eine Minute geben? Ich war gerade noch im Juni.“",
+        "Wir haben gegessen. Irgendwann hat sie mir die knusprigen Kartoffeln vom Pfannenboden auf den Teller geschoben. Die kratzt sie sonst immer für sich raus.",
+        "„Weißt du, was mir als Erstes eingefallen ist?“, hat sie gefragt. „Dass ich dir dann vorher schreiben muss, wenn ich dich sehen will.“",
+        "Ich wollte ihr sagen, wie lange man mit dem Zug braucht. Zum Glück wusste ich es nicht.",
+        "„Ich hab vorhin schon zweimal vor deiner Tür gestanden“, habe ich gesagt.",
+        "„Warum hast du denn nicht geklingelt?“",
+        "„Weil ich wusste, dass ich nach Rostock will. Und weil ich wissen wollte, ob du mich vermissen würdest. Beides auf einmal kam mir ziemlich unverschämt vor.“",
+        "„Ein bisschen ist es das auch.“",
+        "Sie hat mir die Gabel aus der Hand genommen und die letzte Kartoffel von meinem Teller gegessen.",
+        "„Natürlich würde ich dich vermissen, du Idiot.“"
+      ]
+    },
+    {
       "datum": "2027-10-20",
       "datumText": "20. Oktober 2027, morgens",
       "ort": "Lohne",
@@ -1718,6 +1750,14 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      "datum": "2027-11-25",
+      "datumText": "25. November 2027",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Ab sofort",
+      "text": "Nele entdeckt das Vertragsangebot von Hansa Rostock auf dem Küchentisch. An zwei Wörtern bleibt sie hängen.",
+      "link": "notizen.html#notiz-2027-11-25"
+    },
     {
       datum:'2027-11-20',datumText:'20. November 2027',kategorie:'Spiel',
       titel:'Ein Punkt bis zur Spitze',
