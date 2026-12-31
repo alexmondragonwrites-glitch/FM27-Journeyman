@@ -52,5 +52,6 @@ window.FM_PRESSEFOTOS={
  "2027-10-16": "68. Minute: Leonard Bredol trifft zum 0:2.",
  "2027-10-23": "3. Minute: Leonard Bredol trifft zum 1:0.",
  "2027-11-06": "4. Minute: Jakob Völkerding trifft zum 0:1.",
- "2027-11-13": "28. Minute: Jakob Völkerding trifft zum 1:0."
+ "2027-11-13": "28. Minute: Jakob Völkerding trifft zum 1:0.",
+ "2027-11-20": "Jubel im Mittelkreis nach dem Abpfiff."
 };

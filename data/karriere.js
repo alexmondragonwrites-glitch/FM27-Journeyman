@@ -1060,6 +1060,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-11-20',erschienen:'Montag, 22. November 2027',blatt:'Lohner Sportbote',
+      titel:'Lohne gewinnt in Wilhelmshaven und rückt an die Spitze heran',
+      unterzeile:'Völkerding trifft kurz vor der Pause, Dedović bleibt ohne Gegentor',
+      text:[
+        'WILHELMSHAVEN. TuS Blau-Weiß Lohne hat nach drei Ligaspielen ohne Sieg wieder gewonnen. Beim Tabellenvorletzten Wilhelmshaven hieß es am Samstag im Jadestadion 1:0. Lohne ist Dritter und hat noch einen Punkt Rückstand auf Emden und Werder Bremen II.',
+        'Leonard Bredol spielte wieder auf dem linken Flügel, Luke Bodnar und Andrew Johnson kehrten in die Abwehr zurück. Nach elf Minuten ließ Trainer Elias van der Meer offensiver spielen. In der 44. Minute legte Ilias Splinter auf, Jakob Völkerding traf zum 1:0. Für den Stürmer war es das elfte Ligator der Saison und das vierte in den letzten drei Spielen. Splinter hat in jedem dieser drei Spiele ein Tor vorbereitet.',
+        'Nach der Pause wechselte Lohne früh. Nicolas Fenski und Boran-Firat Coskun kamen in der 52. Minute für Christian Düker und Oğuzcan Büyükarslan, später auch Jonas Eilers, Baek Seung-Heon und Malte Wengerowski. Wilhelmshaven brachte im ganzen Spiel nur einen Schuss auf das Tor von Marko Dedović. Die Mannschaft von Trainer Sebastian Polter, der in dieser Saison selbst acht Tore geschossen hat, wartet zu Hause weiter auf den ersten Sieg.',
+        'Emden führt die Tabelle mit 37 Punkten vor den punktgleichen Bremern an, Lohne hat 36. Am Samstag, dem 27. November, kommt Jeddeloh um 14 Uhr ins Heinz-Dettmer-Stadion.'
+      ],
+      daten:'Tor: 0:1 Völkerding (44., Vorlage Splinter). Schüsse: Wilhelmshaven 6 (1 aufs Tor), Lohne 13 (7). xG: 0,48 zu 1,11. Großchancen: 0 zu 1. Ballbesitz: Wilhelmshaven 46 Prozent, Lohne 54 Prozent. Ecken: 3 zu 8. Gelb: Gottschling (6.), Brehmer (46.), Hoti (67.), Kaissis (73.), Regäsel (83.) für Wilhelmshaven, Düker (20.), Fenski (53.) für Lohne.'
+    },
+    {
       datum:'2027-11-13',erschienen:'Montag, 15. November 2027',blatt:'Lohner Sportbote',
       titel:'Lohne und der Tabellenführer trennen sich 1:1',
       unterzeile:'Völkerding trifft zum zehnten Mal, Šimić gleicht für Werder Bremen II aus',
@@ -1706,6 +1718,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-11-20',datumText:'20. November 2027',kategorie:'Spiel',
+      titel:'Ein Punkt bis zur Spitze',
+      text:'Lohne gewinnt 1:0 in Wilhelmshaven. Ilias Splinter legt auf, Jakob Völkerding trifft zum elften Mal in dieser Ligasaison. Marko Dedović muss nur einen Schuss halten. Lohne ist Dritter.',
+      link:'spielberichte.html#presse-2027-11-20'
+    },
     {
       datum:'2027-11-13',datumText:'13. November 2027',kategorie:'Spiel',
       titel:'Ein Punkt im Spitzenspiel',

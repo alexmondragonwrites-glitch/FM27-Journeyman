@@ -359,5 +359,11 @@ window.FM_SPIELTEXTE={
     unterzeile:'Fenski spielt innen für Johnson, Bredol beginnt links in der Abwehr.',
     texte:{'2.':'Schmetgens sieht früh Gelb.','8.':'Lütke-Frie ersetzt Wagner.','21.':'Thoben sieht Gelb.','28.':'Splinter legt auf, Völkerding trifft. Es ist sein zehntes Ligator.','33.':'Römers legt auf, Šimić gleicht aus.','56.':'Drei frische Verteidiger: Baiera, Bodnar und Eilers kommen für Wengerowski, Bredol und Fenski.','68.':'Elias lässt weniger aus der Ferne schießen.','82.':'Coskun kommt für Büyükarslan.'},
     schluss:{titel:'Die besseren Chancen, ein Punkt',text:'Lohne ist mit 33 Punkten Vierter, drei Punkte hinter Werder Bremen II und mit einem Spiel weniger.'}
+  },
+  '2027-11-20':{
+    kopf:'Zu Gast beim Vorletzten',
+    unterzeile:'Bredol spielt wieder auf dem linken Flügel, Bodnar und Johnson kehren in die Abwehr zurück.',
+    texte:{'6.':'Gottschling sieht früh Gelb.','11.':'Elias stellt auf Kontrolliert um.','15.':'Lohne schießt weniger aus der Ferne.','20.':'Düker sieht Gelb.','44.':'Splinter legt auf, Völkerding trifft. Es ist sein elftes Ligator.','46.':'Brehmer sieht Gelb.','52.':'Fenski und Coskun kommen für Düker und Büyükarslan.','53.':'Fenski ist kaum auf dem Platz und sieht Gelb.','59.':'Zurück auf Ausgewogen, Lohne führt.','66.':'Eilers und Baek kommen für Johnson und Bodnar. Bredol rückt nach links hinten.','67.':'Hoti sieht Gelb.','73.':'Kaissis sieht Gelb.','78.':'Wengerowski ersetzt Baiera.','83.':'Regäsel sieht Gelb, es ist die fünfte Karte für Wilhelmshaven.'},
+    schluss:{titel:'Drei Punkte an der Jade',text:'Wilhelmshaven kommt auf einen Schuss aufs Tor. Lohne ist mit 36 Punkten Dritter, einen Punkt hinter Emden.'}
   }
 };

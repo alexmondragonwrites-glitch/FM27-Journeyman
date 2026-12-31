@@ -22,7 +22,7 @@ window.FM_ORTE={
   gegner:{
     'Lehndorfer TSV':'Braunschweig','Braunschweig II':'Braunschweig','Bersenbrück':'Bersenbrück','VfV 06 Hildesheim':'Hildesheim','Verden':'Verden','Wilhelmshaven':'Wilhelmshaven','LSK Hansa':'Lüneburg',
     'VfL Oldenburg':'Oldenburg','VfB Oldenburg':'Oldenburg','Hemmingen':'Hemmingen','Vorsfelde':'Vorsfelde','SV Meppen II':'Meppen','Spelle-Venhaus':'Spelle','Germania Egestorf':'Egestorf',
-    'Drochtersen II':'Drochtersen','Heeslingen':'Heeslingen','Schönberg 95':'Schönberg','Velbert 02':'Velbert','Hamburger SV II':'Hamburg','Phönix Lübeck':'Lübeck','Kiel II':'Kiel','HSC Hannover':'Hannover','Hannover 96 II':'Hannover','Weiche':'Flensburg','Todesfelde':'Todesfelde','Norderstedt':'Norderstedt'
+    'Drochtersen II':'Drochtersen','Heeslingen':'Heeslingen','Schönberg 95':'Schönberg','Velbert 02':'Velbert','Hamburger SV II':'Hamburg','Phönix Lübeck':'Lübeck','Lübeck':'Lübeck','Kiel II':'Kiel','HSC Hannover':'Hannover','Hannover 96 II':'Hannover','Weiche':'Flensburg','Todesfelde':'Todesfelde','Norderstedt':'Norderstedt'
   },
   /* aus karte.json, schreibt buehne/karte.py */
   bild:{"europa":[[2.7777777,0.0,11.8383884],[0.0,4.2766685,16.7309215],[0.0,0.5,63.3556284]],"nordwest":[[2.7777777,0.0,2.9503801],[0.0,4.2766685,-3.5970219],[0.0,0.5,5.5593708]]}

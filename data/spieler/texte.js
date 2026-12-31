@@ -350,6 +350,25 @@ window.FM_SPIELER_TEXTE={
       ['2027-07-02','Ein Platz in der Reihe','Dennis und Jonah reden mit den Händen. Nele mag dieses Bild lieber als die geraden.','notizen.html#notiz-2027-07-02']
     ]
   },
+  'angel-chavez':{
+    jahr:'2027',
+    vorname:'Ángel',nachname:'Chávez',rolle:'Innenverteidiger',reihe:'Abwehr',
+    zeile:'Neu in der Innenverteidigung, mit gutem Stellungsspiel und ruhigem Kopf.',
+    zahl:[12,'Stellungsspiel'],
+    akte:[['Im Kader seit','November 2027'],['Vertrag','bis 30. Juni 2029']],
+    kopf:'Aus Mexiko nach Lohne',
+    text:[
+      'Ángel Chávez ist 22 und gehört seit November 2027 zum Kader. Ausgebildet wurde er beim mexikanischen Klub Necaxa, zuletzt stand er bei CD Tapatío unter Vertrag. In Lohne gilt sein Vertrag bis 2029.',
+      'Er spielt in der Innenverteidigung. Auf seinen ersten Einsatz in der Regionalliga wartet er noch.'
+    ],
+    staerken:['Stellungsspiel','Deckung','Kopfball'],
+    worte:{
+      Technik:'Er deckt gut und ist in der Luft stark. Am Dribbling muss er noch arbeiten.',
+      Kopf:'Er steht richtig, bleibt ruhig und hat für einen Verteidiger viel Übersicht.',
+      Körper:'1,84 Meter groß. Antritt, Tempo und Ausdauer liegen unter dem Schnitt der Mannschaft.'
+    },
+    momente:[]
+  },
   'jonah-wagner':{
     jahr:'2027',
     vorname:'Jonah',nachname:'Wagner',rolle:'Zentrales Mittelfeld',reihe:'Mittelfeld',
