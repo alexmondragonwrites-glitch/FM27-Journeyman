@@ -67,6 +67,27 @@ window.FM_KURVE={
       {id:'p2',konto:'hansa',zeit:'2027-12-06T11:00',herzen:520,text:'Weiter geht es am Freitag, dem 10. Dezember, um 18:30 Uhr beim FC St. Pauli. Lukas Wallner und Mohannad Abu Taha haben ihre Sperren abgesessen.'},
       {id:'p3',konto:'ole',antwort:'p2',zeit:'2027-12-06T11:12',herzen:688,text:'Auswärtsspiel mit dem Fahrrad. Darauf warte ich, seit ich in Altona wohne.'},
       {id:'p4',konto:'wiebke',zeit:'2027-12-06T18:25',herzen:356,text:'Zwei Spiele, zwei Siege. Ich will ja nichts sagen. Doch, will ich: Hab ich euch gesagt.'}
+    ]},
+    {datum:'2027-12-10',titel:'Abends am Millerntor',beitraege:[
+      {id:'m1',konto:'hansa',zeit:'2027-12-10T17:30',herzen:870,text:'Unsere Elf am Millerntor: Unbehaun – Coelho, Carstens, Gürleyen, Abu Taha – Dirkner, Pérez, Dietze – Dajaku, Otto, Kelati. Anstoß ist um 18:30 Uhr.'},
+      {id:'m2',konto:'ole',zeit:'2027-12-10T17:42',herzen:734,text:'Elf Minuten mit dem Rad. So kurz war noch keine Auswärtsfahrt. Der Sattel ist nass, der Rest inzwischen auch.'},
+      {id:'m3',konto:'heike',antwort:'m2',zeit:'2027-12-10T17:49',herzen:241,text:'Tüte über den Sattel, Ole. Ich gucke heute vom Sofa, der Tee ist trotzdem in der Kanne.'},
+      {id:'m4',konto:'zahlenmatrose',zeit:'2027-12-10T19:21',herzen:118,text:'0:0 zur Pause. Auf St. Pauli wäre ich mit dem Ergebnis auch um halb neun einverstanden.'},
+      {id:'m5',konto:'hansa',zeit:'2027-12-10T19:39',herzen:96,minute:'51.',stand:'1:0',text:'St. Pauli geht in Führung. Waniss Taïbi trifft aus kurzer Entfernung.'},
+      {id:'m6',konto:'hansa',zeit:'2027-12-10T20:00',herzen:4210,minute:'70.',stand:'1:1',bild:['assets/bilder/presse/2027-12-10.webp','Nachgestellte Szene: Dani Pérez trifft zum 1:1'],text:'Der Videobeweis ist durch, das Tor zählt! Mathis Lambourde legt auf, Dani Pérez trifft zum Ausgleich.'},
+      {id:'m7',konto:'mattes',antwort:'m6',zeit:'2027-12-10T20:02',herzen:958,best:true,text:'Frieda hat zweimal gejubelt und findet, dann müsste es auch zweimal zählen.'},
+      {id:'m8',konto:'hansa',zeit:'2027-12-10T20:06',herzen:74,minute:'77.',stand:'2:1',text:'Joel Chima Fujita trifft aus 24 Metern. St. Pauli führt wieder.'},
+      {id:'m9',konto:'hansa',zeit:'2027-12-10T20:24',herzen:612,text:'Schluss in Hamburg. Wir verlieren mit 1:2. Danke an alle, die mitgefahren sind.'},
+      {id:'m10',konto:'kuddel',antwort:'m9',zeit:'2027-12-10T20:27',herzen:1184,best:true,text:'Freitag hab ich gesagt. Na gut. Bis Kaiserslautern.'},
+      {id:'m11',konto:'heike',zeit:'2027-12-10T20:35',herzen:823,text:'Der Unbehaun hat uns in Dresden elf Dinger rausgeholt. Einen darf er haben.'},
+      {id:'m12',konto:'ole',zeit:'2027-12-10T20:58',herzen:679,text:'Montag im Büro sitze ich zwischen zwei St. Paulianern. Ich nehme Homeoffice.'},
+      {id:'m13',konto:'zahlenmatrose',zeit:'2027-12-10T21:15',herzen:402,text:'9:15 Schüsse, aber die einzige Großchance des Spiels hatten wir. Sechs Punkte aus drei Spielen unter van der Meer. Vorher waren es zehn aus dreizehn.'}
+    ]},
+    {datum:'2027-12-11',titel:'Der Morgen danach',beitraege:[
+      {id:'q1',konto:'hafenblatt',zeit:'2027-12-11T07:00',herzen:187,text:'Hansa verliert spät auf St. Pauli. Der Bericht zum 1:2 am Millerntor.',link:['spielberichte.html#presse-2027-12-10','Zur Ausgabe']},
+      {id:'q2',konto:'wiebke',zeit:'2027-12-11T09:40',herzen:377,text:'In Lohne hat er auch mal verloren. Danach hab ich meistens Kuchen gebacken. Sagt Bescheid, falls Rostock eine Postadresse hat.'},
+      {id:'q3',konto:'heike',antwort:'q2',zeit:'2027-12-11T09:52',herzen:516,text:'Block 9. Tee ist da.'},
+      {id:'q4',konto:'hansa',zeit:'2027-12-11T11:00',herzen:433,text:'Das letzte Ligaspiel des Jahres: am Samstag, dem 18. Dezember, um 13 Uhr beim 1. FC Kaiserslautern.'}
     ]}
   ]
 };

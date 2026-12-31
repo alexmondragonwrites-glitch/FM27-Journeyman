@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "4. Dezember 2027",
+ "stand": "10. Dezember 2027",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
@@ -22,12 +22,12 @@ window.FM_SPIELSTAND={
    "liga": "2. Bundesliga",
    "von": "25. November 2027",
    "bis": null,
-   "spiele": 2,
+   "spiele": 3,
    "siege": 2,
    "remis": 0,
-   "niederlagen": 0,
-   "tore": 4,
-   "gegentore": 1,
+   "niederlagen": 1,
+   "tore": 5,
+   "gegentore": 3,
    "abschied": null
   }
  ],
@@ -43,6 +43,14 @@ window.FM_SPIELSTAND={
   "liga": "2. Bundesliga",
   "saison": "2027/28",
   "ergebnisse": [
+   {
+    "datum": "10.12.2027",
+    "wettbewerb": "2. Bundesliga",
+    "heim": false,
+    "gegner": "St. Pauli",
+    "ergebnis": "1:2",
+    "ausgang": "N"
+   },
    {
     "datum": "04.12.2027",
     "wettbewerb": "2. Bundesliga",
@@ -62,18 +70,18 @@ window.FM_SPIELSTAND={
   ],
   "naechste": [
    {
-    "datum": "10.12.2027",
-    "wettbewerb": "2. Bundesliga",
-    "heim": false,
-    "gegner": "St. Pauli",
-    "ergebnis": null,
-    "ausgang": null
-   },
-   {
     "datum": "18.12.2027",
     "wettbewerb": "2. Bundesliga",
     "heim": false,
     "gegner": "Kaiserslautern",
+    "ergebnis": null,
+    "ausgang": null
+   },
+   {
+    "datum": "08.01.2028",
+    "wettbewerb": "Testspiel",
+    "heim": false,
+    "gegner": "Borussia M'gladbach II",
     "ergebnis": null,
     "ausgang": null
    },
@@ -276,7 +284,18 @@ window.FM_SPIELSTAND={
     "ergebnis": "2:1",
     "ausgang": "S",
     "spieltag": 15,
-    "platz": 15,
+    "platz": 14,
+    "vorher": false
+   },
+   {
+    "datum": "10.12.2027",
+    "wettbewerb": "2. Bundesliga",
+    "heim": false,
+    "gegner": "St. Pauli",
+    "ergebnis": "1:2",
+    "ausgang": "N",
+    "spieltag": 16,
+    "platz": 14,
     "vorher": false
    }
   ],
@@ -284,16 +303,27 @@ window.FM_SPIELSTAND={
    [
     1,
     "Schalke 04",
-    14,
-    9,
+    15,
+    10,
     5,
     0,
-    "21:9",
-    32,
+    "24:9",
+    35,
     false
    ],
    [
     2,
+    "Gladbach",
+    16,
+    8,
+    4,
+    4,
+    "25:14",
+    28,
+    false
+   ],
+   [
+    3,
     "Kaiserslautern",
     15,
     7,
@@ -304,7 +334,29 @@ window.FM_SPIELSTAND={
     false
    ],
    [
+    4,
+    "Darmstadt 98",
+    15,
+    7,
+    5,
     3,
+    "20:15",
+    26,
+    false
+   ],
+   [
+    5,
+    "St. Pauli",
+    16,
+    7,
+    5,
+    4,
+    "17:16",
+    26,
+    false
+   ],
+   [
+    6,
     "Hertha BSC",
     15,
     7,
@@ -315,7 +367,7 @@ window.FM_SPIELSTAND={
     false
    ],
    [
-    4,
+    7,
     "Duisburg",
     15,
     7,
@@ -326,18 +378,7 @@ window.FM_SPIELSTAND={
     false
    ],
    [
-    5,
-    "Darmstadt 98",
-    14,
-    6,
-    5,
-    3,
-    "18:14",
-    23,
-    false
-   ],
-   [
-    6,
+    8,
     "Arminia Bielefeld",
     15,
     6,
@@ -348,36 +389,14 @@ window.FM_SPIELSTAND={
     false
    ],
    [
-    7,
-    "Gladbach",
-    14,
-    6,
-    4,
-    4,
-    "19:13",
-    22,
-    false
-   ],
-   [
-    8,
+    9,
     "FC Köln",
-    14,
+    16,
     6,
     3,
-    5,
-    "17:17",
+    7,
+    "19:22",
     21,
-    false
-   ],
-   [
-    9,
-    "St. Pauli",
-    14,
-    5,
-    5,
-    4,
-    "12:13",
-    20,
     false
    ],
    [
@@ -416,35 +435,35 @@ window.FM_SPIELSTAND={
    [
     13,
     "1. FC Magdeburg",
-    14,
+    15,
     4,
     5,
-    5,
-    "17:17",
+    6,
+    "17:20",
     17,
     false
    ],
    [
     14,
-    "Eintracht Braunschweig",
-    14,
-    3,
-    7,
-    4,
-    "16:16",
+    "Hansa Rostock",
     16,
-    false
+    4,
+    4,
+    8,
+    "18:21",
+    16,
+    true
    ],
    [
     15,
-    "Hansa Rostock",
+    "Eintracht Braunschweig",
     15,
-    4,
-    4,
+    3,
     7,
-    "17:19",
+    5,
+    "17:20",
     16,
-    true
+    false
    ],
    [
     16,
@@ -471,11 +490,11 @@ window.FM_SPIELSTAND={
    [
     18,
     "Dynamo Dresden",
-    14,
+    15,
     2,
     3,
-    9,
-    "12:23",
+    10,
+    "13:25",
     9,
     false
    ]
@@ -485,7 +504,7 @@ window.FM_SPIELSTAND={
     "Luca Unbehaun",
     "TW",
     26,
-    16,
+    17,
     0,
     0
    ],
@@ -509,7 +528,7 @@ window.FM_SPIELSTAND={
     "Mohannad Abu Taha",
     "LV, LAV",
     24,
-    14,
+    15,
     0,
     1
    ],
@@ -525,7 +544,7 @@ window.FM_SPIELSTAND={
     "Ahmet Gürleyen",
     "IV",
     28,
-    4,
+    5,
     0,
     0
    ],
@@ -533,14 +552,14 @@ window.FM_SPIELSTAND={
     "Florian Carstens",
     "IV",
     29,
-    16,
+    17,
     1,
     0
    ],
    [
     "Franz Pfanne",
     "IV, DM",
-    32,
+    33,
     0,
     0,
     0
@@ -549,7 +568,7 @@ window.FM_SPIELSTAND={
     "Leon Reichardt",
     "IV",
     23,
-    5,
+    6,
     0,
     0
    ],
@@ -565,7 +584,7 @@ window.FM_SPIELSTAND={
     "Lukas Wallner",
     "IV",
     24,
-    12,
+    13,
     0,
     0
    ],
@@ -573,7 +592,7 @@ window.FM_SPIELSTAND={
     "Diogo Coelho",
     "RV, RAV",
     18,
-    11,
+    12,
     2,
     0
    ],
@@ -605,7 +624,7 @@ window.FM_SPIELSTAND={
     "Jonas Dirkner",
     "DM",
     25,
-    16,
+    17,
     0,
     2
    ],
@@ -621,7 +640,7 @@ window.FM_SPIELSTAND={
     "Benno Dietze",
     "ZM",
     24,
-    16,
+    17,
     1,
     2
    ],
@@ -629,15 +648,15 @@ window.FM_SPIELSTAND={
     "Dani Pérez",
     "ZM",
     22,
-    13,
-    1,
+    14,
+    2,
     3
    ],
    [
     "David Kopacz",
     "ZM, OM",
     28,
-    15,
+    16,
     1,
     1
    ],
@@ -653,7 +672,7 @@ window.FM_SPIELSTAND={
     "Andu Kelati",
     "LA, OM",
     25,
-    16,
+    17,
     2,
     1
    ],
@@ -661,7 +680,7 @@ window.FM_SPIELSTAND={
     "Julian Guttau",
     "LA, OM",
     28,
-    7,
+    8,
     1,
     0
    ],
@@ -669,7 +688,7 @@ window.FM_SPIELSTAND={
     "Leon Dajaku",
     "OM, RA",
     26,
-    0,
+    1,
     0,
     0
    ],
@@ -685,7 +704,7 @@ window.FM_SPIELSTAND={
     "David Otto",
     "RA, ST",
     28,
-    16,
+    17,
     6,
     1
    ],
@@ -693,9 +712,9 @@ window.FM_SPIELSTAND={
     "Mathis Lambourde",
     "RA, ST",
     21,
-    14,
+    15,
     1,
-    0
+    1
    ],
    [
     "Andreas Voglsammer",

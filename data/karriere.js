@@ -1147,6 +1147,19 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-12-10',erschienen:'Samstag, 11. Dezember 2027',blatt:'Rostocker Hafenblatt',
+      titel:'Hansa verliert spät auf St. Pauli',
+      unterzeile:'Pérez gleicht in der 70. Minute aus, Fujita trifft sieben Minuten später zum 2:1',
+      text:[
+        'HAMBURG. Hansa Rostock hat am Freitagabend mit 1:2 beim FC St. Pauli verloren. Es war die erste Niederlage unter Trainer Elias van der Meer, davor hatte die Mannschaft drei Ligaspiele nacheinander gewonnen. 29.546 Zuschauer sahen das Spiel bei Nieselregen im Millerntor-Stadion.',
+        'Van der Meer ließ von Beginn an vorsichtig spielen. Mohannad Abu Taha kehrte nach seiner Sperre in die Startelf zurück, Leon Dajaku begann auf dem rechten Flügel. Zur Pause stand es 0:0. Danach kamen Lukas Wallner und Julian Guttau für Ahmet Gürleyen und Dajaku.',
+        'In der 51. Minute legte Mohamed Bamba auf, Waniss Taïbi traf aus dem Fünfmeterraum volley zum 1:0. Van der Meer wechselte mit David Kopacz und Mathis Lambourde zwei weitere Offensivspieler ein. Lambourde bereitete in der 70. Minute den Ausgleich vor: Dani Pérez traf mit einem harten Schuss. Das Tor zählte erst nach dem Videobeweis. Pérez hat damit in zwei Ligaspielen hintereinander getroffen.',
+        'Sieben Minuten später schoss Joel Chima Fujita aus 24 Metern. Luca Unbehaun machte dabei einen Fehler, der Ball ging vom Innenpfosten ins Tor. Kopacz hatte die einzige Großchance des Spiels, sie blieb ungenutzt. St. Pauli kam auf 15 Schüsse, Rostock auf neun.',
+        'Hansa hat weiter 16 Punkte und ist vorerst Vierzehnter. Cottbus auf Platz 16 liegt drei Punkte zurück und hat ein Spiel weniger. Am Samstag, dem 18. Dezember, spielt Rostock um 13 Uhr beim 1. FC Kaiserslautern.'
+      ],
+      daten:'Tore: 1:0 Taïbi (51., Vorlage Bamba), 1:1 Pérez (70., Vorlage Lambourde), 2:1 Fujita (77.). Schüsse: St. Pauli 15 (9 aufs Tor), Rostock 9 (4). xG: 1,05 zu 1,09. Großchancen: 0 zu 1. Ballbesitz: St. Pauli 57 Prozent, Rostock 43 Prozent. Ecken: 6 zu 2. Gelb: Mathisen (3.), Porath (90.) für St. Pauli, Abu Taha (80.), Carstens (88.) für Rostock. Zuschauer: 29.546.'
+    },
+    {
       datum:'2027-12-04',erschienen:'Montag, 6. Dezember 2027',blatt:'Rostocker Hafenblatt',
       titel:'Hansa dreht das Spiel gegen Heidenheim',
       unterzeile:'Otto gleicht aus, Pérez schlenzt den Ball aus 24 Metern zum 2:1 ins Tor',
@@ -1838,6 +1851,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-12-10',datumText:'10. Dezember 2027',kategorie:'Spiel',
+      titel:'1:2 bei St. Pauli: die erste Niederlage mit Hansa',
+      text:'Dani Pérez gleicht auf Vorlage von Mathis Lambourde aus, sieben Minuten später trifft Joel Chima Fujita für St. Pauli. Nach drei Ligasiegen in Folge bleibt Rostock bei 16 Punkten.',
+      link:'spielberichte.html#presse-2027-12-10'
+    },
     {
       "datum": "2027-12-04",
       "datumText": "4. Dezember 2027",

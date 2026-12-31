@@ -377,5 +377,11 @@ window.FM_SPIELTEXTE={
     unterzeile:'Wallner und Abu Taha sind gesperrt. Gürleyen und Bohnert spielen in der Abwehr.',
     texte:{'6.':'Elias stellt auf Kontrolliert um.','13.':'Mhamdi legt auf, Schöppners Flachschuss wird abgefälscht und geht ins Tor.','57.':'Kelati legt auf, Otto trifft aus kurzer Entfernung. Es ist sein sechstes Ligator.','62.':'Guttau kommt für Kelati.','77.':'Pérez schlenzt aus 24 Metern, der Ball springt vom Innenpfosten ins Tor.','87.':'Gürleyen sieht Gelb.','88.':'Kopacz, Kiedl und Reichardt kommen für Gürleyen, Dietze und Lambourde.','90.':'Kölle sieht Gelb.'},
     schluss:{titel:'Gedreht im Platzregen',text:'Es ist der dritte Ligasieg in Folge. Rostock hat 16 Punkte und liegt drei vor Cottbus auf Platz 16.'}
+  },
+  '2027-12-10':{
+    kopf:'Freitagabend am Millerntor',
+    unterzeile:'Abu Taha ist nach seiner Sperre zurück. Dajaku beginnt auf dem rechten Flügel.',
+    texte:{'1.':'Elias stellt gleich nach dem Anpfiff auf Vorsichtig um.','Pause':'Wallner und Guttau kommen für Gürleyen und Dajaku.','51.':'Bamba legt auf, Taïbi trifft volley aus dem Fünfmeterraum.','61.':'Kopacz kommt für Coelho.','66.':'Lambourde kommt für Otto.','70.':'Lambourde legt auf, Pérez trifft mit einem harten Schuss. Nach dem Videobeweis zählt das Tor.','77.':'Fujita trifft aus 24 Metern, der Ball geht vom Innenpfosten ins Tor.','80.':'Abu Taha sieht Gelb.','88.':'Carstens sieht Gelb.','90.':'Reichardt kommt für Abu Taha.'},
+    schluss:{titel:'Sieben Minuten Unentschieden',text:'Es ist die erste Niederlage mit Hansa. Rostock hat weiter 16 Punkte und ist vorerst Vierzehnter.'}
   }
 };

@@ -358,7 +358,7 @@ window.FM_SPIELER_TEXTE={
     kopf:'Innenpfosten, Tor',
     text:[
       'Dani Pérez ist 22, wurde bei Real Betis ausgebildet und steht seit Juli 2026 bei Hansa Rostock unter Vertrag. Der läuft bis 2029. Im Mittelfeld ist er der Mann für den letzten Pass.',
-      'Gegen Heidenheim traf er selbst: Sein Schlenzer aus 24 Metern sprang in der 77. Minute vom Innenpfosten zum 2:1 ins Tor. Es war sein erstes Ligator der Saison 2027/28, danach wurde er Spieler des Spiels.'
+      'Gegen Heidenheim traf er selbst: Sein Schlenzer aus 24 Metern sprang in der 77. Minute vom Innenpfosten zum 2:1 ins Tor. Es war sein erstes Ligator der Saison 2027/28, danach wurde er Spieler des Spiels. Sechs Tage später traf er bei St. Pauli zum 1:1.'
     ],
     staerken:['Technik','Passen','Übersicht'],
     worte:{
@@ -367,6 +367,7 @@ window.FM_SPIELER_TEXTE={
       Körper:'1,73 Meter groß und sehr wendig. In Kopfballduellen und beim Rempeln ist er unterlegen.'
     },
     momente:[
+      ['2027-12-10','Ausgleich am Millerntor','Er trifft auf Vorlage von Mathis Lambourde, nach dem Videobeweis zählt das 1:1.','spiel.html?tag=2027-12-10'],
       ['2027-12-04','Schlenzer zum Sieg','Gegen Heidenheim trifft er aus 24 Metern zum 2:1.','spiel.html?tag=2027-12-04']
     ]
   },
