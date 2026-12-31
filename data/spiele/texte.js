@@ -371,5 +371,11 @@ window.FM_SPIELTEXTE={
     unterzeile:'Einen Tag nach der Unterschrift geht es zum Tabellenletzten nach Dresden.',
     texte:{'6.':'Masanka Bungi sieht früh Gelb.','18.':'Dirkner legt auf, Dietze trifft volley aus kurzer Entfernung.','41.':'Wallner sieht Gelb, seine fünfte in dieser Saison. Gegen Heidenheim fehlt er.','43.':'Coelho sieht Gelb.','44.':'Auch Abu Taha sieht Gelb.','45.':'Rapp sieht Gelb, die vierte Karte in fünf Minuten.','53.':'Wagner sieht Gelb.','58.':'Keller sieht Gelb.','72.':'Kopacz kommt für den Torschützen Dietze.','78.':'Kiedl ersetzt Lambourde.','82.':'Abu Taha spielt den Ball absichtlich mit der Hand und sieht Gelb-Rot.','88.':'Bohnert, Reichardt und Guttau kommen für Coelho, Kelati und Otto.','90.+3':'Kiedl legt auf, Guttau trifft. Beide kamen von der Bank, es ist sein erstes Tor für Hansa.'},
     schluss:{titel:'Drei Punkte zum Einstand',text:'Unbehaun hält elf Schüsse aufs Tor. Rostock ist mit 13 Punkten vorerst Fünfzehnter.'}
+  },
+  '2027-12-04':{
+    kopf:'Das erste Heimspiel mit Hansa',
+    unterzeile:'Wallner und Abu Taha sind gesperrt. Gürleyen und Bohnert spielen in der Abwehr.',
+    texte:{'6.':'Elias stellt auf Kontrolliert um.','13.':'Mhamdi legt auf, Schöppners Flachschuss wird abgefälscht und geht ins Tor.','57.':'Kelati legt auf, Otto trifft aus kurzer Entfernung. Es ist sein sechstes Ligator.','62.':'Guttau kommt für Kelati.','77.':'Pérez schlenzt aus 24 Metern, der Ball springt vom Innenpfosten ins Tor.','87.':'Gürleyen sieht Gelb.','88.':'Kopacz, Kiedl und Reichardt kommen für Gürleyen, Dietze und Lambourde.','90.':'Kölle sieht Gelb.'},
+    schluss:{titel:'Gedreht im Platzregen',text:'Es ist der dritte Ligasieg in Folge. Rostock hat 16 Punkte und liegt drei vor Cottbus auf Platz 16.'}
   }
 };

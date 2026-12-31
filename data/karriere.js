@@ -1115,6 +1115,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-12-04',erschienen:'Montag, 6. Dezember 2027',blatt:'Rostocker Hafenblatt',
+      titel:'Hansa dreht das Spiel gegen Heidenheim',
+      unterzeile:'Otto gleicht aus, Pérez schlenzt den Ball aus 24 Metern zum 2:1 ins Tor',
+      text:[
+        'ROSTOCK. Hansa Rostock hat auch das zweite Spiel unter Trainer Elias van der Meer gewonnen. Am Samstag schlug die Mannschaft den 1. FC Heidenheim nach Rückstand mit 2:1. Bei Platzregen und Wind kamen 25.232 Zuschauer ins Ostseestadion. Es war der dritte Ligasieg in Folge.',
+        'Für die gesperrten Lukas Wallner und Mohannad Abu Taha begannen Ahmet Gürleyen und Florian Bohnert in der Abwehr. Van der Meer ließ schon nach sechs Minuten offensiver spielen, das erste Tor schoss aber Heidenheim: In der 13. Minute legte Oualid Mhamdi auf, der abgefälschte Flachschuss von Kapitän Jan Schöppner ging ins Tor. Rostock hatte danach viel den Ball, zur Pause stand es weiter 0:1.',
+        'In der 57. Minute spielte Andu Kelati den Ball zu David Otto, der aus kurzer Entfernung kraftvoll zum 1:1 traf. Es war sein sechstes Ligator der Saison. Gleich danach kam Niklas Kölle für Bohnert, wenig später Julian Guttau für Kelati. In der 77. Minute zog Dani Pérez aus 24 Metern ab. Sein Schlenzer sprang vom Innenpfosten ins Tor, für den 22-Jährigen war es das erste Ligator dieser Saison. Er wurde zum Spieler des Spiels gewählt.',
+        'Rostock hatte 66 Prozent Ballbesitz und zwölf Ecken, Heidenheim kam auf neun Schüsse. Mit 16 Punkten bleibt Hansa Fünfzehnter, der Vorsprung auf Cottbus auf Platz 16 beträgt drei Punkte. Braunschweig hat ebenfalls 16 Punkte und ein Spiel weniger. Am Freitag, dem 10. Dezember, spielt Rostock um 18.30 Uhr beim FC St. Pauli. Wallner und Abu Taha dürfen dann wieder mitspielen.'
+      ],
+      daten:'Tore: 0:1 Schöppner (13., Vorlage Mhamdi), 1:1 Otto (57., Vorlage Kelati), 2:1 Pérez (77.). Schüsse: Rostock 14 (4 aufs Tor), Heidenheim 9 (5). xG: 1,04 zu 0,67. Großchancen: 1 zu 0. Ballbesitz: Rostock 66 Prozent, Heidenheim 34 Prozent. Ecken: 12 zu 4. Gelb: Gürleyen (87.), Kölle (90.) für Rostock. Zuschauer: 25.232.'
+    },
+    {
       datum:'2027-11-26',erschienen:'Samstag, 27. November 2027',blatt:'Rostocker Hafenblatt',
       titel:'Hansa gewinnt in Dresden und klettert auf Platz 15',
       unterzeile:'Dietze und Guttau treffen beim 2:0, Unbehaun hält im ersten Spiel unter van der Meer alles',
@@ -1794,6 +1806,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-12-04',datumText:'4. Dezember 2027',kategorie:'Spiel',
+      titel:'2:1 gegen Heidenheim: Sieg nach Rückstand',
+      text:'Im ersten Heimspiel mit Elias liegt Hansa nach 13 Minuten zurück. David Otto gleicht auf Vorlage von Andu Kelati aus, Dani Pérez trifft aus 24 Metern zum Sieg. Rostock hat 16 Punkte und liegt drei Punkte vor Platz 16.',
+      link:'spielberichte.html#presse-2027-12-04'
+    },
     {
       datum:'2027-11-26',datumText:'26. November 2027',kategorie:'Spiel',
       titel:'2:0 in Dresden: Sieg im ersten Spiel mit Hansa',

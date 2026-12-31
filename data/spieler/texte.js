@@ -350,6 +350,46 @@ window.FM_SPIELER_TEXTE={
       ['2027-07-02','Ein Platz in der Reihe','Dennis und Jonah reden mit den Händen. Nele mag dieses Bild lieber als die geraden.','notizen.html#notiz-2027-07-02']
     ]
   },
+  'dani-perez':{
+    jahr:'2027',
+    vorname:'Dani',nachname:'Pérez',rolle:'Zentrales Mittelfeld',reihe:'Mittelfeld',
+    zeile:'Der beste Techniker im Kader, mit viel Übersicht auf wenigen Quadratmetern.',
+    zahl:[16,'Technik'],
+    kopf:'Innenpfosten, Tor',
+    text:[
+      'Dani Pérez ist 22, wurde bei Real Betis ausgebildet und steht seit Juli 2026 bei Hansa Rostock unter Vertrag. Der läuft bis 2029. Im Mittelfeld ist er der Mann für den letzten Pass.',
+      'Gegen Heidenheim traf er selbst: Sein Schlenzer aus 24 Metern sprang in der 77. Minute vom Innenpfosten zum 2:1 ins Tor. Es war sein erstes Ligator der Saison 2027/28, danach wurde er Spieler des Spiels.'
+    ],
+    staerken:['Technik','Passen','Übersicht'],
+    worte:{
+      Technik:'Technik, Passen, Dribbling und Ballannahme: Überall steht er im Kader ganz vorn.',
+      Kopf:'Er sieht Lücken früh und bleibt ruhig am Ball.',
+      Körper:'1,73 Meter groß und sehr wendig. In Kopfballduellen und beim Rempeln ist er unterlegen.'
+    },
+    momente:[
+      ['2027-12-04','Schlenzer zum Sieg','Gegen Heidenheim trifft er aus 24 Metern zum 2:1.','spiel.html?tag=2027-12-04']
+    ]
+  },
+  'david-otto':{
+    jahr:'2027',
+    vorname:'David',nachname:'Otto',rolle:'Stürmer',reihe:'Sturm',
+    zeile:'Der Torjäger, der mitspielt und sich zwischen den Verteidigern Platz sucht.',
+    zahl:[14,'Ohne Ball'],
+    kopf:'Der beste Torschütze',
+    text:[
+      'David Otto ist 28, wurde in Hoffenheim ausgebildet und kam im Juli 2027 nach Rostock. In der Saison davor hatte er für Viktoria Köln in 38 Ligaspielen 13 Tore geschossen. Sein Vertrag läuft bis 2030.',
+      'Bei Hansa stand er bisher in jedem Ligaspiel in der Startelf. Das 1:1 gegen Heidenheim war sein sechstes Ligator der Saison 2027/28, mehr hat im Kader keiner.'
+    ],
+    staerken:['Ohne Ball','Balance','Ballannahme'],
+    worte:{
+      Technik:'Er nimmt den Ball sauber an und schließt gut ab.',
+      Kopf:'Seine Laufwege sind die Stärke. Er arbeitet für die Mannschaft mit.',
+      Körper:'1,85 Meter groß und schwer vom Ball zu trennen. Gegen Ende eines Spiels lassen die Kräfte nach.'
+    },
+    momente:[
+      ['2027-12-04','Der Ausgleich','Gegen Heidenheim trifft er in der 57. Minute auf Vorlage von Andu Kelati.','spiel.html?tag=2027-12-04']
+    ]
+  },
   'luca-unbehaun':{
     jahr:'2027',
     vorname:'Luca',nachname:'Unbehaun',rolle:'Torwart',reihe:'Tor',

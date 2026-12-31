@@ -47,6 +47,26 @@ window.FM_KURVE={
       {id:'n2',konto:'hansa',zeit:'2027-11-27T11:00',herzen:290,text:'Gegen Heidenheim fehlen Mohannad Abu Taha nach Gelb-Rot und Lukas Wallner nach seiner fünften Gelben Karte. Anstoß im Ostseestadion ist am Samstag, dem 4. Dezember, um 13 Uhr.'},
       {id:'n3',konto:'heike',antwort:'n2',zeit:'2027-11-27T11:18',herzen:233,text:'Bin um zwölf da. Mit neuem Tee.'},
       {id:'n4',konto:'nele',zeit:'2027-11-27T19:40',herzen:41,bild:['assets/bilder/hafen/kai-2000.webp','3D-Bild: Segelschiff mit Lichterkette am Stadthafen, dahinter beleuchtete Häuser'],text:'Erster Abend am Stadthafen. Das Schiff hat mehr Lampen an als unsere ganze Straße in Lohne.'}
+    ]},
+    {datum:'2027-12-04',titel:'Regen im Ostseestadion',beitraege:[
+      {id:'h1',konto:'hansa',zeit:'2027-12-04T12:00',herzen:940,text:'So starten wir gegen Heidenheim: Unbehaun – Coelho, Carstens, Gürleyen, Bohnert – Dirkner, Pérez, Dietze – Lambourde, Otto, Kelati. Um 13 Uhr geht es los.'},
+      {id:'h2',konto:'heike',zeit:'2027-12-04T12:04',herzen:318,text:'Wie versprochen um zwölf da. Der Tee ist heiß, der Rest von mir ist nass.'},
+      {id:'h3',konto:'hansa',zeit:'2027-12-04T13:14',herzen:85,minute:'13.',stand:'0:1',text:'Heidenheim führt. Der Schuss von Jan Schöppner wird abgefälscht und geht ins Tor.'},
+      {id:'h4',konto:'kuddel',antwort:'h3',zeit:'2027-12-04T13:16',herzen:264,text:'Da ist es wieder, mein Hansa. Hatte schon Angst, ich erkenn euch nicht mehr.'},
+      {id:'h5',konto:'zahlenmatrose',zeit:'2027-12-04T13:50',herzen:131,text:'Halbzeit. Viel Ball für uns, kein Tor. Ich zähle Ecken, um warm zu bleiben.'},
+      {id:'h6',konto:'hansa',zeit:'2027-12-04T14:14',herzen:3480,minute:'57.',stand:'1:1',text:'Ausgleich! Andu Kelati legt auf, David Otto macht ihn rein. Sein sechstes Ligator der Saison.'},
+      {id:'h7',konto:'mattes',antwort:'h6',zeit:'2027-12-04T14:16',herzen:902,text:'Frieda sagt, Otto ist ein super Name, den kann man auch rückwärts brüllen. Haben wir ausprobiert.',best:true},
+      {id:'h8',konto:'hansa',zeit:'2027-12-04T14:34',herzen:6710,minute:'77.',stand:'2:1',bild:['assets/bilder/presse/2027-12-04.webp','Nachgestellte Szene: Dani Pérez trifft zum 2:1'],text:'DANI PÉREZ! Aus 24 Metern, Innenpfosten, drin. Hansa führt!'},
+      {id:'h9',konto:'heike',antwort:'h8',zeit:'2027-12-04T14:36',herzen:1105,text:'Hab einen wildfremden Mann umarmt. Er heißt Jürgen und kommt nächstes Mal wieder.'},
+      {id:'h10',konto:'hansa',zeit:'2027-12-04T14:53',herzen:5890,text:'Schluss! 2:1 gegen Heidenheim, der dritte Ligasieg in Folge. Danke an 25.232 im Platzregen.'},
+      {id:'h11',konto:'zahlenmatrose',zeit:'2027-12-04T15:20',herzen:447,text:'Zwölf Ecken, 66 Prozent Ballbesitz, nur vier Schüsse aufs Tor. Zwei davon waren drin. Unter van der Meer sind das sechs Punkte aus zwei Spielen.'},
+      {id:'h12',konto:'kuddel',zeit:'2027-12-04T15:41',herzen:1530,best:true,text:'Der Junge kann bleiben. Bis Freitag.'}
+    ]},
+    {datum:'2027-12-06',titel:'Vor dem Spiel auf St. Pauli',beitraege:[
+      {id:'p1',konto:'hafenblatt',zeit:'2027-12-06T07:00',herzen:203,text:'Hansa dreht das Spiel gegen Heidenheim. Der Bericht zum ersten Heimsieg unter Elias van der Meer.',link:['spielberichte.html#presse-2027-12-04','Zur Ausgabe']},
+      {id:'p2',konto:'hansa',zeit:'2027-12-06T11:00',herzen:520,text:'Weiter geht es am Freitag, dem 10. Dezember, um 18:30 Uhr beim FC St. Pauli. Lukas Wallner und Mohannad Abu Taha haben ihre Sperren abgesessen.'},
+      {id:'p3',konto:'ole',antwort:'p2',zeit:'2027-12-06T11:12',herzen:688,text:'Auswärtsspiel mit dem Fahrrad. Darauf warte ich, seit ich in Altona wohne.'},
+      {id:'p4',konto:'wiebke',zeit:'2027-12-06T18:25',herzen:356,text:'Zwei Spiele, zwei Siege. Ich will ja nichts sagen. Doch, will ich: Hab ich euch gesagt.'}
     ]}
   ]
 };
