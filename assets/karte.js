@@ -49,7 +49,7 @@
   for(const b of K.bewerbungen||[]){
     const o=O.angebote[b.verein];if(!o||/, angenommen/.test(b.ergebnis))continue;
     const fern=o[1][0]<-30||o[1][1]<30||o[1][0]>45;
-    europa.push({ort:o[0],zusatz:fern?`${b.land}, ${ganz(km(st[0].lage,o[1]))} km`:'',lage:o[1],art:'angebot',fern,html:`<h2>${esc(b.verein)}</h2><p class="wk-zeit">${esc(b.datum)}</p><p>${esc(b.liga)}, ${esc(b.land)}. Elias bekam ein Angebot und nahm es nicht an.</p><p>${ganz(km(st[0].lage,o[1]))} Kilometer Luftlinie von ${esc(st[0].ort)}.</p>`});
+    europa.push({ort:o[0],zusatz:fern?`${b.land}, ${ganz(km(st[0].lage,o[1]))} km`:'',lage:o[1],art:'angebot',fern,html:`<h2>${esc(b.verein)}</h2><p class="wk-zeit">${esc(b.datum)}</p><p>${esc(b.liga)}, ${esc(b.land)}. ${/Absage/.test(b.ergebnis)?'Elias war zum Vorstellungsgespräch eingeladen, der Verein entschied sich für einen anderen Trainer.':'Elias bekam ein Angebot und nahm es nicht an.'}</p><p>${ganz(km(st[0].lage,o[1]))} Kilometer Luftlinie von ${esc(st[0].ort)}.</p>`});
   }
   /* --- Auswärtsfahrten --- */
   const jeOrt=new Map(),fahrten=(window.FM_SPIELE||[]).filter(s=>!s[1]&&O.orte[O.gegner[s[2]]]);

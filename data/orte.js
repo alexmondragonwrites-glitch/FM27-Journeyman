@@ -8,6 +8,7 @@ window.FM_ORTE={
     {ort:'Lohne',lage:[8.238,52.667],verein:'TuS Blau-Weiß Lohne',zeit:'seit 15. August 2026',text:'Seine erste Mannschaft als Cheftrainer.',links:[['stadt.html?ort=lohne','Lohne ansehen'],['saison.html','Zur Saison']]}
   ],
   angebote:{
+    'SSV Ulm 1846':['Ulm',[9.99,48.40]],
     'Lüneburger SK Hansa':['Lüneburg',[10.41,53.25]],
     "Sant'Elena Quartu":['Quartu Sant’Elena',[9.18,39.24]],
     'Crosshaven':['Crosshaven',[-8.29,51.80]],

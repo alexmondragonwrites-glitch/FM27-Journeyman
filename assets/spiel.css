@@ -92,6 +92,8 @@
 .sp-band em.sie{background:var(--hell-sie)}
 .sp-band em b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);padding-bottom:5px;color:var(--hell-wir)}
 .sp-band em.sie b{color:var(--hell-sie)}
+/* Tore ganz am Ende: Die Minute steht links vom Strich, sonst ragt sie auf dem Handy über den Rand. */
+.sp-band em[style*="left:96."] b,.sp-band em[style*="left:97."] b,.sp-band em[style*="left:98."] b,.sp-band em[style*="left:99."] b,.sp-band em[style*="left:100"] b{left:auto;right:0;transform:none}
 .sp-phasentabelle{border-collapse:collapse;width:100%;max-width:640px;font-variant-numeric:tabular-nums}
 .sp-phasentabelle th,.sp-phasentabelle td{text-align:left;padding:9px 14px 9px 0;border-bottom:1px solid rgba(255,255,255,.16)}
 .sp-phasentabelle thead th{color:#b9cbe0;font-weight:500;font-size:.88rem}

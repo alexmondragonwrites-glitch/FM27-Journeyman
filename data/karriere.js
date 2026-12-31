@@ -47,6 +47,7 @@ window.FM_KARRIERE={
 
   /* Die fünf Vertragsangebote aus dem Spielstand vom 11. August 2026, in der Reihenfolge ihres Vertragsbeginns. */
   bewerbungen:[
+    {datum:'November 2027',verein:'SSV Ulm 1846',land:'Deutschland',liga:'Regionalliga Südwest',ergebnis:'Vorstellungsgespräch, Absage'},
     {datum:'August 2026',verein:'Lüneburger SK Hansa',land:'Deutschland',liga:'Niedersachsenliga',ergebnis:'Angebot, nicht angenommen'},
     {datum:'August 2026',verein:'TuS Blau-Weiß Lohne',land:'Deutschland',liga:'Niedersachsenliga',ergebnis:'Angebot, angenommen'},
     {datum:'August 2026',verein:'Club Deportes Copiapó',land:'Chile',liga:'First Division B',ergebnis:'Angebot, nicht angenommen'},
@@ -1059,6 +1060,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-11-06',erschienen:'Montag, 8. November 2027',blatt:'Lohner Sportbote',
+      titel:'Völkerding trifft doppelt, Lohne verliert 2:4',
+      unterzeile:'Hannover 96 II dreht das Spiel, Werder Bremen II ist wieder Erster',
+      text:[
+        'HANNOVER. TuS Blau-Weiß Lohne hat die Tabellenführung der Regionalliga Nord verloren. Bei Hannover 96 II unterlag die Mannschaft am Samstag mit 2:4. Vier Gegentore hatte es für Lohne in dieser Ligasaison noch nicht gegeben, in den 14 Spielen davor waren es zusammen sieben.',
+        'Vor 508 Zuschauern im Eilenriedestadion begann der Nachmittag gut. Jakob Völkerding traf in der 4. Minute flach nach Vorlage von Ilias Splinter. Zehn Minuten später glich Denis Husser aus kurzer Distanz aus. In der 36. Minute köpfte der 1,96 Meter große Stürmer eine Hereingabe von Fin-Luca Rüdiger zum 2:1 für Hannover ein.',
+        'Peter Rask erhöhte in der 71. Minute aus 22 Metern, der Ball sprang vom Innenpfosten ins Tor. Drei Minuten danach verkürzte Völkerding nach Vorlage des eingewechselten Boran-Firat Coskun. Für den Stürmer waren es die ersten Ligatore seit Ende August, er hat jetzt neun. Lohne drängte auf den Ausgleich. In der sechsten Minute der Nachspielzeit nutzte Mika Hoffmann einen Fehler in der Lohner Abwehr zum 4:2.',
+        'Lohne ist mit 32 Punkten Zweiter, gleichauf mit Drochtersen. Werder Bremen II hat 35 Punkte und ein Spiel mehr ausgetragen. Am Samstag, dem 13. November, treffen beide um 14 Uhr im Heinz-Dettmer-Stadion aufeinander.'
+      ],
+      daten:'Tore: 0:1 Völkerding (4., Vorlage Splinter), 1:1 Husser (14., Vorlage Schwarz), 2:1 Husser (36., Vorlage Rüdiger), 3:1 Rask (71., Vorlage Hoffmann), 3:2 Völkerding (74., Vorlage Coskun), 4:2 Hoffmann (90.+6, Vorlage Rask). Schüsse: Hannover 96 II 12 (6 aufs Tor), Lohne 13 (7). xG: 1,86 zu 1,66. Großchancen: 2 zu 0. Ballbesitz: Hannover 96 II 51 Prozent, Lohne 49 Prozent. Ecken: 7 zu 6. Gelb: Mannel (72.), Jemai (83.) für Hannover 96 II, Baiera (17.), Wengerowski (60.) für Lohne. Zuschauer: 508.'
+    },
+    {
       datum:'2027-10-23',erschienen:'Montag, 25. Oktober 2027',blatt:'Lohner Sportbote',
       titel:'Lohne ist Erster und verliert Baytar',
       unterzeile:'Beim 1:1 gegen Emden trifft Leonard Bredol früh, der Linksverteidiger fällt zwei bis drei Monate aus',
@@ -1681,6 +1694,18 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-11-06',datumText:'6. November 2027',kategorie:'Spiel',
+      titel:'Vier Gegentore in Hannover',
+      text:'Lohne verliert 2:4 bei Hannover 96 II. Jakob Völkerding schießt beide Tore, seine ersten in der Liga seit Ende August. Werder Bremen II übernimmt die Tabellenspitze, Lohne ist Zweiter.',
+      link:'spielberichte.html#presse-2027-11-06'
+    },
+    {
+      datum:'2027-11-03',datumText:'3. November 2027',kategorie:'Trainer',
+      titel:'Ulm entscheidet sich für Glöckner',
+      text:'Der SSV Ulm 1846 hatte Elias zu einem Vorstellungsgespräch eingeladen. Mit seinen Plänen war der Vorstand einverstanden, neuer Trainer wird trotzdem Patrick Glöckner. Elias bleibt in Lohne.',
+      link:'karriere.html'
+    },
     {
       datum:'2027-10-23',datumText:'23. Oktober 2027',kategorie:'Spiel',
       titel:'Tabellenführer ohne Baytar',

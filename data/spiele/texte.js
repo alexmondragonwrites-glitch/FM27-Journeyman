@@ -347,5 +347,11 @@ window.FM_SPIELTEXTE={
     texte:{'3.':'Völkerding legt auf, Bredol trifft. Es ist sein viertes Tor in zwei Ligaspielen.','33.':'Baytar wird bei einem Foul schwer am Oberschenkel verletzt. Bodnar übernimmt.','59.':'Baiera und Coskun kommen für Wengerowski und Büyükarslan.','60.':'Stepantsev gleicht für Emden aus.','71.':'Elias zieht das Tempo wieder an.','73.':'Er stellt auf Kontrolliert um.','78.':'Baek und Lütke-Frie kommen. Wagner rückt auf die Sechs.','80.':'Elias will keine Fernschüsse mehr.'},
     titel:{'33.':'Baytar muss vom Platz'},
     schluss:{titel:'Lohne ist Erster',text:'32 Punkte, ein Tor besser als Drochtersen. Mikail Baytar fehlt zwei bis drei Monate.'}
+  },
+  '2027-11-06':{
+    kopf:'Als Tabellenführer nach Hannover',
+    unterzeile:'Bodnar beginnt links hinten für den verletzten Baytar, rechts kommt Baiera zurück in die Elf.',
+    texte:{'4.':'Splinter legt auf, Völkerding trifft. Es ist sein erstes Ligator seit Ende August.','14.':'Husser gleicht aus kurzer Distanz aus.','17.':'Baiera sieht Gelb.','36.':'Rüdiger flankt, Husser köpft. Hannover führt.','36.W':'Elias stellt auf Kontrolliert um.','48.':'Wengerowski und Baek kommen für Baiera und Bredol.','69.':'Coskun und Lütke-Frie kommen für Büyükarslan und Wagner.','71.':'Rask trifft aus 22 Metern, der Ball springt vom Innenpfosten ins Tor.','74.':'Coskun ist fünf Minuten auf dem Platz und legt auf. Völkerding trifft zum zweiten Mal.','86.':'Eilers ersetzt Johnson.','90.+6':'Lohne drängt auf den Ausgleich. Hoffmann nutzt einen Fehler zum 4:2.'},
+    schluss:{titel:'Bremen ist wieder Erster',text:'Lohne ist mit 32 Punkten Zweiter. Am Samstag kommt Werder Bremen II ins Heinz-Dettmer-Stadion.'}
   }
 };
