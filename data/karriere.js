@@ -1219,6 +1219,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-12-26',erschienen:'Montag, 27. Dezember 2027',blatt:'Rostocker Hafenblatt',
+      titel:'Patrick Kluivert wird Scout bei Hansa',
+      unterzeile:'Der frühere niederländische Nationalstürmer kommt von De Graafschap und unterschreibt bis 2030',
+      text:[
+        'ROSTOCK. Hansa Rostock hat Patrick Kluivert als Scout verpflichtet. Der frühere Stürmer hat einen Vertrag bis Juni 2030 und soll für den Zweitligisten nach neuen Spielern suchen. Zuletzt leitete er die Jugendabteilung von De Graafschap in der zweiten niederländischen Liga.',
+        'De Graafschap wollte ihn halten und machte ihm ein eigenes Angebot, Kluivert entschied sich für Rostock. Der Verein aus Doetinchem bekommt 55.000 Euro Entschädigung. Das Transferbudget für neue Spieler bleibt davon unberührt.',
+        'Als Spieler gewann Kluivert 1995 mit Ajax Amsterdam die Champions League, im Finale gegen den AC Mailand schoss er mit 18 Jahren das einzige Tor. Später stürmte er für den FC Barcelona. In 79 Länderspielen für die Niederlande traf er vierzigmal.',
+        'In Rostock arbeitet er mit einem Landsmann zusammen: Trainer Elias van der Meer ist in Rotterdam geboren. Die Mannschaft überwintert mit 17 Punkten auf Platz 15. Anfang Januar öffnet das Transferfenster, am 15. Januar geht es in Duisburg weiter.'
+      ],
+      daten:'Aufgabe: Scout. Vertrag: bis Juni 2030. Bisheriger Verein: De Graafschap. Entschädigung: 55.000 Euro.'
+    },
+    {
       datum:'2027-12-18',erschienen:'Montag, 20. Dezember 2027',blatt:'Rostocker Hafenblatt',
       titel:'Hansa holt einen Punkt in Kaiserslautern',
       unterzeile:'Unbehaun hält das 0:0 fest, Rostock überwintert über dem Abstiegsstrich',
@@ -1943,6 +1955,12 @@ window.FM_KARRIERE={
       "titel": "Karton 14",
       "text": "Das erste Weihnachten am eigenen Tisch in Rostock, mit Elias’ Eltern und drei Stühlen. An Silvester backt er Oliebollen, und die Nachbarin kommt mit dem Besen.",
       "link": "notizen.html#notiz-2028-01-01"
+    },
+    {
+      datum:'2027-12-26',datumText:'26. Dezember 2027',kategorie:'Verein',
+      titel:'Patrick Kluivert wird Scout in Rostock',
+      text:'Der frühere niederländische Nationalstürmer kommt von De Graafschap. Er unterschreibt bis Juni 2030.',
+      link:'spielberichte.html#presse-2027-12-26'
     },
     {
       "datum": "2027-12-18",

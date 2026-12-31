@@ -108,6 +108,19 @@ window.FM_KURVE={
       {id:'w3',konto:'heike',antwort:'w2',zeit:'2027-12-20T10:31',herzen:588,text:'Bis zum nächsten Heimspiel hält der bei mir keine zwei Tage. Schick zur Sicherheit das Rezept mit.'},
       {id:'w4',konto:'hansa',zeit:'2027-12-20T12:00',herzen:905,text:'Das Ligajahr ist vorbei. Danke für jede Fahrt, jeden Schal und jeden Regenschirm. Weiter geht es am 15. Januar um 20:30 Uhr beim MSV Duisburg.'},
       {id:'w5',konto:'nele',zeit:'2027-12-20T18:40',herzen:96,text:'Karton 14 von „Das sind höchstens zehn“. Die Kamera bleibt bis zuletzt draußen, das Licht im leeren Treppenhaus ist zu schön.'}
+    ]},
+    {datum:'2027-12-26',titel:'Besuch aus Holland',beitraege:[
+      {id:'k1',konto:'hansa',zeit:'2027-12-26T11:00',herzen:7240,text:'Patrick Kluivert ist neuer Scout bei Hansa Rostock. Er kommt von De Graafschap und unterschreibt bis 2030. Herzlich willkommen an der Ostsee!'},
+      {id:'k2',konto:'kuddel',antwort:'k1',zeit:'2027-12-26T11:04',herzen:2210,best:true,text:'Der Kluivert? Oder ein Kluivert?'},
+      {id:'k3',konto:'ole',antwort:'k1',zeit:'2027-12-26T11:06',herzen:1370,text:'DER, Kuddel. Champions-League-Finale 1995. Das war das Jahr, in dem du mit dem Meckern angefangen hast.'},
+      {id:'k4',konto:'kuddel',antwort:'k1',zeit:'2027-12-26T11:19',herzen:1645,text:'Ich hab das Finale gesehen. Bei meinem Bruder, auf einem Fernseher mit Zimmerantenne. Ich sag heute mal nichts.'},
+      {id:'k5',konto:'mattes',zeit:'2027-12-26T12:30',herzen:890,text:'Frieda wollte wissen, was ein Scout macht. Ich hab gesagt, der fährt durch die Gegend und guckt sich Fußball an. Jetzt weiß sie, was sie werden will.'},
+      {id:'k6',konto:'zahlenmatrose',zeit:'2027-12-26T13:10',herzen:634,text:'79 Länderspiele, 40 Tore. Hansa hat in dieser Saison bisher 18. Er darf gern in dieser Richtung suchen.'},
+      {id:'k7',konto:'heike',zeit:'2027-12-26T16:45',herzen:1020,best:true,text:'Zweiter Weihnachtstag, die Gans ist weg, und wir haben einen Kluivert. Ich mach mir noch einen Tee.'}
+    ]},
+    {datum:'2027-12-27',titel:'Nachlese',beitraege:[
+      {id:'l1',konto:'hafenblatt',zeit:'2027-12-27T07:00',herzen:398,text:'Patrick Kluivert wird Scout bei Hansa. Woher er kommt und was der Wechsel kostet.',link:['spielberichte.html#presse-2027-12-26','Zur Ausgabe']},
+      {id:'l2',konto:'wiebke',zeit:'2027-12-27T10:20',herzen:455,text:'Kaum einen Monat in Rostock, und schon ruft er bei Kluivert an. Bei uns hat er noch selbst die Hütchen getragen.'}
     ]}
   ]
 };
