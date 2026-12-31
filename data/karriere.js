@@ -90,6 +90,40 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      "datum": "2028-02-01",
+      "datumText": "1. Februar 2028, abends",
+      "ort": "Rostock, Am Bagehl",
+      "titel": "David weiß es schon",
+      "text": [
+        "„Ich bin wahnsinnig stolz auf dich“, hat Nele heute beim Abendessen gesagt.",
+        "„Hast du gesehen, wie David vor dem dritten Tor den Kopf hochnimmt?“",
+        "Das war tatsächlich meine Antwort.",
+        "Nele hat die Gabel hingelegt.",
+        "„Elias, weiß David, dass du stolz auf ihn bist?“",
+        "„Ja.“",
+        "„Woher?“",
+        "„Hab ich ihm gesagt.“",
+        "„Und was hat er gesagt?“",
+        "Ich musste kurz überlegen. Nach dem 3:1 in Bielefeld hatte ich David vor der Kabine erwischt. Ein Tor, zwei Vorlagen, die zweite von rechts, wo ich ihn zur Pause hingeschickt hatte. Ich hab ihm gesagt, wie stolz ich auf ihn bin, dass er da draußen noch mal so viel für uns macht.",
+        "„Danke, Trainer.“",
+        "Nele hat gewartet.",
+        "„Ach so“, hab ich gesagt.",
+        "Sie hat so gelacht, dass ich ihr ein Stück von meiner Serviette geben musste.",
+        "Später hab ich den Ordner für die B-Lizenz aus dem Regal geholt. Vorne hängt noch der kleine Zettel, den sie mir in Lohne auf den Teller gelegt hat, als ich die C bestanden hatte. Die Löcher sind oben schon ausgerissen. Ich hab ihr den Ordner auf den Schoß gelegt.",
+        "„Den hast du noch?“",
+        "„Wenn ich den Ordner aufmache, lese ich den immer erst. Auch wenn ich nur schnell was abheften will.“",
+        "Wir haben eine Weile die alten Übungen durchgeblättert. Bei einer steht am Rand in Rot „die Leibchen“. Das ist ihre Schrift.",
+        "„Weißt du, was mir am Sonntag am besten gefallen hat?“, hat sie gefragt. „Als du angerufen hast. Ich hab abgenommen und du hast einfach ins Telefon gebrüllt, wie gut ihr seid. Ich musste dich erst mal leiser machen.“",
+        "Ich kann mich daran erinnern, dass ich auf dem Parkplatz stand. Es war schon ziemlich leer.",
+        "„In Lohne hast du mir nach einem Sieg manchmal bis zu meiner Haustür erklärt, was alles hätte schiefgehen können. Und dann bin ich extra noch mit hoch zu dir, weil ich dachte, irgendwann freut er sich doch bestimmt.“",
+        "„Deswegen bist du immer noch mit hochgekommen?“",
+        "„Ja, Elias. Ausschließlich deswegen.“",
+        "Ich hab den Ordner vom Sofa genommen und mich neben sie gesetzt.",
+        "„Kannst du mir das von vorhin noch mal sagen?“",
+        "Diesmal hab ich mich bedankt."
+      ]
+    },
+    {
       "datum": "2028-01-15",
       "datumText": "15. Januar 2028, kurz vor Mitternacht",
       "ort": "Duisburg, im Mannschaftsbus",
@@ -2090,6 +2124,14 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      "datum": "2028-02-01",
+      "datumText": "1. Februar 2028",
+      "kategorie": "Elias’ Notizen",
+      "titel": "David weiß es schon",
+      "text": "Nele sagt Elias beim Abendessen, wie stolz sie auf ihn ist. Er möchte über David Otto reden. Nele hat eine Rückfrage.",
+      "link": "notizen.html#notiz-2028-02-01"
+    },
     {
       datum:'2028-02-01',datumText:'1. Februar 2028',kategorie:'Verein',
       titel:'Tobias Raschl kommt kurz vor Transferschluss',
