@@ -353,5 +353,11 @@ window.FM_SPIELTEXTE={
     unterzeile:'Bodnar beginnt links hinten für den verletzten Baytar, rechts kommt Baiera zurück in die Elf.',
     texte:{'4.':'Splinter legt auf, Völkerding trifft. Es ist sein erstes Ligator seit Ende August.','14.':'Husser gleicht aus kurzer Distanz aus.','17.':'Baiera sieht Gelb.','36.':'Rüdiger flankt, Husser köpft. Hannover führt.','36.W':'Elias stellt auf Kontrolliert um.','48.':'Wengerowski und Baek kommen für Baiera und Bredol.','69.':'Coskun und Lütke-Frie kommen für Büyükarslan und Wagner.','71.':'Rask trifft aus 22 Metern, der Ball springt vom Innenpfosten ins Tor.','74.':'Coskun ist fünf Minuten auf dem Platz und legt auf. Völkerding trifft zum zweiten Mal.','86.':'Eilers ersetzt Johnson.','90.+6':'Lohne drängt auf den Ausgleich. Hoffmann nutzt einen Fehler zum 4:2.'},
     schluss:{titel:'Bremen ist wieder Erster',text:'Lohne ist mit 32 Punkten Zweiter. Am Samstag kommt Werder Bremen II ins Heinz-Dettmer-Stadion.'}
+  },
+  '2027-11-13':{
+    kopf:'Der Tabellenführer kommt',
+    unterzeile:'Fenski spielt innen für Johnson, Bredol beginnt links in der Abwehr.',
+    texte:{'2.':'Schmetgens sieht früh Gelb.','8.':'Lütke-Frie ersetzt Wagner.','21.':'Thoben sieht Gelb.','28.':'Splinter legt auf, Völkerding trifft. Es ist sein zehntes Ligator.','33.':'Römers legt auf, Šimić gleicht aus.','56.':'Drei frische Verteidiger: Baiera, Bodnar und Eilers kommen für Wengerowski, Bredol und Fenski.','68.':'Elias lässt weniger aus der Ferne schießen.','82.':'Coskun kommt für Büyükarslan.'},
+    schluss:{titel:'Die besseren Chancen, ein Punkt',text:'Lohne ist mit 33 Punkten Vierter, drei Punkte hinter Werder Bremen II und mit einem Spiel weniger.'}
   }
 };

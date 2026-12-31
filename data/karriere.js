@@ -1060,6 +1060,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-11-13',erschienen:'Montag, 15. November 2027',blatt:'Lohner Sportbote',
+      titel:'Lohne und der Tabellenführer trennen sich 1:1',
+      unterzeile:'Völkerding trifft zum zehnten Mal, Šimić gleicht für Werder Bremen II aus',
+      text:[
+        'LOHNE. TuS Blau-Weiß Lohne hat im Spitzenspiel der Regionalliga Nord einen Punkt geholt. Gegen Tabellenführer Werder Bremen II hieß es am Samstag im Heinz-Dettmer-Stadion 1:1. Lohne hatte die besseren Chancen, Bremen bleibt auswärts ungeschlagen.',
+        'Trainer Elias van der Meer hatte die Abwehr umgebaut. Nicolas Fenski spielte innen für Andrew Johnson, Leonard Bredol rückte vom Flügel auf die linke Abwehrseite. Schon in der 8. Minute kam Dennis Lütke-Frie für Jonah Wagner. In der 28. Minute legte Ilias Splinter auf, Jakob Völkerding traf zum 1:0. Es war sein zehntes Ligator in dieser Saison. Die Führung hielt fünf Minuten, dann glich Karlo Šimić nach Vorlage von Arian Römers aus. Bis zur Pause drückte Bremen.',
+        'Nach dem Seitenwechsel wurde Lohne stärker. In der 56. Minute kamen mit Drew Baiera, Luke Bodnar und Jonas Eilers drei frische Verteidiger. Bremen erspielte sich im ganzen Spiel keine Großchance. Lohne traf einmal Aluminium, das zweite Tor fiel nicht mehr. Splinter war der beste Spieler auf dem Platz, auch Nico Thoben überzeugte im defensiven Mittelfeld.',
+        'Mit 33 Punkten ist Lohne Vierter. Werder Bremen II führt mit 36 Punkten und hat ein Spiel mehr ausgetragen, dazwischen liegen Drochtersen und Emden. Am Samstag, dem 20. November, spielt Lohne um 14 Uhr in Wilhelmshaven.'
+      ],
+      daten:'Tore: 1:0 Völkerding (28., Vorlage Splinter), 1:1 Šimić (33., Vorlage Römers). Schüsse: Lohne 9 (4 aufs Tor), Werder Bremen II 10 (2). xG: 1,33 zu 0,43. Großchancen: 1 zu 0. Ballbesitz: Lohne 54 Prozent, Werder Bremen II 46 Prozent. Ecken: 6 zu 2. Gelb: Thoben (21.) für Lohne, Schmetgens (2.) für Werder Bremen II.'
+    },
+    {
       datum:'2027-11-06',erschienen:'Montag, 8. November 2027',blatt:'Lohner Sportbote',
       titel:'Völkerding trifft doppelt, Lohne verliert 2:4',
       unterzeile:'Hannover 96 II dreht das Spiel, Werder Bremen II ist wieder Erster',
@@ -1694,6 +1706,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-11-13',datumText:'13. November 2027',kategorie:'Spiel',
+      titel:'Ein Punkt im Spitzenspiel',
+      text:'Lohne spielt 1:1 gegen Tabellenführer Werder Bremen II und hat die besseren Chancen. Ilias Splinter legt auf, Jakob Völkerding schießt sein zehntes Ligator. Lohne ist Vierter, drei Punkte hinter Bremen.',
+      link:'spielberichte.html#presse-2027-11-13'
+    },
     {
       datum:'2027-11-06',datumText:'6. November 2027',kategorie:'Spiel',
       titel:'Vier Gegentore in Hannover',
