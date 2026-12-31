@@ -90,6 +90,44 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      "datum": "2028-01-01",
+      "datumText": "1. Januar 2028, morgens",
+      "ort": "Rostock, am Küchenfenster",
+      "titel": "Karton 14",
+      "text": [
+        "Am Kühlschrank hängt noch die Liste vom Umzug. Vorne ist alles durchgestrichen bis auf „Lampe Flur“. Auf die Rückseite habe ich in den letzten Tagen immer mal etwas geschrieben, meistens beim Kaffee.",
+        "Mittwoch, 22. Dezember. Der Tisch ist oben. Nele hatte die andere Seite. Papa stand unten im Treppenhaus und hat auf Niederländisch Anweisungen gegeben. Zweimal kurz pfeifen hieß anhalten. Nele hat das schneller verstanden als ich früher.",
+        "Donnerstag. Wir haben sechs Teller und finden eine Gabel. Nele sagt, der Rest ist in Karton 14.",
+        "Freitag, Heiligabend. Mama hat den Nachtisch in einer Kühltasche auf dem Schoß aus Rotterdam mitgebracht. Danach hat sie eine Hand vor unseren Ofen gehalten und genickt.",
+        "Wir haben drei Stühle. Papa saß auf Karton 14 und hat gesagt, er sitzt gut. Der Karton hat bis zum Käse gehalten.",
+        "Das Besteck war übrigens wirklich drin.",
+        "Ich habe Nele eine Fahrkarte nach Utrecht geschenkt, für ein Wochenende im Januar. Ihre Schwester wusste schon Bescheid und hat das Studio für einen Tag gemietet. Nele hat das Datum gelesen und dann noch mal mich angeguckt.",
+        "„Da spielst du doch.“",
+        "„Ja. Du kannst den ganzen Samstag fotografieren.“",
+        "Von ihr habe ich ein Bild bekommen. Der alte Mann vom Hafen, der seiner Frau die Kapuze festhält. Es hängt jetzt über dem Tisch, an dem Nagel, der schon in der Wand war. Papa hat eine Weile davorgestanden und nach einem Taschentuch gesucht. Er hatte zwei Päckchen dabei.",
+        "Samstag. Wir sind zu viert am Wasser lang, bis Mama kalte Ohren hatte. Papa wollte das Stadion sehen. Es war zu. Er ist trotzdem einmal ganz drum herumgegangen, und ich bin mitgegangen.",
+        "Mama hat an dem Abend ein Foto von uns dreien gemacht. Ihr Daumen ist diesmal rechts.",
+        "Montag. Die beiden sind wieder gefahren. Es ist ziemlich still. Nele sitzt in ihrem Zimmer und hat die Tür zu. Ich habe die Gitarre gestimmt.",
+        "Freitag, Silvester. Ich wollte Oliebollen machen, wie Oma. Mama hat mir das Rezept am Telefon durchgegeben und dreimal gesagt, dass das Fett heiß genug sein muss. Es war heiß genug. Der Rauchmelder im Flur hängt genau da, wo die Lampe hinsoll.",
+        "Während ich auf dem Stuhl stand, hat es geklingelt. Es war die Frau von gegenüber, Frau Behrens, mit einem Besen. Sie hat mit dem Stiel einmal auf den Knopf gedrückt, und dann war Ruhe.",
+        "„Machen Sie das öfter?“, hat sie mich gefragt.",
+        "„Einmal im Jahr.“",
+        "Sie ist auf drei Oliebollen geblieben. Den Puderzucker hatte sie hinterher auf dem Ärmel, und Nele hat gefragt, ob sie davon ein Foto machen darf. Dann hat Frau Behrens die Gitarre im Wohnzimmer gesehen.",
+        "Ich habe ihr das einzige Stück vorgespielt, das ich ganz kann. Sie hat bis zum Schluss zugehört, die Hände im Schoß.",
+        "„Sie sind viel unterwegs, hat Ihre Freundin erzählt.“",
+        "Nele musste kurz in die Küche.",
+        "Um halb zwölf sind wir runter zum Stadthafen. Da standen schon viele Leute, einige mit Hansa-Schal. Einer hat mich erkannt und mir die Hand gegeben. „Bis Duisburg“, hat er gesagt.",
+        "Als es losging, haben alle nach oben geguckt. Nele hat sich umgedreht und die Gesichter fotografiert. Ich habe ihr so lange die Handschuhe gehalten.",
+        "„Hast du dir was gewünscht?“, hat sie auf dem Rückweg gefragt.",
+        "„Dass wir drinbleiben.“",
+        "„In der Liga oder in der Wohnung?“",
+        "Ich habe gesagt, dass ich darüber noch mal nachdenken muss. Sie hat meine Hand in ihre Jackentasche gesteckt. Der eine Handschuh war weg, den müssen wir auf der Kaimauer liegen gelassen haben.",
+        "Heute, Neujahr. Ich stehe am Küchenfenster. Unten fegt Frau Behrens die Raketenstiele zusammen, mit demselben Besen. Der Kaffee ist noch heiß.",
+        "Nebenan geht die Tür auf und wieder zu. Mein Handy brummt. Zwei Fotos von gestern Nacht, beide mit mir und den Handschuhen.",
+        "„Guck mal auf die Hände“, steht darunter. Auf dem zweiten habe ich nur noch einen."
+      ]
+    },
+    {
       "datum": "2027-12-18",
       "datumText": "18. Dezember 2027, abends",
       "ort": "Im Bus, zwischen Kaiserslautern und Rostock",
@@ -1898,6 +1936,14 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      "datum": "2028-01-01",
+      "datumText": "1. Januar 2028",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Karton 14",
+      "text": "Das erste Weihnachten am eigenen Tisch in Rostock, mit Elias’ Eltern und drei Stühlen. An Silvester backt er Oliebollen, und die Nachbarin kommt mit dem Besen.",
+      "link": "notizen.html#notiz-2028-01-01"
+    },
     {
       "datum": "2027-12-18",
       "datumText": "18. Dezember 2027",

@@ -133,6 +133,9 @@ window.FM_PRIVAT = {
     ['2027-06-20','Blau-Weiß Lohne beschließt den Profibetrieb für die Regionalliga. Elias lehnt eine vorzeitige Vertragsverlängerung ab, und Nele erzählt ihm von ihren Studio-Plänen in Utrecht.'],
     ['2027-11-25','Elias unterschreibt bei Hansa Rostock. Am selben Abend fragt er Nele, ob sie mitkommt. Die beiden schauen sich zusammen Wohnungen an.'],
     ['2027-12-04','Nele und Elias suchen vier Wohnungen in Rostock aus. Für die kommende Woche planen sie Besichtigungen. Am liebsten würden sie Weihnachten schon am eigenen Tisch feiern.'],
-    ['2027-12-16','Elias und Nele unterschreiben den Mietvertrag für die Altstadtwohnung Am Bagehl 1. Die Schlüssel bekommen sie am 21. Dezember.']
+    ['2027-12-16','Elias und Nele unterschreiben den Mietvertrag für die Altstadtwohnung Am Bagehl 1. Die Schlüssel bekommen sie am 21. Dezember.'],
+    ['2027-12-22','Umzug von Lohne nach Rostock. Elias und Nele tragen den Küchentisch zu zweit in die Wohnung Am Bagehl.'],
+    ['2027-12-24','Heiligabend in Rostock mit Elias’ Eltern. Nele bekommt eine Fahrkarte nach Utrecht, Elias ihr Foto vom alten Paar am Hafen.'],
+    ['2027-12-31','Elias backt Oliebollen, um Mitternacht stehen die beiden am Stadthafen.']
   ]
 };
