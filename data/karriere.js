@@ -90,6 +90,41 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      "datum": "2028-01-05",
+      "datumText": "5. Januar 2028, nachts",
+      "ort": "Rostock, Am Bagehl",
+      "titel": "Es ist ja Mittwoch",
+      "text": [
+        "Um kurz nach zwei stand ein kleiner roter Wagen auf dem Parkplatz am Trainingsgelände, quer über zwei Plätze. Auf der Rückbank lagen eine Bettdecke, eine Stehlampe und drei Paar Fußballschuhe. Jakob saß noch drin und hat telefoniert. Als er mich gesehen hat, hat er zwei Finger ans Lenkrad gelegt und gehupt. Ich glaube, das zweite war ein Versehen.",
+        "„Seit wann hast du denn einen Führerschein?“",
+        "„Seit Oktober. Hab ich Ihnen das gar nicht erzählt, Trainer?“",
+        "Hatte er nicht. Den Bremsweg bei fünfzig weiß ich trotzdem noch.",
+        "Er ist mit zwei Pausen aus Lohne gekommen. In der ersten hat er seine Mutter angerufen und in der zweiten hat sie ihn angerufen. Auf dem Beifahrersitz lag eine Papiertüte vom Bäcker, die sollte er mir geben. Von dem Mann, der im Sommer nach Thorsten gefragt hat.",
+        "„Er sagt, die sind von heute früh. Und Sie sollen auf mich aufpassen.“",
+        "Ich habe ihm den Platz gezeigt, den Kraftraum und den Weg zur Kabine. Die Kabine kannte er schon, Jonas hatte ihn vorher einmal durchs ganze Haus geführt. Also hat Jakob mir den Rest gezeigt. Es gibt hier einen Trockenraum für Schuhe. Ich arbeite seit sechs Wochen in dem Haus und bin jeden Tag dran vorbeigelaufen.",
+        "„Da kommt das Wasser von alleine raus“, hat er gesagt.",
+        "Abends waren wir beim Italiener. Nele hatte einen in der Altstadt gefunden, mit vier Tischen. Sie wollte erst mitkommen. Dann hat sie auf den Kalender geguckt und gesagt, es ist ja Mittwoch.",
+        "Ich hatte mir auf dem Rückflug aus Ankara aufgeschrieben, was ich ihm sagen will. Dass vor ihm ein paar Stürmer stehen, die das hier seit Jahren machen. Dass er am Anfang oft neben mir sitzen wird. Den Zettel hatte ich in der Jacke. Er hat mich bis zur Hälfte kommen lassen und mir dann das Brot hingeschoben.",
+        "„Trainer, darf ich Sie auch was fragen?“",
+        "„Klar.“",
+        "„Haben Sie mich geholt, weil ich gut bin oder weil Sie mich mögen?“",
+        "Ich habe ziemlich lange an dem Brot rumgemacht. Im letzten Februar habe ich beim Abtrocknen zu Nele gesagt, dass ich gern mal bei einem Verein wäre, der im Winter einen Stürmer holen kann. Da lag Jakob gerade mit seinem Bauchmuskel auf dem Sofa. Ich habe damals an einen gedacht, der so läuft wie er.",
+        "„Ich habe mir deine Spiele vom Herbst noch mal angesehen“, habe ich gesagt. „Alle. Ich wollte rausfinden, ob ich dich auch holen würde, wenn wir nie zusammen essen gegangen wären.“",
+        "„Und?“",
+        "„Ja. Aber ich habe zwischendurch ganz schön oft gelacht.“",
+        "Er hat genickt und seine Pizza von außen nach innen gegessen, wie immer. Danach wollte er wissen, wie viele Spiele noch kommen.",
+        "„Siebzehn.“",
+        "„Gut“, hat er gesagt und auf dem Handy etwas eingetippt. Ich habe gefragt, was er da aufschreibt.",
+        "„Erst mal eine Null.“",
+        "Auf dem Heimweg hat er mich mitgenommen. Es sind zu Fuß sechs Minuten, wir haben mit dem Auto elf gebraucht, weil in der Altstadt fast alles Einbahnstraße ist. Vor unserem Haus hat er beim Einparken das Radio ausgemacht, damit er besser sehen kann.",
+        "Oben hatte Nele die Brötchen schon gefunden. Sie hat mir eins übrig gelassen.",
+        "Um kurz vor elf kam eine Nachricht.",
+        "„Darf man vor einer Bordsteinabsenkung parken?“",
+        "Ich habe ihm geschrieben, dass man das nicht darf. Dann habe ich am Fenster nachgeguckt, ob er noch da steht.",
+        "„Weiß ich, Trainer. Ich wollte nur sehen, ob Sie noch üben. Nächsten Mittwoch?“"
+      ]
+    },
+    {
       "datum": "2028-01-01",
       "datumText": "1. Januar 2028, morgens",
       "ort": "Ankara, beim Frühstück",
@@ -1965,6 +2000,14 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      "datum": "2028-01-05",
+      "datumText": "5. Januar 2028",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Es ist ja Mittwoch",
+      "text": "Jakob Völkerding kommt mit dem eigenen Auto in Rostock an. Abends sitzen er und Elias beim Italiener, wie früher in Lohne.",
+      "link": "notizen.html#notiz-2028-01-05"
+    },
     {
       datum:'2028-01-01',datumText:'1. Januar 2028',kategorie:'Verein',
       titel:'Jakob Völkerding kommt nach Rostock',

@@ -565,7 +565,7 @@ window.FM_SPIELER_TEXTE={
     saisons:{'2027':{
       kopf:'Die Frage beim Bäcker',
       text:['Am Morgen des letzten Tests will ein Junge im Lohne-Trikot von Elias wissen, ob Jakob auch in der Regionalliga noch die Tore schießt. Jakob hat das bestimmt vor, sagt Elias. Eine Woche später steht es in Oldenburg nach elf Minuten 1:0, und Jakob hat getroffen.'],
-      momente:[['2027-07-10','Beim Bäcker','Ein Junge fragt nach Jakobs Toren. Versprechen will Elias ihm nichts.','notizen.html#notiz-2027-07-10'],['2028-01-01','Wieder unter Elias','Für 83.000 Euro wechselt er nach Rostock, Vertrag bis 2030.','spielberichte.html#presse-2028-01-01']]
+      momente:[['2027-07-10','Beim Bäcker','Ein Junge fragt nach Jakobs Toren. Versprechen will Elias ihm nichts.','notizen.html#notiz-2027-07-10'],['2028-01-01','Wieder unter Elias','Für 83.000 Euro wechselt er nach Rostock, Vertrag bis 2030.','spielberichte.html#presse-2028-01-01'],['2028-01-05','Erst mal eine Null','Am ersten Abend in Rostock sitzt er mit Elias beim Italiener und fängt neu an zu zählen.','notizen.html#notiz-2028-01-05']]
     }}
   },
   'simone-cannizzaro':{
