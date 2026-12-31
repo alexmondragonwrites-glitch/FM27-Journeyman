@@ -136,6 +136,6 @@ window.FM_PRIVAT = {
     ['2027-12-16','Elias und Nele unterschreiben den Mietvertrag für die Altstadtwohnung Am Bagehl 1. Die Schlüssel bekommen sie am 21. Dezember.'],
     ['2027-12-22','Umzug von Lohne nach Rostock. Elias und Nele tragen den Küchentisch zu zweit in die Wohnung Am Bagehl.'],
     ['2027-12-24','Heiligabend in Rostock mit Elias’ Eltern. Nele bekommt eine Fahrkarte nach Utrecht, Elias ihr Foto vom alten Paar am Hafen.'],
-    ['2027-12-31','Elias backt Oliebollen, um Mitternacht stehen die beiden am Stadthafen.']
+    ['2027-12-31','Hansa ist im Trainingslager in Ankara, Nele ist mitgekommen. Um Mitternacht stehen die beiden auf dem Hoteldach.']
   ]
 };
