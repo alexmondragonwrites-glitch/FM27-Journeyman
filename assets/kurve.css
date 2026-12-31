@@ -1,0 +1,36 @@
+/* Kaikante (assets/kurve.js): eigenes Netzwerk. Verein in vollem Blau, Fans auf Weiß, Antworten hängen an einer Leine. */
+.ku-seite{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:clamp(32px,5vw,88px);align-items:start;max-width:1180px;margin:0 auto;padding:clamp(36px,5vw,72px) clamp(20px,4vw,48px)}
+#strom{scroll-margin-top:120px}.ku-seite section+section{margin-top:72px}
+.ku-tag{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 20px;margin-bottom:22px;scroll-margin-top:120px}
+.ku-tag p{width:100%;margin:0;color:#50677c;font-weight:650}.ku-tag h2{flex:1;margin:0;font-size:clamp(1.9rem,3.4vw,3rem);line-height:1.04;letter-spacing:-.045em}
+.ku-tag a{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--ink);font-weight:700;text-decoration:none}.ku-tag a b{padding:3px 11px;background:var(--ink);color:#fff;font-size:1.2rem;font-variant-numeric:tabular-nums}.ku-tag a:hover span{text-decoration:underline;text-underline-offset:4px}
+.ku-post{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;margin-top:14px;padding:20px 24px 14px 20px;background:#fff;border-radius:14px;scroll-margin-top:120px}
+.ku-post:target{outline:3px solid var(--gold);outline-offset:3px}
+.ku-post p{margin:0}.ku-kopf{display:flex;flex-wrap:wrap;gap:0 12px;align-items:baseline}.ku-kopf time{color:#50677c;font-size:.93rem}
+.ku-zeichen{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--f,var(--blue));color:#fff;font-weight:800;letter-spacing:-.02em}
+.ku-zeichen.verein{border-radius:12px;background:#fff;color:var(--blue)}.ku-zeichen.zeitung{border-radius:4px;background:#f3ecdc;color:#1d1a14;font-family:"Times New Roman",serif;font-size:1.4rem}
+.ku-text{padding-top:5px;font-size:1.13rem;line-height:1.52;overflow-wrap:anywhere}
+.ku-post img{display:block;width:100%;margin-top:14px;border-radius:10px;aspect-ratio:16/9;object-fit:cover}.ku-post img.hoch{aspect-ratio:4/3;object-position:50% 18%}
+.ku-post .ku-fuss{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:36px;margin-top:6px;color:#50677c}.ku-fuss a{font-weight:750;color:var(--blue2);text-underline-offset:4px}
+.ku-herz{display:inline-flex;align-items:center;gap:6px;font-variant-numeric:tabular-nums}.ku-herz svg{width:18px;fill:none;stroke:currentColor;stroke-width:2}
+.ku-post.verein{background:var(--blue2);color:#fff}.ku-post.verein :is(time,.ku-fuss){color:#c5dcf2}
+.ku-post .ku-minute{display:flex;align-items:baseline;gap:16px;padding-top:6px;line-height:1}.ku-minute b{font-size:clamp(2.6rem,5vw,4rem);letter-spacing:-.06em}.ku-minute span{font-size:1.5rem;font-weight:750;color:#c5dcf2;font-variant-numeric:tabular-nums}
+.ku-antworten{margin-left:43px;padding-left:25px;border-left:3px solid #bccddd}.ku-antworten .ku-post{margin-top:10px}
+.ku-post .ku-bezug{margin-top:4px;color:#50677c;font-size:.98rem}
+.ku-rand{position:sticky;top:120px}.ku-rand h2{margin:0 0 10px;font-size:1.3rem;letter-spacing:-.02em}
+#leute button{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:8px 10px;border:0;border-radius:10px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+#leute button>b+small{margin-left:auto}#leute button:hover{background:#dfe9f2}#leute button[aria-pressed=true]{background:var(--ink);color:#fff}#leute [aria-pressed=true] small{color:#c3cfde}
+#leute .ku-zeichen{flex:none;width:38px;height:38px;font-size:.88rem}#leute .ku-zeichen.verein{background:var(--blue);color:#fff}#leute .ku-zeichen.zeitung{font-size:1.1rem}
+#leute small{display:block;color:#50677c;font-size:.9rem;line-height:1.35}
+/* Zwei Stimmen auf Startseite und Spielbericht */
+.ku-ecke{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:start}
+.ku-eckkopf h2{margin:0;font-size:clamp(1.7rem,2.6vw,2.5rem);line-height:1.05;letter-spacing:-.04em}.ku-eckkopf p{margin:8px 0 0;color:#50677c}.ku-eckkopf a{display:inline-block;padding:11px 0;color:var(--blue2);font-weight:750;text-underline-offset:4px}
+.ku-kurz{display:flex;flex-direction:column;justify-content:space-between;gap:18px;height:100%;box-sizing:border-box;padding:22px 24px;background:#fff;border-radius:14px;color:var(--ink);text-decoration:none}.ku-kurz q{font-size:1.17rem;line-height:1.45;quotes:none}
+.ku-kurz span{display:flex;align-items:center;gap:10px}.ku-kurz .ku-zeichen{display:grid;width:38px;height:38px;font-size:.88rem}.ku-kurz:hover b{text-decoration:underline;text-underline-offset:4px}
+.nu-kurve{padding:0 var(--rand) clamp(48px,6vw,88px)}.nu-kurve:empty,#kurvenecke:empty{display:none}
+#kurvenecke{scroll-margin-top:90px;max-width:1240px;margin:0 auto;padding:clamp(32px,4vw,56px) clamp(16px,4vw,40px) 0}
+@media(max-width:900px){.ku-seite{grid-template-columns:minmax(0,1fr)}.ku-rand{position:static;order:-1;min-width:0}
+  #leute{display:flex;gap:8px;overflow-x:auto;margin:0 -20px;padding:4px 20px 10px}#leute button{flex:none;width:auto;background:#fff}#leute small{display:none}
+  .ku-ecke{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.ku-post{grid-template-columns:38px minmax(0,1fr);gap:11px;padding:16px 16px 10px 13px}.ku-post .ku-zeichen{width:38px;height:38px;font-size:.88rem}.ku-antworten{margin-left:14px;padding-left:11px}.ku-seite{padding-left:16px;padding-right:16px}#leute{margin:0 -16px;padding-left:16px}}
+.ku-seite .nur-vorlesen{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}

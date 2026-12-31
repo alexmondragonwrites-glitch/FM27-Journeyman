@@ -1,0 +1,52 @@
+/* Kaikante: das erfundene Netzwerk rund um Hansa Rostock (kurve.html). Beiträge und Fans sind Simulation, die Fakten darin stammen aus dem Spiel.
+   Beitrag: id (eindeutig), konto, zeit (ISO), text, herzen; wahlweise antwort (id), minute + stand (müssen zum Spiel des Tages passen),
+   bild [Datei, Beschreibung], link [Ziel, Text], best:true (höchstens zwei je Tag, stehen auch auf Startseite und Spielbericht).
+   Uhrzeiten während eines Spiels sind aus Anstoß und Spielminute geschätzt.
+   Regeln: echte Spieler und Funktionäre schreiben nichts und werden nicht zitiert. Fans wissen nur, was man von der Tribüne oder aus der Zeitung weiß.
+   Nele schreibt selten, kein Fußball und nichts über Elias. */
+window.FM_KURVE={
+  konten:{
+    hansa:{name:'Hansa Rostock',kurz:'HR',art:'verein',info:'Meldungen rund um die Mannschaft'},
+    hafenblatt:{name:'Rostocker Hafenblatt',kurz:'Hb',art:'zeitung',info:'Die Sportseite, morgens um sieben'},
+    heike:{name:'Heike, Block 9',kurz:'H9',farbe:'#a91823',info:'Dauerkarte seit 1991, Thermoskanne immer dabei',haltung:'Freut sich über jeden, der sich Mühe gibt. Neuen Trainern gibt sie Zeit.'},
+    zahlenmatrose:{name:'Zahlenmatrose',kurz:'Zm',farbe:'#1f6f78',info:'Zählt Schüsse, Ecken und Punkte',haltung:'Sachlich, trocken, Elias gegenüber neugierig.'},
+    ole:{name:'Ole aus Hamburg',kurz:'Ol',farbe:'#5b4a8a',info:'Rostocker in Altona, fährt zu fast jedem Auswärtsspiel',haltung:'Zieht Kuddel gern auf. Wartet bei Elias erst mal ab.'},
+    mattes:{name:'Mattes & Frieda',kurz:'MF',farbe:'#a35a12',info:'Vater und Tochter, Stehplatz',haltung:'Mattes schreibt auf, was Frieda (9) zum Fußball sagt.'},
+    kuddel:{name:'Kuddel Kante',kurz:'KK',farbe:'#46535f',info:'War schon 1995 dagegen',haltung:'Nörgelt und kommt trotzdem jedes Mal. Hält Elias für zu jung.'},
+    wiebke:{name:'Wiebke aus Lohne',kurz:'Wi',farbe:'#1f55a5',info:'Blau-Weiß seit der F-Jugend, guckt jetzt auch 2. Bundesliga',haltung:'Trauert Elias nach und verteidigt ihn.'},
+    nele:{name:'Nele Winter',kurz:'NW',farbe:'#2d6a4f',info:'Fotografin, neu in Rostock'}
+  },
+  tage:[
+    {datum:'2027-11-25',titel:'Ein neuer Trainer',beitraege:[
+      {id:'v1',konto:'hansa',zeit:'2027-11-25T22:05',herzen:2140,bild:['assets/bilder/elias-1122.webp','Porträt von Elias van der Meer'],text:'Elias van der Meer ist neuer Cheftrainer von Hansa Rostock. Der 25-Jährige kommt von Blau-Weiß Lohne und hat bis zum 30. Juni 2029 unterschrieben. Morgen Abend in Dresden steht er zum ersten Mal an unserer Seitenlinie.'},
+      {id:'v2',konto:'ole',antwort:'v1',zeit:'2027-11-25T22:09',herzen:611,best:true,text:'25? Ich hab Jacken, die sind älter.'},
+      {id:'v3',konto:'kuddel',antwort:'v1',zeit:'2027-11-25T22:14',herzen:388,text:'Wir sind Siebzehnter und holen einen aus der Regionalliga Nord. Ich geh schlafen.'},
+      {id:'v4',konto:'wiebke',antwort:'v1',zeit:'2027-11-25T22:21',herzen:905,best:true,text:'Ich bin aus Lohne und hab heute Abend schlechte Laune. Meister im ersten Jahr, 32 Siege in 46 Spielen. Passt gut auf ihn auf.'},
+      {id:'v5',konto:'zahlenmatrose',zeit:'2027-11-25T22:34',herzen:274,text:'Kurz nachgerechnet, Lohne unter van der Meer: 2,26 Punkte pro Spiel, 88:33 Tore. Wir haben 10 Punkte aus 13 Spielen. Die Ligen lassen sich schwer vergleichen, die Richtung gefällt mir.'},
+      {id:'v6',konto:'kuddel',antwort:'v5',zeit:'2027-11-25T22:37',herzen:142,text:'Rechne mal aus, wie viele davon gegen Schalke waren.'},
+      {id:'v7',konto:'zahlenmatrose',antwort:'v5',zeit:'2027-11-25T22:38',herzen:530,text:'Null. Ich dachte, du schläfst.'},
+      {id:'v8',konto:'heike',zeit:'2027-11-25T22:52',herzen:467,text:'Alles Gute für Robin Peter. Und dem Neuen auch. Ich hab hier schon viele Trainer kommen sehen, für einen mehr ist in Block 9 noch Platz im Herzen.'},
+      {id:'v9',konto:'mattes',zeit:'2027-11-26T07:20',herzen:733,text:'Frieda hat beim Frühstück gefragt, ob der neue Trainer noch bei seinen Eltern wohnt.'}
+    ]},
+    {datum:'2027-11-26',titel:'Freitagabend in Dresden',beitraege:[
+      {id:'d1',konto:'hansa',zeit:'2027-11-26T17:30',herzen:812,text:'So fangen wir in Dresden an: Unbehaun – Coelho, Carstens, Wallner, Abu Taha – Dirkner, Pérez, Dietze – Lambourde, Otto, Kelati. Anstoß ist um 18:30 Uhr.'},
+      {id:'d2',konto:'ole',zeit:'2027-11-26T17:52',herzen:96,text:'Seit Mittag im Zug. In Dresden nieselt es. Die Schlange vor der Bratwurst ist länger als die vorm Einlass.'},
+      {id:'d3',konto:'hansa',zeit:'2027-11-26T18:47',herzen:3120,minute:'18.',stand:'0:1',bild:['assets/bilder/presse/2027-11-26.webp','Nachgestellte Szene: Benno Dietze trifft zum 0:1'],text:'Tor für Hansa! Jonas Dirkner legt auf, Benno Dietze trifft volley.'},
+      {id:'d4',konto:'heike',antwort:'d3',zeit:'2027-11-26T18:49',herzen:688,best:true,text:'Benno! Seit 2009 im Verein und dann so ein Ding. Ich hab den ganzen Tee verschüttet.'},
+      {id:'d5',konto:'kuddel',zeit:'2027-11-26T19:16',herzen:201,text:'Wallner, Coelho, Abu Taha. Drei Gelbe in vier Minuten. Pfeif bitte jemand zur Halbzeit.'},
+      {id:'d6',konto:'hansa',zeit:'2027-11-26T20:10',herzen:340,minute:'82.',stand:'0:1',text:'Gelb-Rot für Mohannad Abu Taha nach einem Handspiel. Wir spielen zu zehnt weiter.'},
+      {id:'d7',konto:'mattes',antwort:'d6',zeit:'2027-11-26T20:12',herzen:415,text:'Frieda guckt nur noch durch die Finger. Ich auch.'},
+      {id:'d8',konto:'hansa',zeit:'2027-11-26T20:22',herzen:5260,minute:'90.+3',stand:'0:2',text:'Schluss in Dresden, Hansa gewinnt! In der Nachspielzeit trifft Julian Guttau nach Vorlage von Peter Kiedl, beide kamen von der Bank. 31.859 Zuschauer waren im Stadion. Vorerst sind wir Fünfzehnter.'},
+      {id:'d9',konto:'ole',antwort:'d8',zeit:'2027-11-26T20:31',herzen:522,text:'Nass bis auf die Socken und heiser. Zweiter Sieg hintereinander, ich hab extra nachgeguckt.'},
+      {id:'d10',konto:'zahlenmatrose',zeit:'2027-11-26T20:48',herzen:399,text:'Elf Schüsse aufs Tor von Unbehaun, elfmal gehalten. Dresden kam auf 18 Versuche, eine Großchance war keiner davon. Wir hatten zwei.'},
+      {id:'d11',konto:'kuddel',zeit:'2027-11-26T21:05',herzen:846,best:true,text:'Gut, gewonnen. Gegen den Letzten. Zu zehnt. Mit einem Trainer seit gestern. Ich sag erst mal gar nichts.'},
+      {id:'d12',konto:'ole',antwort:'d11',zeit:'2027-11-26T21:07',herzen:1190,text:'Das waren fünf Sätze, Kuddel.'}
+    ]},
+    {datum:'2027-11-27',titel:'Der Tag danach',beitraege:[
+      {id:'n1',konto:'hafenblatt',zeit:'2027-11-27T07:00',herzen:158,text:'Hansa gewinnt in Dresden und klettert auf Platz 15. Der Bericht zum ersten Spiel unter Elias van der Meer.',link:['spielberichte.html#presse-2027-11-26','Zur Ausgabe']},
+      {id:'n2',konto:'hansa',zeit:'2027-11-27T11:00',herzen:290,text:'Gegen Heidenheim fehlen Mohannad Abu Taha nach Gelb-Rot und Lukas Wallner nach seiner fünften Gelben Karte. Anstoß im Ostseestadion ist am Samstag, dem 4. Dezember, um 13 Uhr.'},
+      {id:'n3',konto:'heike',antwort:'n2',zeit:'2027-11-27T11:18',herzen:233,text:'Bin um zwölf da. Mit neuem Tee.'},
+      {id:'n4',konto:'nele',zeit:'2027-11-27T19:40',herzen:41,bild:['assets/bilder/hafen/kai-2000.webp','3D-Bild: Segelschiff mit Lichterkette am Stadthafen, dahinter beleuchtete Häuser'],text:'Erster Abend am Stadthafen. Das Schiff hat mehr Lampen an als unsere ganze Straße in Lohne.'}
+    ]}
+  ]
+};

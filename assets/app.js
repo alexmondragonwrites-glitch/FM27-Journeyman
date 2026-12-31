@@ -27,7 +27,7 @@
     if(!nav)return;
     /* Fünf Punkte, zwei davon mit einer zweiten Zeile. Zur Startseite führt das Logo. */
     const menue=[['saison.html','Saison'],['dossier.html','Mannschaft'],
-      ['spielberichte.html','Berichte',[['spielberichte.html','Spielberichte'],['notizen.html','Notizen']]],
+      ['spielberichte.html','Berichte',[['spielberichte.html','Spielberichte'],['notizen.html','Notizen'],['kurve.html','Kaikante']]],
       ['karriere.html','Karriere'],
       ['trainer.html','Elias',[['trainer.html','Trainer'],['privatleben.html','Privatleben']]]];
     const aktivSeite={'spiel.html':'spielberichte.html','wohnung.html':'privatleben.html','stadt.html':'karriere.html','rueckblick-2026-27.html':'saison.html','wintertelefonate.html':'karriere.html','wintertransfers.html':'karriere.html','toennies-abschied.html':'karriere.html','trophaeen.html':'karriere.html','lohne.html':'karriere.html','hotel.html':'privatleben.html'}[seite]||seite;

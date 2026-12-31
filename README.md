@@ -19,6 +19,7 @@ Online: https://alexmondragonwrites-glitch.github.io/FM27-Journeyman/ (GitHub Pa
 | `data/spielstand.js` | schreibt der Monitor aus dem Spielstand, nicht von Hand ändern |
 | `data/wohnung.js` | Rundgang durch Elias’ Wohnung (`wohnung.html`): Plätze, Woche, Jahr. Modell aus `buehne/wohnung.py` (lokal), Möbelmodelle Poly Haven (CC0) |
 | `data/hotel.js` | Hotelzimmer in Rostock (`hotel.html`), gleicher Aufbau wie die Wohnung. Hotel, Lage und Einrichtung sind erfunden |
+| `data/kurve.js` | Kaikante (`kurve.html`): erfundenes Netzwerk mit Vereinskonto, Stammfans und selten Nele, je Spieltag 8 bis 12 Beiträge. Aufbau und Regeln stehen oben in der Datei, `monitor/seite_pruefen.js` vergleicht Minuten und Spielstände mit dem Spiel |
 | `lohne.html` | Archiv zu TuS Blau-Weiß Lohne, baut sich aus den vorhandenen Daten (`assets/lohne.js`). Welche Seiten dazugehören und Lohner Farben tragen, steht in `data/karriere.js` unter `archiv` der Station |
 | `data/staedte.js` | Stadtporträts Rostock, Lohne und Rotterdam (`stadt.html`): Orte, Zahlen, Texte, Quellen. Modelle aus Daten von OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL) |
 | `data/orte.js` | Orte für die Karte auf `karriere.html` (Stationen, Angebote, Auswärtsgegner); Kartengrundlage Natural Earth, gemeinfrei |

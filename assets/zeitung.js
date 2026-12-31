@@ -30,7 +30,7 @@
     const i=alle.indexOf(p),s=partie(p),foto=FOTOS[p.datum],sonder=/Sonderausgabe/.test(p.blatt),nummer=alle.slice(i).filter(q=>lohne(q)===lohne(p)).length;
     const nachbarn=[alle[i+1],alle[i+2],alle[i-1]].filter(Boolean).slice(0,2);
     blatt.classList.toggle('sonder',sonder);
-    blatt.innerHTML=`<header class="blattkopf"><p class="blattname">${esc(p.blatt.replace(/ · Sonderausgabe$/,''))}</p><p class="blattzeile"><span>${esc(p.erschienen)}</span>${sonder?'<strong>Sonderausgabe</strong>':''}<span>Ausgabe ${nummer}</span></p></header>
+    blatt.innerHTML=`<header class="blattkopf"><p class="blattname" style="--n:${p.blatt.replace(/ · Sonderausgabe$/,'').length}">${esc(p.blatt.replace(/ · Sonderausgabe$/,''))}</p><p class="blattzeile"><span>${esc(p.erschienen)}</span>${sonder?'<strong>Sonderausgabe</strong>':''}<span>Ausgabe ${nummer}</span></p></header>
 <h2>${esc(p.titel)}</h2><p class="unterzeile">${esc(p.unterzeile)}</p>
 <div class="satz">
 <figure><img src="${bild(p)}" width="1200" height="800" alt=""><figcaption>${esc(foto||(lohne(p)?'Symbolbild: das Heinz-Dettmer-Stadion unter Flutlicht.':'Symbolbild: Rostock bei Nacht.'))}</figcaption></figure>
@@ -40,6 +40,7 @@ ${p.daten?`<h3>${s?'Zahlen zum Spiel':'Zum Thema'}</h3><dl>${zahlen(p.daten)}</d
 ${s?`<p class="zum-spiel"><a href="spiel.html?tag=${p.datum}">Das Spiel in 3D ansehen</a></p>`:''}
 ${nachbarn.length?`<h3>Aus anderen Ausgaben</h3><ul class="anreisser">${nachbarn.map(anreisser).join('')}</ul>`:''}</aside>
 </div>`;
+    document.getElementById('kurvenecke').innerHTML=lohne(p)?'':window.FM_KURVENPAAR?.(p.datum)||'';
     const setze=(a,q,text)=>{a.textContent=text;if(q){a.href=ziel(q);a.title=q.titel;a.removeAttribute('aria-disabled');}else{a.removeAttribute('href');a.removeAttribute('title');a.setAttribute('aria-disabled','true');}};
     setze(vor,alle[i+1],'Vorige Ausgabe');setze(nach,alle[i-1],'Nächste Ausgabe');
     liste.querySelectorAll('a').forEach(a=>a.hash===ziel(p)?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));

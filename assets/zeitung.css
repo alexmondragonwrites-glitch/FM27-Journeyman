@@ -12,7 +12,7 @@
   background:linear-gradient(90deg,transparent 49.4%,rgba(70,55,25,.09) 50%,transparent 50.8%),radial-gradient(120% 90% at 30% 10%,transparent 60%,rgba(120,95,45,.13)),var(--papier);
   box-shadow:0 1px 0 #fff inset,5px 5px 0 -1px #e6dfcd,6px 6px 0 -1px #bfb59c,10px 10px 0 -2px #ece6d6,11px 11px 0 -2px #b9ae94,0 34px 70px rgba(3,10,24,.55)}
 .blattkopf{text-align:center}
-.blattname{margin:0;font-size:clamp(2.7rem,9.4vw,7.6rem);font-weight:700;line-height:.95;letter-spacing:-.055em;white-space:nowrap}
+.blattname{margin:0;font-size:clamp(1.6rem,calc(150vw/var(--n,16)),7.6rem);font-weight:700;line-height:.95;letter-spacing:-.055em;white-space:nowrap}
 .blattzeile{display:flex;justify-content:space-between;align-items:center;gap:6px 20px;margin:clamp(10px,1.4vw,18px) 0 0;padding:8px 0;border-block:4px double var(--tinte);font-size:1.02rem}
 .blattzeile strong{padding:2px 14px;background:#b3201f;color:#fff;font-size:1.05rem}
 .ausgabe h2{margin:clamp(18px,2.6vw,34px) 0 10px;font-family:var(--druck);font-size:clamp(2.2rem,6.1vw,5.1rem);font-weight:700;line-height:.98;letter-spacing:-.04em;text-align:center;text-wrap:balance}

@@ -52,6 +52,10 @@
       <div class="nu-plan"><h2>Die nächsten Spiele</h2><ol>${(a.naechste||[]).slice(0,5).map(s=>`<li><time datetime="${iso(s.datum)}"><b>${+s.datum.slice(0,2)}.</b> ${MONATE[s.datum.slice(3,5)-1].replace(/^(...).{2,}$/,'$1.')}</time><strong>${esc(s.gegner)}</strong><span>${s.heim?'zu Hause':'auswärts'}${platz(s.gegner)?`, Platz ${platz(s.gegner)}`:''}</span></li>`).join('')}</ol></div>`;
   }
 
+  /* --- Zwei Stimmen von der Kaikante zum letzten Spieltag --- */
+  const stimmen=(window.FM_KURVE?.tage||[]).filter(t=>t.beitraege.some(b=>b.best)).at(-1);
+  if(stimmen&&el('nuKurve'))el('nuKurve').innerHTML=window.FM_KURVENPAAR?.(stimmen.datum)||'';
+
   /* --- Vier Werte: nächstes Spiel und die Bilanz über alle Stationen --- */
   const summe=f=>stationen.reduce((n,s)=>n+(Number(s[f])||0),0),spiele=summe('spiele'),siege=summe('siege'),punkte=3*siege+summe('remis');
   const n=a?.naechste?.[0],p=n&&n.wettbewerb===a.liga&&platz(n.gegner),lizenz=K.lizenzen?.at(-1),titel=K.titel||[];

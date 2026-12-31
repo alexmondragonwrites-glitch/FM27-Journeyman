@@ -38,6 +38,7 @@
     for(const [titel,neben,link,worte] of [
       ['Trophäenschrank und Rekorde','Titel und Bestwerte','trophaeen.html','Meisterschale Rekordtafel Pokal Rekord Trophäe Auszeichnung'],
       ['Saisonrückblick 2026/27','Meistersaison','rueckblick-2026-27.html','Meister Titelrennen Noten Rückblick'],
+      ['Kaikante','Stimmen der Fans und Meldungen des Vereins','kurve.html','Kaikante Social Media Fans Beiträge Reaktionen Kommentare Netzwerk'],
       ['Lohner Archiv','TuS Blau-Weiß Lohne, 2026 bis 2027','lohne.html','Lohne Blau-Weiß Archiv Meister Saisons Berichte Mannschaft früher'],
       ['Saison 2027/28 in Lohne','Tabelle, Spiele und Kader','saison.html?saison=2027-28','Tabelle Torjäger Ergebnisse Regionalliga Nord Lohne'],
       ['Saison 2026/27 in Lohne','Tabelle, Spiele und Kader','saison.html?saison=2026-27','Tabelle Torjäger Ergebnisse Niedersachsenliga Oberliga'],
