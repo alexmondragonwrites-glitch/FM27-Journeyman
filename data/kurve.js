@@ -189,8 +189,8 @@ window.FM_KURVE={
       {id:'ad8',konto:'kuddel',zeit:'2028-01-22T15:02',herzen:3940,best:true,text:'Früher hätten wir so ein Spiel in der 88. noch verloren. Die Frist war bis Köln. Ich hab den Zettel weggeschmissen.'},
       {id:'ad9',konto:'ole',antwort:'ad8',zeit:'2028-01-22T15:05',herzen:2870,text:'Ich hab ein Foto von dem Zettel, Kuddel.'},
       {id:'ad10',konto:'mattes',zeit:'2028-01-22T15:20',herzen:3310,best:true,text:'Frieda findet, dass 0:0 zu Hause auch zählt, weil Völki direkt vor uns eine Ecke lang gestanden hat. Das Schild kommt übers Bett.'},
-      {id:'ad12',konto:'wiebke',zeit:'2028-01-22T15:53',herzen:3480,text:'1:0! Lohne schlägt den HSV II und ist Dritter, einen Punkt hinter der Spitze. Ich hab so laut geschrien, dass der halbe Block 9 dachte, hier wäre noch was passiert.'},
-      {id:'ad13',konto:'heike',antwort:'ad12',zeit:'2028-01-22T15:56',herzen:2260,text:'Ich hab mitgejubelt. Ich wusste nicht, wofür, aber es war schön.'},
+      {id:'ad12',konto:'wiebke',zeit:'2028-01-22T15:53',herzen:3480,text:'1:0! Lohne schlägt den HSV II und ist Dritter, einen Punkt hinter der Spitze. Wir sitzen noch bei Heike am Küchentisch, und ich hab so laut geschrien, dass der Nachbar geklopft hat.'},
+      {id:'ad13',konto:'heike',antwort:'ad12',zeit:'2028-01-22T15:56',herzen:2260,text:'Der Nachbar hat jetzt auch ein Stück Kuchen.'},
       {id:'ad11',konto:'zahlenmatrose',zeit:'2028-01-22T16:10',herzen:1040,text:'16 zu 6 Schüsse, aber acht davon geblockt. 27 Flanken, drei kamen an. Köln hat fünf Mann hinten hingestellt, und wir haben den Ball meistens genau da reingespielt. 14 Punkte aus sieben Spielen seit dem Trainerwechsel.'}
     ]},
     {datum:'2028-01-24',titel:'Ein Blech bleibt da',beitraege:[
