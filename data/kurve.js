@@ -12,7 +12,7 @@ window.FM_KURVE={
     zahlenmatrose:{name:'Zahlenmatrose',kurz:'Zm',farbe:'#1f6f78',info:'Zählt Schüsse, Ecken und Punkte',haltung:'Sachlich, trocken, Elias gegenüber neugierig.'},
     ole:{name:'Ole aus Hamburg',kurz:'Ol',farbe:'#5b4a8a',info:'Rostocker in Altona, fährt zu fast jedem Auswärtsspiel',haltung:'Zieht Kuddel gern auf. Wartet bei Elias erst mal ab.'},
     mattes:{name:'Mattes & Frieda',kurz:'MF',farbe:'#a35a12',info:'Vater und Tochter, Stehplatz',haltung:'Mattes schreibt auf, was Frieda (9) zum Fußball sagt.'},
-    kuddel:{name:'Kuddel Kante',kurz:'KK',farbe:'#46535f',info:'War schon 1995 dagegen',haltung:'Nörgelt und kommt trotzdem jedes Mal. Hält Elias für zu jung.'},
+    kuddel:{name:'Kuddel Kante',kurz:'KK',farbe:'#46535f',info:'War schon 1995 dagegen',haltung:'Hielt Elias anfangs für zu jung. Seit dem Sieg in Magdeburg (18.01.2028) vertraut er ihm. „Verlängert bis Köln“ war die letzte Bewährungsfrist. Lob kommt trocken und oft durch die Hintertür. Bei der nächsten Niederlage darf er über einen Wechsel meckern und trotzdem den Trainer verteidigen. Ole hat die alten Sprüche als Screenshots parat, falls Kuddel behauptet, er sei schon immer dafür gewesen.'},
     wiebke:{name:'Wiebke aus Lohne',kurz:'Wi',farbe:'#1f55a5',info:'Blau-Weiß seit der F-Jugend, guckt jetzt auch 2. Bundesliga',haltung:'Trauert Elias nach und verteidigt ihn.'},
     nele:{name:'Nele Winter',kurz:'NW',farbe:'#2d6a4f',info:'Fotografin, neu in Rostock'}
   },
