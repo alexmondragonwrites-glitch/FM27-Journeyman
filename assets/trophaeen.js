@@ -20,7 +20,8 @@
     const kopf=z.wer.length?liste(z.wer.map(name)):'';
     return `<li><h3>${esc(z.titel)}</h3><div>${kopf?`<b>${kopf}</b>`:''}${wann.map(w=>`<span>${w}</span>`).join('')}</div><p><strong>${esc(z.wert)}</strong>${z.einheit?` ${esc(z.einheit)}`:''}</p></li>`;
   };
-  const tafel=(titel,gruppe)=>`<section class="tafel"><h2>${titel}</h2><ol>${R.rekorde.filter(z=>z.gruppe===gruppe).map(zeile).join('')}</ol></section>`;
+  const VEREINE=(R?.vereine||(R?.rekorde?[R]:[])).filter(v=>v.rekorde?.length).reverse();   // der aktuelle Verein zuerst
+  const tafel=(v,titel,gruppe)=>`<section class="tafel"><h2>${titel}</h2><ol>${v.rekorde.filter(z=>z.gruppe===gruppe).map(zeile).join('')}</ol></section>`;
 
   ziel.innerHTML=`
   <section class="raum"><div class="raum-innen">
@@ -28,5 +29,5 @@
     <ul class="schrank">${(K.vitrine||[]).map(stueck).join('')}${offen.map(platz).join('')}</ul>
     <p class="raum-hinweis">In den leeren Fächern stehen die Träume, die Elias noch vor sich hat. Schale, Ball und Urkunde sind gestaltet, die Erfolge dahinter stammen aus dem Spiel.</p>
   </div></section>
-  ${R?.rekorde?.length?`<section class="tafeln"><div class="raum-innen"><p class="tafeln-text">${R.spiele} Pflichtspiele unter Elias, vom ${tag(R.von)} bis zum ${tag(R.bis)}. Testspiele zählen nicht mit.</p><div class="tafel-paar">${tafel('Rekorde der Spieler','spieler')}${tafel('Rekorde der Mannschaft','mannschaft')}</div></div></section>`:''}`;
+  ${VEREINE.map(v=>`<section class="tafeln"${v.kurz?` id="rekorde-${esc(v.kurz.toLowerCase().replace(/[^a-z]+/g,'-'))}"`:''}><div class="raum-innen">${v.verein?`<h2 class="tafeln-verein">Rekorde mit ${esc(v.verein)}</h2>`:''}<p class="tafeln-text">${v.spiele} ${v.spiele===1?'Pflichtspiel':'Pflichtspiele'} unter Elias, vom ${tag(v.von)} bis zum ${tag(v.bis)}. Testspiele zählen nicht mit.</p><div class="tafel-paar">${tafel(v,'Rekorde der Spieler','spieler')}${tafel(v,'Rekorde der Mannschaft','mannschaft')}</div></div></section>`).join('')}`;
 })();

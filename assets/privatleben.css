@@ -50,3 +50,5 @@
 .pv-hist :is(th,td):nth-child(n+2){text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 #budget .pv-grid>div:first-child .pv-list div:nth-child(-n+2) dt:before{content:"";display:inline-block;width:.7em;height:.7em;margin-right:.55em;background:var(--blue)}
 #budget .pv-grid>div:first-child .pv-list div:nth-child(2) dt:before{background:var(--gold)}
+
+.pv-grid+.kicker,.pv-grid+div:not(.pv-grid),.pv-grid+header{margin-top:44px}

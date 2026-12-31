@@ -6,6 +6,14 @@
   const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const bild=(k,name,mehr='')=>`<img src="assets/bilder/spieler/${k}.webp" alt="${esc(name)} von hinten im Trikot" ${mehr}>`;
 
+  /* Jeder Verein hat seine Mannschaft: ohne Angabe die aktuelle, dossier.html?verein=lohne eine frühere */
+  const KADER=window.FM_KADER||[],frage=new URLSearchParams(location.search);
+  const kurzVon=v=>(window.FM_KARRIERE?.stationen||[]).find(s=>s.verein===v?.verein)?.archiv;
+  const gruppe=D&&T?KADER.findLast(v=>[...v.da,...v.weg].includes(D.kurzname)):KADER.find(v=>frage.get('verein')&&kurzVon(v)?.ort===frage.get('verein'))||KADER.at(-1);
+  const frueher=!!gruppe&&gruppe!==KADER.at(-1);
+  const zurueck=frueher&&kurzVon(gruppe)?`dossier.html?verein=${kurzVon(gruppe).ort}`:'dossier.html';
+  const dabeiHier=k=>!gruppe||gruppe.da.includes(k)||gruppe.weg.includes(k);
+
   /* Ohne Namen in der Adresse: die ganze Mannschaft */
   const REIHEN=['Tor','Abwehr','Mittelfeld','Angriff','Abgänge'];
   if(!D||!T){
@@ -13,8 +21,8 @@
     document.body.classList.add('do-alle');
     const karte=([k,t],i)=>`<li><a href="dossier.html?name=${k}">${bild(k,`${t.vorname} ${t.nachname}`,i>5?'loading="lazy"':'')}<span><small>${esc(t.vorname)}</small><b>${esc(t.nachname)}</b><em>${esc(t.rolle)}</em></span></a></li>`;
     let nr=0;
-    ort.innerHTML=`<header class="mannschaft-kopf"><h1>Die Mannschaft</h1><p>Der Kader von heute und alle, die unter Elias dabei waren.</p></header>
-    ${REIHEN.map(r=>`<section class="mannschaft"><h2>${r}</h2><ul>${Object.entries(TEXTE).filter(([,t])=>t.reihe===r).map(e=>karte(e,nr++)).join('')}</ul></section>`).join('')}
+    ort.innerHTML=`<header class="mannschaft-kopf"><h1>Die Mannschaft</h1><p>${frueher?`${esc(gruppe.verein)}: der Kader bei Elias’ Abschied und alle, die vorher unter ihm dabei waren.`:gruppe?.weg.length?'Der Kader von heute und alle, die unter Elias dabei waren.':`Diese ${gruppe?.da.length||''} Spieler hat Elias beim ${esc(gruppe?.verein||'')} übernommen.`}</p></header>
+    ${REIHEN.map(r=>[r,Object.entries(TEXTE).filter(([k,t])=>t.reihe===r&&dabeiHier(k))]).filter(([,l])=>l.length).map(([r,l])=>`<section class="mannschaft"><h2>${r}</h2><ul>${l.map(e=>karte(e,nr++)).join('')}</ul></section>`).join('')}
     <p class="section-wrap do-hinweis">Die Figuren sind gestaltet: Gesicht, Haare und Trikot beschreibt der Spielstand nicht.</p>`;
     return;
   }
@@ -33,7 +41,9 @@
   const tw=D.position[0]==='GK',weg=T.reihe==='Abgänge',feld=tw?'Torhüter':'Feldspieler';
   /* Eine Saison auf einmal, die laufende zuerst. Frühere liegen im Archiv unter ?saison=2026.
      Der handgeschriebene Text gehört zu T.jahr (ohne Angabe 2026), weitere Saisons stehen in T.saisons[jahr]. */
-  const jahre=[...new Set([...Object.keys(D.saisons),...(D.laufend?[D.laufend]:[])])].sort().reverse(),wunsch=new URLSearchParams(location.search).get('saison');
+  /* mitten: Elias kam in der laufenden Saison dazu. Davor gab es Spiele, die nur als Summe im Spielstand stehen. */
+  const ab=gruppe?.von||'2026-08-15',mitten=!!D.laufend&&ab>`${D.laufend}-07-31`;
+  const jahre=[...new Set([...Object.keys(D.saisons),...(D.laufend?[D.laufend]:[])])].filter(j=>+j>=+ab.slice(0,4)-(ab.slice(5)<'07-01')).sort().reverse(),wunsch=new URLSearchParams(location.search).get('saison');
   const jahr=jahre.includes(wunsch)?wunsch:jahre[0],saisonName=j=>`${j}/${String(+j+1).slice(2)}`;
   const laeuft=jahr===D.laufend,A=!laeuft&&D.archiv?.[jahr]||D;
   T={...T,zeile:'',zahl:null,kopf:'',text:[],momente:[],zitat:null,worte:{},...(jahr===(T.jahr||'2026')?T:{}),...T.saisons?.[jahr]};
@@ -75,20 +85,21 @@
   const paesse=dabei.reduce((n,s)=>n+(s.werte.paesse||0),0),an=dabei.reduce((n,s)=>n+(s.werte.paesse_an||0),0);
   const werte=()=>[
     ['Ligaspiele',liga.spiele],['davon von Beginn an',liga.startelf],...(laeuft&&liga.minuten?[['Ligaminuten',liga.minuten]]:[]),
-    ...(tw?[['Pflichtspiele zu null unter Elias',zuNull.length],['Gegentore unter Elias',kassiert.length]]:[]),
+    ...(tw?[['Pflichtspiele zu null unter Elias',zuNull.length],['Gegentore unter Elias',kassiert.length]].slice(0,dabei.length?2:0):[]),
+    ...(pokal?.spiele?[['Pokalspiele',pokal.spiele]]:[]),...(liga.note?[['Notenschnitt in der Liga',komma(liga.note,2)]]:[]),
     ...(liga.schuesse>=10?[['Schüsse in der Liga',liga.schuesse],...(liga.tore>=10?[['davon im Tor',`${Math.round(liga.tore/liga.schuesse*100)} %`]]:liga.aufs_tor==null?[]:[['davon aufs Tor',liga.aufs_tor]]),['erwartete Tore (xG)',komma(liga.xg,1)]]:[]),
     ...(paesse>=20?[['Pässe kamen an',`${Math.round(an/paesse*100)} %`]]:[]),
     ...(liga.spieler_des_spiels?[['Spieler des Spiels',`${liga.spieler_des_spiels}-mal`]]:[])
   ];
   const leistung=()=>{
     const tore=summe('tore'),vorlagen=summe('vorlagen'),teile=[tore&&menge(tore,'Tor','Tore'),vorlagen&&menge(vorlagen,'Vorlage','Vorlagen')].filter(Boolean);
-    const titel=tw?(kassiert.length?`${zuNull.length} von ${menge(dabei.length,'Spiel','Spielen')} zu null`:'Noch kein Gegentor'):teile.join(' und ')||menge(summe('spiele'),'Pflichtspiel','Pflichtspiele');
+    const titel=tw&&dabei.length?(kassiert.length?`${zuNull.length} von ${menge(dabei.length,'Spiel','Spielen')} zu null`:'Noch kein Gegentor'):teile.join(' und ')||menge(summe('spiele'),'Pflichtspiel','Pflichtspiele');
     const gezeigt=[treffer.length&&menge(treffer.length,'Tor','Tore'),auflagen.length&&menge(auflagen.length,'Vorlage','Vorlagen')].filter(Boolean).join(' und ');
-    const erklaert=tw?(kassiert.length?`Die Uhr zeigt die Gegentore in ihrer Spielminute, solange er im Tor stand. Jeder Punkt führt zum Spiel in 3D.`:`Die Uhr würde Gegentore in ihrer Spielminute zeigen. In ${menge(dabei.length,'Pflichtspiel','Pflichtspielen')} blieb sie leer.`)
+    const erklaert=!dabei.length?`Liga und Pokal der Saison ${saisonName(jahr)}, alles vor Elias’ erstem Spiel.`:tw?(kassiert.length?`Die Uhr zeigt die Gegentore in ihrer Spielminute, solange er im Tor stand. Jeder Punkt führt zum Spiel in 3D.`:`Die Uhr würde Gegentore in ihrer Spielminute zeigen. In ${menge(dabei.length,'Pflichtspiel','Pflichtspielen')} blieb sie leer.`)
       :gezeigt?`Pflichtspiele der Saison ${saisonName(jahr)}. Die Uhr zeigt ${gezeigt} unter Elias in der Spielminute${treffer.length&&auflagen.length?', volle Bälle sind Tore und Ringe Vorlagen':''}. Jeder ${treffer.length?'Ball':'Ring'} führt zum Spiel in 3D.`:`Liga und Pokal der Saison ${saisonName(jahr)}.`;
     const allein=treffer.filter(t=>!t.vorlage&&!t.elfmeter).length,elf=treffer.filter(t=>t.elfmeter).length;
     const rest=treffer.length>4?[elf&&menge(elf,'Elfmeter','Elfmeter'),allein&&`${menge(allein,'Tor','Tore')} ohne Vorlage`].filter(Boolean).join(' und '):'';
-    const mitUhr=tw||punkte.length;
+    const mitUhr=dabei.length&&(tw||punkte.length);
     return `<section class="do-nacht"><div class="section-wrap do-tore${mitUhr?'':' ohne-uhr'}">
     ${mitUhr?`<div class="uhr">${uhr()}<p class="uhr-mitte" aria-live="polite"></p></div>`:''}
     <div><h2>${titel}</h2><p>${erklaert}</p>
@@ -109,11 +120,12 @@
   const saison=()=>`<section class="section-wrap do-saison"><h2>Seine Saison, Spiel für Spiel</h2>
     <p>Die Säule zeigt die Note. Sie beginnt bei 5,5, damit die Unterschiede sichtbar werden. ${tw?'Eine 0 darüber heißt: kein Gegentor.':dabei.some(s=>s.werte.tore||s.werte.vorlagen)?'Darüber stehen volle Bälle für Tore und Ringe für Vorlagen.':''}${liga.note?` Ligaschnitt: ${komma(liga.note,2)}.`:''}</p>
     <div class="band-rolle" tabindex="0" role="group" aria-label="Alle Pflichtspiele unter Elias"><div class="band${dabei.some(zeichen)?'':' flach'}"${pflicht.length<18?` style="min-width:0;max-width:${pflicht.length*64}px"`:''}>${pflicht.map(partie).join('')}</div></div>
-    <p class="klein">${[pflicht.some(s=>s.art==='pokal')&&'Hell: Niedersachsenpokal.',dabei.length<pflicht.length&&'Gestrichelt: Spiele ohne ihn.',vorElias&&'Die ersten vier Ligaspiele lagen vor Elias und haben hier keine Säule.'].filter(Boolean).join(' ')}</p>
+    <p class="klein">${[pflicht.some(s=>s.art==='pokal')&&`Hell: ${/Lohne/.test(D.verein)?'Niedersachsenpokal':'DFB-Pokal'}.`,dabei.length<pflicht.length&&'Gestrichelt: Spiele ohne ihn.',vorElias&&'Die ersten vier Ligaspiele lagen vor Elias und haben hier keine Säule.',laeuft&&mitten&&`Spiele vor dem ${tag(ab)} lagen vor Elias und haben hier keine Säule.`].filter(Boolean).join(' ')}</p>
   </section>`;
 
   const alle=A.gruppen.flatMap(g=>g.werte),wert=n=>alle.find(a=>a.name===n);
-  const damals=weg||!laeuft?'im damaligen Kader':'im Kader';
+  const vorbei=weg||frueher||!laeuft;
+  const damals=vorbei?'im damaligen Kader':'im Kader';
   const rang=a=>a.rang===1?`Kein ${feld} ${damals} hat mehr`:!tw&&a.rang<=3?`Platz ${a.rang} unter den Feldspielern`:`Schnitt der ${feld}: ${komma(a.schnitt,1)}`;
   const zeile=a=>{const n=NEIGUNG.test(a.name);return `<li class="s${n?3:STUFEN.findIndex(s=>a.wert>=s[0])}"><span>${esc(a.name)}${a.neu?`<small class="neu${a.neu<0?' ab':''}">${a.neu>0?'+':'−'}${Math.abs(a.neu)}</small>`:''}</span><em>${n?neigt(a.wert):wort(a.wert)}</em><b>${a.wert}</b><i style="--w:${a.wert*5}%;--m:${a.schnitt*5}%"></i></li>`;};
   const gruppen=tw?[...A.gruppen].sort((a,b)=>(b.titel==='Torwart')-(a.titel==='Torwart')):A.gruppen;
@@ -133,25 +145,30 @@
       const w=letztes.werte,e=erfolge(w.tore,w.vorlagen),[tat,rest]=w.rein!=null?['kam',` in der ${w.rein}. Minute ins Spiel`]:w.raus!=null?['spielte',` bis zur ${w.raus}. Minute`]:['spielte',' durch'];
       T.zeile=`Beim ${partieKurz(letztes)} ${tat} ${wer}${rest}${e?`: ${e}`:''}, Note ${komma(w.note,1)}.`;
     }
-    else T.zeile=T.zeile||`In der Saison ${saisonName(jahr)} noch ohne Pflichtspiel.`;
+    else T.zeile=T.zeile||(mitten&&spieleZahl?`${gross(String(mengeWort(spieleZahl,'Pflichtspiel','Pflichtspiele')))}${!tw&&erfolge(tore,summe('vorlagen'))?`${tore&&summe('vorlagen')?', ':' und '}${erfolge(tore,summe('vorlagen'))}`:''}, bevor Elias kam.`:`In der Saison ${saisonName(jahr)} noch ohne Pflichtspiel.`);
     const satz=[];
     if(test.length){
       const t=test.reduce((n,s)=>n+s.werte.tore,0),v=test.reduce((n,s)=>n+s.werte.vorlagen,0),e=!tw&&erfolge(t,v);
       satz.push(`In der Vorbereitung spielte er ${wieOft(test.length)}${e?` und kam auf ${e}`:''}.`);
     }
-    if(spieleZahl){
+    if(mitten){
+      const start=summe('startelf'),e=!tw&&erfolge(tore,summe('vorlagen'));
+      satz.push(spieleZahl?`In dieser Saison kam er auf ${mengeWort(spieleZahl,'Pflichtspiel','Pflichtspiele')}${start===spieleZahl?', immer von Beginn an':start?`, ${wieOft(start)} von Beginn an`:', immer als Einwechselspieler'}.`:'In dieser Saison hat er noch kein Pflichtspiel gemacht.');
+      if(e)satz.push(`Dabei ${tore+summe('vorlagen')===1?'gelang':'gelangen'} ihm ${e}.`);
+      if(dabei.length)satz.push(`Unter Elias spielte er ${wieOft(dabei.length)}.`);
+    }else if(spieleZahl){
       const start=summe('startelf'),e=!tw&&erfolge(tore,summe('vorlagen')),beste=dabei.length>2&&[...dabei].sort((a,b)=>b.werte.note-a.werte.note)[0];
       const wie=start===spieleZahl?(start>1?', immer von Beginn an':', und zwar von Beginn an'):start?`, davon ${wieOft(start)} von Beginn an`:start===0&&spieleZahl>1?', immer von der Bank':', von der Bank';
       satz.push(pflicht.length===1?`Im ersten Pflichtspiel ${start?'stand er in der Startelf':'wurde er eingewechselt'}.`:spieleZahl===pflicht.length?`${pflicht.length===2?'In beiden Pflichtspielen':`In allen ${zahlwort(pflicht.length)} Pflichtspielen`} ${start===spieleZahl?'stand er in der Startelf':`war er dabei${wie}`}.`:`In ${zahlwort(pflicht.length)} Pflichtspielen kam er ${wieOft(spieleZahl)} zum Einsatz${wie}.`);
-      if(e)satz.push(`Seine Bilanz bisher: ${e}.`);
+      if(e)satz.push(`Seine Bilanz${frueher?' bis zu Elias’ Abschied':' bisher'}: ${e}.`);
       if(tw)satz.push(zuNull.length?`Ohne Gegentor blieb er ${wieOft(zuNull.length)}.`:'Ein Spiel ohne Gegentor war noch nicht dabei.');
       if(beste)satz.push(`Seine beste Note bekam er beim ${partieKurz(beste)}: ${komma(beste.werte.note,1)}.`);
     }else if(pflicht.length)satz.push(pflicht.length===1?'Im ersten Pflichtspiel war er nicht im Einsatz.':`In den ersten ${zahlwort(pflicht.length)} Pflichtspielen war er nicht im Einsatz.`);
-    T.kopf=T.kopf||'Die Saison bisher';T.text=[...T.text,satz.join(' ')].filter(Boolean);
+    T.kopf=T.kopf||(frueher?'Die Saison bis zum Abschied':'Die Saison bisher');T.text=[...T.text,satz.join(' ')].filter(Boolean);
     const belegtTage=new Set(T.momente.map(m=>m[0])),neuHier=!Object.keys(D.saisons).some(j=>j<jahr);
     const selbst=dabei.map((s,i)=>{const w=s.werte,erst=!i&&s.art==='liga',e=erfolge(w.tore,w.vorlagen),null0=zuNull.includes(s);
       if(belegtTage.has(s.datum)||!(erst||w.tore||w.vorlagen||null0&&tw||w.note>=8))return null;
-      const was=w.tore>2?`${gross(String(zahlwort(w.tore)))} Tore`:w.tore===2?'Zwei Tore':w.tore?'Tor':w.vorlagen?(w.vorlagen>1?`${gross(String(zahlwort(w.vorlagen)))} Vorlagen`:'Vorlage'):null0&&tw?'Zu null':erst?(neuHier?'Erstes Ligaspiel für Lohne':'Der erste Einsatz der Saison'):'Starker Tag';
+      const was=w.tore>2?`${gross(String(zahlwort(w.tore)))} Tore`:w.tore===2?'Zwei Tore':w.tore?'Tor':w.vorlagen?(w.vorlagen>1?`${gross(String(zahlwort(w.vorlagen)))} Vorlagen`:'Vorlage'):null0&&tw?'Zu null':erst?(mitten?'Der erste Einsatz unter Elias':neuHier?'Erstes Ligaspiel für Lohne':'Der erste Einsatz der Saison'):'Starker Tag';
       const wann=[s.tore.length&&!tw&&`Tor${s.tore.length>1?'e':''} in der ${reihung(s.tore.map(t=>t.uhr))} Minute${s.tore.length===1&&s.tore[0].vorlage?` nach Vorlage von ${s.tore[0].vorlage}`:''}`,s.vorlagen.length&&`Vorlage für ${reihung([...new Set(s.vorlagen.map(v=>v.fuer))])}`].filter(Boolean).join(', dazu ')||(w.rein!=null?`Eingewechselt in der ${w.rein}. Minute`:w.raus!=null?`Startelf, ausgewechselt in der ${w.raus}. Minute`:'Über die volle Spielzeit');
       return {note:w.note,m:[s.datum,`${was}${/Ligaspiel|Einsatz/.test(was)?'':` ${s.heim?'gegen':'bei'} ${s.gegner}`}`,`${wann}. ${stand(s)}${/Ligaspiel|Einsatz/.test(was)?` ${s.heim?'gegen':'bei'} ${s.gegner}`:''}, Note ${komma(w.note,1)}.`,zu(s)]};}).filter(Boolean);
     const wahl=selbst.length>8?[...selbst].sort((a,b)=>b.note-a.note).slice(0,8):selbst;
@@ -162,10 +179,12 @@
       return [g.titel,`${l[0].name} (${l[0].wert}) und ${l[1].name} (${l[1].wert}) sind hier seine besten Werte, am wenigsten liegt ihm ${tief.name} (${tief.wert}).${besser.length?` Seit Saisonbeginn verbessert: ${reihung(besser.map(a=>a.name))}.`:''}${schlechter.length?` Nachgelassen: ${reihung(schlechter.map(a=>a.name))}.`:''}`];}));
   }else{T.zahl=T.zahl||[summe('spiele'),`Pflichtspiele ${saisonName(jahr)}`];if(!T.staerken?.length)T.staerken=kennzahlen.slice(0,3).map(a=>a.name);}
   const wahl=jahre.length>1?`<nav class="saisons section-wrap" aria-label="Saison wählen">${jahre.map(j=>`<a href="?name=${D.kurzname}${j===jahre[0]?'':`&saison=${j}`}"${j===jahr?' aria-current="page"':''}>${saisonName(j)}${j===D.laufend?'':' <small>Archiv</small>'}</a>`).join('')}</nav>`:'';
+  const zuletzt=mitten&&D.stationen?.findLast(s=>s.jahr<+jahr&&s.spiele);
   const akte=[['Position',T.rolle],['Geboren',`${tag(D.geboren)} (${D.alter})`],['Größe',`${komma(D.groesse/100,2)} m`],['Starker Fuß',D.fuss],
     ...(T.akte||[['Im Verein seit',D.seit?tag(D.seit):'2027, aus der Jugend'],['Vertrag',D.vertrag?`bis ${tag(D.vertrag)}`:'Amateurvertrag']]),
+    ...(zuletzt?[['Vorige Saison',`${zuletzt.verein}, ${menge(zuletzt.spiele,'Ligaspiel','Ligaspiele')}${!tw&&zuletzt.tore?`, ${menge(zuletzt.tore,'Tor','Tore')}`:''}`]]:[]),
     ...(D.ausbildung?.length?[['Ausgebildet beim',D.ausbildung.filter(v=>!/ I+$/.test(v)).join(', ')]]:[])];
-  const namen=Object.keys(TEXTE),hier=namen.indexOf(D.kurzname),nachbar=n=>{const k=namen[(hier+n+namen.length)%namen.length];return [k,`${TEXTE[k].vorname} ${TEXTE[k].nachname}`];};
+  const namen=Object.keys(TEXTE).filter(dabeiHier),hier=namen.indexOf(D.kurzname),nachbar=n=>{const k=namen[(hier+n+namen.length)%namen.length];return [k,`${TEXTE[k].vorname} ${TEXTE[k].nachname}`];};
   const [vk,vn]=nachbar(-1),[nk,nn]=nachbar(1);
 
   ort.innerHTML=`
@@ -181,10 +200,10 @@
   <dl class="do-akte">${akte.map(([a,b])=>`<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>
   ${wahl}
   ${T.text.length?`<section class="section-wrap do-geschichte"><h2>${esc(T.kopf)}</h2><div>${T.text.map(p=>`<p>${esc(p)}</p>`).join('')}</div></section>`:''}
-  ${dabei.length?leistung()+saison():''}
+  ${dabei.length||mitten&&laeuft&&summe('spiele')?leistung():''}${dabei.length?saison():''}
 
   <section class="do-attribute"><div class="section-wrap">
-    <h2>${weg||!laeuft?'Was er konnte':'Was er kann'}</h2>
+    <h2>${vorbei?'Was er konnte':'Was er kann'}</h2>
     <ul class="staerken">${T.staerken.map(n=>{const a=wert(n);return `<li><strong>${a.wert}</strong><div><b>${esc(n)}</b><span>${wort(a.wert)}</span><small>${rang(a)}</small></div></li>`;}).join('')}</ul>
     <div class="gruppen${tw?' vier':''}">${gruppen.map(g=>`<section><h3>${g.titel}</h3>${T.worte[g.titel]?`<p>${esc(T.worte[g.titel])}</p>`:''}
       <ul>${[...g.werte].sort((a,b)=>b.wert-a.wert).map(zeile).join('')}</ul></section>`).join('')}</div>
@@ -197,7 +216,7 @@
     <ol>${T.momente.map(([d,k,x,l,anders])=>`<li><a href="${l}"><time datetime="${d}">${anders||tag(d)}</time><h3>${esc(k)}</h3><p>${esc(x)}</p></a></li>`).join('')}</ol>
   </section>`:''}
   <p class="section-wrap do-hinweis">Einsätze, Noten, Attribute und Vertrag stammen aus dem Spielstand. Die Figur ist gestaltet: Gesicht, Haare und Trikot beschreibt der Spielstand nicht.</p>
-  <nav class="do-weiter" aria-label="Weitere Dossiers"><a href="?name=${vk}"><small>Vorheriger</small><b>${esc(vn)}</b></a><a href="dossier.html"><small>Alle</small><b>Die Mannschaft</b></a><a href="?name=${nk}"><small>Nächster</small><b>${esc(nn)}</b></a></nav>`;
+  <nav class="do-weiter" aria-label="Weitere Dossiers"><a href="?name=${vk}"><small>Vorheriger</small><b>${esc(vn)}</b></a><a href="${zurueck}"><small>Alle</small><b>Die Mannschaft</b></a><a href="?name=${nk}"><small>Nächster</small><b>${esc(nn)}</b></a></nav>`;
 
   /* Mitte der Tor-Uhr folgt Maus und Tastatur */
   const mitte=$('.uhr-mitte'),zeigen=i=>{

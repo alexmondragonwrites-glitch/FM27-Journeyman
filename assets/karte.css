@@ -3,22 +3,23 @@
 .wk-bild{position:relative;height:min(56.25vw,940px);overflow:hidden}
 .wk-ebene{position:absolute;left:0;top:50%;width:100%;aspect-ratio:16/9;margin-top:-28.125vw;transition:opacity .55s,transform .8s cubic-bezier(.3,.7,.2,1),visibility .8s}
 .wk-ebene.europa{transform-origin:var(--lx) var(--ly)}
-.wk-ebene.nordwest{transform-origin:44% 50%}
-[data-sicht=nordwest] .europa{opacity:0;visibility:hidden;transform:scale(5)}
-[data-sicht=europa] .nordwest{opacity:0;visibility:hidden;transform:scale(.25)}
+.wk-ebene.nordwest{transform-origin:44% 50%}.wk-ebene.deutschland{transform-origin:63% 16%}
+[data-sicht] .wk-ebene:not(.an){opacity:0;visibility:hidden;transform:scale(.25)}
+[data-sicht] .wk-ebene.europa:not(.an){transform:scale(5)}
 .wk-ebene img,.wk-ebene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .wk-ebene path{fill:none;stroke:#fff;stroke-width:2.5;vector-effect:non-scaling-stroke;stroke-linecap:round;filter:drop-shadow(0 3px 3px rgba(2,8,20,.75))}
 .europa path{stroke:var(--gold);stroke-width:4}
-.nordwest path{stroke:rgba(255,255,255,.62);stroke-width:2}
-.nordwest path.niederlage{stroke:var(--rot)}
-[data-sicht=europa] .europa path,[data-sicht=nordwest] .nordwest path{stroke-dasharray:1;animation:wk-weg .9s calc(.35s + var(--i)*.05s) cubic-bezier(.3,.6,.3,1) backwards}
+.fahrten path{stroke:rgba(255,255,255,.62);stroke-width:2}
+.fahrten path.geplant{stroke-dasharray:.02 .02;animation:none}
+.fahrten path.niederlage{stroke:var(--rot)}
+[data-sicht] .an path{stroke-dasharray:1;animation:wk-weg .9s calc(.35s + var(--i)*.05s) cubic-bezier(.3,.6,.3,1) backwards}
 @keyframes wk-weg{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 
 .wk-punkt{position:absolute;padding:0;border:0;background:none;color:#fff;font:700 1rem/1.15 inherit;font-family:inherit;cursor:pointer}
 .wk-ebene .wk-punkt{width:0;height:0}
 .wk-ebene .wk-punkt::before{content:"";position:absolute;inset:-15px}
 .wk-punkt i{position:absolute;left:-7px;top:-7px;width:14px;height:14px;box-sizing:border-box;border-radius:50%;background:#fff;box-shadow:0 2px 7px rgba(2,8,20,.8);transition:transform .2s}
-.wk-punkt.angebot i,.wk-punkt.remis i{background:#0b2a5c;border:3px solid #fff}
+.wk-punkt.angebot i,.wk-punkt.geplant i,.wk-punkt.remis i{background:#0b2a5c;border:3px solid #fff}
 .wk-punkt.niederlage i{background:var(--rot);border-radius:2px;transform:rotate(45deg)}
 .wk-punkt.jetzt i{left:-10px;top:-10px;width:20px;height:20px;background:var(--gold);box-shadow:0 0 0 6px rgba(255,216,138,.35),0 2px 9px rgba(2,8,20,.8)}
 .wk-punkt span{position:absolute;padding:3px 0;white-space:nowrap;text-shadow:0 0 4px #061226,0 1px 3px #061226,0 0 12px #061226}
@@ -33,7 +34,7 @@
 .wk-punkt:is(:hover,:focus-visible) span,.wk-punkt[aria-pressed=true] span{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .wk-punkt:focus-visible{outline:0}.wk-punkt:focus-visible i{outline:3px solid var(--gold);outline-offset:4px}
 .wk-fern{position:absolute;z-index:1;left:clamp(18px,4vw,72px);bottom:64px;transition:opacity .4s,visibility .4s}
-[data-sicht=nordwest] .wk-fern{opacity:0;visibility:hidden}
+[data-sicht]:not([data-sicht=europa]) .wk-fern{opacity:0;visibility:hidden}
 .wk-fern .wk-punkt{position:static;display:flex;align-items:center;gap:12px;min-height:44px;text-align:left}
 .wk-fern svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 .wk-fern span{position:static}.wk-fern small{display:block;color:#c4d5ec;font-size:.92rem}
@@ -63,11 +64,11 @@
   .wk-wahl{order:1;margin:0 18px 12px}
   .wk-bild{order:2;height:auto;aspect-ratio:6/5}
   .wk-ebene{top:0;margin:0;width:148.2%}
-  .wk-ebene.europa{left:-20%}.wk-ebene.nordwest{left:-37%}
+  .wk-ebene.europa{left:-20%}.wk-ebene.nordwest{left:-37%}.wk-ebene.deutschland{left:-34%}
   .wk-tafel{order:3;margin:20px 18px 26px;min-height:200px}
   .wk-fern{left:14px;bottom:8px}
-  .nordwest .wk-punkt{font-size:.9rem}
+  .fahrten .wk-punkt{font-size:.9rem}
   .weltkarte+.quick-stats{margin-top:0}
 }
-@media(max-width:600px){.nordwest .wk-punkt{font-size:.82rem}.nordwest .wk-punkt.jetzt span{font-size:1.05rem}.wk-ebene .wk-punkt::before{inset:-13px}}
+@media(max-width:600px){.fahrten .wk-punkt{font-size:.82rem}.fahrten .wk-punkt.jetzt span{font-size:1.05rem}.wk-ebene .wk-punkt::before{inset:-13px}}
 @media(prefers-reduced-motion:reduce){.wk-ebene,.wk-fern{transition:none}.wk-ebene path{animation:none!important}}

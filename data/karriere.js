@@ -42,11 +42,19 @@ window.FM_KARRIERE={
   stationen:[
     /* Land, Liga, Zeitraum und Bilanz liefert der Monitor. Blau und Weiß nach dem Vereinsnamen, die Töne sind für diese Seite gewählt. */
     {verein:'TuS Blau-Weiß Lohne',vertrag:{ab:'2027-01-03',ende:'2028-06-30',woche:675,waehrung:'EUR',aufstieg:15,abstieg:35,vorher:{ende:'2027-06-30',woche:650}},
-     farben:{haupt:'#1f55a5',dunkel:'#174485',tief:'#0c2650',hell:'#4a86d0',licht:'#b5d0f0'}}
+     farben:{haupt:'#1f55a5',dunkel:'#174485',tief:'#0c2650',hell:'#4a86d0',licht:'#b5d0f0'},
+     /* Seiten, die zu dieser Zeit gehören. Sie behalten nach dem Abschied die Lohner Farben. */
+     archiv:{name:'Lohner Archiv',seite:'lohne.html',ort:'lohne',seiten:['wohnung.html','rueckblick-2026-27.html','wintertelefonate.html','wintertransfers.html','toennies-abschied.html']}},
+    /* Vertrag aus dem Angebot vom 25. November 2027. Blau, Weiß und Rot, die Töne sind für diese Seite gewählt. */
+    {verein:'FC Hansa Rostock',vertrag:{ab:'2027-11-25',ende:'2029-06-30',woche:5000,waehrung:'EUR',aufstieg:15,abstieg:35},
+     farben:{haupt:'#0b5aa6',dunkel:'#08427c',tief:'#05203f',hell:'#2f8fd8',licht:'#a9d6f7'}}
   ],
 
   /* Die fünf Vertragsangebote aus dem Spielstand vom 11. August 2026, in der Reihenfolge ihres Vertragsbeginns. */
   bewerbungen:[
+    {datum:'November 2027',verein:'FC Hansa Rostock',land:'Deutschland',liga:'2. Bundesliga',ergebnis:'Vorstellungsgespräch, Angebot, angenommen'},
+    {datum:'November 2027',verein:'GKS Tychy',land:'Polen',liga:'',ergebnis:'Einladung zum Vorstellungsgespräch'},
+    {datum:'November 2027',verein:'TSV Hartberg',land:'Österreich',liga:'',ergebnis:'Einladung zum Vorstellungsgespräch'},
     {datum:'November 2027',verein:'SSV Ulm 1846',land:'Deutschland',liga:'Regionalliga Südwest',ergebnis:'Vorstellungsgespräch, Absage'},
     {datum:'August 2026',verein:'Lüneburger SK Hansa',land:'Deutschland',liga:'Niedersachsenliga',ergebnis:'Angebot, nicht angenommen'},
     {datum:'August 2026',verein:'TuS Blau-Weiß Lohne',land:'Deutschland',liga:'Niedersachsenliga',ergebnis:'Angebot, angenommen'},
@@ -56,7 +64,8 @@ window.FM_KARRIERE={
   ],
 
   titel:[
-    {saison:'2026/27',name:'Meister der Oberliga Niedersachsen',verein:'TuS Blau-Weiß Lohne'}
+    /* imSpiel: So heißt derselbe Titel im Spielstand, damit er nur einmal zählt */
+    {saison:'2026/27',name:'Meister der Oberliga Niedersachsen',imSpiel:'Niedersachsenliga',verein:'TuS Blau-Weiß Lohne'}
   ],
 
   lizenzen:[
@@ -1105,6 +1114,15 @@ window.FM_KARRIERE={
 
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
+    {datum:'2027-11-25',erschienen:'Freitag, 26. November 2027',blatt:'Lohner Sportbote',titel:'Elias van der Meer geht zu Hansa Rostock',unterzeile:'Der Meistertrainer verlässt Lohne nach 46 Pflichtspielen, der Verein sucht einen Nachfolger',
+      text:[
+        'LOHNE. Elias van der Meer ist nicht mehr Trainer von TuS Blau-Weiß Lohne. Der 25-Jährige hat am Donnerstag bei Hansa Rostock unterschrieben und wechselt sofort in die 2. Bundesliga. Sein Vertrag dort läuft bis zum 30. Juni 2029. In Lohne war er noch bis Juni 2028 gebunden.',
+        'Van der Meer kam am 15. August 2026 nach Lohne, es war seine erste Stelle als Cheftrainer. Sein erstes Spiel gewann die Mannschaft mit 3:0 beim Lehndorfer TSV. Am 25. April 2027 stand die Meisterschaft in der Oberliga Niedersachsen fest, am Ende hatte Lohne 73 Punkte und zehn Punkte Vorsprung. Seit dem Sommer spielt der Verein als Profimannschaft in der Regionalliga Nord.',
+        'Unter ihm bestritt Lohne 46 Pflichtspiele. 32 davon gewann die Mannschaft, acht endeten unentschieden, sechs gingen verloren. Das Torverhältnis steht bei 88:33. Bester Torschütze dieser Zeit ist Jakob Völkerding mit 39 Pflichtspieltoren. Elf davon hat er in der laufenden Ligasaison erzielt.',
+        'Das letzte Spiel mit van der Meer war das 1:0 in Wilhelmshaven am vergangenen Samstag. Er verlässt die Mannschaft auf Platz 3. Mit 36 Punkten aus 17 Spielen liegt Lohne einen Punkt hinter Emden und Werder Bremen II.',
+        'Wer die Nachfolge antritt, ist offen. Am Samstag kommt Jeddeloh um 14 Uhr ins Heinz-Dettmer-Stadion. Für van der Meer beginnt die neue Aufgabe schon am Freitagabend in Dresden. Rostock steht dort als Siebzehnter unter Druck.'
+      ],
+      daten:'Pflichtspiele: 46. Siege: 32. Unentschieden: 8. Niederlagen: 6. Tore: 88:33. Titel: Meister der Oberliga Niedersachsen 2026/27.'},
     {
       datum:'2027-11-20',erschienen:'Montag, 22. November 2027',blatt:'Lohner Sportbote',
       titel:'Lohne gewinnt in Wilhelmshaven und rückt an die Spitze heran',
@@ -1764,6 +1782,8 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {datum:'2027-11-25',datumText:'25. November 2027',kategorie:'Verein',titel:'Elias übernimmt Hansa Rostock',text:'Der neue Trainer folgt auf Robin Peter. Rostock ist Siebzehnter der 2. Bundesliga, zwei Punkte fehlen auf Platz 16. Der Vertrag bringt Elias 5.000 € pro Woche. Am 26. November geht es in Dresden los.',link:'saison.html'},
+    {datum:'2027-11-25',datumText:'25. November 2027',kategorie:'Verein',titel:'Abschied aus Lohne',text:'46 Pflichtspiele, 32 Siege, 8 Unentschieden, 6 Niederlagen und eine Meisterschaft. Elias verlässt Blau-Weiß Lohne auf Platz 3 der Regionalliga Nord.',link:'spielberichte.html#presse-2027-11-25'},
     {
       "datum": "2027-11-25",
       "datumText": "25. November 2027",

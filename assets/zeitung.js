@@ -6,8 +6,10 @@
   const alle=[...(window.FM_KARRIERE?.presse||[])].sort((a,b)=>b.datum.localeCompare(a.datum));   // neueste zuerst
   const blatt=document.getElementById('ausgabe'),liste=document.getElementById('archivliste'),vor=document.getElementById('vorige'),nach=document.getElementById('naechste');
   if(!alle.length||!blatt)return;
-  /* Noch kein eigenes Pressebild: das Stadion */
-  const bild=(p,klein='')=>`assets/bilder/presse/${FOTOS[p.datum]?p.datum:'ohne-bild'}${klein}.webp`;
+  /* Lohner Ausgaben enden mit dem Abschied, danach berichtet das Rostocker Blatt */
+  const lohne=p=>/^Lohner/.test(p.blatt);
+  /* Noch kein eigenes Pressebild: das Stadion oder der Hafen */
+  const bild=(p,klein='')=>FOTOS[p.datum]||lohne(p)?`assets/bilder/presse/${FOTOS[p.datum]?p.datum:'ohne-bild'}${klein}.webp`:'assets/bilder/hafen/rostock-1280.webp';
   const ziel=p=>`#presse-${p.datum}`;
   const tag=d=>{const [,m,t]=d.split('-');return `${+t}. ${MONATE[m-1]}`;};
   const partie=p=>{
@@ -25,13 +27,13 @@
   const anreisser=p=>`<li><a href="${ziel(p)}"><img src="${bild(p,'-klein')}" width="420" height="280" loading="lazy" alt=""><strong>${esc(p.titel)}</strong><span>${tag(p.datum)}</span></a></li>`;
 
   function zeige(p,wechsel){
-    const i=alle.indexOf(p),s=partie(p),foto=FOTOS[p.datum],sonder=/Sonderausgabe/.test(p.blatt),nummer=alle.length-i;
+    const i=alle.indexOf(p),s=partie(p),foto=FOTOS[p.datum],sonder=/Sonderausgabe/.test(p.blatt),nummer=alle.slice(i).filter(q=>lohne(q)===lohne(p)).length;
     const nachbarn=[alle[i+1],alle[i+2],alle[i-1]].filter(Boolean).slice(0,2);
     blatt.classList.toggle('sonder',sonder);
     blatt.innerHTML=`<header class="blattkopf"><p class="blattname">${esc(p.blatt.replace(/ · Sonderausgabe$/,''))}</p><p class="blattzeile"><span>${esc(p.erschienen)}</span>${sonder?'<strong>Sonderausgabe</strong>':''}<span>Ausgabe ${nummer}</span></p></header>
 <h2>${esc(p.titel)}</h2><p class="unterzeile">${esc(p.unterzeile)}</p>
 <div class="satz">
-<figure><img src="${bild(p)}" width="1200" height="800" alt=""><figcaption>${esc(foto||'Symbolbild: das Heinz-Dettmer-Stadion unter Flutlicht.')}</figcaption></figure>
+<figure><img src="${bild(p)}" width="1200" height="800" alt=""><figcaption>${esc(foto||(lohne(p)?'Symbolbild: das Heinz-Dettmer-Stadion unter Flutlicht.':'Symbolbild: Rostock bei Nacht.'))}</figcaption></figure>
 <div class="spalten">${p.text.map(absatz).join('')}</div>
 <aside>${s?`<div class="endstand"><span>${esc(s.links)}</span><strong>${s.stand}</strong><span>${esc(s.rechts)}</span>${s.elf?`<small>${s.elf} im Elfmeterschießen</small>`:''}</div>`:''}
 ${p.daten?`<h3>${s?'Zahlen zum Spiel':'Zum Thema'}</h3><dl>${zahlen(p.daten)}</dl>`:''}
@@ -47,10 +49,12 @@ ${nachbarn.length?`<h3>Aus anderen Ausgaben</h3><ul class="anreisser">${nachbarn
     }
   }
 
-  liste.innerHTML=`<ul>${alle.map(q=>{
+  const mini=q=>{
     const s=partie(q);
     return `<li><a href="${ziel(q)}"><span class="mini${/Sonderausgabe/.test(q.blatt)?' sonder':''}"><span class="mini-kopf">${esc(q.blatt.replace(/ · .*/,''))}</span><strong>${esc(q.titel)}</strong><img src="${bild(q,'-klein')}" width="420" height="280" loading="lazy" alt=""><i aria-hidden="true"></i></span><span class="mini-fuss">${s?`<b>${esc(s.links)} – ${esc(s.rechts)} ${s.stand}</b>`:''}<span>${tag(q.datum)} ${q.datum.slice(0,4)}</span></span></a></li>`;
-  }).join('')}</ul>`;
+  };
+  const neu=alle.filter(q=>!lohne(q)),alt=alle.filter(lohne),abschied=(window.FM_KARRIERE.stationen||[]).some(s=>s.archiv&&s.bis)||!!window.FM_SPIELSTAND?.stationen?.some(s=>s.bis);
+  liste.innerHTML=`${neu.length?`<h3>${esc(neu[0].blatt.replace(/ · .*/,''))}</h3><ul>${neu.map(mini).join('')}</ul>`:''}${alt.length?`<h3 id="archiv-lohne">Lohner Sportbote${abschied?', Archiv':''}</h3><ul>${alt.map(mini).join('')}</ul>`:''}`;
 
   let jetzt=null;
   const gewaehlt=()=>alle.find(p=>ziel(p)===location.hash);

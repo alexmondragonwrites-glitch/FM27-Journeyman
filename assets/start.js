@@ -41,6 +41,7 @@
   };
   const wechsel=(z,ziel)=>{const l=zu(z.name),t=text(z.name),inhalt=`<b>${esc(z.name)}</b><span>${esc([ziel?'':t?.rolle,z.hinweis].filter(Boolean).join(', '))}</span>`;return `<li>${l?`<a href="${l}">${inhalt}</a>`:`<div>${inhalt}</div>`}</li>`;};
 
+  const wirKurz=esc((window.FM_ORTE?.stationen||[]).find(s=>s.verein===a.verein)?.kurz||a.verein);
   ort.hidden=false;
   document.body.classList.add('sommer');
   ort.innerHTML=`
@@ -48,7 +49,7 @@
     <div class="st-grund" aria-hidden="true"></div>
     <h1><span class="st-zahl" style="--n:${titel.length}">${titel}</span><span class="st-bis">${tage?"bis zum":"ist"} Ligastart</span></h1>
     <div class="st-reihe">${mitFigur.map(figur).join('')}</div>
-    <div class="st-vorn"><p>${wochentag(start.datum)}, ${lang(start.datum)}<b>${start.heim?`Lohne – ${esc(start.gegner)}`:`${esc(start.gegner)} – Lohne`}</b></p><p>${esc(a.liga)} ${esc(a.saison)}<small>Stand im Spiel: ${esc(standText)}</small></p></div>
+    <div class="st-vorn"><p>${wochentag(start.datum)}, ${lang(start.datum)}<b>${start.heim?`${wirKurz} – ${esc(start.gegner)}`:`${esc(start.gegner)} – ${wirKurz}`}</b></p><p>${esc(a.liga)} ${esc(a.saison)}<small>Stand im Spiel: ${esc(standText)}</small></p></div>
   </section>
   <section class="st-plan"><div class="section-wrap"><h2>Der Weg nach ${esc(W.startort)}</h2><ol tabindex="0" aria-label="Spiele bis zum ersten Heimspiel">${plan.map(karte).join('')}</ol></div></section>
   <section class="section-wrap st-wechsel">
@@ -61,7 +62,7 @@
   ort.after(held);
   held.querySelector('.kicker').textContent=st?.verein||'';
   const h=document.createElement('h2');h.textContent='Elias van der Meer';held.querySelector('h1').replaceWith(h);
-  if(st)held.querySelector('[data-wert="heldText"]').textContent=`Seit dem ${st.von} ist er Cheftrainer in Lohne. ${st.siege} Siege, ${st.remis} Unentschieden und ${st.niederlagen} Niederlagen später geht er${meister?` als ${meister.name}`:''} in die ${a.liga}.`;
+  if(st)held.querySelector('[data-wert="heldText"]').textContent=`Seit dem ${st.von} ist er Cheftrainer bei ${st.verein}. ${st.siege} Siege, ${st.remis} Unentschieden und ${st.niederlagen} Niederlagen später geht er${meister?` als ${meister.name}`:''} in die ${a.liga}.`;
   document.getElementById('lagefelder').hidden=true;
 
   if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;

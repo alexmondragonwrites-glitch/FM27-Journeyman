@@ -1,0 +1,36 @@
+/* Lohner Archiv (assets/lohne.js). Farben setzt app.js aus der Station Lohne: --blue, --blue2, --hero-a, --lachs */
+#lohne{--rand:max(clamp(20px,4vw,72px),calc(50vw - 888px));background:#f2f6fb;color:#0d2238}
+#lohne h2{margin:0;font-size:clamp(2.1rem,4.2vw,3.9rem);line-height:1;letter-spacing:-.045em}
+#lohne a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.lo-held{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:clamp(420px,46vw,760px);padding:120px var(--rand) clamp(30px,4vw,60px);background:var(--hero-a);color:#fff;overflow:hidden}
+.lo-held img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.lo-held::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--hero-a) 4%,color-mix(in srgb,var(--hero-a) 55%,transparent) 42%,transparent 72%),linear-gradient(0deg,var(--hero-a),transparent 45%)}
+.lo-held h1{max-width:8ch;margin:0;font-size:clamp(3.4rem,9.6vw,9.4rem);line-height:.86;letter-spacing:-.06em}
+.lo-held p{margin:0}.lo-zeit{padding-top:22px;font-size:1.15rem;font-weight:750;color:var(--lachs)}
+.lo-satz{max-width:36ch;padding-top:8px;font-size:clamp(1.15rem,1.5vw,1.4rem);line-height:1.45}
+.lo-zahlen{display:grid;grid-template-columns:repeat(6,auto);justify-content:space-between;gap:20px 34px;margin:0;padding:26px var(--rand) 32px;background:var(--hero-a);color:#fff;border-top:1px solid rgba(255,255,255,.2)}
+.lo-zahlen div{display:flex;flex-direction:column-reverse}.lo-zahlen dt{color:var(--lachs)}.lo-zahlen dd{margin:0;font-size:clamp(1.8rem,3vw,2.9rem);font-weight:850;line-height:1.1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+#lohne ul,#lohne ol{margin:0;padding:0;list-style:none}
+.lo-saisons ul{margin-top:26px!important;border-bottom:2px solid var(--blue)}
+.lo-saisons a{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,.7fr) minmax(0,1.4fr);gap:8px 32px;align-items:baseline;padding:22px 0;border-top:2px solid var(--blue);color:inherit;text-decoration:none}
+.lo-saisons strong,.lo-platz{font-size:clamp(1.8rem,3.2vw,3rem);line-height:1.05;letter-spacing:-.045em}.lo-platz{font-weight:850;color:var(--blue)}
+.lo-was{font-size:1.06rem;line-height:1.55}.lo-saisons a:hover strong{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.lo-elf{background:linear-gradient(180deg,var(--blue2),var(--hero-a));color:#fff}.lo-kopf{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px 40px}
+.lo-kopf p{margin:0;color:#dbe8f7}.lo-kopf a{color:#fff;font-weight:750;text-underline-offset:4px}
+.lo-elf ul{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:30px!important}
+.lo-elf li a{position:relative;display:block;overflow:hidden;color:#fff;text-decoration:none}.lo-elf img{display:block;width:118%;max-width:none;margin:0 -9%;aspect-ratio:1100/1125;object-fit:cover;object-position:top}
+.lo-elf li span{position:relative;display:grid;margin-top:-54px;padding:34px 4px 6px;background:linear-gradient(0deg,var(--hero-a) 50%,transparent)}.lo-elf small{font-size:.95rem;color:var(--lachs)}.lo-elf b{font-size:clamp(1.05rem,1.5vw,1.45rem);letter-spacing:-.03em;overflow-wrap:anywhere}
+.lo-elf li a:hover b{text-decoration:underline;text-underline-offset:4px}
+.lo-spiele>p{margin:12px 0 0;max-width:60ch}.lo-spiele h3{margin:30px 0 8px;font-size:1.4rem;letter-spacing:-.02em}
+.lo-spiele ol{columns:3;column-gap:40px}.lo-spiele li{display:flex;align-items:center;gap:10px;break-inside:avoid;border-top:1px solid #c9d6e4}
+.lo-spiele time{flex:none;width:4.1rem;color:#4a5b6b;font-variant-numeric:tabular-nums}
+.lo-spiele a{color:inherit;text-decoration:none}.lo-spiele li>a:first-of-type{display:flex;flex:1;min-width:0;align-items:center;gap:9px;min-height:44px}.lo-spiele a:hover{text-decoration:underline;text-underline-offset:4px}
+.lo-stand{font-weight:850;font-variant-numeric:tabular-nums}.lo-spiele small{color:#4a5b6b;font-size:.88rem}
+.lo-bericht{flex:none;padding:10px 0;color:var(--blue)!important;font-size:.95rem;font-weight:700}
+.lo-lesen{background:var(--hero-a);color:#fff}.lo-lesen ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 40px;margin-top:26px!important}
+.lo-lesen a{display:block;height:100%;padding:18px 0 24px;border-top:1px solid rgba(255,255,255,.35);color:#fff;text-decoration:none}.lo-lesen strong{display:block;font-size:1.4rem;line-height:1.2;letter-spacing:-.025em}.lo-lesen span{display:block;margin-top:6px;color:#dbe8f7;line-height:1.5}.lo-lesen a:hover strong{text-decoration:underline;text-underline-offset:4px}
+.lo-orte{display:grid;grid-template-columns:1fr 1fr}.lo-orte a{position:relative;display:block;overflow:hidden;color:#fff;text-decoration:none}.lo-orte img{display:block;width:100%;height:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.lo-orte a:hover img{transform:scale(1.03)}.lo-orte span{position:absolute;inset:auto 0 0;padding:70px clamp(20px,4vw,72px) 26px;background:linear-gradient(0deg,rgba(6,16,34,.92),transparent)}.lo-orte strong{display:block;font-size:clamp(1.6rem,2.8vw,2.6rem);letter-spacing:-.04em}
+@media(max-width:1000px){.lo-zahlen{grid-template-columns:repeat(3,1fr)}.lo-elf ul{grid-template-columns:repeat(3,minmax(0,1fr))}.lo-spiele ol{columns:2}.lo-lesen ul{grid-template-columns:1fr 1fr}.lo-saisons a{grid-template-columns:1fr 1fr}.lo-was{grid-column:1/-1}}
+@media(max-width:650px){.lo-held{padding-top:200px}.lo-held::after{background:linear-gradient(0deg,var(--hero-a) 30%,transparent 85%)}.lo-zahlen{grid-template-columns:1fr 1fr}.lo-elf ul{grid-template-columns:1fr 1fr}.lo-spiele ol{columns:1}.lo-lesen ul,.lo-orte{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.lo-orte img{transition:none}}

@@ -1,5 +1,5 @@
 /* Stadtporträts (assets/stadt.js), baut auf karte.css auf */
-.weltkarte.lohne,.weltkarte.rotterdam{background:#030814}
+.weltkarte.lohne,.weltkarte.rotterdam,.weltkarte.rostock{background:#030814}
 .wk-wahl a{display:flex;align-items:center;min-height:44px;border-bottom:3px solid transparent;color:#c4d5ec;font-size:1.05rem;font-weight:750;text-decoration:none}
 .wk-wahl a[aria-current]{color:#fff;border-color:var(--gold)}.wk-wahl a:hover{color:#fff}.wk-wahl a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .stadt .wk-punkt i{box-shadow:0 0 0 3px #030814,0 0 14px 4px rgba(3,8,20,.8)}
@@ -26,8 +26,8 @@
 .sd-felder{display:flex;flex-wrap:wrap;gap:24px 48px;margin:26px 0 44px}
 .sd-felder b{display:block;margin-bottom:10px}
 .sd-felder span{display:flex;flex-wrap:wrap;gap:7px}.sd-felder div{min-width:0}.sd-felder div:last-child{flex:1 1 300px}.sd-felder div:last-child span{max-width:605px}
-.sd-felder i{width:44px;height:44px;background:#1f55a7}.sd-felder i.gold{background:#e0a53a}
+.sd-felder i{width:44px;height:44px;background:#1f55a7}.sd-felder i.rest{background:linear-gradient(90deg,#1f55a7 calc(var(--teil)*100%),transparent 0)}.sd-felder i.gold{background:#e0a53a}
 .sd-vergleich .sd-quellen{max-width:90ch;font-size:.93rem;line-height:1.6;color:#4a5b6b}.sd-quellen a{color:inherit}
 
-@media(max-width:1000px){.wk-ebene.stadt{width:150%}.lohne .wk-ebene.stadt{left:-38%}.rotterdam .wk-ebene.stadt{width:132%;left:-29%}.sd-zahlen dl{grid-template-columns:1fr 1fr}.sd-aufbau,.sd-leben>div{grid-template-columns:1fr}.stadt .wk-punkt{font-size:.92rem}}
-@media(max-width:600px){.lohne .wk-ebene.stadt{width:190%;left:-72%}.rotterdam .wk-ebene.stadt{width:160%;left:-44%}.weltkarte.lohne .wk-bild{aspect-ratio:1/1.069}.weltkarte.rotterdam .wk-bild{aspect-ratio:1/.9}.stadt .wk-punkt{font-size:.82rem}.stadt .wk-punkt.jetzt span{font-size:.98rem}.sd-felder i{width:34px;height:34px}}
+@media(max-width:1000px){.wk-ebene.stadt{width:150%}.lohne .wk-ebene.stadt{left:-38%}.rotterdam .wk-ebene.stadt{width:132%;left:-29%}.rostock .wk-ebene.stadt{width:150%;left:-48%}.sd-zahlen dl{grid-template-columns:1fr 1fr}.sd-aufbau,.sd-leben>div{grid-template-columns:1fr}.stadt .wk-punkt{font-size:.92rem}}
+@media(max-width:600px){.lohne .wk-ebene.stadt{width:190%;left:-72%}.rotterdam .wk-ebene.stadt{width:160%;left:-44%}.rostock .wk-ebene.stadt{width:150%;left:-46%}.weltkarte.rostock .wk-bild{aspect-ratio:1/.843}.weltkarte.lohne .wk-bild{aspect-ratio:1/1.069}.weltkarte.rotterdam .wk-bild{aspect-ratio:1/.9}.stadt .wk-punkt{font-size:.82rem}.stadt .wk-punkt.jetzt span{font-size:.98rem}.sd-felder i{width:34px;height:34px}}

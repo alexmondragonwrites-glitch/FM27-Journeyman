@@ -18,7 +18,9 @@ Online: https://alexmondragonwrites-glitch.github.io/FM27-Journeyman/ (GitHub Pa
 | `lore/elias-van-der-meer.md` | Dossier des Spielers im Wortlaut, verbindlich |
 | `data/spielstand.js` | schreibt der Monitor aus dem Spielstand, nicht von Hand ändern |
 | `data/wohnung.js` | Rundgang durch Elias’ Wohnung (`wohnung.html`): Plätze, Woche, Jahr. Modell aus `buehne/wohnung.py` (lokal), Möbelmodelle Poly Haven (CC0) |
-| `data/staedte.js` | Stadtporträts Lohne und Rotterdam (`stadt.html`): Orte, Zahlen, Texte, Quellen. Modelle aus Daten von OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL) |
+| `data/hotel.js` | Hotelzimmer in Rostock (`hotel.html`), gleicher Aufbau wie die Wohnung. Hotel, Lage und Einrichtung sind erfunden |
+| `lohne.html` | Archiv zu TuS Blau-Weiß Lohne, baut sich aus den vorhandenen Daten (`assets/lohne.js`). Welche Seiten dazugehören und Lohner Farben tragen, steht in `data/karriere.js` unter `archiv` der Station |
+| `data/staedte.js` | Stadtporträts Rostock, Lohne und Rotterdam (`stadt.html`): Orte, Zahlen, Texte, Quellen. Modelle aus Daten von OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL) |
 | `data/orte.js` | Orte für die Karte auf `karriere.html` (Stationen, Angebote, Auswärtsgegner); Kartengrundlage Natural Earth, gemeinfrei |
 | `assets/zeitung.js` | Titelblatt und Archiv der Spielberichte, Texte aus `presse` in `karriere.js`, Bildzeilen aus `data/pressefotos.js` |
 | `assets/suche.js` | Suche im Kopf aller Seiten, liest die vorhandenen Datendateien |

@@ -2,7 +2,7 @@
   const $=(s,r=document)=>r.querySelector(s);
   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const leer=(titel,text)=>`<div class="leer"><b>${esc(titel)}</b><p>${esc(text)}</p></div>`;
-  const tabelle=(koepfe,zeilen,{fett=1,eigen=()=>false,klasse=''}={})=>`<div class="table-shell"><table class="career-table ${klasse}"><thead><tr>${koepfe.map(k=>`<th scope="col">${esc(k)}</th>`).join('')}</tr></thead><tbody>${zeilen.map(z=>`<tr${eigen(z)?' class="eigen"':''}>${z.slice(0,koepfe.length).map((f,i)=>`<td>${i===fett?`<b>${esc(f??'–')}</b>`:esc(f??'–')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const tabelle=(koepfe,zeilen,{fett=1,eigen=()=>false,zone=()=>'',klasse=''}={})=>`<div class="table-shell"><table class="career-table ${klasse}"><thead><tr>${koepfe.map(k=>`<th scope="col">${esc(k)}</th>`).join('')}</tr></thead><tbody>${zeilen.map(z=>`<tr class="${[eigen(z)&&'eigen',zone(z)].filter(Boolean).join(' ')}">${z.slice(0,koepfe.length).map((f,i)=>`<td>${i===fett?`<b>${esc(f??'–')}</b>`:esc(f??'–')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 
   const seite=location.pathname.split('/').pop()||'index.html';
   /* Bis Dezember 2026 standen Berichte, Notizen und Saison auf der Karriereseite. Alte Verweise führen weiter ans Ziel. */
@@ -30,7 +30,7 @@
       ['spielberichte.html','Berichte',[['spielberichte.html','Spielberichte'],['notizen.html','Notizen']]],
       ['karriere.html','Karriere'],
       ['trainer.html','Elias',[['trainer.html','Trainer'],['privatleben.html','Privatleben']]]];
-    const aktivSeite={'spiel.html':'spielberichte.html','wohnung.html':'privatleben.html','stadt.html':'karriere.html','rueckblick-2026-27.html':'saison.html','wintertelefonate.html':'karriere.html','wintertransfers.html':'karriere.html','toennies-abschied.html':'karriere.html','trophaeen.html':'karriere.html'}[seite]||seite;
+    const aktivSeite={'spiel.html':'spielberichte.html','wohnung.html':'privatleben.html','stadt.html':'karriere.html','rueckblick-2026-27.html':'saison.html','wintertelefonate.html':'karriere.html','wintertransfers.html':'karriere.html','toennies-abschied.html':'karriere.html','trophaeen.html':'karriere.html','lohne.html':'karriere.html','hotel.html':'privatleben.html'}[seite]||seite;
     const punkt=(href,name,aktiv)=>`<a href="${href}"${aktiv?` class="active" aria-current="${href===seite?'page':'true'}"`:''}>${name}</a>`;
     const gruppe=menue.find(([href,,unter])=>href===aktivSeite||unter?.some(u=>u[0]===aktivSeite));
     nav.setAttribute('aria-label','Hauptnavigation');
@@ -74,8 +74,8 @@
       return i<0?a:{...a,...gefuellt(eigene.splice(i,1)[0])};
     });
     const titel=[...(k.titel||[])];
-    for(const t of s.titel||[])if(!titel.some(e=>e.saison===t.saison&&e.name===t.name))titel.push(t);
-    return {...k,stand:s.stand||k.stand,stationen:[...eigene,...gelesen],titel,
+    for(const t of s.titel||[])if(!titel.some(e=>e.saison===t.saison&&(e.name===t.name||e.imSpiel===t.name)))titel.push(t);
+    return {...k,stand:s.stand||k.stand,stationen:[...eigene,...gelesen].filter(t=>t.von||!s.stationen?.length),titel,
       aktuell:s.aktuell&&{...s.aktuell,kader:(s.aktuell.kader||[]).filter(z=>!(k.probetraining||[]).includes(z[0]))}};
   }
 
@@ -185,7 +185,7 @@
   function saisonwahl(laufend,titel){
     const el=document.getElementById('saisonwahl');
     if(!el)return;
-    const alle=[...(laufend?[laufend]:[]),...[...ARCHIV].reverse()];
+    const alle=[...(laufend?[laufend]:[]),...[...ARCHIV].reverse()].filter(s=>!laufend||s.verein===(gewaehlt||laufend).verein);   // nur die Saisons desselben Vereins
     el.hidden=alle.length<2;
     const an=gewaehlt||alle[0];
     el.innerHTML=alle.map(s=>{
@@ -215,7 +215,7 @@
     const kopf=(titel,vor)=>`<div class="section-head klein"><div><p class="kicker dark">${esc(vor)}</p><h2>${esc(titel)}</h2></div></div>`;
     const platzVon=name=>a.tabelle?.find(z=>z[1]===name)?.[0];
     const zusatz=z=>[z[1],menge(z[3],'Spiel','Spiele')].filter(Boolean).join(' · ');
-    const liga=a.tabelle?`<section>${kopf('Tabelle',a.liga||'Liga')}${tabelle(['Platz','Verein','Sp','S','U','N','Tore','Punkte'],a.tabelle,{eigen:z=>z[8],klasse:'liga'})}</section>`:'';
+    const liga=a.tabelle?`<section>${kopf('Tabelle',a.liga||'Liga')}${tabelle(['Platz','Verein','Sp','S','U','N','Tore','Punkte'],a.tabelle,{eigen:z=>z[8],zone:z=>a.liga!=='2. Bundesliga'?'':z[0]>16?'ab-platz':z[0]===16?'rel-platz':'',klasse:'liga'})}</section>`:'';
     const tore=a.kader?.some(z=>z[4])?`<section>${kopf('Torjäger','Tore in Pflichtspielen')}${rangliste(a.kader.map(z=>[z[0],zusatz(z),z[4]]))}</section>`:'';
     const vorlagen=a.kader?.some(z=>z[5])?`<section>${kopf('Vorlagen','Direkt vor dem Tor')}${rangliste(a.kader.map(z=>[z[0],zusatz(z),z[5]]))}</section>`:'';
     const naechste=a.naechste?.length?`<section>${kopf('Nächste Spiele','Spielplan')}${raster(['Datum','Gegner','Platz'],a.naechste.map(s=>[esc(tagMonat(s.datum,true)),gegner(s),esc(s.wettbewerb===a.liga&&platzVon(s.gegner)||'–')]),'spielplan')}</section>`:'';
@@ -255,6 +255,16 @@
     const standIso=`${sm[3]}-${String(monat).padStart(2,'0')}-${sm[1].padStart(2,'0')}`;
     return Number(sm[3])-Number(gm[3])-(standIso.slice(5)<gebIso.slice(5)?1:0);
   }
+  /* Zu welchem Verein gehört, was die Seite gerade zeigt? Nur gefragt, wenn es ein früherer sein kann. */
+  function vereinDerSeite(stationen){
+    const frage=new URLSearchParams(location.search),tagIso=s=>{const m=/^(\d+)\. (\S+) (\d{4})$/.exec(s||'');return m?`${m[3]}-${String(MONATE.indexOf(m[2])+1).padStart(2,'0')}-${m[1].padStart(2,'0')}`:'';};
+    const am=d=>stationen.find(s=>s.bis&&tagIso(s.von)<=d&&d<=tagIso(s.bis))?.verein;
+    if(seite==='saison.html')return gewaehlt?.verein;
+    if(seite==='spiel.html')return am(frage.get('tag')||'2027-04-25');
+    if(seite==='dossier.html'&&frage.get('verein'))return stationen.find(s=>s.archiv?.ort===frage.get('verein'))?.verein;
+    if(seite==='dossier.html'&&frage.get('name'))return (window.FM_KADER||[]).findLast(v=>[...v.da,...v.weg].includes(frage.get('name')))?.verein;
+    return stationen.find(s=>s.archiv&&(s.archiv.seite===seite||s.archiv.seiten.includes(seite)||seite==='stadt.html'&&s.archiv.ort===frage.get('ort')))?.verein;
+  }
   function zeichnen(karriere,spielstand){
     const k=verbinde(karriere,spielstand),laufend=k.aktuell;
     if(gewaehlt)k.aktuell=gewaehlt;
@@ -266,7 +276,14 @@
     const aktuell=gewaehlt?{...stationen.findLast(s=>s.verein===gewaehlt.verein),liga:gewaehlt.liga,verein:gewaehlt.verein}:stationen.filter(s=>!s.bis).at(-1);
     const summe=feld=>stationen.reduce((n,s)=>n+(Number(s[feld])||0),0);
 
-    const farben=aktuell?.farben;
+    /* Seiten über einen früheren Verein behalten dessen Farben und führen zurück in sein Archiv, alle anderen tragen den aktuellen Verein. */
+    const damals=stationen.find(s=>s.bis&&s.verein===vereinDerSeite(stationen)),farben=(damals||aktuell)?.farben;
+    document.body.classList.toggle('archivseite',!!damals);document.body.classList.toggle('hafen',!damals);
+    if(damals&&seite!=='lohne.html'&&!$('.archivzeile')){
+      const zeile=document.createElement('p');
+      zeile.className='archivzeile';zeile.innerHTML=`<span>Archiv: ${esc(damals.verein)}, ${esc(damals.von)} bis ${esc(damals.bis)}</span>${damals.archiv?`<a href="${esc(damals.archiv.seite)}">Zum ${esc(damals.archiv.name)}</a>`:''}`;
+      ($('.unter-nav')||$('.site-header')).after(zeile);
+    }
     const wurzel=document.documentElement.style;
     for(const [variable,wert] of Object.entries({'--blue':farben?.haupt,'--blue2':farben?.dunkel,'--hero-a':farben?.tief,'--hero-c':farben?.hell,'--lachs':farben?.licht,'--green':farben?.hell})){
       if(wert)wurzel.setProperty(variable,wert);else wurzel.removeProperty(variable);
@@ -278,7 +295,8 @@
     const spiele=vorSaison&&seite==='saison.html'?(a.ergebnisse||[]).filter(seitVoriger).reverse():a?.verlauf??[...(a?.ergebnisse||[])].reverse();
     const berichte=new Set((k.presse||[]).map(p=>p.datum));
     const bericht=s=>berichte.has(iso(s.datum))?`spielberichte.html#presse-${iso(s.datum)}`:null;
-    const rivale=platz&&a.tabelle.find(z=>z[0]===(platz[0]===1?2:1));
+    /* Oben zählt der Abstand zur Spitze, im unteren Drittel der zum nächsten Platz */
+    const unten=platz&&platz[0]>a.tabelle.length*2/3,rivale=platz&&a.tabelle.find(z=>z[0]===(platz[0]===1?2:unten?platz[0]-1:1));
     const abstand=rivale?Math.abs(platz[7]-rivale[7]):null;
     const vorbei=platz&&a.tabelle.every(z=>z[2]===2*(a.tabelle.length-1));          // Hin- und Rückrunde gespielt
     const abstandText=rivale?`${abstand?punkte(abstand)+(platz[0]===1?' vor':' hinter'):'punktgleich mit'} ${rivale[1]}`:'';
@@ -321,6 +339,7 @@
     const mitGehalt=stationen.some(s=>s.gehalt);
     setze('stationen',stationen.length
       ?tabelle(['Zeitraum','Verein','Land','Liga',...(mitGehalt?['Gehalt']:[]),'Spiele','S','U','N','Abschied'],stationen.map(s=>[`${s.von} – ${s.bis||'heute'}`,s.verein,s.land,s.liga,...(mitGehalt?[s.gehalt]:[]),s.spiele,s.siege,s.remis,s.niederlagen,s.abschied]))
+      +stationen.filter(s=>s.bis&&s.archiv).map(s=>`<p class="archiv-verweis"><a class="arrow-link" href="${esc(s.archiv.seite)}">Zum ${esc(s.archiv.name)} →</a></p>`).join('')
       :leer('Noch keine Station','Mit dem ersten Vertrag stehen hier Verein, Land, Liga, Zeitraum und Bilanz.'));
     setze('bewerbungen',k.bewerbungen?.length
       ?tabelle(['Datum','Verein','Land','Liga','Ergebnis'],k.bewerbungen.map(b=>[b.datum,b.verein,b.land,b.liga,b.ergebnis]))

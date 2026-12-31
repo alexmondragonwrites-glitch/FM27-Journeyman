@@ -1,0 +1,124 @@
+/* Auftritt seit November 2027: tiefes Ostseeblau, Weiß und Rot. Blautöne kommen vom Verein (app.js), Rot nur für das, worauf es ankommt:
+   die wichtigste Schaltfläche, die aktive Seite, die Abstiegsplätze. */
+.hafen{--rot:#d2232f;--rot-tief:#a91823;--see:#031428;--papier:#edf3f8;--nacht:var(--see)}
+.hafen:not(.do-alle) main{background:var(--papier)}
+.hafen .utility-bar{background:var(--see);color:#b9cbdc}
+.hafen .site-header{background:var(--see);box-shadow:none;border-bottom:1px solid rgba(255,255,255,.14)}
+.hafen .club-crest{background:#fff;color:var(--see);border-color:#fff}
+.hafen .main-nav a.active,.hafen .unter-nav a.active{border-color:var(--rot)}
+.hafen footer{background:var(--see)}
+
+.hafen .nu-wege .voll{background:var(--rot);color:#fff}
+.hafen .nu-wege .voll:hover{background:var(--rot-tief)}
+.hafen .nu-werte{background:var(--see)}
+.hafen .nu-werte strong{font-size:clamp(1.5rem,2.1vw,2.3rem)}
+
+/* Neue Aufgabe: der Hafen füllt den Bildschirm */
+.neu .nu-held{min-height:min(calc(100svh - 190px),900px);padding-top:clamp(260px,44vh,480px)}
+.neu .nu-bild{object-position:50% 40%}
+.neu .nu-held::after{background:linear-gradient(0deg,var(--see) 0,color-mix(in srgb,var(--see) 66%,transparent) 20%,color-mix(in srgb,var(--see) 14%,transparent) 44%,transparent 56%)}
+.neu .nu-held h1{font-size:clamp(3.2rem,10.4vw,11rem);line-height:.86;letter-spacing:-.06em}
+.neu .nu-wann{margin-bottom:16px}.neu .nu-wann span::before{background:var(--rot)}
+.neu .nu-unten{margin-top:28px}
+
+/* Tabelle und nächste Spiele */
+.nu-stand{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,6vw,104px);padding:clamp(48px,6vw,92px) var(--rand) 0}
+.nu-stand[hidden],.nu-archiv[hidden]{display:none}
+.nu-stand h2{margin:0 0 22px;font-size:clamp(1.6rem,2.4vw,2.2rem);letter-spacing:-.035em;line-height:1.1}
+.nu-stand table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.nu-stand thead th{padding:0 14px 10px;font-size:.95rem;font-weight:600;color:#50677c;text-align:left;background:none;text-transform:none;letter-spacing:0}
+.nu-stand :is(td,th):nth-child(n+3){text-align:right}
+.nu-stand tbody :is(td,th){padding:15px 14px;border-top:1px solid #cbd8e4;font-size:1.1rem;font-weight:500;text-align:left}
+.nu-stand tbody th{font-weight:700}.nu-stand tbody td:last-child{font-weight:800}
+.nu-stand tbody td:first-child{box-shadow:inset 5px 0 0 var(--zone,transparent);padding-left:20px;font-weight:800}
+.nu-stand .rel{--zone:#e9a13b}.nu-stand .ab{--zone:var(--rot)}
+.nu-stand tbody .wir>*{background:var(--blue);color:#fff;border-color:var(--blue);font-size:1.35rem;padding-block:20px}
+.nu-zonen{display:flex;gap:22px;margin:16px 0 0;font-size:.95rem;color:#50677c}
+.nu-zonen span::before{content:"";display:inline-block;width:12px;height:12px;margin-right:8px;background:var(--zone);vertical-align:-1px}
+.nu-plan ol{list-style:none;margin:0;padding:0}
+.nu-plan li{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:4px 16px;align-items:baseline;padding:15px 0;border-top:1px solid #cbd8e4}
+.nu-plan time{color:#50677c;font-variant-numeric:tabular-nums}.nu-plan time b{color:var(--ink)}
+.nu-plan strong{font-size:1.1rem}.nu-plan li span{color:#50677c}
+.nu-plan li:first-child{padding:4px 0 24px;border:0;grid-template-columns:minmax(0,1fr) auto}
+.nu-plan li:first-child time{grid-column:1/-1;font-size:1.1rem}
+.nu-plan li:first-child strong{font-size:clamp(1.9rem,3.2vw,3rem);letter-spacing:-.045em;line-height:1.05}
+
+.hafen .nu-spieler{background:radial-gradient(80% 55% at 50% 36%,var(--hero-c),color-mix(in srgb,var(--blue) 82%,var(--see)) 55%,var(--see))}
+.hafen .nu-notiz{border-top-color:var(--rot)}
+.hafen .nu-neues[data-zahl="3"]>.nu-notiz{order:-1}
+.neu .nu-notiz .nu-satz{-webkit-line-clamp:13}
+.hafen .nu-notiz h2{font-size:clamp(2rem,3.2vw,3.1rem)}
+
+/* Voriger Verein, bleibt in seinen Farben */
+.nu-archiv{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,88px);align-items:center;padding:clamp(48px,6vw,88px) var(--rand);background:linear-gradient(100deg,var(--av),var(--at));color:#fff}
+.nu-archiv h2{margin:0;font-size:clamp(2.1rem,4.4vw,4rem);line-height:1;letter-spacing:-.045em}
+.nu-archiv p{margin:0}.nu-archiv .nu-zeit{margin-top:14px;font-weight:700;color:var(--al)}
+.nu-archiv .nu-satz2{max-width:48ch;margin-top:14px;font-size:1.12rem;line-height:1.55}
+.nu-archiv .nu-wege{margin-top:26px}.hafen .nu-archiv .voll{background:#fff;color:var(--at)}.hafen .nu-archiv .voll:hover{background:var(--al)}
+.nu-archiv dl{margin:0}
+.nu-archiv dl div{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:11px 0;border-top:1px solid color-mix(in srgb,var(--al) 34%,transparent)}
+.nu-archiv dl div:first-child{border-top:0}
+.nu-archiv dt{color:var(--al)}.nu-archiv dd{margin:0;font-size:1.5rem;font-weight:850;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.nu-archiv a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+
+@media(max-width:1000px){.nu-stand,.nu-archiv{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){
+  .neu .nu-held{min-height:0;padding:300px 20px 26px}
+  .neu .nu-bild{height:430px;object-position:12% 50%}
+  .neu .nu-held::after{background:linear-gradient(0deg,var(--see) 0,var(--see) calc(100% - 430px),color-mix(in srgb,var(--see) 55%,transparent) calc(100% - 320px),transparent calc(100% - 200px))}
+  .neu .nu-held h1{font-size:min(19.5vw,5.4rem)}
+  .nu-stand{padding:40px 20px 0}
+  .nu-stand tbody :is(td,th),.nu-stand thead th{padding-inline:8px}.nu-stand tbody td:first-child{padding-left:16px}
+  .nu-stand tbody .wir>*{font-size:1.2rem}
+  .nu-plan li{grid-template-columns:72px minmax(0,1fr)}.nu-plan li span{grid-column:2}
+  .nu-plan li:first-child,.nu-plan li:first-child span{grid-template-columns:1fr;grid-column:1}
+  .nu-archiv{padding:44px 20px}
+}
+
+/* --- Gemeinsamer Auftritt aller Hauptseiten --- */
+.hafen{--paper:var(--papier);--line:#cbd8e4;--muted:#50677c;--ink:#0d2238;--sand:#f7fafc;--gold:#f0b84a;background:var(--papier);color:var(--ink)}
+.hafen a:focus-visible,.hafen button:focus-visible,.hafen summary:focus-visible{outline-color:var(--gold)}
+.hafen .unter-nav{background:#0a2340}
+.hafen .kicker.dark{color:var(--blue2)}
+.hafen .section-head h2,.hafen .section-wrap>h2{letter-spacing:-.04em}
+/* Kopf der Saison: der Kai mit den Schiffen. Notizen: die Stadt vom anderen Ufer */
+.hafen .page-hero{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:clamp(340px,33vw,560px);padding-top:clamp(120px,12vw,220px);padding-bottom:clamp(28px,3vw,46px);background:var(--see);overflow:hidden}
+.hafen .page-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,var(--see) 0,color-mix(in srgb,var(--see) 62%,transparent) 34%,transparent 74%),url(bilder/hafen/kai-2000.webp) 50% 58%/cover}
+.hafen .page-hero::after{display:none}
+.hafen .page-hero.fluss::before{background-image:linear-gradient(0deg,var(--see) 0,color-mix(in srgb,var(--see) 62%,transparent) 34%,transparent 74%),url(bilder/hafen/fluss-2000.webp)}
+.hafen .page-hero h1{font-size:clamp(2.9rem,7vw,6.6rem);line-height:.9;letter-spacing:-.055em;text-transform:none;text-shadow:0 2px 26px rgba(3,20,40,.7)}
+.hafen .page-hero p{max-width:56ch;text-shadow:0 1px 14px rgba(3,20,40,.9)}
+.hafen .page-hero-badge{background:none;border:0;box-shadow:none;text-align:right;color:#fff}.hafen .page-hero-badge :is(span,small){color:#c3cfde}
+.hafen .page-hero-badge strong{font-size:clamp(1.3rem,2vw,1.9rem);letter-spacing:-.03em}
+.hafen .saisonwahl a[aria-current]{background:#fff;color:var(--ink)}
+/* Zahlenleiste wie auf der Startseite */
+.hafen .quick-stats{background:var(--see);color:#fff;box-shadow:none;margin:0;max-width:none;width:auto;padding:0 max(clamp(20px,4vw,72px),calc(50vw - 888px));border:0}
+.hafen .quick-stats article{padding:22px 24px 28px;background:none;border:0;border-top:1px solid rgba(255,255,255,.2);border-left:1px solid rgba(255,255,255,.14);color:#fff}
+.hafen .quick-stats article:first-child{padding-left:0;border-left:0}
+.hafen .quick-stats :is(span,small){color:#c3cfde}.hafen .quick-stats strong{color:#fff;letter-spacing:-.035em}
+/* Tabellen ohne Kasten, eigene Mannschaft voll in Vereinsblau */
+.hafen .table-shell{background:none;box-shadow:none;border:0}
+.hafen .career-table thead th{background:none;color:var(--muted);border-bottom:2px solid var(--ink)}
+.hafen .career-table td{background:none;border-bottom:1px solid var(--line)}
+.hafen .career-table tr.eigen td,.hafen #saison .career-table tr.eigen td{background:var(--blue);color:#fff;border-color:var(--blue)}
+.hafen .career-table tbody tr:not(.eigen):hover td{background:#dfe9f2}
+.hafen .rel-platz td:first-child{box-shadow:inset 5px 0 0 #e9a13b}.hafen .ab-platz td:first-child{box-shadow:inset 5px 0 0 var(--rot)}
+/* Dunkle Flächen, Karten und Knöpfe */
+.hafen :is(.dark-section,.focus-card,.dossier-banner,.archive-band){background:var(--see)}
+.hafen .profile-hero{background:linear-gradient(100deg,var(--see) 32%,color-mix(in srgb,var(--see) 45%,transparent)),url(bilder/hafen/fluss-2000.webp) 60% 45%/cover}
+.hafen :is(.content-card,.notiz,.leer,.spielfigur figcaption){box-shadow:none}
+.hafen .notiz{border-left:0;border-top:5px solid var(--rot)}
+.hafen .profile-hero h1{text-transform:none;letter-spacing:-.05em}
+.hafen .portrait{border-top-color:var(--rot);box-shadow:none}
+.hafen .button-light{background:var(--rot);color:#fff}
+
+/* Archivseiten: Vereinsfarben von damals, eine Zeile führt zurück */
+.archivzeile{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;margin:0;padding:11px max(clamp(20px,4vw,72px),calc(50vw - 888px));background:var(--hero-a);color:#dbe8f7;font-size:.98rem;line-height:1.5}
+.archivzeile a{color:#fff;font-weight:750;text-underline-offset:4px}
+@media(max-width:700px){
+  .hafen .page-hero{min-height:0;padding-top:170px;display:block}.hafen .page-hero-badge{text-align:left;padding-left:0;margin-top:14px}
+  .hafen .page-hero::before{background-size:auto,auto 330px;background-position:0 0,42% 0;background-repeat:no-repeat;background-image:linear-gradient(0deg,var(--see) 0,var(--see) calc(100% - 330px),color-mix(in srgb,var(--see) 50%,transparent) calc(100% - 210px),transparent calc(100% - 110px)),url(bilder/hafen/kai-2000.webp)}
+  .hafen .page-hero.fluss::before{background-image:linear-gradient(0deg,var(--see) 0,var(--see) calc(100% - 330px),color-mix(in srgb,var(--see) 50%,transparent) calc(100% - 210px),transparent calc(100% - 110px)),url(bilder/hafen/fluss-2000.webp)}
+  .hafen .quick-stats{display:grid;grid-template-columns:1fr 1fr!important}.hafen .quick-stats article{border-bottom:0}.hafen .career-table td:first-child{min-width:3.2em}.hafen #stationen .career-table{min-width:900px}
+  .hafen .quick-stats article{padding:16px 14px 18px}.hafen .quick-stats article:nth-child(odd){padding-left:0;border-left:0}
+}

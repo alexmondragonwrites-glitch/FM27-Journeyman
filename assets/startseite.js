@@ -35,12 +35,29 @@
       <div class="nu-unten">${lage?`<p class="nu-lage">${esc(lage)}</p>`:''}<p class="nu-wege">${wege.map(([ziel,name],i)=>`<a${i?'':' class="voll"'} href="${ziel}">${name}</a>`).join('')}</p></div></div>`;
   }
 
+  /* --- Neue Aufgabe: Elias ist im Amt, sein erstes Pflichtspiel steht noch aus --- */
+  const neu=jetzt&&!letztes&&eigen;
+  if(neu){
+    const n=a.tabelle.length,ueber=a.tabelle.find(z=>z[0]===(eigen[0]===1?2:eigen[0]-1)),ab=Math.abs(eigen[7]-ueber[7]);
+    const amt=[...(K.notizen||[])].sort(neuZuerst)[0];
+    document.body.classList.add('neu');
+    el('nuHeld').innerHTML=`<img class="nu-bild" src="assets/bilder/hafen/rostock-2560.webp" srcset="assets/bilder/hafen/rostock-1280.webp 1280w, assets/bilder/hafen/rostock-2560.webp 2560w" sizes="(max-width:700px) 1000px, 100vw" width="2560" height="1440" fetchpriority="high" alt="Rostock bei Nacht über die Warnow gesehen, rechts das Flutlicht des Ostseestadions">
+      <div class="nu-text"><p class="nu-wann">Seit ${esc(jetzt.von)}<span>${esc(a.liga)}</span></p><h1>${esc(kurz)}</h1>
+      <div class="nu-unten"><p class="nu-lage">Elias ist neuer Trainer in Rostock. Die Mannschaft steht nach ${esc(zahlwort(eigen[2]))} Ligaspielen auf Platz ${eigen[0]}, ${ab?`${ab===1?'einen Punkt':`${zahlwort(ab)} Punkte`} ${eigen[0]===1?'vor':'hinter'}`:'punktgleich mit'} ${esc(ueber[1])}${a.liga==='2. Bundesliga'&&ueber[0]===16?' auf dem Relegationsplatz':''}.</p><p class="nu-wege"><a class="voll" href="dossier.html">Zur Mannschaft</a>${amt?`<a href="notizen.html#notiz-${esc(amt.datum)}">Notiz: ${esc(amt.titel)}</a>`:''}</p></div></div>`;
+    // Fünf Plätze rund um die eigene Mannschaft und die nächsten Spiele
+    const von=Math.min(Math.max(eigen[0]-3,1),n-4),zeilen=a.tabelle.filter(z=>z[0]>=von&&z[0]<von+5);
+    const zone=p=>a.liga==='2. Bundesliga'?p>=17?'ab':p===16?'rel':'':'';
+    el('nuLage').hidden=false;
+    el('nuLage').innerHTML=`<div class="nu-tabelle"><h2>Tabelle vor dem ersten Spiel</h2><table><thead><tr><th scope="col">Platz</th><th scope="col">Verein</th><th scope="col">Tore</th><th scope="col">Punkte</th></tr></thead><tbody>${zeilen.map(z=>`<tr class="${zone(z[0])}${z[8]?' wir':''}"${z[8]?' aria-current="true"':''}><td>${z[0]}</td><th scope="row">${esc(z[1])}</th><td>${esc(z[6])}</td><td>${z[7]}</td></tr>`).join('')}</tbody></table>${zeilen.some(z=>zone(z[0]))?'<p class="nu-zonen"><span class="rel">Relegation</span><span class="ab">Abstieg</span></p>':''}</div>
+      <div class="nu-plan"><h2>Die nächsten Spiele</h2><ol>${(a.naechste||[]).slice(0,5).map(s=>`<li><time datetime="${iso(s.datum)}"><b>${+s.datum.slice(0,2)}.</b> ${MONATE[s.datum.slice(3,5)-1].replace(/^(...).{2,}$/,'$1.')}</time><strong>${esc(s.gegner)}</strong><span>${s.heim?'zu Hause':'auswärts'}${platz(s.gegner)?`, Platz ${platz(s.gegner)}`:''}</span></li>`).join('')}</ol></div>`;
+  }
+
   /* --- Vier Werte: nächstes Spiel und die Bilanz über alle Stationen --- */
   const summe=f=>stationen.reduce((n,s)=>n+(Number(s[f])||0),0),spiele=summe('spiele'),siege=summe('siege'),punkte=3*siege+summe('remis');
   const n=a?.naechste?.[0],p=n&&n.wettbewerb===a.liga&&platz(n.gegner),lizenz=K.lizenzen?.at(-1),titel=K.titel||[];
   const werte=[
     n&&['Nächstes Spiel',n.gegner,`${tag(n.datum)}, ${n.heim?'zu Hause':'auswärts'}${p?`, Platz ${p}`:n.wettbewerb===a.liga?'':`, ${n.wettbewerb}`}`],
-    spiele&&['Siegquote',`${Math.round(100*siege/spiele)} %`,`${menge(siege,'Sieg','Siege')} in ${menge(spiele,'Pflichtspiel','Pflichtspielen')}`],
+    spiele&&[neu?'Siegquote als Trainer':'Siegquote',`${Math.round(100*siege/spiele)} %`,`${menge(siege,'Sieg','Siege')} in ${menge(spiele,'Pflichtspiel','Pflichtspielen')}`],
     spiele&&['Punkte pro Spiel',(punkte/spiele).toFixed(2).replace('.',','),`${menge(summe('remis'),'Unentschieden','Unentschieden')}, ${menge(summe('niederlagen'),'Niederlage','Niederlagen')}`],
     lizenz&&['Trainerlizenz',lizenz.name.replace(/-Lizenz$/,''),/^\d/.test(lizenz.erworben)?`seit ${lizenz.erworben}`:lizenz.erworben],
     titel.length&&['Titel',String(titel.length),titel.at(-1).name]
@@ -55,10 +72,19 @@
   const kacheln=[
     blatt&&`<a class="nu-blatt" href="spielberichte.html#presse-${esc(blatt.datum)}"><p class="nu-kopf"><b>${esc(blatt.blatt)}</b><span>${esc(blatt.erschienen)}</span></p><h2>${esc(blatt.titel)}</h2><p class="nu-unter">${esc(blatt.unterzeile)}</p><p class="nu-satz">${esc(blatt.text?.[0])}</p><span class="nu-mehr">Bericht lesen</span></a>`,
     schuetze&&`<${zu?`a href="${esc(zu)}"`:'div'} class="nu-spieler" style="--n:${nach.length}"><h2><span>${esc(schuetze[0].slice(0,schuetze[0].length-nach.length).trim())}</span>${esc(nach)}</h2>${figur?`<img src="assets/bilder/spieler/${esc(figur)}.webp" loading="lazy" alt="">`:''}<p><strong>${schuetze[4]}</strong><span>${schuetze[4]===1?'Tor':'Tore'} in ${menge(schuetze[3],'Pflichtspiel','Pflichtspielen')}<br>Bester Torschütze ${esc(a.saison)}</span></p></${zu?'a':'div'}>`,
-    notiz&&`<a class="nu-notiz" href="notizen.html#notiz-${esc(notiz.datum)}"><p class="nu-ort">${esc(notiz.ort)}, ${esc(notiz.datumText)}</p><h2>${esc(notiz.titel)}</h2><p class="nu-satz">${esc(notiz.text.slice(0,2).join(' '))}</p><p class="nu-name">Elias</p><span class="nu-mehr">Notiz lesen</span></a>`
+    notiz&&`<a class="nu-notiz" href="notizen.html#notiz-${esc(notiz.datum)}"><p class="nu-ort">${esc(notiz.ort)}, ${esc(notiz.datumText)}</p><h2>${esc(notiz.titel)}</h2><p class="nu-satz">${esc(notiz.text.slice(0,neu?5:2).join(' '))}</p><p class="nu-name">Elias</p><span class="nu-mehr">Notiz lesen</span></a>`
   ].filter(Boolean);
   el('nuNeues').innerHTML=kacheln.join('');el('nuNeues').hidden=!kacheln.length;el('nuNeues').dataset.zahl=kacheln.length;
   el('nuNeues').querySelectorAll('img').forEach(b=>b.addEventListener('error',()=>b.remove(),{once:true}));
+
+  /* --- Der vorige Verein in seinen eigenen Farben --- */
+  const vorher=stationen.filter(s=>s.bis).at(-1),vk=vorher&&(K.stationen||[]).find(s=>s.verein===vorher.verein),vf=vk?.archiv&&vk.farben;
+  if(jetzt&&vorher&&vf){
+    const t=titel.filter(t=>t.verein===vorher.verein);
+    el('nuArchiv').hidden=false;el('nuArchiv').style.cssText=`--av:${vf.dunkel};--at:${vf.tief};--al:${vf.licht}`;
+    el('nuArchiv').innerHTML=`<div><h2>${esc(vorher.verein)}</h2><p class="nu-zeit">${esc(vorher.von)} bis ${esc(vorher.bis)}</p><p class="nu-satz2">${t.map(t=>`${esc(t.name)} ${esc(t.saison)}. `).join('')}Alle Saisons, Berichte und Spiele aus dieser Zeit bleiben im Archiv.</p><p class="nu-wege"><a class="voll" href="${esc(vk.archiv.seite)}">Zum ${esc(vk.archiv.name)}</a></p></div>
+      <dl>${[['Pflichtspiele',vorher.spiele],['Siege',vorher.siege],['Unentschieden',vorher.remis],['Niederlagen',vorher.niederlagen],['Tore',`${vorher.tore}:${vorher.gegentore}`]].map(([x,y])=>`<div><dt>${x}</dt><dd>${y}</dd></div>`).join('')}</dl>`;
+  }
 
   /* --- Der Weg: Orte aus data/orte.js, dazu Stationen, die dort noch fehlen, am Ende die offene nächste --- */
   const orte=window.FM_ORTE?.stationen||[];

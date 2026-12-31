@@ -47,24 +47,26 @@ window.FM_PRIVAT_RENDER = (k,{esc:e,tabelle}) => {
   for(const s of bisHeute(p.staende))punkte.push({...s,name:datum(s.ab),vermerk:s.hinweis||'–'});
   const wert=s=>s.bank+s.kaution+s.wertpapiere+s.immobilien-s.schulden;
   const stand=punkte.at(-1);
+  /* Nach einem Umzug gilt der alte Monatsplan nicht mehr, bis ein neuer in budgets steht */
+  const neuesZuhause=!!budget&&budget.wohnung!==ort?.ab;
   const bGeld=n=>geld(budget.waehrung,n);
   const fakten=[
     ['Wohnort',ort?[ort.ort,ort.land].join(', '):'–'],['Alter',alter+' Jahre'],['Beziehungsstatus',status],
     ['Finanzvermögen',stand?geld(stand.waehrung,wert(stand)):'–'],
-    ['Monatliches Netto',budget?'ca. '+bGeld(budget.netto):'–']
+    neuesZuhause&&k.stationen.at(-1)?.vertrag?.woche?['Gehalt',bGeld(k.stationen.at(-1).vertrag.woche)+' pro Woche']:['Monatliches Netto',budget?'ca. '+bGeld(budget.netto):'–']
   ];
   set('privat-fakten',fakten.map(([a,b])=>`<div><span>${a}</span><strong>${e(b)}</strong></div>`).join(''));
   set('wohnen',[...orte].reverse().map((w,i)=>{
     const g=n=>geld(w.waehrung,n);
     return kopf(i?'Früherer Wohnort':'Aktueller Wohnort',w.ort+' – '+w.land)+
-      `<div class="pv-grid"><div><h3>Seit ${datum(w.ab)}</h3>${w.text.map(t=>`<p>${e(t)}</p>`).join('')}${w.seite?`<p><a href="${e(w.seite)}"><strong>Rundgang durch die Wohnung</strong></a></p>`:''}</div>
-      <aside class="pv-box"><h3>${e(w.art)}</h3>${paare([['Wohnfläche',w.flaeche+' m²'],['Zimmer',w.zimmer],['Kaltmiete',g(w.kalt)],['Warmmiete',g(w.warm)],['Mietkaution',g(w.kaution)],['Mobilität',w.mobil]])}</aside></div>`;
+      `<div class="pv-grid"><div><h3>${i?`${datum(w.ab)} bis ${datum(orte[orte.indexOf(w)+1].ab)}`:`Seit ${datum(w.ab)}`}</h3>${w.text.map(t=>`<p>${e(t)}</p>`).join('')}${w.seite?`<p><a href="${e(w.seite)}"><strong>${e(w.rundgang||'Rundgang durch die Wohnung')}</strong></a></p>`:''}</div>
+      <aside class="pv-box"><h3>${e(w.art)}</h3>${paare([w.flaeche&&['Wohnfläche',w.flaeche+' m²'],['Zimmer',w.zimmer],w.kalt&&['Kaltmiete',g(w.kalt)],w.warm&&['Warmmiete',g(w.warm)],w.kaution&&['Mietkaution',g(w.kaution)],['Mobilität',w.mobil]].filter(Boolean))}</aside></div>`;
   }).join(''));
   const jobs=k.stationen.filter(s=>s.vertrag&&iso(s.von)&&iso(s.von)<=heute);
   const vertraege=jobs.reverse().map(s=>{
     const v=s.vertrag,g=n=>geld(v.waehrung,n);
     const ende=iso(s.bis)||v.ende;
-    return `<aside class="pv-box"><p class="kicker dark">${ende<heute?'Früherer Vertrag':'Aktueller Vertrag'}</p><h3>${e(s.verein)}</h3>
+    return `<aside class="pv-box"><p class="kicker dark">${ende<heute||s!==k.stationen.at(-1)?'Früherer Vertrag':'Aktueller Vertrag'}</p><h3>${e(s.verein)}</h3>
       <p>${datum(v.ab||iso(s.von))} – ${datum(ende)}</p>${paare([['Brutto pro Woche',g(v.woche)],['Brutto pro Monat',g(v.woche*52/12)],['Brutto pro Jahr¹',g(v.woche*52)]])}
       <small>¹ Hochrechnung auf 52 Wochen.</small>
       ${v.aufstieg!=null&&v.abstieg!=null?`<p>Bei Aufstieg steigt das Gehalt um ${e(v.aufstieg)} %, bei Abstieg sinkt es um ${e(v.abstieg)} %.</p>`:''}
@@ -78,7 +80,7 @@ window.FM_PRIVAT_RENDER = (k,{esc:e,tabelle}) => {
     const quote=n=>b.netto?prozent(n/b.netto):'–';
     const anteil=b.netto?Math.min(100,summe/b.netto*100):100;
     const zeilen=kosten.map(([name,n])=>`<tr><th scope="row">${e(name)}</th><td><span class="pv-track"><i style="width:${summe?n/summe*100:0}%"></i></span></td><td>${bGeld(n)}</td><td>${summe?prozent(n/summe):'–'}</td></tr>`).join('');
-    set('budget',kopf('Persönliche Finanzen · Rollenspielsimulation','Was im Monat bleibt')+
+    set('budget',kopf('Persönliche Finanzen · Rollenspielsimulation',neuesZuhause?`Was in ${w.ort.replace(/ \(.*/,'')} im Monat blieb`:'Was im Monat bleibt')+(neuesZuhause?`<p>Für ${e(ort.ort)} gibt es noch keinen Monatsplan. Er folgt, sobald Miete und Umzug feststehen.</p>`:'')+
       `<div class="pv-grid"><div><h3>Monatsplan ab ${datum(b.ab)}</h3>
       <div class="pv-netto">${bGeld(b.netto)} <small>netto geschätzt</small></div>
       <div class="pv-bar" aria-hidden="true"><i style="width:${anteil}%"></i></div>

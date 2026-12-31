@@ -9,6 +9,13 @@ window.FM_PRIVAT = {
       'Geboren ist er in Rotterdam. Die humanitäre Arbeit seiner Eltern führte ihn schon als Kind von Land zu Land. In Europas alten Städten kann er Stunden damit verbringen, Fassaden zu studieren und sich auf dem Weg zu einem Konzert in den Gassen zu verlieren.',
       'Für den ersten Cheftrainerposten ist er nun in eine niedersächsische Kleinstadt gezogen. Wie kurz hier die Wege sind, muss er erst lernen. Vom Zentrum geht es zu Fuß zurück in die Wohnung, wo er in der Einbauküche Kaffee kocht. Bis zum Training bleibt noch Zeit für ein paar Akkorde auf dem Balkon.'
     ]
+  },{
+    ab:'2027-11', ort:'Rostock', land:'Deutschland', waehrung:'EUR', zimmer:1,
+    art:'Hotelzimmer am Stadthafen', mobil:'Kein eigenes Auto', seite:'hotel.html', rundgang:'Rundgang durch das Hotelzimmer',
+    text:[
+      'Die erste Zeit in Rostock wohnen Elias und Nele im Hotel am Stadthafen. Zum ersten Mal teilen sie sich ein Zimmer.',
+      'Wohnungen haben sie sich schon am Abend der Unterschrift angeschaut. Bei der dritten fand Nele am Küchenfenster den Platz für ihren Tisch.'
+    ]
   }],
   budgets:[{
     ab:'2026-08', wohnung:'2026-08', waehrung:'EUR', netto:1950,
@@ -73,11 +80,12 @@ window.FM_PRIVAT = {
   }],
   beziehungen:[{
     id:'nele-winter', name:'Nele Winter', von:'2027-02-14', status:'In einer Beziehung',
-    titel:'Eine Treppe tiefer',
-    bio:'Jahrgang 2002 · Lohne · Selbstständige Fotografin',
+    titel:'Erst eine Treppe tiefer, jetzt ein Zimmer',
+    bio:'Jahrgang 2002 · Selbstständige Fotografin',
     text:[
       'Aus den gemeinsamen Donnerstagen mit blauer Tasse, Karteikarten und Sprachaustausch wurde im Februar mehr. Nach dem 1:0 gegen Hildesheim am Valentinstag gingen die beiden zusammen essen – seitdem gehören die vierzehn Stufen zwischen ihren Wohnungen zum Alltag.',
-      'Nele fotografiert Hochzeiten, Familien und kleine Veranstaltungen und arbeitet parallel an eigenen Dokumentar- und Porträtserien. Mit Elias teilt sie den Blick für leise Momente und die Lust auf andere Städte. Im Mai waren beide gemeinsam bei seinen Eltern in Rotterdam; im Sommer prüft sie ein Studio in Utrecht, in das sie sich tageweise einmieten kann.'
+      'Nele fotografiert Hochzeiten, Familien und kleine Veranstaltungen und arbeitet parallel an eigenen Dokumentar- und Porträtserien. Mit Elias teilt sie den Blick für leise Momente und die Lust auf andere Städte. Im Mai waren beide gemeinsam bei seinen Eltern in Rotterdam; im Sommer prüft sie ein Studio in Utrecht, in das sie sich tageweise einmieten kann.',
+      'Im November 2027 fragt Elias sie, ob sie mit ihm nach Rostock zieht. Nele sagt Ja. Dort möchte sie sich in Ruhe eine Arbeit suchen, die ihr gefällt.'
     ]
   },{
     name:'Julia de Jong', von:'2019', bis:'2024', titel:'Die erste große Liebe',
@@ -107,6 +115,7 @@ window.FM_PRIVAT = {
     ['2027-04-25','Trotz des 2:3 gegen Hemmingen wird Lohne Meister. Elias’ Eltern sitzen abends mit Nele in seiner Küche; seine Mutter macht das gemeinsame Foto.'],
     ['2027-05-04','Elias wird 25 Jahre alt.'],
     ['2027-05-27','Gemeinsamer Kurzurlaub mit Nele bei seinen Eltern in Rotterdam, Fahrradtour zum Hafen und erste Porträts für Neles neue Serie.'],
-    ['2027-06-20','Blau-Weiß Lohne beschließt den Profibetrieb für die Regionalliga. Elias lehnt eine vorzeitige Vertragsverlängerung ab, und Nele erzählt ihm von ihren Studio-Plänen in Utrecht.']
+    ['2027-06-20','Blau-Weiß Lohne beschließt den Profibetrieb für die Regionalliga. Elias lehnt eine vorzeitige Vertragsverlängerung ab, und Nele erzählt ihm von ihren Studio-Plänen in Utrecht.'],
+    ['2027-11-25','Elias unterschreibt bei Hansa Rostock. Am selben Abend fragt er Nele, ob sie mitkommt. Die beiden schauen sich zusammen Wohnungen an.']
   ]
 };

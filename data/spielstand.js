@@ -1,789 +1,700 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "20. November 2027",
+ "stand": "25. November 2027",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
    "land": "Deutschland",
    "liga": "Regionalliga Nord",
    "von": "15. August 2026",
-   "bis": null,
+   "bis": "25. November 2027",
    "spiele": 46,
    "siege": 32,
    "remis": 8,
    "niederlagen": 6,
    "tore": 88,
    "gegentore": 33,
+   "abschied": "Neuer Vertrag von Rostock"
+  },
+  {
+   "verein": "FC Hansa Rostock",
+   "land": "Deutschland",
+   "liga": "2. Bundesliga",
+   "von": "25. November 2027",
+   "bis": null,
+   "spiele": 0,
+   "siege": 0,
+   "remis": 0,
+   "niederlagen": 0,
+   "tore": 0,
+   "gegentore": 0,
    "abschied": null
   }
  ],
- "titel": [],
+ "titel": [
+  {
+   "saison": "2026/27",
+   "name": "Niedersachsenliga",
+   "verein": "TuS Blau-Weiß Lohne"
+  }
+ ],
  "aktuell": {
-  "verein": "TuS Blau-Weiß Lohne",
-  "liga": "Regionalliga Nord",
+  "verein": "FC Hansa Rostock",
+  "liga": "2. Bundesliga",
   "saison": "2027/28",
-  "ergebnisse": [
-   {
-    "datum": "20.11.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": false,
-    "gegner": "Wilhelmshaven",
-    "ergebnis": "1:0",
-    "ausgang": "S"
-   },
-   {
-    "datum": "13.11.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": true,
-    "gegner": "Werder Bremen II",
-    "ergebnis": "1:1",
-    "ausgang": "U"
-   },
-   {
-    "datum": "06.11.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": false,
-    "gegner": "Hannover 96 II",
-    "ergebnis": "2:4",
-    "ausgang": "N"
-   },
-   {
-    "datum": "23.10.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": true,
-    "gegner": "Emden",
-    "ergebnis": "1:1",
-    "ausgang": "U"
-   },
-   {
-    "datum": "16.10.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": false,
-    "gegner": "Todesfelde",
-    "ergebnis": "3:0",
-    "ausgang": "S"
-   },
-   {
-    "datum": "09.10.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": true,
-    "gegner": "St Pauli II",
-    "ergebnis": "2:1",
-    "ausgang": "S"
-   },
-   {
-    "datum": "02.10.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": false,
-    "gegner": "Weiche",
-    "ergebnis": "0:0",
-    "ausgang": "U"
-   },
-   {
-    "datum": "25.09.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": true,
-    "gegner": "Schöningen",
-    "ergebnis": "2:0",
-    "ausgang": "S"
-   },
-   {
-    "datum": "18.09.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": false,
-    "gegner": "HSC Hannover",
-    "ergebnis": "2:0",
-    "ausgang": "S"
-   },
-   {
-    "datum": "11.09.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": true,
-    "gegner": "SV Meppen",
-    "ergebnis": "1:2",
-    "ausgang": "N"
-   }
-  ],
+  "ergebnisse": [],
   "naechste": [
    {
-    "datum": "27.11.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": true,
-    "gegner": "Jeddeloh",
+    "datum": "26.11.2027",
+    "wettbewerb": "2. Bundesliga",
+    "heim": false,
+    "gegner": "Dynamo Dresden",
     "ergebnis": null,
     "ausgang": null
    },
    {
     "datum": "04.12.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": false,
-    "gegner": "Norderstedt",
-    "ergebnis": null,
-    "ausgang": null
-   },
-   {
-    "datum": "11.12.2027",
-    "wettbewerb": "Regionalliga Nord",
+    "wettbewerb": "2. Bundesliga",
     "heim": true,
-    "gegner": "VfB Oldenburg",
+    "gegner": "Heidenheim",
     "ergebnis": null,
     "ausgang": null
    },
    {
-    "datum": "22.01.2028",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": true,
-    "gegner": "Hamburger SV II",
-    "ergebnis": null,
-    "ausgang": null
-   },
-   {
-    "datum": "29.01.2028",
-    "wettbewerb": "Regionalliga Nord",
+    "datum": "10.12.2027",
+    "wettbewerb": "2. Bundesliga",
     "heim": false,
-    "gegner": "Lübeck",
+    "gegner": "St. Pauli",
+    "ergebnis": null,
+    "ausgang": null
+   },
+   {
+    "datum": "18.12.2027",
+    "wettbewerb": "2. Bundesliga",
+    "heim": false,
+    "gegner": "Kaiserslautern",
+    "ergebnis": null,
+    "ausgang": null
+   },
+   {
+    "datum": "15.01.2028",
+    "wettbewerb": "2. Bundesliga",
+    "heim": false,
+    "gegner": "Duisburg",
     "ergebnis": null,
     "ausgang": null
    }
   ],
   "verlauf": [
    {
-    "datum": "17.07.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": false,
-    "gegner": "VfB Oldenburg",
-    "ergebnis": "1:0",
-    "ausgang": "S",
-    "spieltag": 1,
-    "platz": 7,
-    "vorher": false
-   },
-   {
-    "datum": "23.07.2027",
-    "wettbewerb": "Regionalliga Nord",
+    "datum": "01.08.2027",
+    "wettbewerb": "2. Bundesliga",
     "heim": true,
-    "gegner": "Norderstedt",
-    "ergebnis": "2:1",
-    "ausgang": "S",
-    "spieltag": 2,
-    "platz": 2,
-    "vorher": false
+    "gegner": "Duisburg",
+    "ergebnis": "1:2",
+    "ausgang": "N",
+    "spieltag": 1,
+    "platz": null,
+    "vorher": true
    },
    {
-    "datum": "31.07.2027",
-    "wettbewerb": "Regionalliga Nord",
+    "datum": "06.08.2027",
+    "wettbewerb": "2. Bundesliga",
+    "heim": true,
+    "gegner": "1. FC Magdeburg",
+    "ergebnis": "0:1",
+    "ausgang": "N",
+    "spieltag": 2,
+    "platz": null,
+    "vorher": true
+   },
+   {
+    "datum": "14.08.2027",
+    "wettbewerb": "DFB-Pokal",
+    "heim": true,
+    "gegner": "Dortmund",
+    "ergebnis": "0:1",
+    "ausgang": "N",
+    "spieltag": null,
+    "platz": null,
+    "vorher": true
+   },
+   {
+    "datum": "22.08.2027",
+    "wettbewerb": "2. Bundesliga",
     "heim": false,
-    "gegner": "Hamburger SV II",
+    "gegner": "FC Köln",
     "ergebnis": "1:2",
     "ausgang": "N",
     "spieltag": 3,
-    "platz": 8,
-    "vorher": false
-   },
-   {
-    "datum": "07.08.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": true,
-    "gegner": "Lübeck",
-    "ergebnis": "2:0",
-    "ausgang": "S",
-    "spieltag": 4,
-    "platz": 5,
-    "vorher": false
-   },
-   {
-    "datum": "21.08.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": false,
-    "gegner": "Phönix Lübeck",
-    "ergebnis": "2:0",
-    "ausgang": "S",
-    "spieltag": 5,
-    "platz": 2,
-    "vorher": false
+    "platz": null,
+    "vorher": true
    },
    {
     "datum": "28.08.2027",
-    "wettbewerb": "Regionalliga Nord",
+    "wettbewerb": "2. Bundesliga",
     "heim": true,
-    "gegner": "Drochtersen",
-    "ergebnis": "2:0",
-    "ausgang": "S",
-    "spieltag": 6,
-    "platz": 2,
-    "vorher": false
+    "gegner": "Arminia Bielefeld",
+    "ergebnis": "0:2",
+    "ausgang": "N",
+    "spieltag": 4,
+    "platz": null,
+    "vorher": true
    },
    {
     "datum": "04.09.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": false,
-    "gegner": "Kiel II",
-    "ergebnis": "1:0",
-    "ausgang": "S",
-    "spieltag": 7,
-    "platz": 1,
-    "vorher": false
+    "wettbewerb": "2. Bundesliga",
+    "heim": true,
+    "gegner": "Darmstadt 98",
+    "ergebnis": "1:1",
+    "ausgang": "U",
+    "spieltag": 5,
+    "platz": null,
+    "vorher": true
    },
    {
-    "datum": "11.09.2027",
-    "wettbewerb": "Regionalliga Nord",
+    "datum": "10.09.2027",
+    "wettbewerb": "2. Bundesliga",
+    "heim": false,
+    "gegner": "Energie Cottbus",
+    "ergebnis": "3:1",
+    "ausgang": "S",
+    "spieltag": 6,
+    "platz": null,
+    "vorher": true
+   },
+   {
+    "datum": "17.09.2027",
+    "wettbewerb": "2. Bundesliga",
     "heim": true,
-    "gegner": "SV Meppen",
-    "ergebnis": "1:2",
+    "gegner": "Osnabrück",
+    "ergebnis": "0:2",
+    "ausgang": "N",
+    "spieltag": 7,
+    "platz": null,
+    "vorher": true
+   },
+   {
+    "datum": "08.10.2027",
+    "wettbewerb": "2. Bundesliga",
+    "heim": false,
+    "gegner": "Hertha BSC",
+    "ergebnis": "0:1",
     "ausgang": "N",
     "spieltag": 8,
-    "platz": 2,
-    "vorher": false
+    "platz": null,
+    "vorher": true
    },
    {
-    "datum": "18.09.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": false,
-    "gegner": "HSC Hannover",
-    "ergebnis": "2:0",
-    "ausgang": "S",
-    "spieltag": 9,
-    "platz": 2,
-    "vorher": false
-   },
-   {
-    "datum": "25.09.2027",
-    "wettbewerb": "Regionalliga Nord",
+    "datum": "17.10.2027",
+    "wettbewerb": "2. Bundesliga",
     "heim": true,
-    "gegner": "Schöningen",
-    "ergebnis": "2:0",
-    "ausgang": "S",
-    "spieltag": 10,
-    "platz": 2,
-    "vorher": false
-   },
-   {
-    "datum": "02.10.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": false,
-    "gegner": "Weiche",
-    "ergebnis": "0:0",
+    "gegner": "Gladbach",
+    "ergebnis": "1:1",
     "ausgang": "U",
-    "spieltag": 11,
-    "platz": 3,
-    "vorher": false
-   },
-   {
-    "datum": "09.10.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": true,
-    "gegner": "St Pauli II",
-    "ergebnis": "2:1",
-    "ausgang": "S",
-    "spieltag": 12,
-    "platz": 3,
-    "vorher": false
-   },
-   {
-    "datum": "16.10.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": false,
-    "gegner": "Todesfelde",
-    "ergebnis": "3:0",
-    "ausgang": "S",
-    "spieltag": 13,
-    "platz": 2,
-    "vorher": false
+    "spieltag": 9,
+    "platz": null,
+    "vorher": true
    },
    {
     "datum": "23.10.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": true,
-    "gegner": "Emden",
+    "wettbewerb": "2. Bundesliga",
+    "heim": false,
+    "gegner": "Karlsruhe",
     "ergebnis": "1:1",
     "ausgang": "U",
-    "spieltag": 14,
-    "platz": 2,
-    "vorher": false
+    "spieltag": 10,
+    "platz": null,
+    "vorher": true
+   },
+   {
+    "datum": "30.10.2027",
+    "wettbewerb": "2. Bundesliga",
+    "heim": false,
+    "gegner": "Eintracht Braunschweig",
+    "ergebnis": "2:2",
+    "ausgang": "U",
+    "spieltag": 11,
+    "platz": null,
+    "vorher": true
    },
    {
     "datum": "06.11.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": false,
-    "gegner": "Hannover 96 II",
-    "ergebnis": "2:4",
-    "ausgang": "N",
-    "spieltag": 15,
-    "platz": 3,
-    "vorher": false
-   },
-   {
-    "datum": "13.11.2027",
-    "wettbewerb": "Regionalliga Nord",
+    "wettbewerb": "2. Bundesliga",
     "heim": true,
-    "gegner": "Werder Bremen II",
-    "ergebnis": "1:1",
-    "ausgang": "U",
-    "spieltag": 16,
-    "platz": 4,
-    "vorher": false
+    "gegner": "Schalke 04",
+    "ergebnis": "1:2",
+    "ausgang": "N",
+    "spieltag": 12,
+    "platz": null,
+    "vorher": true
    },
    {
     "datum": "20.11.2027",
-    "wettbewerb": "Regionalliga Nord",
-    "heim": false,
-    "gegner": "Wilhelmshaven",
-    "ergebnis": "1:0",
+    "wettbewerb": "2. Bundesliga",
+    "heim": true,
+    "gegner": "Wehen Wiesbaden",
+    "ergebnis": "2:0",
     "ausgang": "S",
-    "spieltag": 17,
-    "platz": 3,
-    "vorher": false
+    "spieltag": 13,
+    "platz": 17,
+    "vorher": true
    }
   ],
   "tabelle": [
    [
     1,
-    "Emden",
-    17,
-    11,
-    4,
-    2,
-    "25:8",
-    37,
-    false
-   ],
-   [
-    2,
-    "Werder Bremen II",
-    18,
-    10,
-    7,
-    1,
-    "28:13",
-    37,
-    false
-   ],
-   [
-    3,
-    "Lohne",
-    17,
-    11,
-    3,
-    3,
-    "26:12",
-    36,
-    true
-   ],
-   [
-    4,
-    "Drochtersen",
-    17,
-    11,
-    2,
-    4,
-    "26:13",
-    35,
-    false
-   ],
-   [
-    5,
-    "SV Meppen",
-    17,
-    11,
-    1,
-    5,
-    "28:19",
-    34,
-    false
-   ],
-   [
-    6,
-    "St Pauli II",
-    17,
-    9,
-    5,
-    3,
-    "29:15",
-    32,
-    false
-   ],
-   [
-    7,
-    "Hamburger SV II",
-    17,
-    9,
-    5,
-    3,
-    "28:14",
-    32,
-    false
-   ],
-   [
-    8,
-    "VfB Oldenburg",
-    17,
+    "Schalke 04",
+    13,
     8,
     5,
-    4,
-    "20:17",
+    0,
+    "19:8",
     29,
     false
    ],
    [
-    9,
-    "Phönix Lübeck",
-    17,
-    8,
+    2,
+    "Kaiserslautern",
+    13,
+    7,
     4,
+    2,
+    "18:10",
+    25,
+    false
+   ],
+   [
+    3,
+    "Darmstadt 98",
+    13,
+    6,
     5,
-    "20:16",
-    28,
+    2,
+    "18:11",
+    23,
+    false
+   ],
+   [
+    4,
+    "Gladbach",
+    13,
+    6,
+    4,
+    3,
+    "19:12",
+    22,
+    false
+   ],
+   [
+    5,
+    "Duisburg",
+    13,
+    6,
+    3,
+    4,
+    "15:13",
+    21,
+    false
+   ],
+   [
+    6,
+    "Hertha BSC",
+    13,
+    6,
+    2,
+    5,
+    "18:15",
+    20,
+    false
+   ],
+   [
+    7,
+    "Arminia Bielefeld",
+    13,
+    5,
+    4,
+    4,
+    "15:14",
+    19,
+    false
+   ],
+   [
+    8,
+    "Heidenheim",
+    13,
+    4,
+    6,
+    3,
+    "12:13",
+    18,
+    false
+   ],
+   [
+    9,
+    "FC Köln",
+    13,
+    5,
+    3,
+    5,
+    "14:17",
+    18,
     false
    ],
    [
     10,
-    "Hannover 96 II",
+    "Osnabrück",
+    13,
+    4,
+    5,
+    4,
+    "13:15",
     17,
-    7,
-    5,
-    5,
-    "22:17",
-    26,
     false
    ],
    [
     11,
-    "Kiel II",
-    17,
+    "St. Pauli",
+    13,
+    4,
     5,
-    3,
-    9,
-    "18:23",
-    18,
+    4,
+    "11:13",
+    17,
     false
    ],
    [
     12,
-    "Todesfelde",
-    17,
-    5,
+    "Karlsruhe",
+    13,
     3,
-    9,
-    "16:22",
-    18,
+    5,
+    5,
+    "11:13",
+    14,
     false
    ],
    [
     13,
-    "Schöningen",
-    17,
+    "1. FC Magdeburg",
+    13,
+    3,
+    5,
+    5,
+    "14:17",
+    14,
+    false
+   ],
+   [
+    14,
+    "Eintracht Braunschweig",
+    13,
+    2,
+    7,
     4,
-    5,
-    8,
-    "14:24",
-    17,
-    false
-   ],
-   [
-    14,
-    "Weiche",
-    17,
-    3,
-    6,
-    8,
-    "11:24",
-    15,
+    "15:16",
+    13,
     false
    ],
    [
     15,
-    "Lübeck",
-    17,
+    "Energie Cottbus",
+    13,
     3,
-    5,
-    9,
-    "12:22",
-    14,
+    3,
+    7,
+    "17:22",
+    12,
     false
    ],
    [
     16,
-    "Jeddeloh",
-    17,
-    4,
-    1,
-    12,
-    "18:29",
+    "Wehen Wiesbaden",
     13,
+    3,
+    3,
+    7,
+    "12:18",
+    12,
     false
    ],
    [
     17,
-    "Wilhelmshaven",
-    17,
+    "Hansa Rostock",
+    13,
     2,
-    5,
+    4,
+    7,
+    "13:18",
     10,
-    "17:32",
-    11,
-    false
+    true
    ],
    [
     18,
-    "Norderstedt",
-    17,
-    1,
-    5,
-    11,
-    "16:32",
-    8,
-    false
-   ],
-   [
-    19,
-    "HSC Hannover",
-    17,
-    2,
-    2,
+    "Dynamo Dresden",
     13,
-    "8:30",
+    2,
+    3,
     8,
+    "12:21",
+    9,
     false
    ]
   ],
   "kader": [
    [
-    "Daniel Flick",
+    "Luca Unbehaun",
     "TW",
-    16,
+    26,
+    14,
+    0,
+    0
+   ],
+   [
+    "Patrick Drewes",
+    "TW",
+    34,
+    0,
+    0,
+    0
+   ],
+   [
+    "Miłosz Brzozowski",
+    "LV, LAV",
+    23,
+    0,
+    0,
+    0
+   ],
+   [
+    "Mohannad Abu Taha",
+    "LV, LAV",
+    24,
+    13,
+    0,
+    1
+   ],
+   [
+    "Niklas Kölle",
+    "LV, LAV",
+    28,
     2,
     0,
     0
    ],
    [
-    "Jakob Sieve",
-    "TW",
-    25,
+    "Ahmet Gürleyen",
+    "IV",
+    28,
+    3,
+    0,
+    0
+   ],
+   [
+    "Florian Carstens",
+    "IV",
+    29,
+    14,
+    1,
+    0
+   ],
+   [
+    "Franz Pfanne",
+    "IV, DM",
+    32,
     0,
     0,
     0
    ],
    [
-    "Marko Dedović",
-    "TW",
-    30,
-    15,
+    "Leon Reichardt",
+    "IV",
+    23,
+    3,
     0,
     0
    ],
    [
-    "Luke Bodnar",
-    "LV",
+    "Luca Bazzoli",
+    "IV, DM",
     27,
+    6,
+    0,
+    0
+   ],
+   [
+    "Lukas Wallner",
+    "IV",
+    24,
     11,
     0,
     0
    ],
    [
-    "Andrew Johnson",
-    "IV",
-    23,
-    16,
-    0,
-    0
-   ],
-   [
-    "Christian Düker",
-    "IV, RV",
-    32,
-    16,
-    0,
-    0
-   ],
-   [
-    "Jonas Eilers",
-    "IV",
-    21,
-    9,
-    0,
-    0
-   ],
-   [
-    "Nicolas Fenski",
-    "IV",
-    24,
-    4,
-    0,
-    0
-   ],
-   [
-    "Ángel Chávez",
-    "IV",
-    22,
-    0,
-    0,
-    0
-   ],
-   [
-    "Drew Baiera",
-    "RV",
-    20,
-    12,
-    0,
-    1
-   ],
-   [
-    "Malte Wengerowski",
-    "RV",
-    26,
-    13,
-    0,
-    2
-   ],
-   [
-    "Dennis Lütke-Frie",
-    "DM, ZM",
-    24,
-    14,
-    0,
-    0
-   ],
-   [
-    "Jakub Westendorf",
-    "DM",
-    34,
-    2,
-    0,
-    0
-   ],
-   [
-    "Jonah Wagner",
-    "DM, ZM",
-    23,
-    17,
-    2,
-    2
-   ],
-   [
-    "Nico Thoben",
-    "DM",
-    28,
-    17,
-    0,
-    1
-   ],
-   [
-    "Rilind Neziri",
-    "DM",
-    32,
-    9,
-    0,
-    1
-   ],
-   [
-    "Kai Westerhoff",
-    "LM",
-    33,
-    3,
-    1,
-    0
-   ],
-   [
-    "Leonard Bredol",
-    "LM",
-    27,
-    13,
-    4,
-    1
-   ],
-   [
-    "Ajlen Kameric",
-    "ZM",
+    "Diogo Coelho",
+    "RV, RAV",
     18,
-    0,
+    9,
+    2,
+    0
+   ],
+   [
+    "Florian Bohnert",
+    "RV",
+    30,
+    11,
     0,
     0
    ],
    [
-    "Ilias Splinter",
-    "ZM",
-    22,
-    17,
+    "Herbert Bockhorn",
+    "RV, RAV",
+    32,
     1,
-    7
+    0,
+    0
    ],
    [
-    "Baek Seung-Heon",
-    "LA",
-    22,
-    15,
-    1,
+    "Yannick Michaelis",
+    "RAV, RM, RA",
+    21,
+    2,
+    0,
+    0
+   ],
+   [
+    "Jonas Dirkner",
+    "DM",
+    25,
+    14,
+    0,
     1
    ],
    [
-    "Julian Klich",
-    "LA",
-    19,
-    0,
-    0,
-    0
-   ],
-   [
-    "Lucas Reis",
-    "LA",
-    28,
-    0,
+    "Kenan Fatkić",
+    "DM",
+    30,
+    5,
     0,
     0
    ],
    [
-    "Mikail Baytar",
-    "LA",
-    22,
+    "Benno Dietze",
+    "ZM",
+    24,
     14,
     0,
-    0
+    2
    ],
    [
-    "Pedro Fonseca",
-    "LA, RA",
-    30,
+    "Dani Pérez",
+    "ZM",
+    22,
     11,
     0,
     3
    ],
    [
-    "Federico Palacios",
-    "OM, ST",
-    32,
+    "David Kopacz",
+    "ZM, OM",
+    28,
+    13,
+    1,
+    1
+   ],
+   [
+    "Paul Stock",
+    "ZM, OM",
+    30,
+    2,
+    0,
+    0
+   ],
+   [
+    "Andu Kelati",
+    "LA, OM",
+    25,
+    14,
+    2,
+    0
+   ],
+   [
+    "Julian Guttau",
+    "LA, OM",
+    28,
+    5,
+    0,
+    0
+   ],
+   [
+    "Leon Dajaku",
+    "OM, RA",
+    26,
     0,
     0,
     0
    ],
    [
-    "Boran-Firat Coskun",
-    "RA",
-    20,
-    5,
-    0,
-    1
-   ],
-   [
-    "Oğuzcan Büyükarslan",
+    "Bernie Lennemann",
     "RA",
     24,
-    17,
-    4,
+    5,
+    0,
+    0
+   ],
+   [
+    "David Otto",
+    "RA, ST",
+    28,
+    14,
+    5,
     1
    ],
    [
-    "Jakob Völkerding",
-    "ST",
-    20,
-    17,
-    11,
-    2
+    "Mathis Lambourde",
+    "RA, ST",
+    21,
+    12,
+    1,
+    0
    ],
    [
-    "Simone Cannizzaro",
+    "Andreas Voglsammer",
     "ST",
-    18,
-    3,
+    35,
+    0,
+    0,
+    0
+   ],
+   [
+    "Christoph Daferner",
+    "ST",
+    29,
+    9,
+    1,
+    0
+   ],
+   [
+    "Emil Holten",
+    "ST",
+    31,
+    0,
+    0,
+    0
+   ],
+   [
+    "Peter Kiedl",
+    "ST",
+    23,
+    6,
+    0,
+    0
+   ],
+   [
+    "Tim Krohn",
+    "ST",
+    22,
+    0,
     0,
     0
    ]

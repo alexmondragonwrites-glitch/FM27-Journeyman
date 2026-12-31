@@ -29,12 +29,20 @@
   addEventListener('keydown',e=>{if(e.key==='Escape'&&jetzt>=0&&!document.querySelector('dialog[open]'))waehle(-1);});
   addEventListener('resize',fahre);waehle(-1);requestAnimationFrame(()=>requestAnimationFrame(()=>raum.classList.add('bereit')));
 
+  /* Hotelzimmer (data/hotel.js): Zahlen und Wohnungssuche statt Woche und Jahr */
+  if(D.suche){
+    document.getElementById('wohntext').innerHTML=`
+  <section class="sd-zahlen"><dl class="section-wrap">${D.zahlen.map(([z,t])=>`<div><dt>${esc(t)}</dt><dd>${esc(z)}</dd></div>`).join('')}</dl></section>
+  <section class="section-wrap wo-suche"><h2>${esc(D.suche.titel)}</h2><div>${D.suche.text.map(p).join('')}<p class="wo-wege">${D.suche.links.map(([h,t])=>`<a href="${esc(h)}">${esc(t)}</a>`).join('')}</p></div>
+    <p class="wo-hinweis">${esc(D.hinweis)} Möbelmodelle und Oberflächen: <a href="https://polyhaven.com">Poly Haven</a> (CC0).</p></section>`;
+    return;
+  }
   const B=P.budgets.filter(b=>b.wohnung===W.ab).at(-1),anteil=Math.round(W.warm/B.netto*100);
   document.getElementById('wohntext').innerHTML=`
-  <section class="sd-zahlen"><dl class="section-wrap">${[[W.flaeche+' m²',W.zimmer+' Zimmer mit Balkon'],[W.warm+' €',`Warmmiete, ${anteil} % seines Nettogehalts`],['14','Stufen bis zu Neles Tür'],['19 Uhr','jeden Donnerstag']].map(([z,t])=>`<div><dt>${esc(t)}</dt><dd>${esc(z)}</dd></div>`).join('')}</dl></section>
+  <section class="sd-zahlen"><dl class="section-wrap">${[[W.flaeche+' m²',W.zimmer+' Zimmer mit Balkon'],[W.warm+' €',`Warmmiete, ${anteil} % seines Nettogehalts`],['14','Stufen bis zu Neles Tür'],['19 Uhr','jeden Donnerstag Deutsch und Niederländisch']].map(([z,t])=>`<div><dt>${esc(t)}</dt><dd>${esc(z)}</dd></div>`).join('')}</dl></section>
   <section class="section-wrap wo-donnerstag"><figure><img src="assets/bilder/nele-tasse.webp" width="768" height="512" loading="lazy" alt="Eine blaue und eine sandfarbene Tasse auf einem Holztisch, daneben Karteikarten mit Spielskizzen"><figcaption>KI-generierte Szene</figcaption></figure>
-    <div><h2>Donnerstag gehört Nele</h2><p>Die erste halbe Stunde Deutsch, die zweite Niederländisch. Wer ins Englische wechselt, spült ab. Am ersten Abend hielt Elias zwölf Minuten durch, eine Woche später fast vierzig.</p><p>Am Anfang saß er schon um halb sieben mit Vokabelheft und zwei Stiften bereit. Wo das Heft heute ist, weiß er nicht mehr. Der Donnerstag ist geblieben.</p><p>${zu('2027-01-27')}</p></div></section>
+    <div><h2>Der Donnerstag gehörte Nele</h2><p>Die erste halbe Stunde Deutsch, die zweite Niederländisch. Wer ins Englische wechselt, spült ab. Am ersten Abend hielt Elias zwölf Minuten durch, eine Woche später fast vierzig.</p><p>Am Anfang saß er schon um halb sieben mit Vokabelheft und zwei Stiften bereit. Wo das Heft heute ist, weiß er nicht mehr. Der Donnerstag ist geblieben.</p><p>${zu('2027-01-27')}</p></div></section>
   <section class="sd-leben wo-woche"><div class="section-wrap"><h2>Der Rest der Woche</h2><div>${D.woche.map(([t,z,x,d])=>`<article><h3>${esc(t)}</h3><div><p class="wo-zeile">${esc(z)}</p>${p(x)}<p>${zu(d)}</p></div></article>`).join('')}</div></div></section>
-  <section class="section-wrap wo-jahr"><h2>Das erste Jahr in diesem Haus</h2><ol>${D.jahr.map(([w,t,d])=>`<li><h3>${esc(w)}</h3>${p(t)}${d?`<p>${zu(d)}</p>`:''}</li>`).join('')}</ol>
+  <section class="section-wrap wo-jahr"><h2>Sechzehn Monate in diesem Haus</h2><ol>${D.jahr.map(([w,t,d])=>`<li><h3>${esc(w)}</h3>${p(t)}${d?`<p>${zu(d)}</p>`:''}</li>`).join('')}</ol>
     <p class="wo-hinweis">Zimmer, Balkon, Holzboden und die Dinge aus den Notizen sind belegt. Grundriss, Farben und die übrigen Möbel sind gestaltet. Möbelmodelle und Oberflächen: <a href="https://polyhaven.com">Poly Haven</a> (CC0). Mehr zu <a href="privatleben.html#budget">Miete und Budget</a> und zur <a href="stadt.html?ort=lohne">Stadt Lohne</a>.</p></section>`;
 })();
