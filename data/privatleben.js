@@ -14,7 +14,19 @@ window.FM_PRIVAT = {
     art:'Hotelzimmer am Stadthafen', mobil:'Kein eigenes Auto', seite:'hotel.html', rundgang:'Rundgang durch das Hotelzimmer',
     text:[
       'Die erste Zeit in Rostock wohnen Elias und Nele im Hotel am Stadthafen. Zum ersten Mal teilen sie sich ein Zimmer.',
-      'Wohnungen haben sie sich schon am Abend der Unterschrift angeschaut. Bei der dritten fand Nele am Küchenfenster den Platz für ihren Tisch.'
+      'Wohnungen haben sie sich schon am Abend der Unterschrift angeschaut. Bei der dritten fand Nele am Küchenfenster den Platz für ihren Tisch.',
+      "Samstag, 4. Dezember 2027 · Neles Besichtigungsplan",
+      "Auf der Rückseite eines Hotelbriefbogens hat Nele vier Wohnungen aufgeschrieben. Elias hat bei jedem Termin ein Fragezeichen ergänzt. Die beiden wollen die Zeiten am Montag anfragen. Bis 2.500 € warm würden sie gehen, wenn jeder ein eigenes Arbeitszimmer bekommt.",
+      "Montag, 6. Dezember, 16.30 Uhr · Lübecker Straße 4",
+      "3 Zimmer, 85 m², 1.235 € warm. Nele will sich die Dachschrägen ansehen. Passt ihr großer Bildschirm ans Fenster, und wo schaut Elias abends die Spiele, wenn sie noch Fotos bearbeitet?",
+      "Dienstag, 7. Dezember, 15 Uhr · Hans-Sachs-Allee 1a",
+      "4 Zimmer, 106 m², rund 1.424 € warm. Elias möchte vom Stadion aus zu Fuß kommen und die Zeit stoppen. Nele hat neben den Preis geschrieben, dass sie für die Differenz zum Warnowufer jeden Monat 653 € zurücklegen könnten.",
+      "Mittwoch, 8. Dezember, 10 Uhr · Am Bagehl 1",
+      "4 Zimmer, 87 m², 1.920 € warm. Nele würde die Altstadtwohnung zuerst allein anschauen, solange Elias beim Training ist. Die Küche ist schon drin. Sie will klären, ob sie den Schlüssel vor Weihnachten bekommen könnten und was die beiden Stellplätze kosten. Ein Auto haben sie bislang gar nicht.",
+      "Samstag, 11. Dezember, 13 Uhr · Warnowufer 24",
+      "4 Zimmer, 125,5 m², 2.077 € laut Exposé. Für die Wohnung am Wasser wollen sie sich nach dem Spiel bei St. Pauli gemeinsam Zeit nehmen. Nele möchte bei Tageslicht sehen, wie gut man von draußen ins Wohnzimmer schauen kann. Elias will wissen, ob sie noch eine Küche kaufen müssten.",
+      "Am 12. Dezember wollen sie bei einem langen Frühstück entscheiden, wo sie sich bewerben. Wenn die Schlüssel rechtzeitig da sind, könnten die Möbel nach dem Spiel in Kaiserslautern am 18. Dezember aus Lohne kommen. Sonst bleibt ihnen der Januar.",
+      "Ganz unten hat Elias „Zollstock kaufen“ dazugeschrieben. Nele hat den Stift noch einmal genommen. „Und wer misst in Lohne den Tisch aus?“"
     ]
   }],
   budgets:[{
@@ -116,6 +128,7 @@ window.FM_PRIVAT = {
     ['2027-05-04','Elias wird 25 Jahre alt.'],
     ['2027-05-27','Gemeinsamer Kurzurlaub mit Nele bei seinen Eltern in Rotterdam, Fahrradtour zum Hafen und erste Porträts für Neles neue Serie.'],
     ['2027-06-20','Blau-Weiß Lohne beschließt den Profibetrieb für die Regionalliga. Elias lehnt eine vorzeitige Vertragsverlängerung ab, und Nele erzählt ihm von ihren Studio-Plänen in Utrecht.'],
-    ['2027-11-25','Elias unterschreibt bei Hansa Rostock. Am selben Abend fragt er Nele, ob sie mitkommt. Die beiden schauen sich zusammen Wohnungen an.']
+    ['2027-11-25','Elias unterschreibt bei Hansa Rostock. Am selben Abend fragt er Nele, ob sie mitkommt. Die beiden schauen sich zusammen Wohnungen an.'],
+    ['2027-12-04','Nele und Elias suchen vier Wohnungen in Rostock aus. Für die kommende Woche planen sie Besichtigungen. Am liebsten würden sie Weihnachten schon am eigenen Tisch feiern.']
   ]
 };
