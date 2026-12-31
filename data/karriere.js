@@ -1284,6 +1284,19 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2028-02-01',erschienen:'Mittwoch, 2. Februar 2028',blatt:'Rostocker Hafenblatt',
+      titel:'Hansa holt Tobias Raschl kurz vor Transferschluss',
+      unterzeile:'Der Mittelfeldspieler kommt aus Dresden und unterschreibt bis 2031',
+      text:[
+        'ROSTOCK. Hansa Rostock hat kurz vor dem Ende der Wechselfrist noch einmal zugegriffen. Tobias Raschl kommt vom Ligakonkurrenten Dynamo Dresden. Der 27-Jährige kostet 96.000 Euro Ablöse und hat am Dienstag einen Vertrag bis zum 30. Juni 2031 unterschrieben. In Dresden wäre seiner im Sommer ausgelaufen.',
+        'Raschl spielt im zentralen Mittelfeld, vor der Abwehr oder etwas weiter vorn. Ausgebildet wurde er bei Borussia Dortmund. Seine Stärken sind Technik, Passspiel und Ausdauer, dazu kann er Ecken und Freistöße treten.',
+        'Die 2. Bundesliga kennt er gut. Vor seiner Zeit in Dresden spielte er für den 1. FC Kaiserslautern und Preußen Münster. In dieser Saison stand er achtmal in Dynamos Startelf und wurde einmal eingewechselt, dabei kam er auf ein Tor und eine Vorlage. Im Oktober fehlte er drei Wochen wegen einer Bänderzerrung im Knie.',
+        'Trainer Elias van der Meer hat damit in einer Phase mit vielen Spielen eine Möglichkeit mehr für die Mitte. Dort begannen zuletzt Jonas Dirkner, Benno Dietze und Dani Pérez. Der Spanier ist bis zum Sommer aus Valladolid ausgeliehen.',
+        'Raschl wechselt vom Sechzehnten zum Elften der Tabelle. Zum ersten Mal für Hansa spielen könnte er am Samstag um 13 Uhr bei Darmstadt 98. Sechs Tage später kommt Energie Cottbus ins Ostseestadion.'
+      ],
+      daten:'Position: Zentrales Mittelfeld. Alter: 27. Bisheriger Verein: Dynamo Dresden. Ablöse: 96.000 Euro. Vertrag: bis 30. Juni 2031.'
+    },
+    {
       datum:'2028-01-30',erschienen:'Montag, 31. Januar 2028',blatt:'Rostocker Hafenblatt',
       titel:'Otto an allen drei Toren beteiligt',
       unterzeile:'Hansa gewinnt 3:1 bei Arminia Bielefeld, es ist der dritte Auswärtssieg nacheinander',
@@ -2077,6 +2090,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2028-02-01',datumText:'1. Februar 2028',kategorie:'Verein',
+      titel:'Tobias Raschl kommt kurz vor Transferschluss',
+      text:'Der Mittelfeldspieler wechselt für 96.000 Euro von Dynamo Dresden zu Hansa. Sein Vertrag läuft bis Juni 2031.',
+      link:'spielberichte.html#presse-2028-02-01'
+    },
     {
       datum:'2028-01-30',datumText:'30. Januar 2028',kategorie:'Spiel',
       titel:'3:1 in Bielefeld, David Otto an allen Toren beteiligt',

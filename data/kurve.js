@@ -217,6 +217,18 @@ window.FM_KURVE={
     {datum:'2028-01-31',titel:'Montag im Büro',beitraege:[
       {id:'ah1',konto:'hafenblatt',zeit:'2028-01-31T07:00',herzen:587,text:'Otto an allen drei Toren beteiligt. Der Bericht zum 3:1 in Bielefeld.',link:['spielberichte.html#presse-2028-01-30','Zur Ausgabe']},
       {id:'ah2',konto:'ole',zeit:'2028-01-31T07:48',herzen:1720,text:'Wieder im Büro. Kollege fragt, wo ich gestern war. Ich sag Bielefeld. Er glaubt mir nicht.'}
+    ]},
+    {datum:'2028-02-01',titel:'Kurz bevor die Frist endet',beitraege:[
+      {id:'ai1',konto:'kuddel',zeit:'2028-02-01T09:15',herzen:1260,text:'Die Wechselfrist ist fast rum. Ich sag euch, da kommt keiner mehr. Ich geh jetzt in den Garten und guck nicht aufs Handy.'},
+      {id:'ai2',konto:'hansa',zeit:'2028-02-01T11:26',herzen:6840,bild:['assets/bilder/presse/2028-02-01.webp','Tobias Raschl im Hansa-Trikot, nachgestellt'],text:'Einen haben wir noch! Tobias Raschl, 27, Mittelfeld, kommt von Dynamo Dresden. Vertrag bis 2031. Moin, Tobias!'},
+      {id:'ai3',konto:'ole',antwort:'ai2',zeit:'2028-02-01T11:28',herzen:2950,best:true,text:'Kuddel. Komm aus dem Garten.'},
+      {id:'ai4',konto:'kuddel',antwort:'ai2',zeit:'2028-02-01T11:51',herzen:3620,best:true,text:'Es ist Februar, der Boden ist steinhart, und ich hab eine Harke in der Hand. Aus Dresden also. Kann er Ecken?'},
+      {id:'ai5',konto:'zahlenmatrose',antwort:'ai2',zeit:'2028-02-01T12:08',herzen:1480,text:'Kann er, Kuddel. Und Freistöße auch. Gegen Köln hatten wir elf Ecken und kein Tor, ich hab das nicht vergessen.'},
+      {id:'ai6',konto:'heike',zeit:'2028-02-01T13:20',herzen:1190,text:'Wieder einer, der den Wind hier nicht kennt. Kann ihm jemand sagen, dass er eine richtige Mütze braucht?'},
+      {id:'ai7',konto:'mattes',zeit:'2028-02-01T16:04',herzen:1730,text:'Frieda hat gefragt, warum der Neue erst so spät kommt. Ich hab gesagt, das ist wie mit ihren Hausaufgaben.'}
+    ]},
+    {datum:'2028-02-02',titel:'Ein Neuer im Training',beitraege:[
+      {id:'aj1',konto:'hafenblatt',zeit:'2028-02-02T07:00',herzen:463,text:'Hansa holt Tobias Raschl kurz vor Transferschluss. Was er kostet und was er mitbringt.',link:['spielberichte.html#presse-2028-02-01','Zur Ausgabe']}
     ]}
   ]
 };

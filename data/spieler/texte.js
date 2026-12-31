@@ -433,6 +433,26 @@ window.FM_SPIELER_TEXTE={
       ['2027-11-26','Das erste Tor unter Elias','In Dresden trifft er in der 18. Minute auf Vorlage von Jonas Dirkner.','spiel.html?tag=2027-11-26']
     ]
   },
+  'tobias-raschl':{
+    jahr:'2027',
+    vorname:'Tobias',nachname:'Raschl',rolle:'Zentrales Mittelfeld',reihe:'Mittelfeld',
+    zeile:'Kurz vor Transferschluss aus Dresden gekommen, mit feiner Technik und viel Ausdauer.',
+    zahl:[15,'Technik'],
+    kopf:'Der Letzte vor Transferschluss',
+    text:[
+      'Tobias Raschl kam am 1. Februar 2028 für 96.000 Euro von Dynamo Dresden. Er ist 27 und wurde bei Borussia Dortmund ausgebildet. In der 2. Bundesliga spielte er auch schon für Kaiserslautern und Preußen Münster. Sein Vertrag in Rostock läuft bis 2031.',
+      'Elias kann ihn vor der Abwehr und auf beiden Plätzen davor einsetzen. In Dresden begann er in dieser Saison acht Ligaspiele, schoss ein Tor und bereitete eins vor.'
+    ],
+    staerken:['Ausdauer','Technik','Passen'],
+    worte:{
+      Technik:'Nur Dani Pérez ist im Mittelfeld technisch besser. Ecken, Freistöße und Elfmeter kann er alle treten.',
+      Kopf:'Übersicht und Nervenstärke sind seine besten Seiten. Er spielt mit Ruhe und sucht den Mitspieler.',
+      Körper:'Keiner im Kader hat mehr Ausdauer. Schnelligkeit und Kraft hat er weniger, im Zweikampf hilft ihm ein robuster Nebenmann.'
+    },
+    momente:[
+      ['2028-02-01','Unterschrift kurz vor Schluss','Er wechselt vom Tabellensechzehnten zu Hansa.','spielberichte.html#presse-2028-02-01']
+    ]
+  },
   'julian-guttau':{
     jahr:'2027',
     vorname:'Julian',nachname:'Guttau',rolle:'Offensives Mittelfeld',reihe:'Mittelfeld',

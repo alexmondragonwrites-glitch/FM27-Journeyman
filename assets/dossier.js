@@ -154,7 +154,7 @@
     }
     if(mitten){
       const start=summe('startelf'),e=!tw&&erfolge(tore,summe('vorlagen'));
-      satz.push(spieleZahl?`In dieser Saison kam er auf ${mengeWort(spieleZahl,'Pflichtspiel','Pflichtspiele')}${start===spieleZahl?', immer von Beginn an':start?`, ${wieOft(start)} von Beginn an`:', immer als Einwechselspieler'}.`:'In dieser Saison hat er noch kein Pflichtspiel gemacht.');
+      satz.push(spieleZahl?`In dieser Saison kam er auf ${mengeWort(spieleZahl,'Pflichtspiel','Pflichtspiele')}${start===spieleZahl?', immer von Beginn an':start?`, ${wieOft(start)} von Beginn an`:', immer als Einwechselspieler'}.`:D.seit>`${jahr}-08-31`?'Seit seinem Wechsel hat er noch kein Pflichtspiel gemacht.':'In dieser Saison hat er noch kein Pflichtspiel gemacht.');
       if(e)satz.push(`Dabei ${tore+summe('vorlagen')===1?'gelang':'gelangen'} ihm ${e}.`);
       if(dabei.length)satz.push(`Unter Elias spielte er ${wieOft(dabei.length)}.`);
     }else if(spieleZahl){

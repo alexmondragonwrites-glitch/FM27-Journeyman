@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "30. Januar 2028",
+ "stand": "1. Februar 2028",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
@@ -702,7 +702,7 @@ window.FM_SPIELSTAND={
    [
     "Herbert Bockhorn",
     "RV, RAV",
-    32,
+    33,
     1,
     0,
     0
@@ -722,6 +722,14 @@ window.FM_SPIELSTAND={
     22,
     0,
     3
+   ],
+   [
+    "Tobias Raschl",
+    "DM, ZM",
+    27,
+    0,
+    0,
+    0
    ],
    [
     "Benno Dietze",
@@ -786,14 +794,6 @@ window.FM_SPIELSTAND={
     3,
     0,
     1
-   ],
-   [
-    "Bernie Lennemann",
-    "RA",
-    24,
-    5,
-    0,
-    0
    ],
    [
     "David Otto",
