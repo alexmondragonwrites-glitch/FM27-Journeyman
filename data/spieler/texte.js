@@ -350,6 +350,67 @@ window.FM_SPIELER_TEXTE={
       ['2027-07-02','Ein Platz in der Reihe','Dennis und Jonah reden mit den Händen. Nele mag dieses Bild lieber als die geraden.','notizen.html#notiz-2027-07-02']
     ]
   },
+  'luca-unbehaun':{
+    jahr:'2027',
+    vorname:'Luca',nachname:'Unbehaun',rolle:'Torwart',reihe:'Tor',
+    zeile:'Die Nummer eins im Tor, auch mit dem Ball am Fuß ein Gewinn.',
+    zahl:[15,'Abwurf'],
+    kopf:'Elf Schüsse, kein Tor',
+    text:[
+      'Luca Unbehaun ist 26, wurde bei Borussia Dortmund ausgebildet und spielt seit Juli 2026 für Hansa Rostock. In seiner ersten Saison stand er in 32 Ligaspielen im Tor, in dieser hat er bisher keine Minute verpasst. Sein Vertrag läuft bis 2030.',
+      'Im ersten Spiel unter Elias brachte Dresden elf Schüsse auf sein Tor. Er hielt alle und wurde Spieler des Spiels.'
+    ],
+    staerken:['Abwurf','Strafraumbeherrschung','Kommunikation'],
+    worte:{
+      Technik:'Für einen Torwart spielt er gute Pässe. So kann Rostock den Angriff hinten beginnen.',
+      Kopf:'Zielstrebig und mit gutem Blick dafür, was als Nächstes passiert.',
+      Körper:'1,85 Meter groß, beweglich und sprungstark.',
+      Torwart:'Er beherrscht den Strafraum und redet viel mit seiner Abwehr. Beim Fangen ist er weniger sicher.'
+    },
+    momente:[
+      ['2027-11-26','Elf Schüsse gehalten','Beim 2:0 in Dresden bleibt er ohne Gegentor und wird Spieler des Spiels.','spiel.html?tag=2027-11-26']
+    ]
+  },
+  'benno-dietze':{
+    jahr:'2027',
+    vorname:'Benno',nachname:'Dietze',rolle:'Zentrales Mittelfeld',reihe:'Mittelfeld',
+    zeile:'Seit 2009 im Verein, mit viel Übersicht und feinem Fuß.',
+    zahl:[14,'Übersicht'],
+    kopf:'Von klein auf bei Hansa',
+    text:[
+      'Benno Dietze ist 24 und seit 2009 bei Hansa Rostock, er kam als Kind in den Nachwuchs. Heute gehört er im Mittelfeld zur Stammelf. Sein Vertrag läuft bis 2031.',
+      'Das erste Tor der Rostocker unter Elias gehört ihm: In Dresden traf er nach 18 Minuten volley zum 1:0. Es war sein erstes Ligator der Saison 2027/28.'
+    ],
+    staerken:['Übersicht','Flair','Ballannahme'],
+    worte:{
+      Technik:'Am Ball gehört er zu den Besten im Kader.',
+      Kopf:'Er sieht Lücken früh und traut sich etwas zu. In Zweikämpfen hält er sich eher zurück.',
+      Körper:'1,83 Meter groß, wendig und schnell im Antritt.'
+    },
+    momente:[
+      ['2027-11-26','Das erste Tor unter Elias','In Dresden trifft er in der 18. Minute auf Vorlage von Jonas Dirkner.','spiel.html?tag=2027-11-26']
+    ]
+  },
+  'julian-guttau':{
+    jahr:'2027',
+    vorname:'Julian',nachname:'Guttau',rolle:'Offensives Mittelfeld',reihe:'Mittelfeld',
+    zeile:'Ein Linksfuß für die Schlussphase, stark bei Ecken und aus der Ferne.',
+    zahl:[13,'Weitschüsse'],
+    kopf:'Fünf Minuten in Dresden',
+    text:[
+      'Julian Guttau ist 28 und kam im Juli 2027 nach Rostock. Zuvor spielte er für Energie Cottbus, ausgebildet wurde er beim Halleschen FC. Sein Vertrag läuft bis 2029.',
+      'Bisher kommt er von der Bank. In Dresden wurde er in der 88. Minute eingewechselt, fünf Minuten später traf er in Unterzahl zum 2:0. Es war sein erstes Tor für Hansa.'
+    ],
+    staerken:['Ecken','Weitschüsse','Antritt'],
+    worte:{
+      Technik:'Niemand im Kader schießt bessere Ecken, auch aus der Ferne ist er gefährlich.',
+      Kopf:'Mit Übersicht und Ideen. Die Arbeit nach hinten liegt ihm weniger.',
+      Körper:'Schnell auf den ersten Metern, in der Luft und im Zweikampf eher leicht.'
+    },
+    momente:[
+      ['2027-11-26','Erstes Tor für Hansa','Fünf Minuten nach seiner Einwechslung trifft er in Dresden zum 2:0.','spiel.html?tag=2027-11-26']
+    ]
+  },
   'angel-chavez':{
     jahr:'2027',
     vorname:'Ángel',nachname:'Chávez',rolle:'Innenverteidiger',reihe:'Abwehr',

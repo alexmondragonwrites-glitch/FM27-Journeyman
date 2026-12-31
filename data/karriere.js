@@ -1114,6 +1114,18 @@ window.FM_KARRIERE={
 
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
+    {
+      datum:'2027-11-26',erschienen:'Samstag, 27. November 2027',blatt:'Rostocker Hafenblatt',
+      titel:'Hansa gewinnt in Dresden und klettert auf Platz 15',
+      unterzeile:'Dietze und Guttau treffen beim 2:0, Unbehaun hält im ersten Spiel unter van der Meer alles',
+      text:[
+        'DRESDEN. Hansa Rostock hat das erste Spiel mit seinem neuen Trainer Elias van der Meer gewonnen. Einen Tag nach dessen Unterschrift hieß es am Freitagabend bei Dynamo Dresden 2:0. Vor 31.859 Zuschauern im Rudolf-Harbig-Stadion war es bei Nieselregen der zweite Sieg in Folge. Rostock ist vorerst Fünfzehnter.',
+        'In der 18. Minute spielte Jonas Dirkner den Ball zu Benno Dietze, der aus kurzer Entfernung volley zum 1:0 traf. Für den 24-Jährigen, der seit 2009 im Verein ist, war es das erste Ligator dieser Saison. Kurz vor der Pause wurde es ruppig: Zwischen der 41. und der 45. Minute sahen Lukas Wallner, Diogo Coelho, Mohannad Abu Taha und der Dresdner Nicolai Rapp Gelb.',
+        'Dresden kam auf 18 Schüsse und zwölf Ecken. Elf Schüsse gingen auf das Tor von Luca Unbehaun, keiner war drin. Der Torwart wurde zum Spieler des Spiels gewählt. In der 82. Minute musste Abu Taha nach einem absichtlichen Handspiel mit Gelb-Rot vom Platz. Van der Meer wechselte in der 88. Minute dreimal, einer der Neuen war Julian Guttau. In der dritten Minute der Nachspielzeit legte ihm der ebenfalls eingewechselte Peter Kiedl auf, Guttau traf in Unterzahl zum 2:0. Es war sein erstes Tor für Hansa.',
+        'Rostock hat nun 13 Punkte, einen mehr als Wehen Wiesbaden und Cottbus. Wiesbaden hat noch ein Spiel weniger. Dresden bleibt mit neun Punkten Letzter. Am Samstag, dem 4. Dezember, kommt Heidenheim um 13 Uhr ins Ostseestadion. Dann fehlen Abu Taha und Wallner gesperrt, für Wallner war es die fünfte Gelbe Karte.'
+      ],
+      daten:'Tore: 0:1 Dietze (18., Vorlage Dirkner), 0:2 Guttau (90.+3, Vorlage Kiedl). Schüsse: Dresden 18 (11 aufs Tor), Rostock 15 (10). xG: 0,72 zu 1,23. Großchancen: 0 zu 2. Ballbesitz: Dresden 44 Prozent, Rostock 56 Prozent. Ecken: 12 zu 7. Gelb: Masanka Bungi (6.), Rapp (45.), Wagner (53.), Keller (58.) für Dresden, Wallner (41.), Coelho (43.), Abu Taha (44.) für Rostock. Gelb-Rot: Abu Taha (82.). Zuschauer: 31.859.'
+    },
     {datum:'2027-11-25',erschienen:'Freitag, 26. November 2027',blatt:'Lohner Sportbote',titel:'Elias van der Meer geht zu Hansa Rostock',unterzeile:'Der Meistertrainer verlässt Lohne nach 46 Pflichtspielen, der Verein sucht einen Nachfolger',
       text:[
         'LOHNE. Elias van der Meer ist nicht mehr Trainer von TuS Blau-Weiß Lohne. Der 25-Jährige hat am Donnerstag bei Hansa Rostock unterschrieben und wechselt sofort in die 2. Bundesliga. Sein Vertrag dort läuft bis zum 30. Juni 2029. In Lohne war er noch bis Juni 2028 gebunden.',
@@ -1782,6 +1794,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2027-11-26',datumText:'26. November 2027',kategorie:'Spiel',
+      titel:'2:0 in Dresden: Sieg im ersten Spiel mit Hansa',
+      text:'Benno Dietze trifft in der 18. Minute, Julian Guttau in der Nachspielzeit. Luca Unbehaun hält elf Schüsse aufs Tor. Rostock spielt nach Gelb-Rot gegen Mohannad Abu Taha die Schlussphase zu zehnt und ist vorerst Fünfzehnter.',
+      link:'spielberichte.html#presse-2027-11-26'
+    },
     {datum:'2027-11-25',datumText:'25. November 2027',kategorie:'Verein',titel:'Elias übernimmt Hansa Rostock',text:'Der neue Trainer folgt auf Robin Peter. Rostock ist Siebzehnter der 2. Bundesliga, zwei Punkte fehlen auf Platz 16. Der Vertrag bringt Elias 5.000 € pro Woche. Am 26. November geht es in Dresden los.',link:'saison.html'},
     {datum:'2027-11-25',datumText:'25. November 2027',kategorie:'Verein',titel:'Abschied aus Lohne',text:'46 Pflichtspiele, 32 Siege, 8 Unentschieden, 6 Niederlagen und eine Meisterschaft. Elias verlässt Blau-Weiß Lohne auf Platz 3 der Regionalliga Nord.',link:'spielberichte.html#presse-2027-11-25'},
     {

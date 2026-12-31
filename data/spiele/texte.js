@@ -365,5 +365,11 @@ window.FM_SPIELTEXTE={
     unterzeile:'Bredol spielt wieder auf dem linken Flügel, Bodnar und Johnson kehren in die Abwehr zurück.',
     texte:{'6.':'Gottschling sieht früh Gelb.','11.':'Elias stellt auf Kontrolliert um.','15.':'Lohne schießt weniger aus der Ferne.','20.':'Düker sieht Gelb.','44.':'Splinter legt auf, Völkerding trifft. Es ist sein elftes Ligator.','46.':'Brehmer sieht Gelb.','52.':'Fenski und Coskun kommen für Düker und Büyükarslan.','53.':'Fenski ist kaum auf dem Platz und sieht Gelb.','59.':'Zurück auf Ausgewogen, Lohne führt.','66.':'Eilers und Baek kommen für Johnson und Bodnar. Bredol rückt nach links hinten.','67.':'Hoti sieht Gelb.','73.':'Kaissis sieht Gelb.','78.':'Wengerowski ersetzt Baiera.','83.':'Regäsel sieht Gelb, es ist die fünfte Karte für Wilhelmshaven.'},
     schluss:{titel:'Drei Punkte an der Jade',text:'Wilhelmshaven kommt auf einen Schuss aufs Tor. Lohne ist mit 36 Punkten Dritter, einen Punkt hinter Emden.'}
+  },
+  '2027-11-26':{
+    kopf:'Das erste Spiel mit Hansa',
+    unterzeile:'Einen Tag nach der Unterschrift geht es zum Tabellenletzten nach Dresden.',
+    texte:{'6.':'Masanka Bungi sieht früh Gelb.','18.':'Dirkner legt auf, Dietze trifft volley aus kurzer Entfernung.','41.':'Wallner sieht Gelb, seine fünfte in dieser Saison. Gegen Heidenheim fehlt er.','43.':'Coelho sieht Gelb.','44.':'Auch Abu Taha sieht Gelb.','45.':'Rapp sieht Gelb, die vierte Karte in fünf Minuten.','53.':'Wagner sieht Gelb.','58.':'Keller sieht Gelb.','72.':'Kopacz kommt für den Torschützen Dietze.','78.':'Kiedl ersetzt Lambourde.','82.':'Abu Taha spielt den Ball absichtlich mit der Hand und sieht Gelb-Rot.','88.':'Bohnert, Reichardt und Guttau kommen für Coelho, Kelati und Otto.','90.+3':'Kiedl legt auf, Guttau trifft. Beide kamen von der Bank, es ist sein erstes Tor für Hansa.'},
+    schluss:{titel:'Drei Punkte zum Einstand',text:'Unbehaun hält elf Schüsse aufs Tor. Rostock ist mit 13 Punkten vorerst Fünfzehnter.'}
   }
 };
