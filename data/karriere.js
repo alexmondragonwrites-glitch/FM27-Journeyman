@@ -109,7 +109,21 @@ window.FM_KARRIERE={
         "„Weil ich wusste, dass ich nach Rostock will. Und weil ich wissen wollte, ob du mich vermissen würdest. Beides auf einmal kam mir ziemlich unverschämt vor.“",
         "„Ein bisschen ist es das auch.“",
         "Sie hat mir die Gabel aus der Hand genommen und die letzte Kartoffel von meinem Teller gegessen.",
-        "„Natürlich würde ich dich vermissen, du Idiot.“"
+        "„Natürlich würde ich dich vermissen, du Idiot.“",
+        "Nach dem Essen habe ich den Vertrag unterschrieben. Hansa Rostock, bis Juni 2029. Nele hat den Daumen auf die Ecke vom Papier gedrückt, weil die sich immer wieder hochgerollt hat.",
+        "Dann ist sie rüber in ihre Wohnung gegangen.",
+        "Ich war noch beim Abwasch, als es geklingelt hat. Sie hatte ihre Jacke an und die Hände in den Taschen.",
+        "„Ich hab jetzt auch zweimal vor deiner Tür gestanden.“",
+        "Ich hatte noch Schaum an den Händen. Ich weiß das so genau, weil ich ihn ihr hinterher vom Ärmel wischen musste.",
+        "„Nele, ich möchte, dass du mitkommst. Ich hätte dich vorhin schon fragen sollen. Willst du mit mir nach Rostock ziehen?“",
+        "„Ja.“",
+        "Ich hab sie in den Arm genommen. Wir standen noch eine ganze Weile so im Treppenhaus. Zweimal ging das Licht aus.",
+        "„Fünftausend die Woche, Elias. Weißt du, was das für mich heißt?“",
+        "Ich hab vorsichtshalber den Mund gehalten.",
+        "„Dass ich mir da in Ruhe eine Arbeit suchen kann, die mir gefällt. Das war eben drüben das Einzige, worüber ich noch nachdenken musste.“",
+        "Wir haben uns danach Wohnungen angeschaut. Bei der dritten hat sie das Bild von der Küche großgezogen und mit dem Finger eine Stelle am Fenster angetippt.",
+        "„Da passt unser Tisch hin.“",
+        "Den Tisch habe ich damals alleine die Treppe hochgetragen. Ich hatte noch niemanden in Lohne, den ich hätte fragen können."
       ]
     },
     {
@@ -1755,7 +1769,7 @@ window.FM_KARRIERE={
       "datumText": "25. November 2027",
       "kategorie": "Elias’ Notizen",
       "titel": "Ab sofort",
-      "text": "Nele entdeckt das Vertragsangebot von Hansa Rostock auf dem Küchentisch. An zwei Wörtern bleibt sie hängen.",
+      "text": "Elias unterschreibt bei Hansa Rostock bis Juni 2029. Noch am selben Abend entscheiden Nele und er, gemeinsam an die Ostsee zu ziehen.",
       "link": "notizen.html#notiz-2027-11-25"
     },
     {
