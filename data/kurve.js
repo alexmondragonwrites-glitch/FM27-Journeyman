@@ -121,6 +121,20 @@ window.FM_KURVE={
     {datum:'2027-12-27',titel:'Nachlese',beitraege:[
       {id:'l1',konto:'hafenblatt',zeit:'2027-12-27T07:00',herzen:398,text:'Patrick Kluivert wird Scout bei Hansa. Woher er kommt und was der Wechsel kostet.',link:['spielberichte.html#presse-2027-12-26','Zur Ausgabe']},
       {id:'l2',konto:'wiebke',zeit:'2027-12-27T10:20',herzen:455,text:'Kaum einen Monat in Rostock, und schon ruft er bei Kluivert an. Bei uns hat er noch selbst die Hütchen getragen.'}
+    ]},
+    {datum:'2028-01-01',titel:'Einer aus Lohne',beitraege:[
+      {id:'x1',konto:'hansa',zeit:'2028-01-01T12:00',herzen:5310,text:'Frohes neues Jahr! Und gleich ein Neuer: Jakob Völkerding, 20, Stürmer, kommt von Blau-Weiß Lohne. Vertrag bis 2030. Moin, Jakob!'},
+      {id:'x2',konto:'wiebke',antwort:'x1',zeit:'2028-01-01T12:03',herzen:2480,best:true,text:'Ich hatte mir für 2028 genau eine Sache gewünscht. Das Jahr ist zwölf Stunden alt.'},
+      {id:'x3',konto:'kuddel',antwort:'x1',zeit:'2028-01-01T12:09',herzen:1190,text:'20 Jahre, Regionalliga, eins vierundsiebzig. Köpft der auch?'},
+      {id:'x4',konto:'wiebke',antwort:'x1',zeit:'2028-01-01T12:11',herzen:1725,text:'Selten, Kuddel. Spielt ihm den Ball flach, dann läuft das. Und er heißt Völki.'},
+      {id:'x5',konto:'zahlenmatrose',zeit:'2028-01-01T13:20',herzen:702,text:'Oberliga: 29 Tore in 26 Spielen. Regionalliga: zwölf in 20. Zweite Liga: Ich lege schon mal eine Spalte an.'},
+      {id:'x6',konto:'mattes',zeit:'2028-01-01T14:05',herzen:1340,best:true,text:'Frieda hat gefragt, ob der Neue schon einen Freund in Rostock hat. Ich hab gesagt, den Trainer. Sie meint, das zählt.'},
+      {id:'x7',konto:'ole',zeit:'2028-01-01T15:30',herzen:560,text:'Erst Kluivert, jetzt Völki. Der eine sucht Stürmer, der andere ist schon einer. Läuft.'},
+      {id:'x8',konto:'heike',zeit:'2028-01-01T17:10',herzen:875,text:'Wiebke, wir passen auf ihn auf. In Block 9 ist noch ein Platz, wenn du mal gucken willst. Tee bring ich mit.'},
+      {id:'x9',konto:'wiebke',antwort:'x8',zeit:'2028-01-01T17:26',herzen:1410,text:'Ich hab schon nach Zügen geguckt.'}
+    ]},
+    {datum:'2028-01-03',titel:'Nachlese',beitraege:[
+      {id:'y1',konto:'hafenblatt',zeit:'2028-01-03T07:00',herzen:377,text:'Völkerding folgt van der Meer nach Rostock. Was Hansa für den Stürmer bezahlt und was er mitbringt.',link:['spielberichte.html#presse-2028-01-01','Zur Ausgabe']}
     ]}
   ]
 };

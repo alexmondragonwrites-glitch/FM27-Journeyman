@@ -1224,6 +1224,18 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2028-01-01',erschienen:'Montag, 3. Januar 2028',blatt:'Rostocker Hafenblatt',
+      titel:'Hansa holt Jakob Völkerding aus Lohne',
+      unterzeile:'Der 20-jährige Stürmer folgt seinem früheren Trainer und unterschreibt bis 2030',
+      text:[
+        'ROSTOCK. Hansa Rostock hat den Stürmer Jakob Völkerding verpflichtet. Der 20-Jährige kommt von TuS Blau-Weiß Lohne aus der Regionalliga Nord und kostet 83.000 Euro Ablöse. Sein Vertrag gilt seit Neujahr und läuft bis zum 30. Juni 2030. Der Verein kann ihn um zwei Jahre verlängern.',
+        'Trainer Elias van der Meer kennt ihn aus Lohne. Unter ihm wurde Völkerding in der vergangenen Saison mit 29 Ligatoren in 26 Spielen Meister der Oberliga Niedersachsen, trotz einer langen Pause wegen eines Muskelbündelrisses. Bei der Preisverleihung wählten ihn die Fans zu ihrem Spieler der Saison.',
+        'Auch eine Liga höher traf er weiter. In 20 Spielen der laufenden Saison kam er für Lohne auf zwölf Tore. Ausgebildet wurde er beim VfL Osnabrück. Er ist 1,74 Meter groß, Rechtsfuß und spielt im Sturmzentrum.',
+        'In Rostock soll er sich an die 2. Bundesliga gewöhnen. Mittelfeldspieler Jonas Dirkner hilft ihm beim Einleben. Die Mannschaft ist bis Dienstag im Trainingslager in Ankara. Am Samstag, 8. Januar, spielt Hansa bei Borussia Mönchengladbach II, eine Woche später geht es in Duisburg um Punkte.'
+      ],
+      daten:'Position: Mittelstürmer. Alter: 20. Bisheriger Verein: TuS Blau-Weiß Lohne. Ablöse: 83.000 Euro. Vertrag: bis 30. Juni 2030.'
+    },
+    {
       datum:'2027-12-26',erschienen:'Montag, 27. Dezember 2027',blatt:'Rostocker Hafenblatt',
       titel:'Patrick Kluivert wird Scout bei Hansa',
       unterzeile:'Der frühere niederländische Nationalstürmer kommt von De Graafschap und unterschreibt bis 2030',
@@ -1953,6 +1965,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2028-01-01',datumText:'1. Januar 2028',kategorie:'Verein',
+      titel:'Jakob Völkerding kommt nach Rostock',
+      text:'Der Stürmer wechselt für 83.000 Euro aus Lohne zu Hansa und trifft dort seinen alten Trainer wieder. Sein Vertrag läuft bis Juni 2030.',
+      link:'spielberichte.html#presse-2028-01-01'
+    },
     {
       "datum": "2028-01-01",
       "datumText": "1. Januar 2028",

@@ -4,7 +4,7 @@
   let T=TEXTE[D?.kurzname];
   const ort=$('#dossier');
   const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  const bild=(k,name,mehr='')=>`<img src="assets/bilder/spieler/${k}.webp" alt="${esc(name)} von hinten im Trikot" ${mehr}>`;
+  const bild=(k,name,mehr='')=>`<img src="assets/bilder/spieler/${!frueher&&TEXTE[k]?.figur||k}.webp" alt="${esc(name)} von hinten im Trikot" ${mehr}>`;
 
   /* Jeder Verein hat seine Mannschaft: ohne Angabe die aktuelle, dossier.html?verein=lohne eine frühere */
   const KADER=window.FM_KADER||[],frage=new URLSearchParams(location.search);
@@ -14,6 +14,7 @@
   const zurueck=frueher&&kurzVon(gruppe)?`dossier.html?verein=${kurzVon(gruppe).ort}`:'dossier.html';
   const dabeiHier=k=>!gruppe||gruppe.da.includes(k)||gruppe.weg.includes(k);
 
+  /* figur in texte.js: eigenes Bild im Trikot des heutigen Vereins, im Archiv bleibt das alte */
   /* Ohne Namen in der Adresse: die ganze Mannschaft */
   const REIHEN=['Tor','Abwehr','Mittelfeld','Angriff','Abgänge'];
   if(!D||!T){

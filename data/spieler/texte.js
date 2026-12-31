@@ -537,7 +537,7 @@ window.FM_SPIELER_TEXTE={
     ]
   },
   'jakob-voelkerding':{
-    vorname:'Jakob',nachname:'Völkerding',rolle:'Mittelstürmer',reihe:'Angriff',
+    vorname:'Jakob',nachname:'Völkerding',figur:'jakob-voelkerding-rostock',rolle:'Mittelstürmer',reihe:'Angriff',
     zeile:'29 Ligatore mit 19 Jahren, trotz zwei Monaten Pause. Für die dreißig fehlt ihm bis heute eins.',
     zahl:[29,'Ligatore 2026/27'],
     kopf:'Bis dreißig hat er mitgezählt',
@@ -565,7 +565,7 @@ window.FM_SPIELER_TEXTE={
     saisons:{'2027':{
       kopf:'Die Frage beim Bäcker',
       text:['Am Morgen des letzten Tests will ein Junge im Lohne-Trikot von Elias wissen, ob Jakob auch in der Regionalliga noch die Tore schießt. Jakob hat das bestimmt vor, sagt Elias. Eine Woche später steht es in Oldenburg nach elf Minuten 1:0, und Jakob hat getroffen.'],
-      momente:[['2027-07-10','Beim Bäcker','Ein Junge fragt nach Jakobs Toren. Versprechen will Elias ihm nichts.','notizen.html#notiz-2027-07-10']]
+      momente:[['2027-07-10','Beim Bäcker','Ein Junge fragt nach Jakobs Toren. Versprechen will Elias ihm nichts.','notizen.html#notiz-2027-07-10'],['2028-01-01','Wieder unter Elias','Für 83.000 Euro wechselt er nach Rostock, Vertrag bis 2030.','spielberichte.html#presse-2028-01-01']]
     }}
   },
   'simone-cannizzaro':{
