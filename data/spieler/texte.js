@@ -399,7 +399,7 @@ window.FM_SPIELER_TEXTE={
     kopf:'Elf Schüsse, kein Tor',
     text:[
       'Luca Unbehaun ist 26, wurde bei Borussia Dortmund ausgebildet und spielt seit Juli 2026 für Hansa Rostock. In seiner ersten Saison stand er in 32 Ligaspielen im Tor, in dieser hat er bisher keine Minute verpasst. Sein Vertrag läuft bis 2030.',
-      'Im ersten Spiel unter Elias brachte Dresden elf Schüsse auf sein Tor. Er hielt alle und wurde Spieler des Spiels.'
+      'Im ersten Spiel unter Elias brachte Dresden elf Schüsse auf sein Tor. Er hielt alle und wurde Spieler des Spiels. Auch beim 0:0 in Kaiserslautern vor der Winterpause blieb er ohne Gegentor.'
     ],
     staerken:['Abwurf','Strafraumbeherrschung','Kommunikation'],
     worte:{
@@ -409,6 +409,7 @@ window.FM_SPIELER_TEXTE={
       Torwart:'Er beherrscht den Strafraum und redet viel mit seiner Abwehr. Beim Fangen ist er weniger sicher.'
     },
     momente:[
+      ['2027-12-18','Zu null in Kaiserslautern','Beim 0:0 ist er der beste Rostocker.','spiel.html?tag=2027-12-18'],
       ['2027-11-26','Elf Schüsse gehalten','Beim 2:0 in Dresden bleibt er ohne Gegentor und wird Spieler des Spiels.','spiel.html?tag=2027-11-26']
     ]
   },

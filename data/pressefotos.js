@@ -56,5 +56,6 @@ window.FM_PRESSEFOTOS={
  "2027-11-20": "Jubel im Mittelkreis nach dem Abpfiff.",
  "2027-11-26": "18. Minute: Benno Dietze trifft zum 0:1.",
  "2027-12-04": "77. Minute: Dani Pérez trifft zum 2:1.",
- "2027-12-10": "70. Minute: Dani Pérez trifft zum 1:1."
+ "2027-12-10": "70. Minute: Dani Pérez trifft zum 1:1.",
+ "2027-12-18": "Ohne Gegentor in Kaiserslautern: Torwart Luca Unbehaun."
 };

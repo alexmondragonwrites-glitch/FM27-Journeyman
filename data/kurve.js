@@ -88,6 +88,26 @@ window.FM_KURVE={
       {id:'q2',konto:'wiebke',zeit:'2027-12-11T09:40',herzen:377,text:'In Lohne hat er auch mal verloren. Danach hab ich meistens Kuchen gebacken. Sagt Bescheid, falls Rostock eine Postadresse hat.'},
       {id:'q3',konto:'heike',antwort:'q2',zeit:'2027-12-11T09:52',herzen:516,text:'Block 9. Tee ist da.'},
       {id:'q4',konto:'hansa',zeit:'2027-12-11T11:00',herzen:433,text:'Das letzte Ligaspiel des Jahres: am Samstag, dem 18. Dezember, um 13 Uhr beim 1. FC Kaiserslautern.'}
+    ]},
+    {datum:'2027-12-18',titel:'Ein Punkt vom Betzenberg',beitraege:[
+      {id:'b1',konto:'hansa',zeit:'2027-12-18T12:00',herzen:790,text:'Das letzte Ligaspiel des Jahres, unsere Elf: Unbehaun – Coelho, Carstens, Wallner, Abu Taha – Dirkner, Pérez, Kopacz – Guttau, Otto, Kelati. Mathis Lambourde fehlt verletzt.'},
+      {id:'b2',konto:'ole',zeit:'2027-12-18T12:21',herzen:512,text:'Um vier aufgestanden, sechs Stunden Zug, dann diesen Berg hoch. Letzte Woche waren es elf Minuten mit dem Rad.'},
+      {id:'b3',konto:'kuddel',zeit:'2027-12-18T12:48',herzen:433,text:'So. Kaiserslautern. Ich hab gesagt, bis dahin warte ich. Ich hab extra Suppe gekocht, die hält zwei Tage. Schlechte Laune auch.'},
+      {id:'b4',konto:'hansa',zeit:'2027-12-18T13:50',herzen:344,text:'Pause am Betzenberg, 0:0.'},
+      {id:'b5',konto:'mattes',zeit:'2027-12-18T14:27',herzen:617,text:'Frieda zählt mit, wie oft die flanken. Bei 20 brauchte sie die Finger von Oma.'},
+      {id:'b6',konto:'heike',zeit:'2027-12-18T14:41',herzen:286,text:'Der Tee ist kalt, ich hab ihn vergessen. Das passiert mir sonst nie.'},
+      {id:'b7',konto:'hansa',zeit:'2027-12-18T14:55',herzen:3920,bild:['assets/bilder/presse/2027-12-18.webp','Bildmontage: Luca Unbehaun im Flutlicht'],text:'Abpfiff! 0:0 in Kaiserslautern. Luca Unbehaun hält die Null, wir nehmen einen Punkt mit nach Hause.'},
+      {id:'b8',konto:'heike',antwort:'b7',zeit:'2027-12-18T14:58',herzen:871,text:'Letzte Woche hab ich gesagt, einen darf er haben. Heute wollte er keinen.',best:true},
+      {id:'b9',konto:'zahlenmatrose',zeit:'2027-12-18T15:22',herzen:560,text:'38 Flanken von Kaiserslautern, vier kamen an. Sieben Punkte aus vier Spielen unter van der Meer. Cottbus und Wiesbaden kriegen uns dieses Jahr nicht mehr, das habe ich dreimal nachgerechnet.'},
+      {id:'b10',konto:'kuddel',zeit:'2027-12-18T15:47',herzen:1622,best:true,text:'Gut. Dann verlängere ich bis Duisburg.'},
+      {id:'b11',konto:'ole',antwort:'b10',zeit:'2027-12-18T15:53',herzen:744,text:'Kuddel, der Junge hat Vertrag bis 2029.'}
+    ]},
+    {datum:'2027-12-20',titel:'Winterpause',beitraege:[
+      {id:'w1',konto:'hafenblatt',zeit:'2027-12-20T07:00',herzen:211,text:'Hansa holt einen Punkt in Kaiserslautern und überwintert über dem Abstiegsstrich.',link:['spielberichte.html#presse-2027-12-18','Zur Ausgabe']},
+      {id:'w2',konto:'wiebke',zeit:'2027-12-20T10:15',herzen:402,text:'Der Kuchen für Block 9 ist unterwegs. Apfel mit Streuseln. Bitte aufrecht lagern.'},
+      {id:'w3',konto:'heike',antwort:'w2',zeit:'2027-12-20T10:31',herzen:588,text:'Bis zum nächsten Heimspiel hält der bei mir keine zwei Tage. Schick zur Sicherheit das Rezept mit.'},
+      {id:'w4',konto:'hansa',zeit:'2027-12-20T12:00',herzen:905,text:'Das Ligajahr ist vorbei. Danke für jede Fahrt, jeden Schal und jeden Regenschirm. Weiter geht es am 15. Januar um 20:30 Uhr beim MSV Duisburg.'},
+      {id:'w5',konto:'nele',zeit:'2027-12-20T18:40',herzen:96,text:'Karton 14 von „Das sind höchstens zehn“. Die Kamera bleibt bis zuletzt draußen, das Licht im leeren Treppenhaus ist zu schön.'}
     ]}
   ]
 };

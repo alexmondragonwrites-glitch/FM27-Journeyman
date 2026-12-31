@@ -26,7 +26,10 @@ window.FM_PRIVAT = {
       "Samstag, 11. Dezember, 13 Uhr · Warnowufer 24",
       "4 Zimmer, 125,5 m², 2.077 € laut Exposé. Für die Wohnung am Wasser wollen sie sich nach dem Spiel bei St. Pauli gemeinsam Zeit nehmen. Nele möchte bei Tageslicht sehen, wie gut man von draußen ins Wohnzimmer schauen kann. Elias will wissen, ob sie noch eine Küche kaufen müssten.",
       "Am 12. Dezember wollen sie bei einem langen Frühstück entscheiden, wo sie sich bewerben. Wenn die Schlüssel rechtzeitig da sind, könnten die Möbel nach dem Spiel in Kaiserslautern am 18. Dezember aus Lohne kommen. Sonst bleibt ihnen der Januar.",
-      "Ganz unten hat Elias „Zollstock kaufen“ dazugeschrieben. Nele hat den Stift noch einmal genommen. „Und wer misst in Lohne den Tisch aus?“"
+      "Ganz unten hat Elias „Zollstock kaufen“ dazugeschrieben. Nele hat den Stift noch einmal genommen. „Und wer misst in Lohne den Tisch aus?“",
+      "Donnerstag, 16. Dezember 2027 · Am Bagehl 1",
+      "Es ist die Altstadtwohnung geworden. Nele hat sie zuerst allein gesehen, beim zweiten Termin war Elias mit dem neuen Zollstock dabei. Jeder bekommt ein eigenes Arbeitszimmer, und die Küche ist schon drin. Am Donnerstag haben beide den Mietvertrag unterschrieben.",
+      "Am Dienstag, dem 21. Dezember, gibt es die Schlüssel, einen Tag später kommen die Möbel aus Lohne. Der Küchentisch ist acht Zentimeter zu lang für den Platz, den Nele ausgesucht hatte. Er wird quer stehen."
     ]
   }],
   budgets:[{
@@ -129,6 +132,7 @@ window.FM_PRIVAT = {
     ['2027-05-27','Gemeinsamer Kurzurlaub mit Nele bei seinen Eltern in Rotterdam, Fahrradtour zum Hafen und erste Porträts für Neles neue Serie.'],
     ['2027-06-20','Blau-Weiß Lohne beschließt den Profibetrieb für die Regionalliga. Elias lehnt eine vorzeitige Vertragsverlängerung ab, und Nele erzählt ihm von ihren Studio-Plänen in Utrecht.'],
     ['2027-11-25','Elias unterschreibt bei Hansa Rostock. Am selben Abend fragt er Nele, ob sie mitkommt. Die beiden schauen sich zusammen Wohnungen an.'],
-    ['2027-12-04','Nele und Elias suchen vier Wohnungen in Rostock aus. Für die kommende Woche planen sie Besichtigungen. Am liebsten würden sie Weihnachten schon am eigenen Tisch feiern.']
+    ['2027-12-04','Nele und Elias suchen vier Wohnungen in Rostock aus. Für die kommende Woche planen sie Besichtigungen. Am liebsten würden sie Weihnachten schon am eigenen Tisch feiern.'],
+    ['2027-12-16','Elias und Nele unterschreiben den Mietvertrag für die Altstadtwohnung Am Bagehl 1. Die Schlüssel bekommen sie am 21. Dezember.']
   ]
 };

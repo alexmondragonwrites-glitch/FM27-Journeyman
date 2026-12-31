@@ -383,5 +383,11 @@ window.FM_SPIELTEXTE={
     unterzeile:'Abu Taha ist nach seiner Sperre zurück. Dajaku beginnt auf dem rechten Flügel.',
     texte:{'1.':'Elias stellt gleich nach dem Anpfiff auf Vorsichtig um.','Pause':'Wallner und Guttau kommen für Gürleyen und Dajaku.','51.':'Bamba legt auf, Taïbi trifft volley aus dem Fünfmeterraum.','61.':'Kopacz kommt für Coelho.','66.':'Lambourde kommt für Otto.','70.':'Lambourde legt auf, Pérez trifft mit einem harten Schuss. Nach dem Videobeweis zählt das Tor.','77.':'Fujita trifft aus 24 Metern, der Ball geht vom Innenpfosten ins Tor.','80.':'Abu Taha sieht Gelb.','88.':'Carstens sieht Gelb.','90.':'Reichardt kommt für Abu Taha.'},
     schluss:{titel:'Sieben Minuten Unentschieden',text:'Es ist die erste Niederlage mit Hansa. Rostock hat weiter 16 Punkte und ist vorerst Vierzehnter.'}
+  },
+  '2027-12-18':{
+    kopf:'Das letzte Ligaspiel des Jahres',
+    unterzeile:'Lambourde fehlt verletzt. Guttau, Wallner und Kopacz rücken in die Startelf.',
+    texte:{'2.':'Elias stellt auf Vorsichtig um.','9.':'Hansa kommt gut ins Spiel, Elias stellt wieder auf Ausgewogen.','34.':'Gyamfi sieht Gelb.','50.':'Hansa soll weniger aus der Ferne schießen.','53.':'Gürleyen und Dietze kommen für Carstens und Kopacz. Joly sieht Gelb.','64.':'Reichardt und Kiedl kommen für Guttau und Kelati. Abu Taha rückt auf den linken Flügel, Otto auf den rechten.','70.':'Elias stellt auf Vorsichtig um, Hansa verteidigt den Punkt.','75.':'Schramm sieht Gelb.','85.':'Bazzoli kommt für Wallner.'},
+    schluss:{titel:'Zu null am Betzenberg',text:'Rostock hat 17 Punkte und geht als Fünfzehnter in die Winterpause. Cottbus und Wiesbaden liegen vier Punkte zurück.'}
   }
 };

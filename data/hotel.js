@@ -13,9 +13,9 @@ window.FM_WOHNUNG={
   ],
   /* Der Teil unter dem Rundgang */
   zahlen:[['1 Zimmer','für Elias und Nele'],['3,2 km','Luftlinie bis zum Ostseestadion'],['300 km','Luftlinie bis nach Lohne'],['32','neue Namen im Kader']],
-  suche:{titel:'Gesucht: eine Küche mit Platz am Fenster',text:[
-    'Der Küchentisch aus Lohne soll mit. Elias hat ihn im August 2026 allein die Treppe hochgetragen, weil er in der Stadt noch niemanden kannte.',
+  suche:{titel:'Gefunden: eine Küche mit Platz am Fenster',text:[
+    'Der Küchentisch aus Lohne kommt mit in die Altstadtwohnung Am Bagehl. Elias hat ihn im August 2026 allein die Treppe hochgetragen, weil er in der Stadt noch niemanden kannte.',
     'An diesem Tisch haben die beiden Deutsch und Niederländisch geübt, und an ihm hat Elias den Vertrag mit Hansa unterschrieben. Nele hielt die Ecke fest, weil sich das Papier hochrollte.'],
-    links:[['notizen.html#notiz-2027-11-25','Notiz „Ab sofort“'],['stadt.html?ort=rostock','Rostock ansehen'],['wohnung.html','Die Wohnung in Lohne']]},
+    links:[['notizen.html#notiz-2027-12-18','Notiz „Hundertvierzig“'],['notizen.html#notiz-2027-11-25','Notiz „Ab sofort“'],['stadt.html?ort=rostock','Rostock ansehen'],['wohnung.html','Die Wohnung in Lohne']]},
   hinweis:'Hotel, Lage und Einrichtung sind erfunden und gestaltet, der Blick aus dem Fenster ist ein 3D-Bild der Seite. Was die beiden verbindet, steht in den Notizen.'
 };

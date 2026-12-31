@@ -90,6 +90,40 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      "datum": "2027-12-18",
+      "datumText": "18. Dezember 2027, abends",
+      "ort": "Im Bus, zwischen Kaiserslautern und Rostock",
+      "titel": "Hundertvierzig",
+      "text": [
+        "„Hundertvierzig“, hat Nele geschrieben. Darunter war ein Foto von einem Zollstock auf unserem Küchentisch.",
+        "Ich saß schon im Bus und habe auf meinem Zettel nachgesehen. Die Wand neben dem Küchenfenster in Rostock ist hundertzweiunddreißig breit. Ich hatte zweimal gemessen, weil der Zollstock neu war.",
+        "„Bist du sicher?“",
+        "Es kam ein zweites Foto. Diesmal lag ihr Daumen neben der Hundertvierzig.",
+        "Wir haben die Wohnung. Am Bagehl, vier Zimmer, die Küche ist schon drin. Am Donnerstag haben wir unterschrieben, am Dienstag bekommen wir die Schlüssel. Ich habe es heute drei Leuten erzählt, und beim dritten habe ich es selbst geglaubt.",
+        "Nele hat sie sich zuerst alleine angesehen. Als ich an dem Mittwoch vom Training kam, wollte ich wissen, wie die Heizung ist und was die Stellplätze kosten. Sie hat mir erzählt, dass die Frau von gegenüber ihr die Haustür aufgehalten und gefragt hat, ob wir ein Klavier mitbringen.",
+        "„Und was hast du gesagt?“",
+        "„Eine Gitarre. Sie hat gefragt, wie gut.“",
+        "„Und?“",
+        "„Ich hab gesagt, dass du viel unterwegs bist.“",
+        "Beim Frühstück letzten Sonntag hatte ich eine Liste dabei. Von der Hans-Sachs-Allee kann ich zum Stadion laufen. Am Warnowufer sieht man vom Wohnzimmer aus aufs Wasser. Nele hat mir bis zum Ende zugehört und dabei ein Brötchen für mich geschmiert.",
+        "„Wo hast du dir denn vorgestellt, wie du morgens deinen Kaffee trinkst?“",
+        "Ich musste überlegen, ob das auf eine Liste gehört.",
+        "„Am Bagehl. Am Küchenfenster.“",
+        "„Da hab ich dich auch stehen sehen. Ich war in meinem Zimmer.“",
+        "Ihr Zimmer geht zum Hof, meins liegt daneben und ist kleiner. Bei der zweiten Besichtigung hat sie beide Türen einmal auf- und wieder zugemacht.",
+        "Heute haben wir in Kaiserslautern 0:0 gespielt. In der Schlussphase habe ich so oft auf die Uhr geguckt, dass unser Betreuer mir irgendwann die Restzeit angesagt hat. Nach dem Abpfiff bin ich zuerst zu Luca gelaufen. Als ich in der Kabine auf mein Handy geschaut habe, waren da eine Nachricht von Papa zum Spiel und vier von Nele zum Umzugswagen.",
+        "Sie ist seit gestern in Lohne und packt. Am Mittwoch kommt der Wagen, Papa fährt aus Rotterdam rüber. Heiligabend wollen wir in Rostock am eigenen Tisch essen. Mama bringt den Nachtisch mit, weil sie unserem Ofen noch nicht traut.",
+        "„Wie hast du den Tisch eigentlich damals hier hochgekriegt?“, hat Nele vorhin gefragt.",
+        "„Alleine.“",
+        "„Mit dem Ding? Durch das Treppenhaus?“",
+        "„Ich kannte ja noch keinen.“",
+        "Danach war eine Weile nichts. Der Bus stand an einer Raststätte, vorne hat jemand Kaffee verteilt.",
+        "„Am Mittwoch nehme ich die andere Seite“, hat sie geschrieben. Und kurz darauf: „Wir stellen ihn quer.“",
+        "Ich habe es mir auf dem Zettel aufgezeichnet. Quer passt er. Einer von uns sitzt dann mit dem Rücken zum Kühlschrank.",
+        "„Du“, hat Nele geschrieben. „Du stehst sowieso immer auf.“"
+      ]
+    },
+    {
       "datum": "2027-12-04",
       "datumText": "4. Dezember 2027, abends",
       "ort": "Rostock, Hotel am Stadthafen",
@@ -1147,6 +1181,19 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2027-12-18',erschienen:'Montag, 20. Dezember 2027',blatt:'Rostocker Hafenblatt',
+      titel:'Hansa holt einen Punkt in Kaiserslautern',
+      unterzeile:'Unbehaun hält das 0:0 fest, Rostock überwintert über dem Abstiegsstrich',
+      text:[
+        'KAISERSLAUTERN. Hansa Rostock hat am Samstag im letzten Ligaspiel des Jahres ein 0:0 beim 1. FC Kaiserslautern geholt. Torwart Luca Unbehaun war der beste Rostocker. Zum zweiten Mal unter Trainer Elias van der Meer blieb die Mannschaft ohne Gegentor.',
+        'Mathis Lambourde fehlte verletzt, für ihn begann Julian Guttau. Lukas Wallner und David Kopacz standen ebenfalls neu in der Startelf. Van der Meer ließ kurz vorsichtig spielen, nach neun Minuten stellte er wieder auf eine ausgewogene Ausrichtung um. Rostock hatte vor der Pause viel vom Spiel.',
+        'Nach dem Seitenwechsel wurde Kaiserslautern stärker. In der 53. Minute kamen Ahmet Gürleyen und Benno Dietze für Florian Carstens und Kopacz, elf Minuten später Leon Reichardt und Peter Kiedl für Guttau und Andu Kelati. Mohannad Abu Taha rückte dabei auf den linken Flügel. Ab der 70. Minute verteidigte Hansa den Punkt.',
+        'Kaiserslautern schlug 38 Flanken, vier kamen an. Einmal traf der Gastgeber Aluminium, dazu hatte er die einzige Großchance des Spiels. Rostock kam auf 64 Prozent Ballbesitz, die meisten Abschlüsse hatte David Otto mit vier. Sechs Rostocker Schüsse gingen aufs Tor, Julian Krahl hielt sie alle und wurde zum Spieler des Spiels gewählt.',
+        'Hansa steht mit 17 Punkten auf Platz 15. Cottbus und Wiesbaden haben 13 und vor der Pause noch je ein Spiel, vorbeiziehen können sie in diesem Jahr nicht mehr. Weiter geht es am Samstag, dem 15. Januar, um 20.30 Uhr beim MSV Duisburg.'
+      ],
+      daten:'Tore: keine. Schüsse: Kaiserslautern 11 (5 aufs Tor), Rostock 10 (6). xG: 1,55 zu 0,76. Großchancen: 1 zu 0. Ballbesitz: Kaiserslautern 36 Prozent, Rostock 64 Prozent. Ecken: 5 zu 3. Gelb: Gyamfi (34.), Joly (53.), Schramm (75.) für Kaiserslautern.'
+    },
+    {
       datum:'2027-12-10',erschienen:'Samstag, 11. Dezember 2027',blatt:'Rostocker Hafenblatt',
       titel:'Hansa verliert spät auf St. Pauli',
       unterzeile:'Pérez gleicht in der 70. Minute aus, Fujita trifft sieben Minuten später zum 2:1',
@@ -1851,6 +1898,20 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      "datum": "2027-12-18",
+      "datumText": "18. Dezember 2027",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Hundertvierzig",
+      "text": "Elias und Nele haben ihre Wohnung in Rostock gefunden. Auf der Rückfahrt aus Kaiserslautern geht es um acht Zentimeter Küchentisch.",
+      "link": "notizen.html#notiz-2027-12-18"
+    },
+    {
+      datum:'2027-12-18',datumText:'18. Dezember 2027',kategorie:'Spiel',
+      titel:'0:0 in Kaiserslautern: ein Punkt vor der Winterpause',
+      text:'Luca Unbehaun hält die Null, Kaiserslautern bringt nur vier von 38 Flanken an. Hansa geht mit 17 Punkten in die Winterpause und kann bis Januar nicht mehr unter Platz 15 fallen.',
+      link:'spielberichte.html#presse-2027-12-18'
+    },
     {
       datum:'2027-12-10',datumText:'10. Dezember 2027',kategorie:'Spiel',
       titel:'1:2 bei St. Pauli: die erste Niederlage mit Hansa',
