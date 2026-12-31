@@ -90,6 +90,31 @@ window.FM_KARRIERE={
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
     {
+      "datum": "2028-01-15",
+      "datumText": "15. Januar 2028, kurz vor Mitternacht",
+      "ort": "Duisburg, im Mannschaftsbus",
+      "titel": "Ich hatte die Hand schon draußen",
+      "text": [
+        "Jakob stand eben neben meinem Sitz, das Handy am Ohr, und hat gesagt, seine Mutter möchte noch kurz mit jemandem sprechen.",
+        "Ich hatte die Hand schon draußen.",
+        "„Luca, kannst du mal nach vorne kommen?“",
+        "Ich hab dann oben an der Lüftung gedreht. Jetzt zieht es hier.",
+        "In der 55. Minute, als Jakob neben mir auf seine Einwechslung gewartet hat, hab ich ihm gesagt: „David geht nach rechts, du bleibst in der Mitte.“ Das hatte ich ihm auf dem Weg von der Bank bis zur Seitenlinie schon zweimal gesagt.",
+        "„Trainer, ich weiß noch, wo das Tor steht.“",
+        "Beim 2:0 hab ich so laut „Ja, Völki!“ gebrüllt, dass mir die Stimme weggebrochen ist. Beim zweiten hab ich auf Luca geachtet. Der hatte ihm beide aufgelegt. Diesmal ist er einfach stehen geblieben und hat die Arme ausgebreitet. Jakob musste den ganzen Weg zu ihm zurücklaufen.",
+        "Vor zehn Tagen hat er mich beim Italiener gefragt, ob ich ihn geholt habe, weil er gut ist oder weil ich ihn mag.",
+        "Was ich ihm an dem Abend verschwiegen habe, ist, wie froh ich war, als ich auf dem Parkplatz sein Gesicht hinter der Windschutzscheibe gesehen habe. Endlich einer, dem ich einen halben Satz sagen kann und der schon weiß, wie der Rest geht.",
+        "Heute hab ich ihm dreimal erklärt, dass er in der Mitte bleiben soll.",
+        "Luca hat sich zum Telefonieren auf die Stufe neben mich gesetzt. Er hat erst „Guten Abend, Frau Völkerding“ gesagt und dann eine Weile zugehört.",
+        "„Ja, mach ich gern.“",
+        "Wieder eine Pause.",
+        "„Wenn er so läuft, kriegt er den immer.“",
+        "Das hätte ich ihr auch sagen können. Ich hab mich gefreut, dass sie es von Luca gehört hat.",
+        "Gerade kam Jakob noch mal nach vorne. Er hat im Vorbeigehen die Lüftung über meinem Sitz zugedreht.",
+        "„Sie kriegen doch immer gleich einen steifen Hals.“"
+      ]
+    },
+    {
       "datum": "2028-01-05",
       "datumText": "5. Januar 2028, nachts",
       "ort": "Rostock, Am Bagehl",
@@ -2013,6 +2038,14 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      "datum": "2028-01-15",
+      "datumText": "15. Januar 2028",
+      "kategorie": "Elias’ Notizen",
+      "titel": "Ich hatte die Hand schon draußen",
+      "text": "Nach seinen beiden Toren in Duisburg telefoniert Jakob im Bus mit seiner Mutter. Elias glaubt zu wissen, wen sie sprechen möchte.",
+      "link": "notizen.html#notiz-2028-01-15"
+    },
     {
       datum:'2028-01-15',datumText:'15. Januar 2028',kategorie:'Spiel',
       titel:'3:0 in Duisburg: zwei Tore von Jakob Völkerding',
