@@ -60,5 +60,6 @@ window.FM_PRESSEFOTOS={
  "2027-12-18": "Ohne Gegentor in Kaiserslautern: Torwart Luca Unbehaun.",
  "2027-12-26": "Das Ostseestadion beim letzten Heimspiel des Jahres.",
  "2028-01-01": "Neu im Hansa-Trikot: Jakob Völkerding.",
- "2028-01-15": "90.+1 Minute: Jakob Völkerding trifft zum 0:3."
+ "2028-01-15": "90.+1 Minute: Jakob Völkerding trifft zum 0:3.",
+ "2028-01-18": "76. Minute: Dani Pérez trifft vom Elfmeterpunkt zum 1:2."
 };

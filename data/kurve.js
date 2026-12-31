@@ -156,6 +156,27 @@ window.FM_KURVE={
       {id:'za2',konto:'heike',zeit:'2028-01-17T09:15',herzen:1040,text:'Kann bitte mal einer was über Luca Bazzoli schreiben? Kommt rein, legt zwei Tore auf, fertig. So möchte ich auch mal einkaufen gehen.'},
       {id:'za3',konto:'hansa',zeit:'2028-01-17T11:00',herzen:760,text:'Viel Pause gibt es nicht: Morgen um 18:30 Uhr spielen wir beim 1. FC Magdeburg.'},
       {id:'za4',konto:'kuddel',antwort:'za3',zeit:'2028-01-17T11:12',herzen:1330,text:'Dienstagabend, Januar, Magdeburg. Ich hol die langen Unterhosen raus. Vertrauen verlängert um drei Tage.'}
+    ]},
+    {datum:'2028-01-18',titel:'Dienstagabend in Magdeburg',beitraege:[
+      {id:'ab1',konto:'hansa',zeit:'2028-01-18T17:30',herzen:870,text:'Dieselbe Elf wie am Samstag: Unbehaun – Coelho, Carstens, Wallner, Abu Taha – Dirkner, Pérez, Dietze – Guttau, Otto, Kelati. Anstoß in Magdeburg ist um 18:30 Uhr.'},
+      {id:'ab2',konto:'ole',zeit:'2028-01-18T17:58',herzen:690,text:'Gleitzeit bis zum Anschlag ausgereizt. Es weht hier so, dass mein Bier Wellen schlägt.'},
+      {id:'ab3',konto:'kuddel',zeit:'2028-01-18T18:21',herzen:905,text:'Lange Unterhose sitzt. Ich gucke von zu Hause, aber man weiß ja nie.'},
+      {id:'ab4',konto:'hansa',zeit:'2028-01-18T19:33',herzen:1240,text:'Drei Wechsel zur Pause: Florian Bohnert, Leon Dajaku und Jakob Völkerding sind im Spiel. Noch steht es 0:0.'},
+      {id:'ab5',konto:'hansa',zeit:'2028-01-18T19:36',herzen:7930,minute:'47.',stand:'0:1',text:'Zwei Minuten! Leon Dajaku legt auf, Jakob Völkerding macht das 1:0.'},
+      {id:'ab6',konto:'wiebke',antwort:'ab5',zeit:'2028-01-18T19:37',herzen:2310,text:'Ich war noch in der Küche. ICH WAR NOCH IN DER KÜCHE.'},
+      {id:'ab7',konto:'hansa',zeit:'2028-01-18T20:02',herzen:140,minute:'73.',stand:'1:1',text:'Ausgleich für Magdeburg. Taichi Hara trifft nach Vorlage von Emmanuel Iyoha.'},
+      {id:'ab8',konto:'hansa',zeit:'2028-01-18T20:06',herzen:8650,minute:'76.',stand:'1:2',bild:['assets/bilder/presse/2028-01-18.webp','Nachgestellte Szene: Dani Pérez trifft vom Elfmeterpunkt zum 1:2'],text:'Elfmeter für Hansa, und Dani Pérez bleibt ganz ruhig. Wir führen wieder!'},
+      {id:'ab9',konto:'heike',antwort:'ab8',zeit:'2028-01-18T20:08',herzen:1480,text:'Ich hab mich umgedreht und nur auf die Nachbarn gehört. Die haben gejubelt, also war er drin.'},
+      {id:'ab10',konto:'hansa',zeit:'2028-01-18T20:27',herzen:9120,text:'Schluss in Magdeburg! 2:1, zwei Auswärtssiege in vier Tagen. Vorerst sind wir Elfter.'},
+      {id:'ab11',konto:'kuddel',zeit:'2028-01-18T20:34',herzen:4420,best:true,text:'Elfter. Ich hab extra noch mal die Brille geputzt. Verlängert bis Köln.'},
+      {id:'ab12',konto:'mattes',zeit:'2028-01-18T20:41',herzen:2980,best:true,text:'Frieda musste zur Halbzeit ins Bett. Morgen früh muss ich ihr erklären, dass Völki genau dann getroffen hat, als ich ihr die Zahnbürste gegeben habe.'},
+      {id:'ab13',konto:'zahlenmatrose',zeit:'2028-01-18T21:02',herzen:1370,text:'13 Punkte aus sechs Spielen unter van der Meer, vorher zehn aus 13. Sieben Punkte vor Cottbus. Spalte Völkerding: zweimal eingewechselt, drei Tore. Ich muss die Spalte breiter machen.'}
+    ]},
+    {datum:'2028-01-19',titel:'Endlich wieder zu Hause',beitraege:[
+      {id:'ac1',konto:'hafenblatt',zeit:'2028-01-19T07:00',herzen:534,text:'Drei Wechsel zur Pause, drei Punkte in Magdeburg. Der Bericht zum 2:1.',link:['spielberichte.html#presse-2028-01-18','Zur Ausgabe']},
+      {id:'ac2',konto:'hansa',zeit:'2028-01-19T11:00',herzen:1180,text:'Am Samstag spielen wir zum ersten Mal in diesem Jahr im Ostseestadion. Um 13 Uhr kommt der 1. FC Köln.'},
+      {id:'ac3',konto:'wiebke',antwort:'ac2',zeit:'2028-01-19T11:08',herzen:1690,text:'Zug ist gebucht, der Kuchen kommt diesmal persönlich mit. Heike, steht das mit Block 9 noch?'},
+      {id:'ac4',konto:'heike',antwort:'ac2',zeit:'2028-01-19T11:15',herzen:2050,text:'Seit Neujahr. Ich hab eine zweite Thermoskanne gekauft.'}
     ]}
   ]
 };

@@ -401,5 +401,11 @@ window.FM_SPIELTEXTE={
     unterzeile:'Das Hinspiel ging 1:2 verloren. Völkerding und Agathon sitzen auf der Bank.',
     texte:{'1.':'Elias stellt gleich nach dem Anpfiff auf Vorsichtig um.','6.':'Hansa soll wieder ausgewogen spielen.','25.':'Fleckstein sieht Gelb.','32.':'Bachmann sieht Gelb.','38.':'Hansa soll Fernschüsse vermeiden.','55.':'Völkerding kommt für Guttau in die Spitze. Otto rückt auf den rechten Flügel.','66.':'Bazzoli und Bohnert kommen für Dietze und Coelho.','69.':'Voet sieht Gelb.','71.':'Bazzoli legt auf, Völkerding trifft. Es ist sein erstes Pflichtspieltor für Hansa.','89.':'Agathon kommt mit 16 Jahren zu seinem ersten Einsatz in der 2. Bundesliga, Gürleyen löst Wallner ab.','90.+1':'Wieder legt Bazzoli auf, wieder trifft Völkerding.'},
     schluss:{titel:'Zwei Tore von der Bank',text:'Rostock hat 20 Punkte und liegt vier vor Cottbus. Am Dienstag geht es in Magdeburg weiter.'}
+  },
+  '2028-01-18':{
+    kopf:'Drei Tage nach Duisburg',
+    unterzeile:'Elias beginnt mit derselben Elf. Völkerding, Dajaku und Bazzoli sitzen auf der Bank.',
+    texte:{'30.':'Nadjombe sieht Gelb.','41.':'Jaeckel sieht Gelb.','Pause':'Dreifacher Wechsel: Bohnert, Dajaku und Völkerding kommen. Otto rückt auf den rechten Flügel.','47.':'Dajaku legt auf, Völkerding trifft zwei Minuten nach seiner Einwechslung.','59.':'Reitz sieht Gelb.','65.':'Müller sieht Gelb. Bazzoli kommt für Dirkner.','73.':'Iyoha legt auf, der eingewechselte Hara gleicht aus.','75.':'Kopacz kommt für Otto.','76.':'Pérez verwandelt den Elfmeter. Danach stellt Elias auf Vorsichtig um.'},
+    schluss:{titel:'Sechs Punkte in vier Tagen',text:'Rostock hat 23 Punkte und ist vorerst Elfter. Am Samstag kommt Köln ins Ostseestadion.'}
   }
 };

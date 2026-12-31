@@ -1284,6 +1284,19 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2028-01-18',erschienen:'Mittwoch, 19. Januar 2028',blatt:'Rostocker Hafenblatt',
+      titel:'Drei Wechsel zur Pause, drei Punkte in Magdeburg',
+      unterzeile:'Völkerding trifft zwei Minuten nach seiner Einwechslung, Dani Pérez verwandelt den Elfmeter zum 2:1',
+      text:[
+        'MAGDEBURG. Hansa Rostock hat auch das zweite Auswärtsspiel innerhalb von vier Tagen gewonnen. Am Dienstagabend siegte die Mannschaft von Elias van der Meer beim 1. FC Magdeburg 2:1. Dani Pérez schoss in der 76. Minute das entscheidende Tor per Elfmeter, drei Minuten nach dem Ausgleich.',
+        'Van der Meer begann mit derselben Elf wie am Samstag in Duisburg. Zur Pause stand es 0:0, und er wechselte gleich dreimal: Florian Bohnert, Leon Dajaku und Jakob Völkerding kamen für Mohannad Abu Taha, Andu Kelati und Julian Guttau. David Otto rückte wieder auf den rechten Flügel.',
+        'Zwei Minuten später führte Rostock. Dajaku legte auf, Völkerding traf. Für den Stürmer war es das dritte Tor im zweiten Ligaspiel für Hansa, beide Male kam er von der Bank. Er wurde zum Spieler des Spiels gewählt.',
+        'In der 73. Minute glich der eingewechselte Taichi Hara nach Vorlage von Emmanuel Iyoha aus. Kurz darauf bekam Hansa den Elfmeter, Pérez verwandelte. Danach stellte van der Meer auf eine vorsichtige Ausrichtung um. Eine Großchance hatte Magdeburg im ganzen Spiel nicht. Rostock brachte acht Schüsse aufs Tor, der Gastgeber drei.',
+        'Mit 23 Punkten ist Hansa vorerst Elfter. Auf Cottbus, das 1:3 in Darmstadt verlor, sind es jetzt sieben Punkte Vorsprung. Am Samstag um 13 Uhr spielt Rostock wieder zu Hause. Der 1. FC Köln kommt, ebenfalls mit 23 Punkten.'
+      ],
+      daten:'Tore: 0:1 Völkerding (47., Vorlage Dajaku), 1:1 Hara (73., Vorlage Iyoha), 1:2 Pérez (76., Elfmeter). Schüsse: Magdeburg 9 (3 aufs Tor), Rostock 13 (8). xG: 0,68 zu 1,48. Großchancen: 0 zu 1. Ballbesitz: Magdeburg 51 Prozent, Rostock 49 Prozent. Ecken: 1 zu 8. Gelb: Nadjombe (30.), Jaeckel (41.), Reitz (59.), Müller (65.) für Magdeburg.'
+    },
+    {
       datum:'2028-01-15',erschienen:'Montag, 17. Januar 2028',blatt:'Rostocker Hafenblatt',
       titel:'Völkerding trifft doppelt, Hansa siegt 3:0 in Duisburg',
       unterzeile:'Der Neue aus Lohne wird nach der Pause eingewechselt, Luca Bazzoli bereitet beide Tore vor',
@@ -2038,6 +2051,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2028-01-18',datumText:'18. Januar 2028',kategorie:'Spiel',
+      titel:'2:1 in Magdeburg: der dritte Auswärtssieg mit Hansa',
+      text:'Elias wechselt zur Pause dreimal, zwei Minuten später trifft Jakob Völkerding. Nach dem Ausgleich verwandelt Dani Pérez einen Elfmeter. Hansa ist vorerst Elfter.',
+      link:'spielberichte.html#presse-2028-01-18'
+    },
     {
       "datum": "2028-01-15",
       "datumText": "15. Januar 2028",
