@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "18. Januar 2028",
+ "stand": "25. Januar 2028",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",
@@ -22,9 +22,9 @@ window.FM_SPIELSTAND={
    "liga": "2. Bundesliga",
    "von": "25. November 2027",
    "bis": null,
-   "spiele": 6,
+   "spiele": 7,
    "siege": 4,
-   "remis": 1,
+   "remis": 2,
    "niederlagen": 1,
    "tore": 10,
    "gegentore": 4,
@@ -43,6 +43,14 @@ window.FM_SPIELSTAND={
   "liga": "2. Bundesliga",
   "saison": "2027/28",
   "ergebnisse": [
+   {
+    "datum": "22.01.2028",
+    "wettbewerb": "2. Bundesliga",
+    "heim": true,
+    "gegner": "FC Köln",
+    "ergebnis": "0:0",
+    "ausgang": "U"
+   },
    {
     "datum": "18.01.2028",
     "wettbewerb": "2. Bundesliga",
@@ -102,14 +110,6 @@ window.FM_SPIELSTAND={
   ],
   "naechste": [
    {
-    "datum": "22.01.2028",
-    "wettbewerb": "2. Bundesliga",
-    "heim": true,
-    "gegner": "FC Köln",
-    "ergebnis": null,
-    "ausgang": null
-   },
-   {
     "datum": "30.01.2028",
     "wettbewerb": "2. Bundesliga",
     "heim": false,
@@ -138,6 +138,14 @@ window.FM_SPIELSTAND={
     "wettbewerb": "2. Bundesliga",
     "heim": false,
     "gegner": "Osnabrück",
+    "ergebnis": null,
+    "ausgang": null
+   },
+   {
+    "datum": "25.02.2028",
+    "wettbewerb": "2. Bundesliga",
+    "heim": true,
+    "gegner": "Hertha BSC",
     "ergebnis": null,
     "ausgang": null
    }
@@ -360,7 +368,18 @@ window.FM_SPIELSTAND={
     "ergebnis": "2:1",
     "ausgang": "S",
     "spieltag": 19,
-    "platz": 11,
+    "platz": 14,
+    "vorher": false
+   },
+   {
+    "datum": "22.01.2028",
+    "wettbewerb": "2. Bundesliga",
+    "heim": true,
+    "gegner": "FC Köln",
+    "ergebnis": "0:0",
+    "ausgang": "U",
+    "spieltag": 20,
+    "platz": 12,
     "vorher": false
    }
   ],
@@ -368,199 +387,199 @@ window.FM_SPIELSTAND={
    [
     1,
     "Schalke 04",
-    18,
-    11,
-    6,
+    20,
+    12,
+    7,
     1,
-    "28:13",
-    39,
+    "32:14",
+    43,
     false
    ],
    [
     2,
+    "Gladbach",
+    20,
+    10,
+    6,
+    4,
+    "34:19",
+    36,
+    false
+   ],
+   [
+    3,
+    "Hertha BSC",
+    20,
+    11,
+    3,
+    6,
+    "31:22",
+    36,
+    false
+   ],
+   [
+    4,
     "Darmstadt 98",
-    19,
+    20,
     10,
     5,
-    4,
-    "27:18",
+    5,
+    "28:20",
     35,
     false
    ],
    [
-    3,
-    "Gladbach",
-    18,
-    9,
     5,
-    4,
-    "31:17",
-    32,
-    false
-   ],
-   [
-    4,
     "St. Pauli",
-    19,
+    20,
+    10,
+    5,
+    5,
+    "27:22",
+    35,
+    false
+   ],
+   [
+    6,
+    "Arminia Bielefeld",
+    20,
     9,
     5,
-    5,
-    "23:22",
+    6,
+    "26:25",
     32,
     false
    ],
    [
-    5,
-    "Hertha BSC",
-    18,
-    9,
-    3,
-    6,
-    "28:21",
-    30,
-    false
-   ],
-   [
-    6,
+    7,
     "Kaiserslautern",
-    18,
+    20,
     7,
     7,
-    4,
-    "25:19",
+    6,
+    "27:24",
     28,
     false
    ],
    [
-    7,
-    "Arminia Bielefeld",
-    18,
-    7,
-    5,
-    6,
-    "21:24",
-    26,
-    false
-   ],
-   [
     8,
-    "Heidenheim",
-    18,
-    6,
-    7,
-    5,
-    "21:19",
-    25,
+    "Duisburg",
+    20,
+    8,
+    4,
+    8,
+    "24:27",
+    28,
     false
    ],
    [
     9,
-    "Duisburg",
-    18,
+    "FC Köln",
+    20,
     7,
-    4,
+    6,
     7,
-    "21:22",
-    25,
+    "27:28",
+    27,
     false
    ],
    [
     10,
-    "Eintracht Braunschweig",
-    19,
-    5,
-    9,
-    5,
-    "24:23",
-    24,
+    "Heidenheim",
+    20,
+    6,
+    7,
+    7,
+    "22:22",
+    25,
     false
    ],
    [
     11,
-    "Hansa Rostock",
-    19,
+    "Osnabrück",
+    20,
     6,
-    5,
-    8,
-    "23:22",
-    23,
-    true
-   ],
-   [
-    12,
-    "1. FC Magdeburg",
-    19,
-    6,
-    5,
-    8,
-    "27:28",
-    23,
+    7,
+    7,
+    "21:25",
+    25,
     false
    ],
    [
-    13,
-    "FC Köln",
-    18,
+    12,
+    "Hansa Rostock",
+    20,
     6,
+    6,
+    8,
+    "23:22",
+    24,
+    true
+   ],
+   [
+    13,
+    "Eintracht Braunschweig",
+    20,
     5,
-    7,
-    "24:27",
-    23,
+    9,
+    6,
+    "25:25",
+    24,
     false
    ],
    [
     14,
-    "Karlsruhe",
-    19,
-    5,
-    7,
-    7,
-    "18:20",
-    22,
+    "1. FC Magdeburg",
+    20,
+    6,
+    6,
+    8,
+    "29:30",
+    24,
     false
    ],
    [
     15,
-    "Osnabrück",
-    18,
+    "Karlsruhe",
+    20,
     5,
     7,
-    6,
-    "19:23",
+    8,
+    "18:24",
     22,
     false
    ],
    [
     16,
     "Energie Cottbus",
-    19,
+    20,
     4,
     4,
-    11,
-    "21:34",
+    12,
+    "21:37",
     16,
     false
    ],
    [
     17,
-    "Wehen Wiesbaden",
-    19,
-    3,
+    "Dynamo Dresden",
+    20,
     4,
-    12,
-    "16:32",
+    3,
     13,
+    "23:36",
+    15,
     false
    ],
    [
     18,
-    "Dynamo Dresden",
-    18,
+    "Wehen Wiesbaden",
+    20,
     3,
-    3,
+    5,
     12,
-    "20:33",
-    12,
+    "18:34",
+    14,
     false
    ]
   ],
@@ -569,7 +588,7 @@ window.FM_SPIELSTAND={
     "Luca Unbehaun",
     "TW",
     26,
-    20,
+    21,
     0,
     0
    ],
@@ -585,7 +604,7 @@ window.FM_SPIELSTAND={
     "Mohannad Abu Taha",
     "LV, LAV",
     24,
-    18,
+    19,
     0,
     1
    ],
@@ -601,7 +620,7 @@ window.FM_SPIELSTAND={
     "Ahmet Gürleyen",
     "IV",
     28,
-    7,
+    8,
     0,
     0
    ],
@@ -633,7 +652,7 @@ window.FM_SPIELSTAND={
     "Luca Bazzoli",
     "IV, DM",
     27,
-    9,
+    10,
     0,
     2
    ],
@@ -641,15 +660,15 @@ window.FM_SPIELSTAND={
     "Lukas Wallner",
     "IV",
     24,
-    16,
+    17,
     0,
     0
    ],
    [
     "Diogo Coelho",
     "RV, RAV",
-    18,
-    15,
+    19,
+    16,
     2,
     0
    ],
@@ -657,7 +676,7 @@ window.FM_SPIELSTAND={
     "Florian Bohnert",
     "RV",
     30,
-    15,
+    16,
     0,
     0
    ],
@@ -678,34 +697,18 @@ window.FM_SPIELSTAND={
     0
    ],
    [
-    "Crystopher",
-    "DM, ZM",
-    29,
-    0,
-    0,
-    0
-   ],
-   [
     "Jonas Dirkner",
     "DM",
     25,
-    20,
+    21,
     0,
     2
-   ],
-   [
-    "Niklas Agathon",
-    "DM",
-    16,
-    1,
-    0,
-    0
    ],
    [
     "Benno Dietze",
     "ZM",
     24,
-    20,
+    21,
     1,
     2
    ],
@@ -713,7 +716,7 @@ window.FM_SPIELSTAND={
     "Dani Pérez",
     "ZM",
     22,
-    17,
+    18,
     3,
     3
    ],
@@ -721,7 +724,7 @@ window.FM_SPIELSTAND={
     "David Kopacz",
     "ZM, OM",
     28,
-    18,
+    19,
     1,
     1
    ],
@@ -737,7 +740,7 @@ window.FM_SPIELSTAND={
     "Andu Kelati",
     "LA, OM",
     25,
-    20,
+    21,
     2,
     1
    ],
@@ -745,7 +748,7 @@ window.FM_SPIELSTAND={
     "Julian Guttau",
     "LA, OM",
     28,
-    11,
+    12,
     1,
     0
    ],
@@ -761,7 +764,7 @@ window.FM_SPIELSTAND={
     "Leon Dajaku",
     "OM, RA",
     26,
-    2,
+    3,
     0,
     1
    ],
@@ -777,7 +780,7 @@ window.FM_SPIELSTAND={
     "David Otto",
     "RA, ST",
     28,
-    20,
+    21,
     7,
     1
    ],
@@ -806,14 +809,6 @@ window.FM_SPIELSTAND={
     0
    ],
    [
-    "Dorian Borowka",
-    "ST",
-    16,
-    0,
-    0,
-    0
-   ],
-   [
     "Emil Holten",
     "ST",
     31,
@@ -825,16 +820,8 @@ window.FM_SPIELSTAND={
     "Jakob Völkerding",
     "ST",
     20,
-    2,
     3,
-    0
-   ],
-   [
-    "Tim Krohn",
-    "ST",
-    22,
-    0,
-    0,
+    3,
     0
    ]
   ]

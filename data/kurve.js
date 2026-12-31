@@ -177,6 +177,25 @@ window.FM_KURVE={
       {id:'ac2',konto:'hansa',zeit:'2028-01-19T11:00',herzen:1180,text:'Am Samstag spielen wir zum ersten Mal in diesem Jahr im Ostseestadion. Um 13 Uhr kommt der 1. FC Köln.'},
       {id:'ac3',konto:'wiebke',antwort:'ac2',zeit:'2028-01-19T11:08',herzen:1690,text:'Zug ist gebucht, der Kuchen kommt diesmal persönlich mit. Heike, steht das mit Block 9 noch?'},
       {id:'ac4',konto:'heike',antwort:'ac2',zeit:'2028-01-19T11:15',herzen:2050,text:'Seit Neujahr. Ich hab eine zweite Thermoskanne gekauft.'}
+    ]},
+    {datum:'2028-01-22',titel:'Block 9 ist komplett',beitraege:[
+      {id:'ad1',konto:'heike',zeit:'2028-01-22T11:52',herzen:2140,text:'Wiebke ist da. Sie hat den Kuchen im Zug auf dem Schoß gehalten, die ganze Strecke. Ich hab ihr sofort Tee gegeben.'},
+      {id:'ad2',konto:'hansa',zeit:'2028-01-22T12:00',herzen:910,text:'Drei Neue in der Startelf gegen Köln: Gürleyen, Bazzoli und Dajaku beginnen. Unbehaun – Coelho, Gürleyen, Wallner, Abu Taha – Dirkner, Bazzoli, Pérez – Dajaku, Otto, Kelati.'},
+      {id:'ad3',konto:'mattes',zeit:'2028-01-22T12:41',herzen:1760,text:'Frieda hat ihr Schild dabei: „Völki, ich war Zähne putzen.“ Er wird es hoffentlich verstehen.'},
+      {id:'ad4',konto:'hansa',zeit:'2028-01-22T14:04',herzen:4380,text:'Weiter geht es, noch steht es 0:0. Jakob Völkerding kommt für Leon Dajaku. Es ist sein erster Einsatz im Ostseestadion.'},
+      {id:'ad5',konto:'wiebke',antwort:'ad4',zeit:'2028-01-22T14:06',herzen:2690,text:'Hier spielt Völki, und in Lohne haben sie gerade angepfiffen. Ich hab ein Auge auf dem Rasen und eins auf dem Handy.'},
+      {id:'ad6',konto:'ole',zeit:'2028-01-22T14:29',herzen:1120,text:'Die nächste Ecke. Ich glaub, wir dürfen die Fahne da vorne nach dem Spiel mit nach Hause nehmen.'},
+      {id:'ad7',konto:'hansa',zeit:'2028-01-22T14:54',herzen:3270,bild:['assets/bilder/presse/2028-01-22.webp','Ahmet Gürleyen im Hansa-Trikot, nachgestellt'],text:'Schluss, 0:0 gegen den 1. FC Köln. Elf Ecken, sechzehn Schüsse und hinten steht die Null.'},
+      {id:'ad8',konto:'kuddel',zeit:'2028-01-22T15:02',herzen:3940,best:true,text:'Früher hätten wir so ein Spiel in der 88. noch verloren. Die Frist war bis Köln. Ich hab den Zettel weggeschmissen.'},
+      {id:'ad9',konto:'ole',antwort:'ad8',zeit:'2028-01-22T15:05',herzen:2870,text:'Ich hab ein Foto von dem Zettel, Kuddel.'},
+      {id:'ad10',konto:'mattes',zeit:'2028-01-22T15:20',herzen:3310,best:true,text:'Frieda findet, dass 0:0 zu Hause auch zählt, weil Völki direkt vor uns eine Ecke lang gestanden hat. Das Schild kommt übers Bett.'},
+      {id:'ad12',konto:'wiebke',zeit:'2028-01-22T15:53',herzen:3480,text:'1:0! Lohne schlägt den HSV II und ist Dritter, einen Punkt hinter der Spitze. Ich hab so laut geschrien, dass der halbe Block 9 dachte, hier wäre noch was passiert.'},
+      {id:'ad13',konto:'heike',antwort:'ad12',zeit:'2028-01-22T15:56',herzen:2260,text:'Ich hab mitgejubelt. Ich wusste nicht, wofür, aber es war schön.'},
+      {id:'ad11',konto:'zahlenmatrose',zeit:'2028-01-22T16:10',herzen:1040,text:'16 zu 6 Schüsse, aber acht davon geblockt. 27 Flanken, drei kamen an. Köln hat fünf Mann hinten hingestellt, und wir haben den Ball meistens genau da reingespielt. 14 Punkte aus sieben Spielen seit dem Trainerwechsel.'}
+    ]},
+    {datum:'2028-01-24',titel:'Ein Blech bleibt da',beitraege:[
+      {id:'ae1',konto:'hafenblatt',zeit:'2028-01-24T07:00',herzen:418,text:'Elf Ecken, sechzehn Schüsse, ein Punkt. Der Bericht zum 0:0 gegen Köln.',link:['spielberichte.html#presse-2028-01-22','Zur Ausgabe']},
+      {id:'ae2',konto:'heike',zeit:'2028-01-24T09:12',herzen:1930,text:'Wiebkes Kuchenblech steht noch bei mir. Sie sagt, das ist Absicht, dann muss sie wiederkommen.'}
     ]}
   ]
 };

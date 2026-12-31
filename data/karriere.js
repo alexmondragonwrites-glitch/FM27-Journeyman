@@ -1284,6 +1284,19 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2028-01-22',erschienen:'Montag, 24. Januar 2028',blatt:'Rostocker Hafenblatt',
+      titel:'Elf Ecken, sechzehn Schüsse, ein Punkt',
+      unterzeile:'Hansa bestimmt das Spiel gegen den 1. FC Köln und kommt über ein 0:0 nicht hinaus',
+      text:[
+        'ROSTOCK. Hansa Rostock und der 1. FC Köln haben sich am Samstagmittag 0:0 getrennt. Im ersten Heimspiel des Jahres hatte die Mannschaft von Elias van der Meer 61 Prozent Ballbesitz und gab sechzehn Schüsse ab. Köln kam auf sechs Schüsse.',
+        'Vier Tage nach dem Sieg in Magdeburg veränderte van der Meer seine Startelf auf drei Positionen. Ahmet Gürleyen verteidigte für Florian Carstens, Luca Bazzoli begann im Mittelfeld für Benno Dietze, Leon Dajaku auf dem rechten Flügel für Julian Guttau.',
+        'Die Kölner standen mit fünf Mann in der letzten Reihe. Acht Rostocker Schüsse wurden geblockt, von 27 Flanken kamen drei an. Fünf Bälle gingen aufs Tor, Marvin Schwäbe hielt sie alle. Die meisten Versuche hatten Dani Pérez und Andu Kelati mit je vier. Einmal traf Hansa Aluminium, einmal Köln.',
+        'Zur Pause kam Jakob Völkerding zu seinem ersten Einsatz im Ostseestadion. In der 76. Minute stellte van der Meer offensiver um, das Tor fiel trotzdem nicht. Hinten ließ Rostock wenig zu. Gürleyen war der beste Mann seiner Mannschaft, Luca Unbehaun blieb zum vierten Mal im siebten Ligaspiel unter dem neuen Trainer ohne Gegentor.',
+        'Hansa hat 24 Punkte und ist vorerst Dreizehnter. Der Vorsprung auf Cottbus beträgt acht Punkte, Energie hat ein Spiel weniger. Am Sonntag, dem 30. Januar, spielt Rostock um 13.30 Uhr bei Arminia Bielefeld.'
+      ],
+      daten:'Tore: keine. Schüsse: Rostock 16 (5 aufs Tor), Köln 6 (2). xG: 0,88 zu 0,22. Großchancen: 0 zu 0. Ballbesitz: Rostock 61 Prozent, Köln 39 Prozent. Ecken: 11 zu 2. Gelb: Gürleyen (61.), Pérez (77.), Wallner (89.), Bohnert (90.+5) für Rostock, Sebulonsen (86.), Skhiri (90.+2) für Köln.'
+    },
+    {
       datum:'2028-01-18',erschienen:'Mittwoch, 19. Januar 2028',blatt:'Rostocker Hafenblatt',
       titel:'Drei Wechsel zur Pause, drei Punkte in Magdeburg',
       unterzeile:'Völkerding trifft zwei Minuten nach seiner Einwechslung, Dani Pérez verwandelt den Elfmeter zum 2:1',
@@ -2051,6 +2064,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2028-01-22',datumText:'22. Januar 2028',kategorie:'Spiel',
+      titel:'0:0 gegen Köln im ersten Heimspiel des Jahres',
+      text:'Hansa hat elf Ecken und sechzehn Schüsse, ein Tor fällt nicht. Jakob Völkerding spielt zum ersten Mal im Ostseestadion. Rostock ist vorerst Dreizehnter.',
+      link:'spielberichte.html#presse-2028-01-22'
+    },
     {
       datum:'2028-01-18',datumText:'18. Januar 2028',kategorie:'Spiel',
       titel:'2:1 in Magdeburg: der dritte Auswärtssieg mit Hansa',

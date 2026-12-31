@@ -407,5 +407,11 @@ window.FM_SPIELTEXTE={
     unterzeile:'Elias beginnt mit derselben Elf. Völkerding, Dajaku und Bazzoli sitzen auf der Bank.',
     texte:{'30.':'Nadjombe sieht Gelb.','41.':'Jaeckel sieht Gelb.','Pause':'Dreifacher Wechsel: Bohnert, Dajaku und Völkerding kommen. Otto rückt auf den rechten Flügel.','47.':'Dajaku legt auf, Völkerding trifft zwei Minuten nach seiner Einwechslung.','59.':'Reitz sieht Gelb.','65.':'Müller sieht Gelb. Bazzoli kommt für Dirkner.','73.':'Iyoha legt auf, der eingewechselte Hara gleicht aus.','75.':'Kopacz kommt für Otto.','76.':'Pérez verwandelt den Elfmeter. Danach stellt Elias auf Vorsichtig um.'},
     schluss:{titel:'Sechs Punkte in vier Tagen',text:'Rostock hat 23 Punkte und ist vorerst Elfter. Am Samstag kommt Köln ins Ostseestadion.'}
+  },
+  '2028-01-22':{
+    kopf:'Das erste Heimspiel des Jahres',
+    unterzeile:'Gürleyen, Bazzoli und Dajaku rücken in die Startelf. Köln verteidigt mit fünf Mann.',
+    texte:{'Pause':'Völkerding kommt für Dajaku und spielt zum ersten Mal im Ostseestadion. Otto rückt auf den rechten Flügel.','59.':'Dietze und Bohnert kommen für Dirkner und Coelho.','61.':'Gürleyen sieht Gelb.','62.':'Guttau kommt für Otto.','76.':'Elias stellt auf Kontrolliert um und spielt damit offensiver.','77.':'Pérez sieht Gelb.','79.':'Kopacz kommt für Bazzoli.','86.':'Sebulonsen sieht Gelb.','89.':'Wallner sieht Gelb.','90.':'Skhiri und Bohnert sehen in der Nachspielzeit Gelb.'},
+    schluss:{titel:'Ein Punkt gegen Köln',text:'Rostock hat 24 Punkte und ist vorerst Dreizehnter. Am 30. Januar geht es nach Bielefeld.'}
   }
 };
