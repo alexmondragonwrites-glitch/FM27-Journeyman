@@ -27,7 +27,7 @@ window.FM_ORTE={
     'Lehndorfer TSV':'Braunschweig','Braunschweig II':'Braunschweig','Bersenbrück':'Bersenbrück','VfV 06 Hildesheim':'Hildesheim','Verden':'Verden','Wilhelmshaven':'Wilhelmshaven','LSK Hansa':'Lüneburg',
     'VfL Oldenburg':'Oldenburg','VfB Oldenburg':'Oldenburg','Hemmingen':'Hemmingen','Vorsfelde':'Vorsfelde','SV Meppen II':'Meppen','Spelle-Venhaus':'Spelle','Germania Egestorf':'Egestorf',
     'Drochtersen II':'Drochtersen','Heeslingen':'Heeslingen','Schönberg 95':'Schönberg','Velbert 02':'Velbert','Hamburger SV II':'Hamburg','Phönix Lübeck':'Lübeck','Lübeck':'Lübeck','Kiel II':'Kiel','HSC Hannover':'Hannover','Hannover 96 II':'Hannover','Weiche':'Flensburg','Todesfelde':'Todesfelde','Norderstedt':'Norderstedt',
-    'Schalke 04':'Gelsenkirchen','Kaiserslautern':'Kaiserslautern','Darmstadt 98':'Darmstadt','Gladbach':'Mönchengladbach','Duisburg':'Duisburg','Hertha BSC':'Berlin','Arminia Bielefeld':'Bielefeld','Heidenheim':'Heidenheim','FC Köln':'Köln',
+    'Schalke 04':'Gelsenkirchen','Kaiserslautern':'Kaiserslautern','Darmstadt 98':'Darmstadt','Gladbach':'Mönchengladbach',"Borussia M'gladbach II":'Mönchengladbach','Duisburg':'Duisburg','Hertha BSC':'Berlin','Arminia Bielefeld':'Bielefeld','Heidenheim':'Heidenheim','FC Köln':'Köln',
     'Osnabrück':'Osnabrück','St. Pauli':'Hamburg','Karlsruhe':'Karlsruhe','1. FC Magdeburg':'Magdeburg','Eintracht Braunschweig':'Braunschweig','Energie Cottbus':'Cottbus','Wehen Wiesbaden':'Wiesbaden','Dynamo Dresden':'Dresden'
   },
   /* aus karte.json, schreibt buehne/karte.py */

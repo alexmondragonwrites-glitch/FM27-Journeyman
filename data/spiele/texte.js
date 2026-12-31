@@ -389,5 +389,17 @@ window.FM_SPIELTEXTE={
     unterzeile:'Lambourde fehlt verletzt. Guttau, Wallner und Kopacz rücken in die Startelf.',
     texte:{'2.':'Elias stellt auf Vorsichtig um.','9.':'Hansa kommt gut ins Spiel, Elias stellt wieder auf Ausgewogen.','34.':'Gyamfi sieht Gelb.','50.':'Hansa soll weniger aus der Ferne schießen.','53.':'Gürleyen und Dietze kommen für Carstens und Kopacz. Joly sieht Gelb.','64.':'Reichardt und Kiedl kommen für Guttau und Kelati. Abu Taha rückt auf den linken Flügel, Otto auf den rechten.','70.':'Elias stellt auf Vorsichtig um, Hansa verteidigt den Punkt.','75.':'Schramm sieht Gelb.','85.':'Bazzoli kommt für Wallner.'},
     schluss:{titel:'Zu null am Betzenberg',text:'Rostock hat 17 Punkte und geht als Fünfzehnter in die Winterpause. Cottbus und Wiesbaden liegen vier Punkte zurück.'}
+  },
+  '2028-01-08':{
+    kopf:'Eine Probe in Mönchengladbach',
+    unterzeile:'Testspiel in der Winterpause. Jakob Völkerding und Niklas Agathon stehen in der Startelf.',
+    texte:{'3.':'Elias stellt auf Kontrolliert um.','12.':'Bromfield sieht Gelb.','Pause':'Fünf Wechsel zur Halbzeit. Dirkner löst Agathon auf der Sechs ab.','46.':'Crystopher, zur Probe dabei, kommt für Pérez, Kopacz für Dietze.','90.':'Adozi sieht Gelb.'},
+    schluss:{titel:'Viele Ecken, kein Tor',text:'Hansa hat 14 Ecken und 69 Prozent Ballbesitz, das Tor schießt Gladbachs Zweite. Eine Woche später geht es in Duisburg um Punkte.'}
+  },
+  '2028-01-15':{
+    kopf:'Das erste Ligaspiel im neuen Jahr',
+    unterzeile:'Das Hinspiel ging 1:2 verloren. Völkerding und Agathon sitzen auf der Bank.',
+    texte:{'1.':'Elias stellt gleich nach dem Anpfiff auf Vorsichtig um.','6.':'Hansa soll wieder ausgewogen spielen.','25.':'Fleckstein sieht Gelb.','32.':'Bachmann sieht Gelb.','38.':'Hansa soll Fernschüsse vermeiden.','55.':'Völkerding kommt für Guttau in die Spitze. Otto rückt auf den rechten Flügel.','66.':'Bazzoli und Bohnert kommen für Dietze und Coelho.','69.':'Voet sieht Gelb.','71.':'Bazzoli legt auf, Völkerding trifft. Es ist sein erstes Pflichtspieltor für Hansa.','89.':'Agathon kommt mit 16 Jahren zu seinem ersten Einsatz in der 2. Bundesliga, Gürleyen löst Wallner ab.','90.+1':'Wieder legt Bazzoli auf, wieder trifft Völkerding.'},
+    schluss:{titel:'Zwei Tore von der Bank',text:'Rostock hat 20 Punkte und liegt vier vor Cottbus. Am Dienstag geht es in Magdeburg weiter.'}
   }
 };

@@ -135,6 +135,27 @@ window.FM_KURVE={
     ]},
     {datum:'2028-01-03',titel:'Nachlese',beitraege:[
       {id:'y1',konto:'hafenblatt',zeit:'2028-01-03T07:00',herzen:377,text:'Völkerding folgt van der Meer nach Rostock. Was Hansa für den Stürmer bezahlt und was er mitbringt.',link:['spielberichte.html#presse-2028-01-01','Zur Ausgabe']}
+    ]},
+    {datum:'2028-01-15',titel:'Völki in Duisburg',beitraege:[
+      {id:'z1',konto:'hansa',zeit:'2028-01-15T19:30',herzen:1080,text:'Es geht wieder los! Unsere Elf in Duisburg: Unbehaun – Coelho, Carstens, Wallner, Abu Taha – Dirkner, Pérez, Dietze – Guttau, Otto, Kelati. Jakob Völkerding und Niklas Agathon sitzen auf der Bank.'},
+      {id:'z2',konto:'wiebke',zeit:'2028-01-15T19:48',herzen:930,text:'Lohne–Duisburg sind gut zwei Stunden mit dem Auto. Ich stehe im Gästeblock und kenne keinen. Neben mir isst einer Frikadellen aus einer Brotdose.'},
+      {id:'z3',konto:'ole',antwort:'z2',zeit:'2028-01-15T19:51',herzen:1320,text:'Das bin ich. Willst du eine?'},
+      {id:'z4',konto:'hansa',zeit:'2028-01-15T20:38',herzen:3650,minute:'7.',stand:'0:1',text:'Elfmeter für Hansa, David Otto läuft an und trifft. Früher geht es kaum!'},
+      {id:'z5',konto:'heike',zeit:'2028-01-15T21:22',herzen:540,text:'Halbzeit, wir führen, der Tee ist noch heiß. So kann das Jahr bleiben.'},
+      {id:'z6',konto:'hansa',zeit:'2028-01-15T21:44',herzen:1890,text:'55. Minute: Jakob Völkerding kommt für Julian Guttau. Sein erstes Pflichtspiel für Hansa.'},
+      {id:'z7',konto:'hansa',zeit:'2028-01-15T22:01',herzen:8420,minute:'71.',stand:'0:2',text:'JAKOB VÖLKERDING! Luca Bazzoli legt auf, der Neue trifft. Eine Viertelstunde hat er dafür gebraucht.'},
+      {id:'z8',konto:'ole',antwort:'z7',zeit:'2028-01-15T22:03',herzen:2140,text:'Wiebke hat mir auf den Schal geweint und meine letzte Frikadelle zertreten. Alles verziehen.'},
+      {id:'z9',konto:'hansa',zeit:'2028-01-15T22:22',herzen:9760,minute:'90.+1',stand:'0:3',bild:['assets/bilder/presse/2028-01-15.webp','Nachgestellte Szene: Jakob Völkerding trifft zum 0:3'],text:'NOCH MAL VÖLKERDING! Wieder Bazzoli, wieder drin. 3:0 in Duisburg!'},
+      {id:'z10',konto:'kuddel',zeit:'2028-01-15T22:31',herzen:3980,best:true,text:'Ich hatte gefragt, ob er köpft. Ich ziehe die Frage zurück.'},
+      {id:'z11',konto:'wiebke',antwort:'z10',zeit:'2028-01-15T22:36',herzen:2870,text:'Flach, Kuddel. Hab ich doch gesagt.'},
+      {id:'z12',konto:'mattes',zeit:'2028-01-15T22:40',herzen:2650,best:true,text:'Frieda durfte ausnahmsweise bis zum Ende aufbleiben. Als der Agathon reinkam, hat sie gerechnet: Der ist nur sieben Jahre älter als sie. Sie will morgen mit dem Training anfangen.'},
+      {id:'z13',konto:'zahlenmatrose',zeit:'2028-01-15T22:58',herzen:1210,text:'Sechs Schüsse, drei aufs Tor, drei Tore. Zehn Punkte aus fünf Spielen unter van der Meer, vorher waren es zehn aus dreizehn. In der Spalte Völkerding, 2. Liga, steht jetzt eine Zwei.'}
+    ]},
+    {datum:'2028-01-17',titel:'Zwischen zwei Auswärtsspielen',beitraege:[
+      {id:'za1',konto:'hafenblatt',zeit:'2028-01-17T07:00',herzen:512,text:'Völkerding trifft doppelt, Bazzoli legt zweimal auf. Der Bericht zum 3:0 in Duisburg.',link:['spielberichte.html#presse-2028-01-15','Zur Ausgabe']},
+      {id:'za2',konto:'heike',zeit:'2028-01-17T09:15',herzen:1040,text:'Kann bitte mal einer was über Luca Bazzoli schreiben? Kommt rein, legt zwei Tore auf, fertig. So möchte ich auch mal einkaufen gehen.'},
+      {id:'za3',konto:'hansa',zeit:'2028-01-17T11:00',herzen:760,text:'Viel Pause gibt es nicht: Morgen um 18:30 Uhr spielen wir beim 1. FC Magdeburg.'},
+      {id:'za4',konto:'kuddel',antwort:'za3',zeit:'2028-01-17T11:12',herzen:1330,text:'Dienstagabend, Januar, Magdeburg. Ich hol die langen Unterhosen raus. Vertrauen verlängert um drei Tage.'}
     ]}
   ]
 };

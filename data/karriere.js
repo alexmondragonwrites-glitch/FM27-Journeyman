@@ -1259,6 +1259,19 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2028-01-15',erschienen:'Montag, 17. Januar 2028',blatt:'Rostocker Hafenblatt',
+      titel:'Völkerding trifft doppelt, Hansa siegt 3:0 in Duisburg',
+      unterzeile:'Der Neue aus Lohne wird nach der Pause eingewechselt, Luca Bazzoli bereitet beide Tore vor',
+      text:[
+        'DUISBURG. Hansa Rostock ist mit einem 3:0 beim MSV Duisburg ins neue Jahr gestartet. Jakob Völkerding, seit Neujahr im Verein, kam in der 55. Minute zu seinem ersten Pflichtspiel für Hansa und traf zweimal. Das erste Tor hatte David Otto per Elfmeter erzielt.',
+        'Rostock brauchte sieben Minuten bis zur Führung. Danach ließ Trainer Elias van der Meer vorsichtig spielen. Die Mannschaft behielt trotzdem den Ball, 61 Prozent waren es am Ende. Duisburg kam auf neun Schüsse und neun Ecken, eine Großchance war nicht dabei.',
+        'Mit Völkerding rückte Otto nach der Pause auf den rechten Flügel, Julian Guttau ging vom Feld. In der 66. Minute kamen Luca Bazzoli und Florian Bohnert für Benno Dietze und Diogo Coelho. Fünf Minuten später legte Bazzoli auf, und Völkerding schoss das 2:0. In der ersten Minute der Nachspielzeit bereitete Bazzoli auch das 3:0 durch Völkerding vor.',
+        'Bazzoli spielte nur die letzten 25 Minuten und wurde zum Spieler des Spiels gewählt. In der 89. Minute wechselte van der Meer Niklas Agathon ein. Der Mittelfeldspieler aus dem eigenen Nachwuchs ist 16 Jahre alt, es war sein erster Einsatz in der 2. Bundesliga.',
+        'Das Hinspiel im August hatte Hansa zu Hause 1:2 verloren. Mit 20 Punkten bleibt Rostock auf Platz 15, der Vorsprung auf Cottbus beträgt vier Punkte. Schon am Dienstag um 18.30 Uhr spielt Hansa beim 1. FC Magdeburg, am Samstag kommt der 1. FC Köln ins Ostseestadion.'
+      ],
+      daten:'Tore: 0:1 Otto (7., Elfmeter), 0:2 Völkerding (71., Vorlage Bazzoli), 0:3 Völkerding (90.+1, Vorlage Bazzoli). Schüsse: Duisburg 9 (3 aufs Tor), Rostock 6 (3). xG: 0,49 zu 2,42. Großchancen: 0 zu 3. Ballbesitz: Duisburg 39 Prozent, Rostock 61 Prozent. Ecken: 9 zu 2. Gelb: Fleckstein (25.), Bachmann (32.), Voet (69.) für Duisburg.'
+    },
+    {
       datum:'2028-01-01',erschienen:'Montag, 3. Januar 2028',blatt:'Rostocker Hafenblatt',
       titel:'Hansa holt Jakob Völkerding aus Lohne',
       unterzeile:'Der 20-jährige Stürmer folgt seinem früheren Trainer und unterschreibt bis 2030',
@@ -2000,6 +2013,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2028-01-15',datumText:'15. Januar 2028',kategorie:'Spiel',
+      titel:'3:0 in Duisburg: zwei Tore von Jakob Völkerding',
+      text:'Im ersten Pflichtspiel für Hansa kommt er von der Bank und trifft zweimal, Luca Bazzoli legt beide Male auf. Niklas Agathon spielt mit 16 zum ersten Mal in der 2. Bundesliga.',
+      link:'spielberichte.html#presse-2028-01-15'
+    },
     {
       "datum": "2028-01-05",
       "datumText": "5. Januar 2028",
