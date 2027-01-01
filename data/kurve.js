@@ -247,6 +247,24 @@ window.FM_KURVE={
     {datum:'2028-02-07',titel:'Noch vier Tage bis Cottbus',beitraege:[
       {id:'al1',konto:'hafenblatt',zeit:'2028-02-07T07:00',herzen:392,text:'Darmstadt reicht ein Tor. Der Bericht zum 0:1 am Samstag.',link:['spielberichte.html#presse-2028-02-05','Zur Ausgabe']},
       {id:'al2',konto:'kuddel',zeit:'2028-02-07T08:10',herzen:1690,text:'Abu Taha gesperrt, und Freitag kommt Cottbus. Ich hab meiner Frau gesagt, ich bin ab Mittwoch nicht mehr ansprechbar. Sie hat gefragt, woran sie den Unterschied merkt.'}
+    ]},
+    {datum:'2028-02-11',titel:'Flutlicht gegen Cottbus',beitraege:[
+      {id:'am1',konto:'heike',zeit:'2028-02-11T16:40',herzen:1560,text:'Zwei Thermoskannen heute, und eine Mütze in Blau-Weiß. Die gebe ich nachher am Spielereingang für den Raschl ab.'},
+      {id:'am2',konto:'hansa',zeit:'2028-02-11T17:30',herzen:3980,text:'Jakob Völkerding beginnt! Unsere Elf gegen Cottbus: Unbehaun – Coelho, Gürleyen, Carstens, Wallner – Dirkner, Raschl, Pérez – Otto, Völkerding, Kelati. Anstoß ist um 18:30 Uhr.'},
+      {id:'am3',konto:'wiebke',antwort:'am2',zeit:'2028-02-11T17:33',herzen:3240,text:'VÖLKI VON ANFANG AN! Und Lohne spielt heute auch noch, ab halb acht in Drochtersen. Ich hab Laptop, Tablet und Handy aufgebaut.'},
+      {id:'am4',konto:'hansa',zeit:'2028-02-11T18:39',herzen:7150,minute:'9.',stand:'1:0',bild:['assets/bilder/presse/2028-02-11.webp','Nachgestellte Szene: Florian Carstens trifft zum 1:0'],text:'Florian Carstens! Tobias Raschl legt auf, und wir führen früh.'},
+      {id:'am5',konto:'kuddel',antwort:'am4',zeit:'2028-02-11T18:42',herzen:3410,text:'Der Neue bereitet vor. Ich wollte den ja immer.'},
+      {id:'am6',konto:'ole',antwort:'am4',zeit:'2028-02-11T18:43',herzen:3260,text:'Du wolltest in den Garten, Kuddel.'},
+      {id:'am7',konto:'hansa',zeit:'2028-02-11T20:16',herzen:2740,text:'Niklas Agathon kommt für Jonas Dirkner. Unser 16-Jähriger darf bei den letzten Minuten mithelfen.'},
+      {id:'am8',konto:'kuddel',zeit:'2028-02-11T20:22',herzen:2890,text:'Cottbus schießt jetzt aus allen Lagen. Ich stehe seit zehn Minuten hinter dem Sofa. Meine Frau sitzt davor und sagt mir, was passiert.'},
+      {id:'am9',konto:'hansa',zeit:'2028-02-11T20:27',herzen:9120,text:'Heimsieg! 1:0 gegen Energie Cottbus, drei ganz wichtige Punkte. Danke für diesen Abend, Ostseestadion.'},
+      {id:'am10',konto:'kuddel',antwort:'am9',zeit:'2028-02-11T20:31',herzen:4620,best:true,text:'Bin wieder vorne. 13 Punkte Abstand nach unten. Ich suche jetzt was Neues, worüber ich mir Sorgen machen kann.'},
+      {id:'am11',konto:'mattes',zeit:'2028-02-11T20:48',herzen:3770,best:true,text:'Frieda ist auf meiner Schulter eingeschlafen, kurz nachdem Agathon reinkam. Vorher hat sie noch gesagt, ich soll ihn grüßen, falls er sich umdreht.'},
+      {id:'am12',konto:'zahlenmatrose',zeit:'2028-02-11T21:15',herzen:1630,text:'Carstens’ Schuss stand bei 0,02 xG. Von fünfzig solchen geht einer rein, und wir hatten ihn nach neun Minuten. Dazu kamen sechs von 24 Flanken an, das ist für uns ein Festtag. 20 Punkte aus zehn Spielen unter van der Meer.'}
+    ]},
+    {datum:'2028-02-12',titel:'Der Morgen danach',beitraege:[
+      {id:'an1',konto:'hafenblatt',zeit:'2028-02-12T07:00',herzen:644,text:'Carstens trifft nach neun Minuten. Der Bericht zum 1:0 gegen Cottbus.',link:['spielberichte.html#presse-2028-02-11','Zur Ausgabe']},
+      {id:'an2',konto:'heike',zeit:'2028-02-12T09:05',herzen:2140,text:'Die Mütze hat der Ordner angenommen. Er hat versprochen, dass er sie weitergibt. Ich hab ihm vorsichtshalber auch ein Stück Kuchen gegeben.'}
     ]}
   ]
 };

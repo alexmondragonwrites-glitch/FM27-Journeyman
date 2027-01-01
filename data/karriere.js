@@ -1318,6 +1318,19 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2028-02-11',erschienen:'Samstag, 12. Februar 2028',blatt:'Rostocker Hafenblatt',
+      titel:'Carstens trifft nach neun Minuten',
+      unterzeile:'Hansa schlägt Energie Cottbus 1:0 und hat jetzt 13 Punkte Vorsprung auf Platz 16',
+      text:[
+        'ROSTOCK. Hansa Rostock hat am Freitagabend im Ostseestadion gegen Energie Cottbus 1:0 gewonnen. Innenverteidiger Florian Carstens schoss in der 9. Minute das einzige Tor. Tobias Raschl bereitete es in seinem zweiten Spiel für Hansa vor.',
+        'Elias van der Meer hatte seine Mannschaft auf zwei Positionen verändert. Für den gesperrten Mohannad Abu Taha verteidigte Lukas Wallner links, Ahmet Gürleyen rückte in die Innenverteidigung. Jakob Völkerding stand zum ersten Mal in der 2. Bundesliga in der Startelf. Er begann in der Spitze, David Otto auf dem rechten Flügel.',
+        'Nach der Führung hatte Rostock lange mehr vom Spiel und kam auf 62 Prozent Ballbesitz. Zweimal traf die Mannschaft Pfosten oder Latte. Völkerding gab fünf Schüsse ab, so viele wie kein anderer Rostocker. In der 55. Minute nahm van der Meer die verwarnten Carstens und Wallner vom Platz, Franz Pfanne und Florian Bohnert kamen.',
+        'In der Schlussphase drängte Cottbus auf den Ausgleich. Torwart Luca Unbehaun hielt die Führung fest, beide Mannschaften hatten am Ende 15 Schüsse und sechs davon aufs Tor. In der 83. Minute wechselte van der Meer den 16-jährigen Niklas Agathon ein, für ihn war es der zweite Einsatz in der 2. Bundesliga. Carstens wurde zum Spieler des Spiels gewählt.',
+        'Mit 30 Punkten ist Hansa vorerst Neunter. Auf Platz 16 steht Dynamo Dresden mit 17 Punkten und einem Spiel weniger, Cottbus ist mit 16 Punkten Siebzehnter. Am Samstag, dem 19. Februar, spielt Rostock um 13 Uhr beim VfL Osnabrück. Bohnert fehlt dann wegen einer Gelbsperre.'
+      ],
+      daten:'Tor: 1:0 Carstens (9., Vorlage Raschl). Schüsse: Rostock 15 (6 aufs Tor), Cottbus 15 (6). xG: 1,07 zu 1,19. Großchancen: 2 zu 1. Ballbesitz: Rostock 62 Prozent, Cottbus 38 Prozent. Ecken: 8 zu 8. Gelb: Carstens (3.), Wallner (34.), Coelho (39.), Gürleyen (76.), Bohnert (82.), Völkerding (85.) für Rostock, Manu (2.), Plath (55.), Ogbemudia (90.) für Cottbus.'
+    },
+    {
       datum:'2028-02-05',erschienen:'Montag, 7. Februar 2028',blatt:'Rostocker Hafenblatt',
       titel:'Darmstadt reicht ein Tor',
       unterzeile:'Hansa verliert 0:1 beim Tabellenvierten, Tobias Raschl beginnt im ersten Spiel nach seinem Wechsel',
@@ -2137,6 +2150,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2028-02-11',datumText:'11. Februar 2028',kategorie:'Spiel',
+      titel:'1:0 gegen Cottbus, Florian Carstens trifft früh',
+      text:'Tobias Raschl bereitet das Tor in der 9. Minute vor. Jakob Völkerding beginnt zum ersten Mal in der 2. Bundesliga, und Hansa hat 30 Punkte.',
+      link:'spielberichte.html#presse-2028-02-11'
+    },
     {
       datum:'2028-02-05',datumText:'5. Februar 2028',kategorie:'Spiel',
       titel:'0:1 in Darmstadt, Tobias Raschl gleich in der Startelf',

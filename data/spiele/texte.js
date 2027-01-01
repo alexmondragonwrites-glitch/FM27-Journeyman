@@ -425,5 +425,11 @@ window.FM_SPIELTEXTE={
     unterzeile:'Tobias Raschl steht vier Tage nach seinem Wechsel in der Startelf. Sonst bleibt die Mannschaft aus Bielefeld zusammen.',
     texte:{'2.':'Elias stellt auf Vorsichtig um.','10.':'Hansa soll jetzt seltener aus der Ferne schießen.','13.':'Elias stellt auf Ausgewogen um.','20.':'Hansa spielt wieder vorsichtiger.','34.':'Hawighorst sieht Gelb.','Pause':'Völkerding kommt für Lambourde und spielt in der Spitze.','48.':'Abu Taha sieht Gelb und fehlt damit gegen Cottbus. Elias stellt auf Ausgewogen um.','54.':'Richter sieht Gelb.','57.':'Dietze und Guttau kommen für Raschl und Kelati.','59.':'Nürnberger sieht Gelb.','62.':'Weißhaupt legt auf, Wilson trifft für Darmstadt.','63.':'Nach dem Rückstand spielt Hansa offensiver.','70.':'Bazzoli und Dajaku kommen für Dirkner und Otto.','75.':'Elias stellt auf Ausgewogen um.','80.':'Sickinger sieht Gelb.','85.':'Für die letzten Minuten geht Hansa noch einmal mehr nach vorn.','90.':'Lührs sieht Gelb.'},
     schluss:{titel:'Elfter mit 27 Punkten',text:'Zum Tabellensechzehnten sind es zehn Punkte. Am Freitag kommt Energie Cottbus ins Ostseestadion.'}
+  },
+  '2028-02-11':{
+    kopf:'Freitagabend im Ostseestadion',
+    unterzeile:'Jakob Völkerding steht zum ersten Mal in der 2. Bundesliga in der Startelf. Wallner verteidigt links für den gesperrten Abu Taha.',
+    texte:{'2.':'Manu sieht Gelb.','3.':'Carstens sieht Gelb.','9.':'Raschl legt auf, Carstens trifft zum 1:0.','34.':'Wallner sieht Gelb.','39.':'Coelho sieht Gelb.','55.':'Plath sieht Gelb. Elias nimmt die verwarnten Carstens und Wallner vom Platz, Pfanne und Bohnert kommen.','61.':'Dajaku und Bazzoli kommen für Otto und Raschl.','76.':'Gürleyen sieht Gelb.','82.':'Bohnert sieht Gelb und fehlt damit in Osnabrück.','83.':'Der 16-jährige Niklas Agathon kommt für Dirkner.','85.':'Völkerding sieht Gelb.','90.':'Ogbemudia sieht Gelb.'},
+    schluss:{titel:'30 Punkte, vorerst Neunter',text:'Auf Platz 16 sind es 13 Punkte Vorsprung. Am 19. Februar geht es nach Osnabrück.'}
   }
 };
