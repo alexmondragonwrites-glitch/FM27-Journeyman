@@ -1,6 +1,6 @@
 /* Vom FM27-Monitor geschrieben (monitor/auswertung.py). Nicht von Hand ändern, eigene Angaben gehören in karriere.js. */
 window.FM_SPIELSTAND={
- "stand": "11. Februar 2028",
+ "stand": "12. Februar 2028",
  "stationen": [
   {
    "verein": "TuS Blau-Weiß Lohne",

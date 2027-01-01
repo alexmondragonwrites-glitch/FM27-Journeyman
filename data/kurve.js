@@ -260,7 +260,9 @@ window.FM_KURVE={
       {id:'am9',konto:'hansa',zeit:'2028-02-11T20:27',herzen:9120,text:'Heimsieg! 1:0 gegen Energie Cottbus, drei ganz wichtige Punkte. Danke für diesen Abend, Ostseestadion.'},
       {id:'am10',konto:'kuddel',antwort:'am9',zeit:'2028-02-11T20:31',herzen:4620,best:true,text:'Bin wieder vorne. 13 Punkte Abstand nach unten. Ich suche jetzt was Neues, worüber ich mir Sorgen machen kann.'},
       {id:'am11',konto:'mattes',zeit:'2028-02-11T20:48',herzen:3770,best:true,text:'Frieda ist auf meiner Schulter eingeschlafen, kurz nachdem Agathon reinkam. Vorher hat sie noch gesagt, ich soll ihn grüßen, falls er sich umdreht.'},
-      {id:'am12',konto:'zahlenmatrose',zeit:'2028-02-11T21:15',herzen:1630,text:'Carstens’ Schuss stand bei 0,02 xG. Von fünfzig solchen geht einer rein, und wir hatten ihn nach neun Minuten. Dazu kamen sechs von 24 Flanken an, das ist für uns ein Festtag. 20 Punkte aus zehn Spielen unter van der Meer.'}
+      {id:'am12',konto:'zahlenmatrose',zeit:'2028-02-11T21:15',herzen:1630,text:'Carstens’ Schuss stand bei 0,02 xG. Von fünfzig solchen geht einer rein, und wir hatten ihn nach neun Minuten. Dazu kamen sechs von 24 Flanken an, das ist für uns ein Festtag. 20 Punkte aus zehn Spielen unter van der Meer.'},
+      {id:'am13',konto:'wiebke',zeit:'2028-02-11T21:26',herzen:2380,text:'0:2 in Drochtersen, die dritte Niederlage nacheinander. Lohne ist jetzt Sechster. Ich lasse nur das Tablet an, da läuft noch mal die Aufstellung mit Völki.'},
+      {id:'am14',konto:'heike',antwort:'am13',zeit:'2028-02-11T21:34',herzen:1940,text:'Wiebke, komm zum nächsten Heimspiel hoch. Das Blech steht bereit, und neben mir ist Platz.'}
     ]},
     {datum:'2028-02-12',titel:'Der Morgen danach',beitraege:[
       {id:'an1',konto:'hafenblatt',zeit:'2028-02-12T07:00',herzen:644,text:'Carstens trifft nach neun Minuten. Der Bericht zum 1:0 gegen Cottbus.',link:['spielberichte.html#presse-2028-02-11','Zur Ausgabe']},
