@@ -72,7 +72,7 @@ window.FM_KARRIERE={
     {name:'Nationale C-Lizenz',erworben:'vor dem Spielstart',hinweis:'Den Lehrgang zur nationalen B-Lizenz hat Lohnes Vorstand am 1. September 2026 genehmigt.'},
     {name:'Nationale B-Lizenz',erworben:'1. Januar 2027',hinweis:'Den Lehrgang zur nationalen A-Lizenz hat Elias am 2. Januar 2027 mit Zustimmung des Vorstands begonnen.'},
     {name:'Nationale A-Lizenz',erworben:'1. Mai 2027',hinweis:'Anfang Mai 2027 begann Elias mit Zustimmung des Vorstands den Lehrgang zur internationalen C-Lizenz.'},
-    {name:'Internationale C-Lizenz',erworben:'29. August 2027',hinweis:'Kurz darauf hat der Vorstand den Lehrgang zur internationalen B-Lizenz genehmigt.'}
+    {name:'Internationale C-Lizenz',erworben:'29. August 2027',hinweis:'Kurz darauf hat Lohnes Vorstand den Lehrgang zur internationalen B-Lizenz genehmigt. In Rostock lernt Elias weiter dafür.'}
   ],
 
   // Trophäenschrank (trophaeen.html). fach = Bild in assets/bilder/vitrine, gerechnet mit buehne/vitrine.py. Die leeren Fächer kommen aus traeume.
@@ -1318,6 +1318,19 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2028-02-05',erschienen:'Montag, 7. Februar 2028',blatt:'Rostocker Hafenblatt',
+      titel:'Darmstadt reicht ein Tor',
+      unterzeile:'Hansa verliert 0:1 beim Tabellenvierten, Tobias Raschl beginnt im ersten Spiel nach seinem Wechsel',
+      text:[
+        'DARMSTADT. Hansa Rostock hat am Samstag beim Tabellenvierten Darmstadt 98 mit 0:1 verloren. Rory Wilson schoss in der 62. Minute das einzige Tor. Zuvor hatte Rostock dreimal nacheinander auswärts gewonnen.',
+        'Elias van der Meer änderte seine Startelf gegenüber dem 3:1 in Bielefeld auf einer Position. Tobias Raschl, erst am Dienstag aus Dresden gekommen, spielte für Benno Dietze im Mittelfeld. Die erste Halbzeit war ausgeglichen. Zur Pause kam Jakob Völkerding für Mathis Lambourde.',
+        'In der 57. Minute wechselte van der Meer doppelt, Dietze und Julian Guttau ersetzten Raschl und Andu Kelati. Fünf Minuten später bereitete Noah Weißhaupt das 1:0 vor. Es war die einzige Großchance der Partie. Weißhaupt wurde zum Spieler des Spiels gewählt.',
+        'Nach dem Rückstand spielte Rostock offensiver, in der 70. Minute kamen auch Luca Bazzoli und Leon Dajaku. Die Mannschaft brachte sieben ihrer elf Schüsse aufs Tor, genauso viele wie Darmstadt. Von 15 Flanken kam eine an. Bester Rostocker war Innenverteidiger Florian Carstens.',
+        'Hansa bleibt mit 27 Punkten Elfter und hat zehn Punkte Vorsprung auf Dynamo Dresden auf Platz 16. Am Freitag kommt um 18:30 Uhr Energie Cottbus ins Ostseestadion, der Tabellensiebzehnte hat 16 Punkte. Mohannad Abu Taha ist nach seiner Gelben Karte aus Darmstadt für dieses Spiel gesperrt.'
+      ],
+      daten:'Tor: 1:0 Wilson (62., Vorlage Weißhaupt). Schüsse: Darmstadt 13 (7 aufs Tor), Rostock 11 (7). xG: 1,55 zu 1,00. Großchancen: 1 zu 0. Ballbesitz: Darmstadt 52 Prozent, Rostock 48 Prozent. Ecken: 11 zu 5. Gelb: Hawighorst (34.), Richter (54.), Nürnberger (59.), Sickinger (80.), Lührs (90.+5) für Darmstadt, Abu Taha (48.) für Rostock.'
+    },
+    {
       datum:'2028-02-01',erschienen:'Mittwoch, 2. Februar 2028',blatt:'Rostocker Hafenblatt',
       titel:'Hansa holt Tobias Raschl kurz vor Transferschluss',
       unterzeile:'Der Mittelfeldspieler kommt aus Dresden und unterschreibt bis 2031',
@@ -2124,6 +2137,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2028-02-05',datumText:'5. Februar 2028',kategorie:'Spiel',
+      titel:'0:1 in Darmstadt, Tobias Raschl gleich in der Startelf',
+      text:'Rory Wilson trifft nach gut einer Stunde für den Tabellenvierten. Hansa bleibt Elfter und empfängt am Freitag Energie Cottbus.',
+      link:'spielberichte.html#presse-2028-02-05'
+    },
     {
       "datum": "2028-02-01",
       "datumText": "1. Februar 2028",

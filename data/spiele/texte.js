@@ -419,5 +419,11 @@ window.FM_SPIELTEXTE={
     unterzeile:'Carstens, Dietze und Lambourde rücken in die Startelf. Otto beginnt in der Spitze.',
     texte:{'1.':'Elias lässt seine Mannschaft vorsichtig beginnen.','6.':'Abu Taha sieht Gelb.','16.':'Elias stellt auf Ausgewogen um.','19.':'Otto legt auf, Dietze trifft.','20.':'Mit der Führung spielt Hansa wieder vorsichtiger.','27.':'Dirkner sieht Gelb.','30.':'Dirkner legt auf, Otto erhöht auf 2:0.','37.':'Momuluh sieht Gelb.','44.':'Wallner sieht Gelb.','Pause':'Gürleyen kommt für Wallner, Völkerding für Lambourde. Otto rückt auf den rechten Flügel.','58.':'Kunze sieht Gelb.','64.':'Bazzoli und Bohnert kommen für Dirkner und Abu Taha.','76.':'Otto bereitet auch das dritte Tor vor. Bazzoli trifft zwölf Minuten nach seiner Einwechslung.','81.':'Jensen sieht Gelb. Guttau kommt für Kelati.','87.':'Felix sieht Gelb.','90.':'Hermes verkürzt für Bielefeld.'},
     schluss:{titel:'Der dritte Auswärtssieg nacheinander',text:'Rostock hat 27 Punkte und ist Elfter. Am Samstag geht es nach Darmstadt.'}
+  },
+  '2028-02-05':{
+    kopf:'Beim Tabellenvierten',
+    unterzeile:'Tobias Raschl steht vier Tage nach seinem Wechsel in der Startelf. Sonst bleibt die Mannschaft aus Bielefeld zusammen.',
+    texte:{'2.':'Elias stellt auf Vorsichtig um.','10.':'Hansa soll jetzt seltener aus der Ferne schießen.','13.':'Elias stellt auf Ausgewogen um.','20.':'Hansa spielt wieder vorsichtiger.','34.':'Hawighorst sieht Gelb.','Pause':'Völkerding kommt für Lambourde und spielt in der Spitze.','48.':'Abu Taha sieht Gelb und fehlt damit gegen Cottbus. Elias stellt auf Ausgewogen um.','54.':'Richter sieht Gelb.','57.':'Dietze und Guttau kommen für Raschl und Kelati.','59.':'Nürnberger sieht Gelb.','62.':'Weißhaupt legt auf, Wilson trifft für Darmstadt.','63.':'Nach dem Rückstand spielt Hansa offensiver.','70.':'Bazzoli und Dajaku kommen für Dirkner und Otto.','75.':'Elias stellt auf Ausgewogen um.','80.':'Sickinger sieht Gelb.','85.':'Für die letzten Minuten geht Hansa noch einmal mehr nach vorn.','90.':'Lührs sieht Gelb.'},
+    schluss:{titel:'Elfter mit 27 Punkten',text:'Zum Tabellensechzehnten sind es zehn Punkte. Am Freitag kommt Energie Cottbus ins Ostseestadion.'}
   }
 };

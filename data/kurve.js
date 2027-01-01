@@ -229,6 +229,24 @@ window.FM_KURVE={
     ]},
     {datum:'2028-02-02',titel:'Ein Neuer im Training',beitraege:[
       {id:'aj1',konto:'hafenblatt',zeit:'2028-02-02T07:00',herzen:463,text:'Hansa holt Tobias Raschl kurz vor Transferschluss. Was er kostet und was er mitbringt.',link:['spielberichte.html#presse-2028-02-01','Zur Ausgabe']}
+    ]},
+    {datum:'2028-02-05',titel:'Windig in Darmstadt',beitraege:[
+      {id:'ak1',konto:'ole',zeit:'2028-02-05T10:52',herzen:1340,text:'Darmstadt. Es zieht so sehr, dass ich mich fast wie zu Hause fühle.'},
+      {id:'ak2',konto:'hansa',zeit:'2028-02-05T12:00',herzen:1620,text:'Tobias Raschl beginnt! So spielen wir in Darmstadt: Unbehaun – Coelho, Carstens, Wallner, Abu Taha – Dirkner, Raschl, Pérez – Lambourde, Otto, Kelati. Anstoß ist um 13 Uhr.'},
+      {id:'ak3',konto:'heike',antwort:'ak2',zeit:'2028-02-05T12:06',herzen:1410,text:'Dienstag unterschrieben, Samstag in der Startelf. Hat ihm inzwischen jemand eine Mütze besorgt?'},
+      {id:'ak4',konto:'hansa',zeit:'2028-02-05T14:19',herzen:190,minute:'62.',stand:'1:0',text:'Rory Wilson bringt Darmstadt in Führung.'},
+      {id:'ak5',konto:'kuddel',zeit:'2028-02-05T14:21',herzen:2240,text:'Da nimmt er den Neuen runter, und fünf Minuten später klingelt es. Den Wechsel hätte ich nicht gemacht.'},
+      {id:'ak6',konto:'hansa',zeit:'2028-02-05T14:56',herzen:2310,bild:['assets/bilder/presse/2028-02-05.webp','Florian Carstens im Hansa-Trikot, nachgestellt'],text:'Schluss in Darmstadt, wir verlieren 0:1. Danke an alle, die mitgefahren sind. Freitag geht es zu Hause gegen Cottbus weiter.'},
+      {id:'ak7',konto:'ole',antwort:'ak5',zeit:'2028-02-05T15:02',herzen:2680,text:'Kuddel, soll ich die alten Screenshots wieder rausholen? Da war der Trainer auch immer schuld.'},
+      {id:'ak8',konto:'kuddel',antwort:'ak5',zeit:'2028-02-05T15:06',herzen:4380,best:true,text:'Ich hab über den Wechsel gemeckert. Über den Trainer meckert hier keiner, sonst kriegt er es mit mir zu tun.'},
+      {id:'ak9',konto:'mattes',zeit:'2028-02-05T15:24',herzen:3050,best:true,text:'Frieda sagt, der Torwart von denen hätte ruhig mal einen durchlassen können, wir sind ja extra so weit gefahren. Wir saßen auf dem Sofa.'},
+      {id:'ak10',konto:'wiebke',zeit:'2028-02-05T15:57',herzen:1520,text:'Lohne 0:2 gegen Phönix Lübeck, Rostock 0:1. Ich mache das Handy jetzt aus und backe was.'},
+      {id:'ak11',konto:'heike',antwort:'ak10',zeit:'2028-02-05T16:01',herzen:1870,text:'Worauf denn? Dein Blech steht bei mir.'},
+      {id:'ak12',konto:'zahlenmatrose',zeit:'2028-02-05T16:30',herzen:1180,text:'Sieben Schüsse aufs Tor auf beiden Seiten, eine Großchance im ganzen Spiel, und die war drin. Bei uns kam eine von 15 Flanken an. 17 Punkte aus neun Spielen unter van der Meer, zehn vor Platz 16.'}
+    ]},
+    {datum:'2028-02-07',titel:'Noch vier Tage bis Cottbus',beitraege:[
+      {id:'al1',konto:'hafenblatt',zeit:'2028-02-07T07:00',herzen:392,text:'Darmstadt reicht ein Tor. Der Bericht zum 0:1 am Samstag.',link:['spielberichte.html#presse-2028-02-05','Zur Ausgabe']},
+      {id:'al2',konto:'kuddel',zeit:'2028-02-07T08:10',herzen:1690,text:'Abu Taha gesperrt, und Freitag kommt Cottbus. Ich hab meiner Frau gesagt, ich bin ab Mittwoch nicht mehr ansprechbar. Sie hat gefragt, woran sie den Unterschied merkt.'}
     ]}
   ]
 };

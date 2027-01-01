@@ -64,5 +64,6 @@ window.FM_PRESSEFOTOS={
  "2028-01-18": "76. Minute: Dani Pérez trifft vom Elfmeterpunkt zum 1:2.",
  "2028-01-22": "Bester Rostocker gegen Köln: Ahmet Gürleyen.",
  "2028-01-30": "30. Minute: David Otto trifft zum 0:2.",
- "2028-02-01": "Neu im Hansa-Trikot: Tobias Raschl."
+ "2028-02-01": "Neu im Hansa-Trikot: Tobias Raschl.",
+ "2028-02-05": "Bester Rostocker in Darmstadt: Florian Carstens."
 };
