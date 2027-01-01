@@ -1318,6 +1318,19 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2028-02-19',erschienen:'Montag, 21. Februar 2028',blatt:'Rostocker Hafenblatt',
+      titel:'Ein Punkt an der Bremer Brücke',
+      unterzeile:'Hansa spielt 0:0 beim VfL Osnabrück, Lukas Wallner wird Spieler des Spiels',
+      text:[
+        'OSNABRÜCK. Hansa Rostock hat am Samstag beim VfL Osnabrück 0:0 gespielt und einen Punkt mitgenommen. Die Gastgeber hatten die besseren Chancen, Rostock traf zweimal Pfosten oder Latte. Im elften Ligaspiel unter Elias van der Meer blieb die Mannschaft zum sechsten Mal ohne Gegentor.',
+        'Van der Meer änderte seine Startelf gegenüber dem 1:0 gegen Cottbus auf drei Positionen. Mohannad Abu Taha kehrte nach seiner Gelbsperre zurück, dazu begannen Benno Dietze und Leon Dajaku. Ahmet Gürleyen, Dani Pérez und Jakob Völkerding rückten dafür aus der Elf.',
+        'Osnabrück bestimmte die erste halbe Stunde und hatte die einzige Großchance der Partie. Stürmer Robin Meißner kam zu den besten Gelegenheiten, ein Tor gelang ihm nicht. Lukas Wallner spielte ab der 15. Minute mit einer Gelben Karte und verteidigte bis zum Schluss. Er wurde zum Spieler des Spiels gewählt.',
+        'Zur Pause kamen Pérez und Völkerding, nach einer knappen Stunde auch Julian Guttau. Rostock hatte danach mehr vom Spiel und am Ende 63 Prozent Ballbesitz. Allein Abu Taha brachte 100 Pässe zum Mitspieler. Guttau gab drei Schüsse ab, so viele wie kein anderer Rostocker.',
+        'Hansa ist mit 31 Punkten Neunter, einen Punkt vor Osnabrück. Auf Platz 16 steht Dynamo Dresden mit 19 Punkten. Am Freitag kommt um 18:30 Uhr der Tabellendritte Hertha BSC ins Ostseestadion. Diogo Coelho sah in der 75. Minute Gelb und ist für dieses Spiel gesperrt.'
+      ],
+      daten:'Tore: keine. Schüsse: Osnabrück 13 (4 aufs Tor), Rostock 8 (4). xG: 1,22 zu 0,34. Großchancen: 1 zu 0. Ballbesitz: Osnabrück 37 Prozent, Rostock 63 Prozent. Ecken: 7 zu 5. Gelb: Faber (9.), Wiemann (47.), Will (63.), Münst (89.), Jacobsen (90.) für Osnabrück, Wallner (15.), Dirkner (20.), Carstens (41.), Coelho (75.) für Rostock.'
+    },
+    {
       datum:'2028-02-11',erschienen:'Samstag, 12. Februar 2028',blatt:'Rostocker Hafenblatt',
       titel:'Carstens trifft nach neun Minuten',
       unterzeile:'Hansa schlägt Energie Cottbus 1:0 und hat jetzt 13 Punkte Vorsprung auf Platz 16',
@@ -2150,6 +2163,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2028-02-19',datumText:'19. Februar 2028',kategorie:'Spiel',
+      titel:'0:0 in Osnabrück, Lukas Wallner ist Spieler des Spiels',
+      text:'Hansa bleibt zum sechsten Mal unter Elias ohne Gegentor und steht mit 31 Punkten auf Platz neun. Am Freitag kommt Hertha BSC.',
+      link:'spielberichte.html#presse-2028-02-19'
+    },
     {
       datum:'2028-02-11',datumText:'11. Februar 2028',kategorie:'Spiel',
       titel:'1:0 gegen Cottbus, Florian Carstens trifft früh',

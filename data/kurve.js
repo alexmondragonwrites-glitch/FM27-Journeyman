@@ -267,6 +267,26 @@ window.FM_KURVE={
     {datum:'2028-02-12',titel:'Der Morgen danach',beitraege:[
       {id:'an1',konto:'hafenblatt',zeit:'2028-02-12T07:00',herzen:644,text:'Carstens trifft nach neun Minuten. Der Bericht zum 1:0 gegen Cottbus.',link:['spielberichte.html#presse-2028-02-11','Zur Ausgabe']},
       {id:'an2',konto:'heike',zeit:'2028-02-12T09:05',herzen:2140,text:'Die Mütze hat der Ordner angenommen. Er hat versprochen, dass er sie weitergibt. Ich hab ihm vorsichtshalber auch ein Stück Kuchen gegeben.'}
+    ]},
+    {datum:'2028-02-16',titel:'Ein langer Mittwoch in Lohne',beitraege:[
+      {id:'ao1',konto:'wiebke',zeit:'2028-02-16T22:31',herzen:1290,text:'Lohne 0:4 gegen Havelse. Ich war im Stadion, ich hab alles gesehen, ich möchte nicht darüber reden. Heike, steht das mit dem Heimspiel noch?'},
+      {id:'ao2',konto:'heike',antwort:'ao1',zeit:'2028-02-16T22:38',herzen:2060,text:'Natürlich steht das. Freitag nächste Woche gegen Hertha, Block 9. Zieh dich warm an, um Kuchen kümmere ich mich.'}
+    ]},
+    {datum:'2028-02-19',titel:'Null zu null an der Bremer Brücke',beitraege:[
+      {id:'ap1',konto:'ole',zeit:'2028-02-19T11:10',herzen:1420,text:'Osnabrück, und es weht kein Lüftchen. Mir fehlt was.'},
+      {id:'ap2',konto:'hansa',zeit:'2028-02-19T12:00',herzen:1710,text:'Mohannad Abu Taha ist zurück! So spielen wir in Osnabrück: Unbehaun – Coelho, Wallner, Carstens, Abu Taha – Dirkner, Dietze, Raschl – Dajaku, Otto, Kelati. Anstoß ist um 13 Uhr.'},
+      {id:'ap3',konto:'kuddel',zeit:'2028-02-19T13:34',herzen:2130,text:'Halbe Stunde rum, und ich hab den Ball fast nur vor unserem Tor gesehen. Meine Frau hat den Platz hinterm Sofa schon mal freigeräumt.'},
+      {id:'ap4',konto:'hansa',zeit:'2028-02-19T14:03',herzen:2380,text:'Weiter geht es in Osnabrück. Dani Pérez und Jakob Völkerding sind neu dabei, Benno Dietze und Leon Dajaku bleiben in der Kabine.'},
+      {id:'ap5',konto:'hansa',zeit:'2028-02-19T14:57',herzen:4260,bild:['assets/bilder/presse/2028-02-19.webp','Lukas Wallner im Hansa-Trikot, nachgestellt'],text:'0:0 in Osnabrück, wir nehmen einen Punkt mit nach Hause. Lukas Wallner ist Spieler des Spiels. Danke an alle im Gästeblock!'},
+      {id:'ap6',konto:'kuddel',antwort:'ap5',zeit:'2028-02-19T15:01',herzen:3150,text:'Den nehm ich. Wallner hat ab der 15. mit Gelb gespielt, und ich hab bei jedem Zweikampf die Luft angehalten.'},
+      {id:'ap7',konto:'ole',antwort:'ap5',zeit:'2028-02-19T15:08',herzen:2890,text:'Zweimal Pfosten oder Latte. Ich hab zweimal einen Fremden umarmt und mich zweimal entschuldigt. Er fährt jetzt bei uns im Bus mit.',best:true},
+      {id:'ap8',konto:'mattes',zeit:'2028-02-19T15:22',herzen:3340,best:true,text:'Frieda wollte wissen, wer gewonnen hat. Ich hab gesagt, keiner. Sie fand, dann könnten sie ja noch weiterspielen, es ist erst drei.'},
+      {id:'ap9',konto:'wiebke',zeit:'2028-02-19T15:58',herzen:2270,text:'LOHNE GEWINNT WIEDER! 2:0 gegen Kiel II, nach vier Niederlagen. Am Freitag fahre ich also mit guter Laune nach Rostock.'},
+      {id:'ap10',konto:'zahlenmatrose',zeit:'2028-02-19T16:30',herzen:1390,text:'37 Flanken hat Osnabrück geschlagen, zwei kamen an. Bei uns war es eine von 16, da nehmen wir uns nichts. Nach xG steht es 1,22 zu 0,34, der Punkt ist also gut erarbeitet. Sechsmal zu null in elf Spielen unter van der Meer, zwölf Punkte vor Platz 16.'}
+    ]},
+    {datum:'2028-02-21',titel:'Hertha-Woche',beitraege:[
+      {id:'aq1',konto:'hafenblatt',zeit:'2028-02-21T07:00',herzen:418,text:'Ein Punkt an der Bremer Brücke. Der Bericht zum 0:0 am Samstag.',link:['spielberichte.html#presse-2028-02-19','Zur Ausgabe']},
+      {id:'aq2',konto:'kuddel',zeit:'2028-02-21T08:15',herzen:1740,text:'Coelho gesperrt, und am Freitag kommt der Dritte. Ich hab ja was Neues zum Sorgenmachen gesucht. Gefunden.'}
     ]}
   ]
 };

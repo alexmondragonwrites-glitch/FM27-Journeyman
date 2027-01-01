@@ -431,5 +431,11 @@ window.FM_SPIELTEXTE={
     unterzeile:'Jakob Völkerding steht zum ersten Mal in der 2. Bundesliga in der Startelf. Wallner verteidigt links für den gesperrten Abu Taha.',
     texte:{'2.':'Manu sieht Gelb.','3.':'Carstens sieht Gelb.','9.':'Raschl legt auf, Carstens trifft zum 1:0.','34.':'Wallner sieht Gelb.','39.':'Coelho sieht Gelb.','55.':'Plath sieht Gelb. Elias nimmt die verwarnten Carstens und Wallner vom Platz, Pfanne und Bohnert kommen.','61.':'Dajaku und Bazzoli kommen für Otto und Raschl.','76.':'Gürleyen sieht Gelb.','82.':'Bohnert sieht Gelb und fehlt damit in Osnabrück.','83.':'Der 16-jährige Niklas Agathon kommt für Dirkner.','85.':'Völkerding sieht Gelb.','90.':'Ogbemudia sieht Gelb.'},
     schluss:{titel:'30 Punkte, vorerst Neunter',text:'Auf Platz 16 sind es 13 Punkte Vorsprung. Am 19. Februar geht es nach Osnabrück.'}
+  },
+  '2028-02-19':{
+    kopf:'An der Bremer Brücke',
+    unterzeile:'Mohannad Abu Taha ist nach seiner Gelbsperre zurück. Auch Benno Dietze und Leon Dajaku stehen in der Startelf.',
+    texte:{'9.':'Faber sieht Gelb. Elias stellt auf Vorsichtig um.','15.':'Wallner sieht Gelb.','20.':'Dirkner sieht Gelb.','28.':'Elias stellt auf Ausgewogen um.','41.':'Carstens sieht Gelb.','Pause':'Pérez und Völkerding kommen für Dietze und Dajaku. Otto rückt auf den rechten Flügel.','47.':'Wiemann sieht Gelb.','57.':'Hansa soll das Spiel jetzt stärker kontrollieren.','59.':'Guttau kommt für Kelati.','63.':'Will sieht Gelb.','67.':'Elias stellt auf Ausgewogen um.','73.':'Bazzoli kommt für Dirkner.','75.':'Coelho sieht Gelb und fehlt damit gegen Hertha.','81.':'Kopacz kommt für Raschl. Hansa soll jetzt seltener aus der Ferne schießen.','87.':'Für die letzten Minuten stellt Elias noch einmal auf Kontrolliert.','89.':'Münst sieht Gelb.','90.':'Jacobsen sieht Gelb.'},
+    schluss:{titel:'Neunter mit 31 Punkten',text:'Osnabrück bleibt einen Punkt dahinter. Am Freitag kommt Hertha BSC ins Ostseestadion.'}
   }
 };
