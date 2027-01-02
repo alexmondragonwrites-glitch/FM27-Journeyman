@@ -437,5 +437,11 @@ window.FM_SPIELTEXTE={
     unterzeile:'Mohannad Abu Taha ist nach seiner Gelbsperre zurück. Auch Benno Dietze und Leon Dajaku stehen in der Startelf.',
     texte:{'9.':'Faber sieht Gelb. Elias stellt auf Vorsichtig um.','15.':'Wallner sieht Gelb.','20.':'Dirkner sieht Gelb.','28.':'Elias stellt auf Ausgewogen um.','41.':'Carstens sieht Gelb.','Pause':'Pérez und Völkerding kommen für Dietze und Dajaku. Otto rückt auf den rechten Flügel.','47.':'Wiemann sieht Gelb.','57.':'Hansa soll das Spiel jetzt stärker kontrollieren.','59.':'Guttau kommt für Kelati.','63.':'Will sieht Gelb.','67.':'Elias stellt auf Ausgewogen um.','73.':'Bazzoli kommt für Dirkner.','75.':'Coelho sieht Gelb und fehlt damit gegen Hertha.','81.':'Kopacz kommt für Raschl. Hansa soll jetzt seltener aus der Ferne schießen.','87.':'Für die letzten Minuten stellt Elias noch einmal auf Kontrolliert.','89.':'Münst sieht Gelb.','90.':'Jacobsen sieht Gelb.'},
     schluss:{titel:'Neunter mit 31 Punkten',text:'Osnabrück bleibt einen Punkt dahinter. Am Freitag kommt Hertha BSC ins Ostseestadion.'}
+  },
+  '2028-02-25':{
+    kopf:'Freitagabend gegen Hertha',
+    unterzeile:'Bohnert verteidigt rechts für den gesperrten Coelho. Raschl sitzt nach einer leichten Verletzung auf der Bank.',
+    texte:{'36.':'Hansa soll jetzt seltener aus der Ferne schießen.','38.':'Elias stellt auf Kontrolliert um.','Pause':'Völkerding kommt für Dajaku und spielt in der Spitze. Otto rückt auf den rechten Flügel.','51.':'Elias stellt auf Ausgewogen um.','56.':'Raschl kommt für Pérez.','57.':'Adetokunbo-Adelenu legt auf, Christensen trifft für Hertha.','58.':'Guttau kommt für Kelati. Hansa spielt jetzt offensiver.','68.':'Bazzoli und Kopacz kommen für Dietze und Otto.','77.':'Raschl legt auf, Bazzoli trifft volley in den Winkel.','86.':'Völkerding legt auf, Guttau hebt den Ball ins Tor. Danach stellt Elias auf Ausgewogen um.'},
+    schluss:{titel:'Neunter mit 34 Punkten',text:'Nach dem Spieltag sind es 14 Punkte Vorsprung auf Platz 16. Am 4. März geht es zum Tabellenführer nach Mönchengladbach.'}
   }
 };

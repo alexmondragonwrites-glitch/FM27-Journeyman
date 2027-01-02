@@ -67,5 +67,6 @@ window.FM_PRESSEFOTOS={
  "2028-02-01": "Neu im Hansa-Trikot: Tobias Raschl.",
  "2028-02-05": "Bester Rostocker in Darmstadt: Florian Carstens.",
  "2028-02-11": "9. Minute: Florian Carstens trifft zum 1:0.",
- "2028-02-19": "Spieler des Spiels in Osnabrück: Lukas Wallner."
+ "2028-02-19": "Spieler des Spiels in Osnabrück: Lukas Wallner.",
+ "2028-02-25": "86. Minute: Julian Guttau trifft zum 2:1."
 };

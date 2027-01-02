@@ -1318,6 +1318,19 @@ window.FM_KARRIERE={
   /* Spielberichte eines erfundenen Lokalblatts. Nur belegte Spieldaten, keine erfundenen Zitate. "datum" ist der Spieltag. */
   presse:[
     {
+      datum:'2028-02-25',erschienen:'Samstag, 26. Februar 2028',blatt:'Rostocker Hafenblatt',
+      titel:'Hansas Bank dreht das Spiel gegen Hertha',
+      unterzeile:'Bazzoli und Guttau treffen in der Schlussphase zum 2:1, auch die Vorlagen kommen von Einwechselspielern',
+      text:[
+        'ROSTOCK. Hansa Rostock hat am Freitagabend Hertha BSC nach Rückstand mit 2:1 geschlagen. 29.000 Zuschauer sahen bei Wind, Nieselregen und drei Grad im Ostseestadion, wie Luca Bazzoli und Julian Guttau das Spiel in den letzten 15 Minuten drehten. Hertha war als Tabellenvierter angereist und spielt um den Aufstieg.',
+        'Elias van der Meer musste auf den gesperrten Diogo Coelho verzichten, Florian Bohnert verteidigte rechts. Dani Pérez begann für Tobias Raschl, der sich zu Wochenbeginn leicht verletzt hatte. Rostock bestimmte die erste Halbzeit, ging aber ohne Tor in die Pause. Dann kam Jakob Völkerding für Leon Dajaku.',
+        'In der 57. Minute traf Gustav Christensen aus kurzer Entfernung volley zum 0:1. Die Vorlage gab Oluwajimi Adetokunbo-Adelenu, den Hertha sechs Minuten vorher eingewechselt hatte. Van der Meer hatte kurz davor Raschl gebracht, nun folgte Guttau. In der 68. Minute kamen auch Bazzoli und David Kopacz.',
+        'Neun Minuten später schoss Bazzoli eine Vorlage von Raschl volley in den Winkel. In der 86. Minute spielte Völkerding den Ball zu Guttau, der ihn zum 2:1 über Torwart Marius Gersbeck hob. Raschl wurde zum Spieler des Spiels gewählt. Das Spiel kam ohne eine einzige Karte aus.',
+        'Aus zwölf Ligaspielen unter van der Meer hat Rostock nun 24 Punkte geholt. Mit insgesamt 34 Punkten ist Hansa vorerst Neunter, 15 Punkte vor Dynamo Dresden auf Platz 16. Dresden hat ein Spiel weniger. Am Samstag, dem 4. März, spielt Rostock um 13 Uhr bei Tabellenführer Borussia Mönchengladbach. Coelho darf dann wieder mitspielen.'
+      ],
+      daten:'Tore: 0:1 Christensen (57., Vorlage Adetokunbo-Adelenu), 1:1 Bazzoli (77., Vorlage Raschl), 2:1 Guttau (86., Vorlage Völkerding). Schüsse: Rostock 11 (6 aufs Tor), Hertha 10 (7). xG: 1,36 zu 0,92. Großchancen: 1 zu 1. Ballbesitz: Rostock 57 Prozent, Hertha 43 Prozent. Ecken: 5 zu 9. Karten: keine. Zuschauer: 29.000.'
+    },
+    {
       datum:'2028-02-19',erschienen:'Montag, 21. Februar 2028',blatt:'Rostocker Hafenblatt',
       titel:'Ein Punkt an der Bremer Brücke',
       unterzeile:'Hansa spielt 0:0 beim VfL Osnabrück, Lukas Wallner wird Spieler des Spiels',
@@ -2163,6 +2176,12 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2028-02-25',datumText:'25. Februar 2028',kategorie:'Spiel',
+      titel:'2:1 gegen Hertha, die Einwechselspieler drehen das Spiel',
+      text:'Luca Bazzoli und Julian Guttau treffen in der 77. und 86. Minute. Tobias Raschl und Jakob Völkerding legen auf, Hansa hat 34 Punkte.',
+      link:'spielberichte.html#presse-2028-02-25'
+    },
     {
       datum:'2028-02-19',datumText:'19. Februar 2028',kategorie:'Spiel',
       titel:'0:0 in Osnabrück, Lukas Wallner ist Spieler des Spiels',

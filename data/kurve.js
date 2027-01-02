@@ -287,6 +287,34 @@ window.FM_KURVE={
     {datum:'2028-02-21',titel:'Hertha-Woche',beitraege:[
       {id:'aq1',konto:'hafenblatt',zeit:'2028-02-21T07:00',herzen:418,text:'Ein Punkt an der Bremer Brücke. Der Bericht zum 0:0 am Samstag.',link:['spielberichte.html#presse-2028-02-19','Zur Ausgabe']},
       {id:'aq2',konto:'kuddel',zeit:'2028-02-21T08:15',herzen:1740,text:'Coelho gesperrt, und am Freitag kommt der Dritte. Ich hab ja was Neues zum Sorgenmachen gesucht. Gefunden.'}
+    ]},
+    {datum:'2028-02-25',titel:'Flutlicht gegen Hertha',beitraege:[
+      {id:'ar1',konto:'wiebke',zeit:'2028-02-25T16:52',herzen:2140,text:'Ich bin in Rostock. Heike hat mich am Bahnhof an der Mütze erkannt, und ich sie am Kuchen.'},
+      {id:'ar2',konto:'hansa',zeit:'2028-02-25T17:30',herzen:2260,text:'Florian Bohnert verteidigt heute rechts. Unsere Elf gegen Hertha: Unbehaun – Bohnert, Wallner, Carstens, Abu Taha – Dirkner, Dietze, Pérez – Dajaku, Otto, Kelati. Anstoß ist um 18:30 Uhr.'},
+      {id:'ar3',konto:'heike',zeit:'2028-02-25T18:12',herzen:2380,text:'Block 9, drei Grad, Nieselregen und Wind von vorn. Wiebke hat gefragt, ob das immer so ist. Ich hab ihr den zweiten Schal gegeben.'},
+      {id:'ar4',konto:'hansa',zeit:'2028-02-25T19:32',herzen:4120,text:'Weiter geht es im Ostseestadion. Jakob Völkerding kommt für Leon Dajaku.'},
+      {id:'ar5',konto:'hansa',zeit:'2028-02-25T19:43',herzen:170,minute:'57.',stand:'0:1',text:'Gustav Christensen bringt Hertha in Führung.'},
+      {id:'ar6',konto:'hansa',zeit:'2028-02-25T19:54',herzen:1480,text:'Luca Bazzoli und David Kopacz sind jetzt auch dabei. Alle fünf Wechsel sind gemacht, noch gut 20 Minuten.'},
+      {id:'ar7',konto:'kuddel',antwort:'ar6',zeit:'2028-02-25T19:56',herzen:2310,text:'Alle fünf, bei dem Wetter, mit noch 20 Minuten. Wenn sich jetzt einer verletzt, geh ich selber rein.'},
+      {id:'ar8',konto:'hansa',zeit:'2028-02-25T20:03',herzen:9340,minute:'77.',stand:'1:1',text:'LUCA BAZZOLI! Raschl legt auf, Bazzoli nimmt ihn volley und haut ihn in den Winkel!'},
+      {id:'ar9',konto:'heike',antwort:'ar8',zeit:'2028-02-25T20:05',herzen:5210,text:'BAZZOLI! Hafenblatt, ich hab immer noch keinen Artikel gelesen! Und der Raschl hat bestimmt die Mütze bekommen.'},
+      {id:'ar10',konto:'hansa',zeit:'2028-02-25T20:12',herzen:13870,minute:'86.',stand:'2:1',bild:['assets/bilder/presse/2028-02-25.webp','Nachgestellte Szene: Julian Guttau trifft zum 2:1'],text:'JULIAN GUTTAU! Völkerding spielt ihn frei, und Guttau hebt den Ball über den Torwart. Wir haben das gedreht!'},
+      {id:'ar11',konto:'wiebke',antwort:'ar10',zeit:'2028-02-25T20:14',herzen:7460,best:true,text:'VORLAGE VÖLKI UND ICH BIN DABEI! Heikes Thermoskanne liegt drei Reihen weiter unten. Ich ersetze sie.'},
+      {id:'ar12',konto:'hansa',zeit:'2028-02-25T20:22',herzen:12640,text:'Heimsieg gegen Hertha! 2:1 nach Rückstand, beide Tore und beide Vorlagen von der Bank. Danke an 29.000 im Ostseestadion!'},
+      {id:'ar13',konto:'kuddel',antwort:'ar12',zeit:'2028-02-25T20:27',herzen:6890,best:true,text:'Ich nehme alles zurück, was ich über die fünf Wechsel gesagt habe. Der Trainer darf ab sofort auch sechs machen.'},
+      {id:'ar14',konto:'ole',zeit:'2028-02-25T20:49',herzen:2950,text:'34 Punkte. In Hamburg sitzt ein Berliner neben mir in der Kneipe und sagt nichts. Ich hab ihm ein Bier bestellt.'},
+      {id:'ar15',konto:'mattes',zeit:'2028-02-25T21:04',herzen:4730,text:'Frieda ist heiser. Sie hat beim 2:1 eine fremde Frau umarmt, die geschrien hat, dass sie Völki schon aus Lohne kennt.'},
+      {id:'ar16',konto:'zahlenmatrose',zeit:'2028-02-25T21:20',herzen:1980,text:'Hertha: 33 Flanken, fünf kamen an. Wir: 19 Flanken, keine kam an, und trotzdem zwei Tore. Ich streiche die Spalte vielleicht. 24 Punkte aus zwölf Spielen unter van der Meer, 15 vor Platz 16.'}
+    ]},
+    {datum:'2028-02-26',titel:'Wiebke fährt nach Hause',beitraege:[
+      {id:'as1',konto:'hafenblatt',zeit:'2028-02-26T07:00',herzen:1120,text:'Hansas Bank dreht das Spiel gegen Hertha. Der Bericht zum 2:1 am Freitagabend.',link:['spielberichte.html#presse-2028-02-25','Zur Ausgabe']},
+      {id:'as2',konto:'heike',zeit:'2028-02-26T09:20',herzen:3180,text:'Wiebke sitzt im Zug, mit ihrem Blech auf dem Schoß. Der Platz neben mir bleibt für sie frei, hab ich gesagt. Sie hat schon nach Karlsruhe gefragt.'},
+      {id:'as3',konto:'wiebke',zeit:'2028-02-26T16:02',herzen:2070,text:'Kaum zu Hause, verliert Lohne 1:2 in Meppen und rutscht auf Platz acht. Ich stelle das Blech in den Schrank und denke an gestern Abend.'}
+    ]},
+    {datum:'2028-02-27',titel:'Der Blick auf die Tabelle',beitraege:[
+      {id:'at1',konto:'zahlenmatrose',zeit:'2028-02-27T15:40',herzen:2240,text:'Spieltag 25 ist durch. Wir bleiben Neunter mit 34 Punkten. Dresden spielt 1:1 in Wiesbaden und ist 14 Punkte weg, Cottbus 17. Nach oben sind es fünf auf Bielefeld und acht auf St. Pauli. Neun Spiele noch.'},
+      {id:'at2',konto:'kuddel',antwort:'at1',zeit:'2028-02-27T15:52',herzen:3460,best:true,text:'Du hast gerade „nach oben“ geschrieben. Ich musste mich kurz hinsetzen.'},
+      {id:'at3',konto:'ole',zeit:'2028-02-27T16:20',herzen:1710,text:'Gladbach gewinnt 1:0 in Darmstadt und ist wieder allein Erster. Da fahren wir Samstag hin. Mein Zug geht um kurz nach fünf, morgens.'}
     ]}
   ]
 };
