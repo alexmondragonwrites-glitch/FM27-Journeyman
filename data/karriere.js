@@ -5,8 +5,8 @@ window.FM_KARRIERE={
 
   /* Trainerprofil, abgelesen im Spiel. Bei neuen Werten "stand" mitziehen. */
   profil:{
-    stand:'Lizenz und Ansehen aus der Lehrgangsmeldung vom 29. August 2027. Übrige Angaben aus dem Trainereditor vor dem Spielstart.',
-    angaben:{Geburtsdatum:'04.05.2002',Trainerlizenz:'Internationale C-Lizenz',Nationen:'Niederlande und Brasilien',Geburtsort:'Rotterdam',Lieblingsverein:'Sparta Rotterdam',Ansehen:'Regional',Sprachen:'Niederländisch, Portugiesisch und Englisch'},
+    stand:'Lizenz und Ansehen aus der Lehrgangsmeldung vom 1. März 2028. Übrige Angaben aus dem Trainereditor vor dem Spielstart.',
+    angaben:{Geburtsdatum:'04.05.2002',Trainerlizenz:'Internationale B-Lizenz',Nationen:'Niederlande und Brasilien',Geburtsort:'Rotterdam',Lieblingsverein:'Sparta Rotterdam',Ansehen:'National',Sprachen:'Niederländisch, Portugiesisch und Englisch'},
     attribute:{
       Coaching:{Offensive:'Ungeeignet',Defensive:'Ungeeignet',Fitness:'Ungeeignet','Torhüter':'Ungeeignet',Taktik:'Ungeeignet',Techniken:'Ungeeignet',Ballbesitz:'Ungeeignet',Standardsituationen:'Ungeeignet',Nachwuchsarbeit:'Mäßig'},
       Mental:{'Anpassungsfähigkeit':'Mäßig','Autorität':'Ungeeignet',Zielstrebigkeit:'Ungeeignet','Führungsqualitäten':'Mäßig','Motivationsfähigkeit':'Mäßig'}
@@ -72,7 +72,8 @@ window.FM_KARRIERE={
     {name:'Nationale C-Lizenz',erworben:'vor dem Spielstart',hinweis:'Den Lehrgang zur nationalen B-Lizenz hat Lohnes Vorstand am 1. September 2026 genehmigt.'},
     {name:'Nationale B-Lizenz',erworben:'1. Januar 2027',hinweis:'Den Lehrgang zur nationalen A-Lizenz hat Elias am 2. Januar 2027 mit Zustimmung des Vorstands begonnen.'},
     {name:'Nationale A-Lizenz',erworben:'1. Mai 2027',hinweis:'Anfang Mai 2027 begann Elias mit Zustimmung des Vorstands den Lehrgang zur internationalen C-Lizenz.'},
-    {name:'Internationale C-Lizenz',erworben:'29. August 2027',hinweis:'Kurz darauf hat Lohnes Vorstand den Lehrgang zur internationalen B-Lizenz genehmigt. In Rostock lernt Elias weiter dafür.'}
+    {name:'Internationale C-Lizenz',erworben:'29. August 2027',hinweis:'Kurz darauf hat Lohnes Vorstand den Lehrgang zur internationalen B-Lizenz genehmigt. In Rostock hat Elias weiter dafür gelernt.'},
+    {name:'Internationale B-Lizenz',erworben:'1. März 2028',hinweis:'Noch am selben Tag hat Hansas Vorstand den Lehrgang zur internationalen A-Lizenz genehmigt.'}
   ],
 
   // Trophäenschrank (trophaeen.html). fach = Bild in assets/bilder/vitrine, gerechnet mit buehne/vitrine.py. Die leeren Fächer kommen aus traeume.
@@ -89,6 +90,40 @@ window.FM_KARRIERE={
 
   /* Elias erzählt selbst, etwa einmal im Monat. Ereignisse und Zahlen sind belegt, Gedanken nach dem Dossier erzählt. */
   notizen:[
+    {
+      "datum": "2028-03-01",
+      "datumText": "1. März 2028, abends",
+      "ort": "Rostock, Am Bagehl",
+      "titel": "Fünf vor vier",
+      "text": [
+        "Nele hat beim Nachhausekommen noch in der Jacke nach meinem Handy gefragt. Sie wollte wieder die Uhrzeiten sehen.",
+        "Um neun kam die Nachricht, dass ich die internationale B-Lizenz bestanden habe. Um 15.55 Uhr kam die nächste. Der Vorstand hat mir den Lehrgang für die A genehmigt.",
+        "„Sechs Stunden und fünfundfünfzig Minuten“, hat sie gesagt. „Du wirst schneller.“",
+        "„Drei Minuten.“",
+        "„Du hast nachgerechnet.“",
+        "Hatte ich. Im Auto, vor der Tür.",
+        "Die B war der Lehrgang mit den zwei Küchen. Angefangen habe ich ihn in Lohne, da lagen die Karten zwischen dem Brotkorb und Neles Kontaktabzügen. Im Hotel am Stadthafen hab ich sie auf dem Bett sortiert, und hier am Tisch sind die letzten dazugekommen. Auf einer ist ein Kaffeefleck, von dem ich nicht mehr weiß, aus welcher Stadt er stammt.",
+        "Um sieben hat Jakob geklingelt. Es ist ja Mittwoch. Er hatte Nudeln gekauft, für ungefähr neun Leute.",
+        "„Trainer, haben Sie bestanden?“",
+        "„Woher weißt du das denn?“",
+        "„Ihre Frau hat mir geschrieben. Ich soll einen Nachtisch mitbringen.“",
+        "Nele stand hinter mir und hat sich sehr für die Nudeln interessiert.",
+        "„Sie hat Frau geschrieben?“, hab ich gefragt.",
+        "„Nee, das war jetzt ich.“",
+        "Beim Essen wollte er wissen, was man bei so einer Prüfung eigentlich machen muss. Ich hab ihm eine Karte hingelegt. Vorne drauf ist eine Übung, auf der Rückseite steht die Frage dazu: Wer sieht den freien Mann zuerst? Er hat sich die Zeichnung angeguckt und mit der Gabel auf einen Kreis am Rand gezeigt.",
+        "„Der hier. Der steht doch richtig rum.“",
+        "Auf meiner Karte stand ein anderer. Ich hab mir die Übung noch mal angesehen und Jakobs Kreis dazugeschrieben.",
+        "„Krieg ich dafür auch eine Lizenz?“",
+        "„Du hast schon eine. Für den roten Wagen.“",
+        "Beim Nachtisch hat er das Handy neben den Teller gelegt. Darauf war die Tabelle.",
+        "„Zehn Punkte bis Platz drei, Trainer. Und vierzehn nach unten.“",
+        "„Jakob, wir sind Aufsteiger.“",
+        "„Ich sag ja nur, was näher ist.“",
+        "Ich hab ihm erklärt, dass wir noch neun Spiele haben und erst mal die Klasse halten wollen. Er hat genickt und mir den letzten Löffel Pudding überlassen. Die Zehn hatte ich am Sonntag auch schon ausgerechnet.",
+        "Jetzt ist er weg, und Nele spült die große Schüssel. Der alte Ordner steht wieder im Regal. Der neue liegt vor mir und ist noch ganz steif. Ihren Zettel aus Lohne hab ich vorne abgeheftet, mit zwei Lochverstärkern.",
+        "Am Samstag spielen wir in Gladbach. Die erste leere Karte nehme ich mit in den Bus."
+      ]
+    },
     {
       "datum": "2028-02-01",
       "datumText": "1. Februar 2028, abends",
@@ -2176,6 +2211,18 @@ window.FM_KARRIERE={
 
   /* Neue Einträge kommen dazu, ältere bleiben stehen. "datum" sortiert, "datumText" wird gezeigt. */
   chronik:[
+    {
+      datum:'2028-03-01',datumText:'1. März 2028',kategorie:'Elias’ Notizen',
+      titel:'Fünf vor vier',
+      text:'Nele vergleicht wieder die Uhrzeiten, und Jakob bringt Nudeln für neun Leute mit.',
+      link:'notizen.html#notiz-2028-03-01'
+    },
+    {
+      datum:'2028-03-01',datumText:'1. März 2028',kategorie:'Trainer',
+      titel:'Elias besteht die internationale B-Lizenz',
+      text:'Ein halbes Jahr nach dem Beginn in Lohne schließt Elias den Lehrgang in Rostock ab. Am Nachmittag genehmigt Hansas Vorstand den nächsten, jetzt lernt er für die internationale A-Lizenz. Sein Ansehen als Trainer gilt inzwischen als national.',
+      link:'karriere.html#lizenzen'
+    },
     {
       datum:'2028-02-25',datumText:'25. Februar 2028',kategorie:'Spiel',
       titel:'2:1 gegen Hertha, die Einwechselspieler drehen das Spiel',

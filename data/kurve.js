@@ -315,6 +315,13 @@ window.FM_KURVE={
       {id:'at1',konto:'zahlenmatrose',zeit:'2028-02-27T15:40',herzen:2240,text:'Spieltag 25 ist durch. Wir bleiben Neunter mit 34 Punkten. Dresden spielt 1:1 in Wiesbaden und ist 14 Punkte weg, Cottbus 17. Nach oben sind es fünf auf Bielefeld und acht auf St. Pauli. Neun Spiele noch.'},
       {id:'at2',konto:'kuddel',antwort:'at1',zeit:'2028-02-27T15:52',herzen:3460,best:true,text:'Du hast gerade „nach oben“ geschrieben. Ich musste mich kurz hinsetzen.'},
       {id:'at3',konto:'ole',zeit:'2028-02-27T16:20',herzen:1710,text:'Gladbach gewinnt 1:0 in Darmstadt und ist wieder allein Erster. Da fahren wir Samstag hin. Mein Zug geht um kurz nach fünf, morgens.'}
+    ]},
+    {datum:'2028-03-01',titel:'Der Trainer hat bestanden',beitraege:[
+      {id:'au1',konto:'hansa',zeit:'2028-03-01T16:30',herzen:5240,text:'Glückwunsch, Trainer! Elias van der Meer hat die internationale B-Lizenz bestanden. Der Lehrgang für die A-Lizenz ist auch schon genehmigt.'},
+      {id:'au2',konto:'kuddel',antwort:'au1',zeit:'2028-03-01T16:44',herzen:3120,best:true,text:'Der hat die ganze Zeit noch nebenbei gelernt? Ich schaff neben Hansa nicht mal die Steuererklärung.'},
+      {id:'au3',konto:'heike',zeit:'2028-03-01T17:10',herzen:2460,text:'Bestanden! Jetzt soll er Samstag in Gladbach aber die Jacke zumachen. Wer lernt, wird schnell krank.'},
+      {id:'au4',konto:'zahlenmatrose',zeit:'2028-03-01T18:05',herzen:2890,text:'Nachgerechnet, weil ihr alle fragt: Zehn Punkte sind es bis Platz drei, also zur Relegation. 14 sind es bis Platz 16. Die Bundesliga ist gerade näher als die 3. Liga.'},
+      {id:'au5',konto:'kuddel',antwort:'au4',zeit:'2028-03-01T18:12',herzen:4980,best:true,text:'Das hast du jetzt öffentlich geschrieben. Ich war das nicht. Wenn es schiefgeht, steht da dein Name.'}
     ]}
   ]
 };
